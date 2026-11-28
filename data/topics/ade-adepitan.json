@@ -1,37 +1,33 @@
 {
  "title": "Ade Adepitan",
  "slug": "ade-adepitan",
- "score": 29,
- "status": "Elevated",
- "change_percent": 410,
- "growth_ratio": 5.1,
- "recent_avg": 52395,
- "baseline_avg": 10264,
- "explanation": "Attention is 5.1\u00d7 its 30-day baseline.",
+ "score": 22,
+ "status": "Peaked / fading",
+ "change_percent": 465,
+ "growth_ratio": 5.65,
+ "recent_avg": 60710,
+ "baseline_avg": 10748,
+ "explanation": "Attention surged to 5.7\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 42131,
- "latest": 69749,
+ "abs_change": 49962,
+ "latest": 39649,
  "components": {
-  "acceleration": 0.417,
-  "anomaly": 0.24,
-  "persistence": 0.52,
-  "momentum": 0.709,
-  "volume": 0.86,
-  "spike_quality": 0.868
+  "acceleration": 0.443,
+  "anomaly": 0.285,
+  "persistence": 0.64,
+  "momentum": 0.394,
+  "volume": 0.892,
+  "spike_quality": 0.682
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 52,395 views/day over the last 3 days (30-day baseline: 10,264)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 60,710 views/day over the last 3 days (30-day baseline: 10,748)."
  ],
  "history": [
-  {
-   "date": "2026-10-18",
-   "views": 353
-  },
   {
    "date": "2026-10-19",
    "views": 397
@@ -187,11 +183,15 @@
   {
    "date": "2026-11-26",
    "views": 69749
+  },
+  {
+   "date": "2026-11-27",
+   "views": 39649
   }
  ],
  "wikipedia_title": "Ade_Adepitan",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

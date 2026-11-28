@@ -1,37 +1,34 @@
 {
  "title": "John Taylor (bass guitarist)",
  "slug": "john-taylor-bass-guitarist",
- "score": 45,
- "status": "Breaking out",
- "change_percent": 2553,
- "growth_ratio": 26.53,
- "recent_avg": 33717,
- "baseline_avg": 1271,
- "explanation": "Attention is 27\u00d7 its 30-day baseline.",
+ "score": 23,
+ "status": "Peaked / fading",
+ "change_percent": 3108,
+ "growth_ratio": 32.07,
+ "recent_avg": 40158,
+ "baseline_avg": 1252,
+ "explanation": "Attention surged to 32\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 32446,
- "latest": 72841,
+ "abs_change": 38906,
+ "latest": 19954,
  "components": {
-  "acceleration": 0.838,
+  "acceleration": 0.886,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.764,
-  "spike_quality": 0.675
+  "persistence": 0.52,
+  "momentum": 0.364,
+  "volume": 0.802,
+  "spike_quality": 0.376
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,717 views/day over the last 3 days (30-day baseline: 1,271)."
+  "Interest has stayed elevated for more than one day.",
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 40,158 views/day over the last 3 days (30-day baseline: 1,252)."
  ],
  "history": [
-  {
-   "date": "2026-10-18",
-   "views": 973
-  },
   {
    "date": "2026-10-19",
    "views": 955
@@ -187,11 +184,15 @@
   {
    "date": "2026-11-26",
    "views": 72841
+  },
+  {
+   "date": "2026-11-27",
+   "views": 19954
   }
  ],
  "wikipedia_title": "John_Taylor_(bass_guitarist)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

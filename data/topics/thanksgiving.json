@@ -1,38 +1,33 @@
 {
  "title": "Thanksgiving",
  "slug": "thanksgiving",
- "score": 67,
- "status": "Building",
- "change_percent": 748,
- "growth_ratio": 8.48,
- "recent_avg": 54558,
- "baseline_avg": 6437,
- "explanation": "Attention is 8.5\u00d7 its 30-day baseline.",
+ "score": 39,
+ "status": "Peaked / fading",
+ "change_percent": 796,
+ "growth_ratio": 8.96,
+ "recent_avg": 64233,
+ "baseline_avg": 7167,
+ "explanation": "Attention surged to 9.0\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 48121,
- "latest": 101703,
+ "abs_change": 57066,
+ "latest": 53104,
  "components": {
-  "acceleration": 0.546,
+  "acceleration": 0.561,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.868,
-  "spike_quality": 0.81
+  "persistence": 0.92,
+  "momentum": 0.513,
+  "volume": 0.904,
+  "spike_quality": 0.615
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 54,558 views/day over the last 3 days (30-day baseline: 6,437)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 64,233 views/day over the last 3 days (30-day baseline: 7,167)."
  ],
  "history": [
-  {
-   "date": "2026-10-18",
-   "views": 1818
-  },
   {
    "date": "2026-10-19",
    "views": 1990
@@ -188,11 +183,15 @@
   {
    "date": "2026-11-26",
    "views": 101703
+  },
+  {
+   "date": "2026-11-27",
+   "views": 53104
   }
  ],
  "wikipedia_title": "Thanksgiving",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

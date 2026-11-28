@@ -1,37 +1,33 @@
 {
  "title": "Rob Lowe",
  "slug": "rob-lowe",
- "score": 41,
+ "score": 40,
  "status": "Elevated",
- "change_percent": 625,
- "growth_ratio": 7.25,
- "recent_avg": 54155,
- "baseline_avg": 7474,
- "explanation": "Attention is 7.2\u00d7 its 30-day baseline.",
+ "change_percent": 645,
+ "growth_ratio": 7.45,
+ "recent_avg": 62541,
+ "baseline_avg": 8391,
+ "explanation": "Attention is 7.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 46681,
- "latest": 59123,
+ "abs_change": 54150,
+ "latest": 57828,
  "components": {
-  "acceleration": 0.506,
-  "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.702,
-  "volume": 0.867,
-  "spike_quality": 0.796
+  "acceleration": 0.513,
+  "anomaly": 0.904,
+  "persistence": 0.64,
+  "momentum": 0.558,
+  "volume": 0.898,
+  "spike_quality": 0.826
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 54,155 views/day over the last 3 days (30-day baseline: 7,474)."
+  "Averaging 62,541 views/day over the last 3 days (30-day baseline: 8,391)."
  ],
  "history": [
-  {
-   "date": "2026-10-18",
-   "views": 6444
-  },
   {
    "date": "2026-10-19",
    "views": 5564
@@ -187,11 +183,15 @@
   {
    "date": "2026-11-26",
    "views": 59123
+  },
+  {
+   "date": "2026-11-27",
+   "views": 57828
   }
  ],
  "wikipedia_title": "Rob_Lowe",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

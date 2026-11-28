@@ -1,196 +1,196 @@
 {
- "title": "Chad Smith",
- "slug": "chad-smith",
- "score": 38,
+ "title": "P. J. Gallagher (comedian)",
+ "slug": "p-j-gallagher-comedian",
+ "score": 34,
  "status": "Breaking out",
- "change_percent": 1045,
- "growth_ratio": 11.44,
- "recent_avg": 25122,
- "baseline_avg": 2195,
- "explanation": "Attention is 11\u00d7 its 30-day baseline.",
+ "change_percent": 36667,
+ "growth_ratio": 209.57,
+ "recent_avg": 20957,
+ "baseline_avg": 57,
+ "explanation": "Attention is 210\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 22927,
- "latest": 69113,
+ "abs_change": 20900,
+ "latest": 62769,
  "components": {
-  "acceleration": 0.623,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.56,
+  "persistence": 0.4,
   "momentum": 0.8,
-  "volume": 0.7,
-  "spike_quality": 0.655
+  "volume": 0.661,
+  "spike_quality": 0.504
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 25,122 views/day over the last 3 days (30-day baseline: 2,195)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "Averaging 20,957 views/day over the last 3 days (30-day baseline: 57)."
  ],
  "history": [
   {
-   "date": "2026-10-18",
-   "views": 1672
-  },
-  {
    "date": "2026-10-19",
-   "views": 1589
+   "views": 54
   },
   {
    "date": "2026-10-20",
-   "views": 1447
+   "views": 63
   },
   {
    "date": "2026-10-21",
-   "views": 1483
+   "views": 55
   },
   {
    "date": "2026-10-22",
-   "views": 1503
+   "views": 152
   },
   {
    "date": "2026-10-23",
-   "views": 1548
+   "views": 188
   },
   {
    "date": "2026-10-24",
-   "views": 1620
+   "views": 139
   },
   {
    "date": "2026-10-25",
-   "views": 2237
+   "views": 110
   },
   {
    "date": "2026-10-26",
-   "views": 1706
+   "views": 57
   },
   {
    "date": "2026-10-27",
-   "views": 1430
+   "views": 67
   },
   {
    "date": "2026-10-28",
-   "views": 1436
+   "views": 59
   },
   {
    "date": "2026-10-29",
-   "views": 2123
+   "views": 123
   },
   {
    "date": "2026-10-30",
-   "views": 2780
+   "views": 114
   },
   {
    "date": "2026-10-31",
-   "views": 2436
+   "views": 64
   },
   {
    "date": "2026-11-01",
-   "views": 1833
+   "views": 76
   },
   {
    "date": "2026-11-02",
-   "views": 1465
+   "views": 70
   },
   {
    "date": "2026-11-03",
-   "views": 1348
+   "views": 43
   },
   {
    "date": "2026-11-04",
-   "views": 1258
+   "views": 62
   },
   {
    "date": "2026-11-05",
-   "views": 1494
+   "views": 42
   },
   {
    "date": "2026-11-06",
-   "views": 1634
+   "views": 45
   },
   {
    "date": "2026-11-07",
-   "views": 1746
+   "views": 49
   },
   {
    "date": "2026-11-08",
-   "views": 1692
+   "views": 34
   },
   {
    "date": "2026-11-09",
-   "views": 1485
+   "views": 30
   },
   {
    "date": "2026-11-10",
-   "views": 1670
+   "views": 40
   },
   {
    "date": "2026-11-11",
-   "views": 1764
+   "views": 67
   },
   {
    "date": "2026-11-12",
-   "views": 1672
+   "views": 43
   },
   {
    "date": "2026-11-13",
-   "views": 1720
+   "views": 41
   },
   {
    "date": "2026-11-14",
-   "views": 1760
+   "views": 25
   },
   {
    "date": "2026-11-15",
-   "views": 2376
+   "views": 32
   },
   {
    "date": "2026-11-16",
-   "views": 2606
+   "views": 41
   },
   {
    "date": "2026-11-17",
-   "views": 1986
+   "views": 31
   },
   {
    "date": "2026-11-18",
-   "views": 1715
+   "views": 42
   },
   {
    "date": "2026-11-19",
-   "views": 1669
+   "views": 59
   },
   {
    "date": "2026-11-20",
-   "views": 5205
+   "views": 33
   },
   {
    "date": "2026-11-21",
-   "views": 5807
+   "views": 36
   },
   {
    "date": "2026-11-22",
-   "views": 4449
+   "views": 31
   },
   {
    "date": "2026-11-23",
-   "views": 3356
+   "views": 34
   },
   {
    "date": "2026-11-24",
-   "views": 3327
+   "views": 232
   },
   {
    "date": "2026-11-25",
-   "views": 2926
+   "views": 64
   },
   {
    "date": "2026-11-26",
-   "views": 69113
+   "views": 39
+  },
+  {
+   "date": "2026-11-27",
+   "views": 62769
   }
  ],
- "wikipedia_title": "Chad_Smith",
+ "wikipedia_title": "P._J._Gallagher_(comedian)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Vaibhav Sooryavanshi",
- "slug": "vaibhav-sooryavanshi",
+ "title": "Hunter Schafer",
+ "slug": "hunter-schafer",
  "score": 29,
- "status": "Peaked / fading",
- "change_percent": 1318,
- "growth_ratio": 14.18,
- "recent_avg": 44983,
- "baseline_avg": 3172,
- "explanation": "Attention surged to 14\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "status": "Building",
+ "change_percent": 215,
+ "growth_ratio": 3.15,
+ "recent_avg": 62903,
+ "baseline_avg": 19956,
+ "explanation": "Attention is 3.1\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 41811,
- "latest": 27121,
+ "abs_change": 42947,
+ "latest": 65287,
  "components": {
-  "acceleration": 0.678,
-  "anomaly": 0.994,
+  "acceleration": 0.293,
+  "anomaly": 0.21,
   "persistence": 0.52,
-  "momentum": 0.476,
-  "volume": 0.827,
-  "spike_quality": 0.575
+  "momentum": 0.798,
+  "volume": 0.899,
+  "spike_quality": 0.964
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 44,983 views/day over the last 3 days (30-day baseline: 3,172)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 62,903 views/day over the last 3 days (30-day baseline: 19,956)."
  ],
  "history": [
   {
-   "date": "2026-10-18",
-   "views": 950
-  },
-  {
    "date": "2026-10-19",
-   "views": 900
+   "views": 54254
   },
   {
    "date": "2026-10-20",
-   "views": 1165
+   "views": 121381
   },
   {
    "date": "2026-10-21",
-   "views": 1542
+   "views": 57538
   },
   {
    "date": "2026-10-22",
-   "views": 4181
+   "views": 26462
   },
   {
    "date": "2026-10-23",
-   "views": 2170
+   "views": 15366
   },
   {
    "date": "2026-10-24",
-   "views": 12396
+   "views": 11755
   },
   {
    "date": "2026-10-25",
-   "views": 2085
+   "views": 15848
   },
   {
    "date": "2026-10-26",
-   "views": 1578
+   "views": 13290
   },
   {
    "date": "2026-10-27",
-   "views": 24182
+   "views": 8671
   },
   {
    "date": "2026-10-28",
-   "views": 8826
+   "views": 6905
   },
   {
    "date": "2026-10-29",
-   "views": 4707
+   "views": 8015
   },
   {
    "date": "2026-10-30",
-   "views": 4259
+   "views": 8728
   },
   {
    "date": "2026-10-31",
-   "views": 2036
+   "views": 6930
   },
   {
    "date": "2026-11-01",
-   "views": 2798
+   "views": 7638
   },
   {
    "date": "2026-11-02",
-   "views": 1450
+   "views": 7672
   },
   {
    "date": "2026-11-03",
-   "views": 1286
+   "views": 6355
   },
   {
    "date": "2026-11-04",
-   "views": 1485
+   "views": 5279
   },
   {
    "date": "2026-11-05",
-   "views": 1040
+   "views": 6718
   },
   {
    "date": "2026-11-06",
-   "views": 1572
+   "views": 8369
   },
   {
    "date": "2026-11-07",
-   "views": 1739
+   "views": 9946
   },
   {
    "date": "2026-11-08",
-   "views": 1986
+   "views": 10165
   },
   {
    "date": "2026-11-09",
-   "views": 2106
+   "views": 9738
   },
   {
    "date": "2026-11-10",
-   "views": 2267
+   "views": 9764
   },
   {
    "date": "2026-11-11",
-   "views": 1468
+   "views": 10224
   },
   {
    "date": "2026-11-12",
-   "views": 1600
+   "views": 10822
   },
   {
    "date": "2026-11-13",
-   "views": 1214
+   "views": 14258
   },
   {
    "date": "2026-11-14",
-   "views": 4707
+   "views": 14894
   },
   {
    "date": "2026-11-15",
-   "views": 4048
+   "views": 16979
   },
   {
    "date": "2026-11-16",
-   "views": 2285
+   "views": 15627
   },
   {
    "date": "2026-11-17",
-   "views": 1810
+   "views": 43124
   },
   {
    "date": "2026-11-18",
-   "views": 1688
+   "views": 101368
   },
   {
    "date": "2026-11-19",
-   "views": 1407
+   "views": 56290
   },
   {
    "date": "2026-11-20",
-   "views": 2596
+   "views": 46818
   },
   {
    "date": "2026-11-21",
-   "views": 1558
+   "views": 43669
   },
   {
    "date": "2026-11-22",
-   "views": 3897
+   "views": 36182
   },
   {
    "date": "2026-11-23",
-   "views": 1485
+   "views": 28062
   },
   {
    "date": "2026-11-24",
-   "views": 48785
+   "views": 26191
   },
   {
    "date": "2026-11-25",
-   "views": 59042
+   "views": 57970
   },
   {
    "date": "2026-11-26",
-   "views": 27121
+   "views": 65453
+  },
+  {
+   "date": "2026-11-27",
+   "views": 65287
   }
  ],
- "wikipedia_title": "Vaibhav_Sooryavanshi",
+ "wikipedia_title": "Hunter_Schafer",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

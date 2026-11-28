@@ -1,198 +1,197 @@
 {
- "title": "Ezra Frech",
- "slug": "ezra-frech",
- "score": 25,
- "status": "Peaked / fading",
- "change_percent": 1620,
- "growth_ratio": 17.2,
- "recent_avg": 128279,
- "baseline_avg": 7459,
- "explanation": "Attention surged to 17\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Alice Walker",
+ "slug": "alice-walker",
+ "score": 42,
+ "status": "Breaking out",
+ "change_percent": 4027,
+ "growth_ratio": 41.25,
+ "recent_avg": 31324,
+ "baseline_avg": 759,
+ "explanation": "Attention is 41\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 120820,
- "latest": 119420,
+ "abs_change": 30565,
+ "latest": 84827,
  "components": {
-  "acceleration": 0.727,
+  "acceleration": 0.951,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.475,
-  "volume": 1.0,
-  "spike_quality": 0.431
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.748,
+  "spike_quality": 0.573
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 128,279 views/day over the last 3 days (30-day baseline: 7,459)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 31,324 views/day over the last 3 days (30-day baseline: 759)."
  ],
  "history": [
   {
-   "date": "2026-10-18",
-   "views": 5543
-  },
-  {
    "date": "2026-10-19",
-   "views": 5522
+   "views": 750
   },
   {
    "date": "2026-10-20",
-   "views": 7885
+   "views": 705
   },
   {
    "date": "2026-10-21",
-   "views": 79051
+   "views": 707
   },
   {
    "date": "2026-10-22",
-   "views": 23184
+   "views": 670
   },
   {
    "date": "2026-10-23",
-   "views": 12081
+   "views": 618
   },
   {
    "date": "2026-10-24",
-   "views": 7481
+   "views": 615
   },
   {
    "date": "2026-10-25",
-   "views": 6692
+   "views": 653
   },
   {
    "date": "2026-10-26",
-   "views": 5234
+   "views": 652
   },
   {
    "date": "2026-10-27",
-   "views": 4610
+   "views": 624
   },
   {
    "date": "2026-10-28",
-   "views": 29192
+   "views": 687
   },
   {
    "date": "2026-10-29",
-   "views": 6611
+   "views": 746
   },
   {
    "date": "2026-10-30",
-   "views": 4541
+   "views": 673
   },
   {
    "date": "2026-10-31",
-   "views": 3490
+   "views": 597
   },
   {
    "date": "2026-11-01",
-   "views": 4676
+   "views": 742
   },
   {
    "date": "2026-11-02",
-   "views": 3152
+   "views": 841
   },
   {
    "date": "2026-11-03",
-   "views": 22331
+   "views": 796
   },
   {
    "date": "2026-11-04",
-   "views": 10332
+   "views": 746
   },
   {
    "date": "2026-11-05",
-   "views": 6665
+   "views": 741
   },
   {
    "date": "2026-11-06",
-   "views": 4188
+   "views": 657
   },
   {
    "date": "2026-11-07",
-   "views": 4052
+   "views": 850
   },
   {
    "date": "2026-11-08",
-   "views": 3445
+   "views": 877
   },
   {
    "date": "2026-11-09",
-   "views": 2485
+   "views": 855
   },
   {
    "date": "2026-11-10",
-   "views": 2306
+   "views": 803
   },
   {
    "date": "2026-11-11",
-   "views": 22425
+   "views": 1012
   },
   {
    "date": "2026-11-12",
-   "views": 5562
+   "views": 822
   },
   {
    "date": "2026-11-13",
-   "views": 3467
+   "views": 874
   },
   {
    "date": "2026-11-14",
-   "views": 2650
+   "views": 699
   },
   {
    "date": "2026-11-15",
-   "views": 2268
+   "views": 795
   },
   {
    "date": "2026-11-16",
-   "views": 1735
+   "views": 815
   },
   {
    "date": "2026-11-17",
-   "views": 1792
+   "views": 787
   },
   {
    "date": "2026-11-18",
-   "views": 37416
+   "views": 769
   },
   {
    "date": "2026-11-19",
-   "views": 8729
+   "views": 713
   },
   {
    "date": "2026-11-20",
-   "views": 4833
+   "views": 711
   },
   {
    "date": "2026-11-21",
-   "views": 3521
+   "views": 686
   },
   {
    "date": "2026-11-22",
-   "views": 2865
+   "views": 711
   },
   {
    "date": "2026-11-23",
-   "views": 2499
+   "views": 758
   },
   {
    "date": "2026-11-24",
-   "views": 4685
+   "views": 741
   },
   {
    "date": "2026-11-25",
-   "views": 260732
+   "views": 592
   },
   {
    "date": "2026-11-26",
-   "views": 119420
+   "views": 8553
+  },
+  {
+   "date": "2026-11-27",
+   "views": 84827
   }
  ],
- "wikipedia_title": "Ezra_Frech",
+ "wikipedia_title": "Alice_Walker",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

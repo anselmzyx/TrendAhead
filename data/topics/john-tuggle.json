@@ -1,197 +1,197 @@
 {
- "title": "Daniella Karagach",
- "slug": "daniella-karagach",
- "score": 23,
+ "title": "John Tuggle",
+ "slug": "john-tuggle",
+ "score": 20,
  "status": "Peaked / fading",
- "change_percent": 951,
- "growth_ratio": 10.51,
- "recent_avg": 44406,
- "baseline_avg": 4226,
- "explanation": "Attention surged to 11\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 549,
+ "growth_ratio": 6.49,
+ "recent_avg": 52314,
+ "baseline_avg": 8063,
+ "explanation": "Attention surged to 6.5\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 40180,
- "latest": 44007,
+ "abs_change": 44251,
+ "latest": 45048,
  "components": {
-  "acceleration": 0.601,
-  "anomaly": 0.956,
-  "persistence": 0.32,
-  "momentum": 0.505,
-  "volume": 0.824,
-  "spike_quality": 0.489
+  "acceleration": 0.478,
+  "anomaly": 0.351,
+  "persistence": 0.56,
+  "momentum": 0.398,
+  "volume": 0.859,
+  "spike_quality": 0.586
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 44,406 views/day over the last 3 days (30-day baseline: 4,226)."
+  "Averaging 52,314 views/day over the last 3 days (30-day baseline: 8,063)."
  ],
  "history": [
   {
-   "date": "2026-10-18",
-   "views": 3924
-  },
-  {
    "date": "2026-10-19",
-   "views": 2844
+   "views": 3484
   },
   {
    "date": "2026-10-20",
-   "views": 2400
+   "views": 3602
   },
   {
    "date": "2026-10-21",
-   "views": 25940
+   "views": 3822
   },
   {
    "date": "2026-10-22",
-   "views": 9940
+   "views": 3309
   },
   {
    "date": "2026-10-23",
-   "views": 6950
+   "views": 3299
   },
   {
    "date": "2026-10-24",
-   "views": 5080
+   "views": 3652
   },
   {
    "date": "2026-10-25",
-   "views": 3196
+   "views": 6207
   },
   {
    "date": "2026-10-26",
-   "views": 2550
+   "views": 3057
   },
   {
    "date": "2026-10-27",
-   "views": 2216
+   "views": 3123
   },
   {
    "date": "2026-10-28",
-   "views": 8171
+   "views": 3197
   },
   {
    "date": "2026-10-29",
-   "views": 5005
+   "views": 2704
   },
   {
    "date": "2026-10-30",
-   "views": 3041
+   "views": 2663
   },
   {
    "date": "2026-10-31",
-   "views": 2428
+   "views": 3048
   },
   {
    "date": "2026-11-01",
-   "views": 2204
+   "views": 3378
   },
   {
    "date": "2026-11-02",
-   "views": 1845
+   "views": 2450
   },
   {
    "date": "2026-11-03",
-   "views": 6843
+   "views": 2368
   },
   {
    "date": "2026-11-04",
-   "views": 3312
+   "views": 2243
   },
   {
    "date": "2026-11-05",
-   "views": 2693
+   "views": 2310
   },
   {
    "date": "2026-11-06",
-   "views": 2052
+   "views": 2401
   },
   {
    "date": "2026-11-07",
-   "views": 2340
+   "views": 2940
   },
   {
    "date": "2026-11-08",
-   "views": 1776
+   "views": 3267
   },
   {
    "date": "2026-11-09",
-   "views": 1497
+   "views": 2692
   },
   {
    "date": "2026-11-10",
-   "views": 1363
+   "views": 2659
   },
   {
    "date": "2026-11-11",
-   "views": 20767
+   "views": 4948
   },
   {
    "date": "2026-11-12",
-   "views": 6745
+   "views": 4976
   },
   {
    "date": "2026-11-13",
-   "views": 3690
+   "views": 6084
   },
   {
    "date": "2026-11-14",
-   "views": 2604
+   "views": 12638
   },
   {
    "date": "2026-11-15",
-   "views": 2077
+   "views": 16207
   },
   {
    "date": "2026-11-16",
-   "views": 1744
+   "views": 11312
   },
   {
    "date": "2026-11-17",
-   "views": 1557
+   "views": 6738
   },
   {
    "date": "2026-11-18",
-   "views": 15625
+   "views": 7273
   },
   {
    "date": "2026-11-19",
-   "views": 7808
+   "views": 6720
   },
   {
    "date": "2026-11-20",
-   "views": 3914
+   "views": 5518
   },
   {
    "date": "2026-11-21",
-   "views": 2818
+   "views": 8869
   },
   {
    "date": "2026-11-22",
-   "views": 2383
+   "views": 71317
   },
   {
    "date": "2026-11-23",
-   "views": 2506
+   "views": 19469
   },
   {
    "date": "2026-11-24",
-   "views": 2637
+   "views": 15335
   },
   {
    "date": "2026-11-25",
-   "views": 86573
+   "views": 9960
   },
   {
    "date": "2026-11-26",
-   "views": 44007
+   "views": 101935
+  },
+  {
+   "date": "2026-11-27",
+   "views": 45048
   }
  ],
- "wikipedia_title": "Daniella_Karagach",
+ "wikipedia_title": "John_Tuggle",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

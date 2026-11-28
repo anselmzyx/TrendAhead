@@ -1,36 +1,34 @@
 {
  "title": "Martha Firestone Ford",
  "slug": "martha-firestone-ford",
- "score": 40,
- "status": "Elevated",
- "change_percent": 23035,
- "growth_ratio": 231.61,
- "recent_avg": 67091,
- "baseline_avg": 290,
- "explanation": "Attention is 232\u00d7 its 30-day baseline.",
+ "score": 22,
+ "status": "Peaked / fading",
+ "change_percent": 27036,
+ "growth_ratio": 271.69,
+ "recent_avg": 75982,
+ "baseline_avg": 280,
+ "explanation": "Attention surged to 272\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 66801,
- "latest": 89240,
+ "abs_change": 75702,
+ "latest": 26913,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.612,
-  "volume": 0.913,
-  "spike_quality": 0.66
+  "persistence": 0.44,
+  "momentum": 0.211,
+  "volume": 0.94,
+  "spike_quality": 0.419
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 67,091 views/day over the last 3 days (30-day baseline: 290)."
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 75,982 views/day over the last 3 days (30-day baseline: 280)."
  ],
  "history": [
-  {
-   "date": "2026-10-18",
-   "views": 204
-  },
   {
    "date": "2026-10-19",
    "views": 232
@@ -186,11 +184,15 @@
   {
    "date": "2026-11-26",
    "views": 89240
+  },
+  {
+   "date": "2026-11-27",
+   "views": 26913
   }
  ],
  "wikipedia_title": "Martha_Firestone_Ford",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }

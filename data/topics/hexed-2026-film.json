@@ -1,37 +1,33 @@
 {
  "title": "Hexed (2026 film)",
  "slug": "hexed-2026-film",
- "score": 54,
+ "score": 56,
  "status": "Building",
- "change_percent": 393,
- "growth_ratio": 4.93,
- "recent_avg": 46868,
- "baseline_avg": 9501,
- "explanation": "Attention is 4.9\u00d7 its 30-day baseline.",
+ "change_percent": 410,
+ "growth_ratio": 5.1,
+ "recent_avg": 53154,
+ "baseline_avg": 10421,
+ "explanation": "Attention is 5.1\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 37367,
- "latest": 50949,
+ "abs_change": 42733,
+ "latest": 52968,
  "components": {
-  "acceleration": 0.408,
-  "anomaly": 1.0,
+  "acceleration": 0.417,
+  "anomaly": 0.762,
   "persistence": 0.92,
-  "momentum": 0.75,
-  "volume": 0.835,
-  "spike_quality": 0.884
+  "momentum": 0.839,
+  "volume": 0.863,
+  "spike_quality": 0.927
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 46,868 views/day over the last 3 days (30-day baseline: 9,501)."
+  "Averaging 53,154 views/day over the last 3 days (30-day baseline: 10,421)."
  ],
  "history": [
-  {
-   "date": "2026-10-18",
-   "views": 6201
-  },
   {
    "date": "2026-10-19",
    "views": 5628
@@ -187,11 +183,15 @@
   {
    "date": "2026-11-26",
    "views": 50949
+  },
+  {
+   "date": "2026-11-27",
+   "views": 52968
   }
  ],
  "wikipedia_title": "Hexed_(2026_film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-26",
- "generated_at_utc": "2026-11-27T15:30:50+00:00"
+ "data_through": "2026-11-27",
+ "generated_at_utc": "2026-11-28T14:28:47+00:00"
 }
