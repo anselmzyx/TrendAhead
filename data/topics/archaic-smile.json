@@ -1,198 +1,196 @@
 {
- "title": "Andy Taylor (guitarist)",
- "slug": "andy-taylor-guitarist",
- "score": 24,
- "status": "Peaked / fading",
- "change_percent": 18186,
- "growth_ratio": 182.94,
- "recent_avg": 174449,
- "baseline_avg": 954,
- "explanation": "Attention surged to 183\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Archaic smile",
+ "slug": "archaic-smile",
+ "score": 37,
+ "status": "Breaking out",
+ "change_percent": 250131,
+ "growth_ratio": 875.81,
+ "recent_avg": 87581,
+ "baseline_avg": 35,
+ "explanation": "Attention is 876\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 173495,
- "latest": 69281,
+ "abs_change": 87546,
+ "latest": 262694,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.331,
-  "volume": 1.0,
-  "spike_quality": 0.339
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.971,
+  "spike_quality": 0.5
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 174,449 views/day over the last 3 days (30-day baseline: 954)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "Averaging 87,581 views/day over the last 3 days (30-day baseline: 35)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 712
-  },
-  {
    "date": "2026-10-20",
-   "views": 1020
+   "views": 38
   },
   {
    "date": "2026-10-21",
-   "views": 1191
+   "views": 46
   },
   {
    "date": "2026-10-22",
-   "views": 839
+   "views": 63
   },
   {
    "date": "2026-10-23",
-   "views": 811
+   "views": 36
   },
   {
    "date": "2026-10-24",
-   "views": 973
+   "views": 27
   },
   {
    "date": "2026-10-25",
-   "views": 773
+   "views": 41
   },
   {
    "date": "2026-10-26",
-   "views": 710
+   "views": 39
   },
   {
    "date": "2026-10-27",
-   "views": 642
+   "views": 39
   },
   {
    "date": "2026-10-28",
-   "views": 679
+   "views": 46
   },
   {
    "date": "2026-10-29",
-   "views": 563
+   "views": 49
   },
   {
    "date": "2026-10-30",
-   "views": 671
+   "views": 39
   },
   {
    "date": "2026-10-31",
-   "views": 799
+   "views": 29
   },
   {
    "date": "2026-11-01",
-   "views": 831
+   "views": 26
   },
   {
    "date": "2026-11-02",
-   "views": 601
+   "views": 53
   },
   {
    "date": "2026-11-03",
-   "views": 805
+   "views": 43
   },
   {
    "date": "2026-11-04",
-   "views": 595
+   "views": 38
   },
   {
    "date": "2026-11-05",
-   "views": 496
+   "views": 24
   },
   {
    "date": "2026-11-06",
-   "views": 559
+   "views": 49
   },
   {
    "date": "2026-11-07",
-   "views": 534
+   "views": 52
   },
   {
    "date": "2026-11-08",
-   "views": 558
+   "views": 27
   },
   {
    "date": "2026-11-09",
-   "views": 549
+   "views": 30
   },
   {
    "date": "2026-11-10",
-   "views": 545
+   "views": 30
   },
   {
    "date": "2026-11-11",
-   "views": 460
+   "views": 26
   },
   {
    "date": "2026-11-12",
-   "views": 5364
+   "views": 31
   },
   {
    "date": "2026-11-13",
-   "views": 4602
+   "views": 37
   },
   {
    "date": "2026-11-14",
-   "views": 1948
+   "views": 35
   },
   {
    "date": "2026-11-15",
-   "views": 1082
+   "views": 29
   },
   {
    "date": "2026-11-16",
-   "views": 784
+   "views": 29
   },
   {
    "date": "2026-11-17",
-   "views": 513
+   "views": 35
   },
   {
    "date": "2026-11-18",
-   "views": 502
+   "views": 31
   },
   {
    "date": "2026-11-19",
-   "views": 571
+   "views": 32
   },
   {
    "date": "2026-11-20",
-   "views": 592
+   "views": 29
   },
   {
    "date": "2026-11-21",
-   "views": 623
+   "views": 36
   },
   {
    "date": "2026-11-22",
-   "views": 487
+   "views": 28
   },
   {
    "date": "2026-11-23",
-   "views": 456
+   "views": 26
   },
   {
    "date": "2026-11-24",
-   "views": 486
+   "views": 33
   },
   {
    "date": "2026-11-25",
-   "views": 135665
+   "views": 35
   },
   {
    "date": "2026-11-26",
-   "views": 318400
+   "views": 28
   },
   {
    "date": "2026-11-27",
-   "views": 69281
+   "views": 20
+  },
+  {
+   "date": "2026-11-28",
+   "views": 262694
   }
  ],
- "wikipedia_title": "Andy_Taylor_(guitarist)",
+ "wikipedia_title": "Archaic_smile",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

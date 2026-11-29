@@ -1,198 +1,197 @@
 {
- "title": "Duran Duran",
- "slug": "duran-duran",
- "score": 25,
- "status": "Peaked / fading",
- "change_percent": 2460,
- "growth_ratio": 25.6,
- "recent_avg": 90939,
- "baseline_avg": 3552,
- "explanation": "Attention surged to 26\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Jess Wilson",
+ "slug": "jess-wilson",
+ "score": 50,
+ "status": "Breaking out",
+ "change_percent": 1301,
+ "growth_ratio": 14.01,
+ "recent_avg": 55415,
+ "baseline_avg": 3956,
+ "explanation": "Attention is 14\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 87387,
- "latest": 45027,
+ "abs_change": 51459,
+ "latest": 140649,
  "components": {
-  "acceleration": 0.829,
+  "acceleration": 0.675,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.365,
-  "volume": 0.979,
-  "spike_quality": 0.382
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.872,
+  "spike_quality": 0.647
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 90,939 views/day over the last 3 days (30-day baseline: 3,552)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 55,415 views/day over the last 3 days (30-day baseline: 3,956)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 3114
-  },
-  {
    "date": "2026-10-20",
-   "views": 3578
+   "views": 569
   },
   {
    "date": "2026-10-21",
-   "views": 3395
+   "views": 1008
   },
   {
    "date": "2026-10-22",
-   "views": 2832
+   "views": 1134
   },
   {
    "date": "2026-10-23",
-   "views": 3243
+   "views": 944
   },
   {
    "date": "2026-10-24",
-   "views": 3714
+   "views": 747
   },
   {
    "date": "2026-10-25",
-   "views": 3049
+   "views": 3166
   },
   {
    "date": "2026-10-26",
-   "views": 2865
+   "views": 6425
   },
   {
    "date": "2026-10-27",
-   "views": 3207
+   "views": 4033
   },
   {
    "date": "2026-10-28",
-   "views": 3065
+   "views": 2462
   },
   {
    "date": "2026-10-29",
-   "views": 2976
+   "views": 2689
   },
   {
    "date": "2026-10-30",
-   "views": 2884
+   "views": 2661
   },
   {
    "date": "2026-10-31",
-   "views": 3821
+   "views": 4361
   },
   {
    "date": "2026-11-01",
-   "views": 3671
+   "views": 2863
   },
   {
    "date": "2026-11-02",
-   "views": 2683
+   "views": 2377
   },
   {
    "date": "2026-11-03",
-   "views": 3139
+   "views": 2823
   },
   {
    "date": "2026-11-04",
-   "views": 2925
+   "views": 3002
   },
   {
    "date": "2026-11-05",
-   "views": 2454
+   "views": 2682
   },
   {
    "date": "2026-11-06",
-   "views": 2763
+   "views": 3436
   },
   {
    "date": "2026-11-07",
-   "views": 2652
+   "views": 2455
   },
   {
    "date": "2026-11-08",
-   "views": 2577
+   "views": 2613
   },
   {
    "date": "2026-11-09",
-   "views": 2422
+   "views": 4523
   },
   {
    "date": "2026-11-10",
-   "views": 2330
+   "views": 2939
   },
   {
    "date": "2026-11-11",
-   "views": 2078
+   "views": 3568
   },
   {
    "date": "2026-11-12",
-   "views": 13095
+   "views": 3601
   },
   {
    "date": "2026-11-13",
-   "views": 11808
+   "views": 4166
   },
   {
    "date": "2026-11-14",
-   "views": 6160
+   "views": 2826
   },
   {
    "date": "2026-11-15",
-   "views": 4073
+   "views": 6077
   },
   {
    "date": "2026-11-16",
-   "views": 2906
+   "views": 3493
   },
   {
    "date": "2026-11-17",
-   "views": 2576
+   "views": 6505
   },
   {
    "date": "2026-11-18",
-   "views": 2764
+   "views": 6909
   },
   {
    "date": "2026-11-19",
-   "views": 2733
+   "views": 4829
   },
   {
    "date": "2026-11-20",
-   "views": 2510
+   "views": 4375
   },
   {
    "date": "2026-11-21",
-   "views": 2830
+   "views": 4532
   },
   {
    "date": "2026-11-22",
-   "views": 2355
+   "views": 5720
   },
   {
    "date": "2026-11-23",
-   "views": 2061
+   "views": 5112
   },
   {
    "date": "2026-11-24",
-   "views": 2166
+   "views": 5566
   },
   {
    "date": "2026-11-25",
-   "views": 63746
+   "views": 5497
   },
   {
    "date": "2026-11-26",
-   "views": 164045
+   "views": 8803
   },
   {
    "date": "2026-11-27",
-   "views": 45027
+   "views": 16794
+  },
+  {
+   "date": "2026-11-28",
+   "views": 140649
   }
  ],
- "wikipedia_title": "Duran_Duran",
+ "wikipedia_title": "Jess_Wilson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

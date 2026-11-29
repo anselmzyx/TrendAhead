@@ -1,197 +1,198 @@
 {
- "title": "Skeleton",
- "slug": "skeleton",
- "score": 39,
+ "title": "Survivor Series: WarGames (2026)",
+ "slug": "survivor-series-wargames-2026",
+ "score": 24,
  "status": "Breaking out",
- "change_percent": 3548,
- "growth_ratio": 36.49,
- "recent_avg": 27576,
- "baseline_avg": 756,
- "explanation": "Attention is 36\u00d7 its 30-day baseline.",
+ "change_percent": 180,
+ "growth_ratio": 2.8,
+ "recent_avg": 66960,
+ "baseline_avg": 23889,
+ "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 26820,
- "latest": 79571,
+ "abs_change": 43071,
+ "latest": 142922,
  "components": {
-  "acceleration": 0.92,
-  "anomaly": 1.0,
+  "acceleration": 0.263,
+  "anomaly": 0.193,
   "persistence": 0.4,
   "momentum": 0.933,
-  "volume": 0.72,
-  "spike_quality": 0.541
+  "volume": 0.913,
+  "spike_quality": 0.851
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 27,576 views/day over the last 3 days (30-day baseline: 756)."
+  "Averaging 66,960 views/day over the last 3 days (30-day baseline: 23,889)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 1785
-  },
-  {
    "date": "2026-10-20",
-   "views": 871
+   "views": 7470
   },
   {
    "date": "2026-10-21",
-   "views": 770
+   "views": 3868
   },
   {
    "date": "2026-10-22",
-   "views": 708
+   "views": 3060
   },
   {
    "date": "2026-10-23",
-   "views": 584
+   "views": 3303
   },
   {
    "date": "2026-10-24",
-   "views": 514
+   "views": 5561
   },
   {
    "date": "2026-10-25",
-   "views": 387
+   "views": 3462
   },
   {
    "date": "2026-10-26",
-   "views": 598
+   "views": 3203
   },
   {
    "date": "2026-10-27",
-   "views": 594
+   "views": 5306
   },
   {
    "date": "2026-10-28",
-   "views": 645
+   "views": 3507
   },
   {
    "date": "2026-10-29",
-   "views": 605
+   "views": 3162
   },
   {
    "date": "2026-10-30",
-   "views": 697
+   "views": 3084
   },
   {
    "date": "2026-10-31",
-   "views": 518
+   "views": 5640
   },
   {
    "date": "2026-11-01",
-   "views": 415
+   "views": 5712
   },
   {
    "date": "2026-11-02",
-   "views": 514
+   "views": 4637
   },
   {
    "date": "2026-11-03",
-   "views": 400
+   "views": 13399
   },
   {
    "date": "2026-11-04",
-   "views": 425
+   "views": 5285
   },
   {
    "date": "2026-11-05",
-   "views": 462
+   "views": 5494
   },
   {
    "date": "2026-11-06",
-   "views": 396
+   "views": 13019
   },
   {
    "date": "2026-11-07",
-   "views": 315
+   "views": 32847
   },
   {
    "date": "2026-11-08",
-   "views": 310
+   "views": 22250
   },
   {
    "date": "2026-11-09",
-   "views": 417
+   "views": 13030
   },
   {
    "date": "2026-11-10",
-   "views": 401
+   "views": 82896
   },
   {
    "date": "2026-11-11",
-   "views": 379
+   "views": 22552
   },
   {
    "date": "2026-11-12",
-   "views": 431
+   "views": 14745
   },
   {
    "date": "2026-11-13",
-   "views": 566
+   "views": 13074
   },
   {
    "date": "2026-11-14",
-   "views": 865
+   "views": 55872
   },
   {
    "date": "2026-11-15",
-   "views": 1811
+   "views": 20561
   },
   {
    "date": "2026-11-16",
-   "views": 1892
+   "views": 15631
   },
   {
    "date": "2026-11-17",
-   "views": 1387
+   "views": 54386
   },
   {
    "date": "2026-11-18",
-   "views": 2066
+   "views": 21885
   },
   {
    "date": "2026-11-19",
-   "views": 1758
+   "views": 19876
   },
   {
    "date": "2026-11-20",
-   "views": 879
+   "views": 19282
   },
   {
    "date": "2026-11-21",
-   "views": 862
+   "views": 82093
   },
   {
    "date": "2026-11-22",
-   "views": 701
+   "views": 33974
   },
   {
    "date": "2026-11-23",
-   "views": 611
+   "views": 29702
   },
   {
    "date": "2026-11-24",
-   "views": 749
+   "views": 67057
   },
   {
    "date": "2026-11-25",
-   "views": 552
+   "views": 26722
   },
   {
    "date": "2026-11-26",
-   "views": 2605
+   "views": 24661
   },
   {
    "date": "2026-11-27",
-   "views": 79571
+   "views": 33297
+  },
+  {
+   "date": "2026-11-28",
+   "views": 142922
   }
  ],
- "wikipedia_title": "Skeleton",
+ "wikipedia_title": "Survivor_Series:_WarGames_(2026)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

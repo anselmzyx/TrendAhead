@@ -1,0 +1,198 @@
+{
+ "title": "Billy Evans (businessman)",
+ "slug": "billy-evans-businessman",
+ "score": 24,
+ "status": "Breaking out",
+ "change_percent": 75,
+ "growth_ratio": 1.75,
+ "recent_avg": 66007,
+ "baseline_avg": 37790,
+ "explanation": "Recent attention is +75% vs its 30-day baseline.",
+ "discovery": [
+  "improver"
+ ],
+ "abs_change": 28217,
+ "latest": 80963,
+ "components": {
+  "acceleration": 0.143,
+  "anomaly": 0.22,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.91,
+  "spike_quality": 0.951
+ },
+ "why": [
+  "Recent attention is close to this topic's usual level.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 66,007 views/day over the last 3 days (30-day baseline: 37,790)."
+ ],
+ "history": [
+  {
+   "date": "2026-10-20",
+   "views": 5822
+  },
+  {
+   "date": "2026-10-21",
+   "views": 53991
+  },
+  {
+   "date": "2026-10-22",
+   "views": 56546
+  },
+  {
+   "date": "2026-10-23",
+   "views": 57871
+  },
+  {
+   "date": "2026-10-24",
+   "views": 83334
+  },
+  {
+   "date": "2026-10-25",
+   "views": 96693
+  },
+  {
+   "date": "2026-10-26",
+   "views": 84818
+  },
+  {
+   "date": "2026-10-27",
+   "views": 58115
+  },
+  {
+   "date": "2026-10-28",
+   "views": 59717
+  },
+  {
+   "date": "2026-10-29",
+   "views": 49319
+  },
+  {
+   "date": "2026-10-30",
+   "views": 43860
+  },
+  {
+   "date": "2026-10-31",
+   "views": 57522
+  },
+  {
+   "date": "2026-11-01",
+   "views": 55040
+  },
+  {
+   "date": "2026-11-02",
+   "views": 54963
+  },
+  {
+   "date": "2026-11-03",
+   "views": 31124
+  },
+  {
+   "date": "2026-11-04",
+   "views": 28777
+  },
+  {
+   "date": "2026-11-05",
+   "views": 26645
+  },
+  {
+   "date": "2026-11-06",
+   "views": 23930
+  },
+  {
+   "date": "2026-11-07",
+   "views": 35998
+  },
+  {
+   "date": "2026-11-08",
+   "views": 48418
+  },
+  {
+   "date": "2026-11-09",
+   "views": 38936
+  },
+  {
+   "date": "2026-11-10",
+   "views": 24387
+  },
+  {
+   "date": "2026-11-11",
+   "views": 32511
+  },
+  {
+   "date": "2026-11-12",
+   "views": 29960
+  },
+  {
+   "date": "2026-11-13",
+   "views": 24649
+  },
+  {
+   "date": "2026-11-14",
+   "views": 36946
+  },
+  {
+   "date": "2026-11-15",
+   "views": 55262
+  },
+  {
+   "date": "2026-11-16",
+   "views": 39333
+  },
+  {
+   "date": "2026-11-17",
+   "views": 22730
+  },
+  {
+   "date": "2026-11-18",
+   "views": 20318
+  },
+  {
+   "date": "2026-11-19",
+   "views": 18216
+  },
+  {
+   "date": "2026-11-20",
+   "views": 23195
+  },
+  {
+   "date": "2026-11-21",
+   "views": 34750
+  },
+  {
+   "date": "2026-11-22",
+   "views": 41166
+  },
+  {
+   "date": "2026-11-23",
+   "views": 28611
+  },
+  {
+   "date": "2026-11-24",
+   "views": 33764
+  },
+  {
+   "date": "2026-11-25",
+   "views": 55544
+  },
+  {
+   "date": "2026-11-26",
+   "views": 56542
+  },
+  {
+   "date": "2026-11-27",
+   "views": 60516
+  },
+  {
+   "date": "2026-11-28",
+   "views": 80963
+  }
+ ],
+ "wikipedia_title": "Billy_Evans_(businessman)",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
+}

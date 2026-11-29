@@ -1,198 +1,197 @@
 {
- "title": "The Mosquito Bowl",
- "slug": "the-mosquito-bowl",
- "score": 55,
- "status": "Building",
- "change_percent": 645,
- "growth_ratio": 7.46,
- "recent_avg": 57463,
- "baseline_avg": 7708,
- "explanation": "Attention is 7.5\u00d7 its 30-day baseline.",
+ "title": "Bronson Reed",
+ "slug": "bronson-reed",
+ "score": 41,
+ "status": "Breaking out",
+ "change_percent": 53872,
+ "growth_ratio": 540.3,
+ "recent_avg": 235318,
+ "baseline_avg": 436,
+ "explanation": "Attention is 540\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 49755,
- "latest": 69072,
+ "abs_change": 234882,
+ "latest": 705423,
  "components": {
-  "acceleration": 0.514,
-  "anomaly": 0.915,
-  "persistence": 0.6,
-  "momentum": 1.0,
-  "volume": 0.88,
-  "spike_quality": 0.87
+  "acceleration": 1.0,
+  "anomaly": 1.0,
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 1.0,
+  "spike_quality": 0.501
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 57,463 views/day over the last 3 days (30-day baseline: 7,708)."
+  "Averaging 235,318 views/day over the last 3 days (30-day baseline: 436)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 5338
-  },
-  {
    "date": "2026-10-20",
-   "views": 4918
+   "views": 387
   },
   {
    "date": "2026-10-21",
-   "views": 6402
+   "views": 334
   },
   {
    "date": "2026-10-22",
-   "views": 7123
+   "views": 317
   },
   {
    "date": "2026-10-23",
-   "views": 8343
+   "views": 301
   },
   {
    "date": "2026-10-24",
-   "views": 10065
+   "views": 358
   },
   {
    "date": "2026-10-25",
-   "views": 35708
+   "views": 321
   },
   {
    "date": "2026-10-26",
-   "views": 22654
+   "views": 289
   },
   {
    "date": "2026-10-27",
-   "views": 17539
+   "views": 452
   },
   {
    "date": "2026-10-28",
-   "views": 14411
+   "views": 263
   },
   {
    "date": "2026-10-29",
-   "views": 14422
+   "views": 308
   },
   {
    "date": "2026-10-30",
-   "views": 17557
+   "views": 290
   },
   {
    "date": "2026-10-31",
-   "views": 17665
+   "views": 253
   },
   {
    "date": "2026-11-01",
-   "views": 10868
+   "views": 278
   },
   {
    "date": "2026-11-02",
-   "views": 8552
+   "views": 274
   },
   {
    "date": "2026-11-03",
-   "views": 5928
+   "views": 487
   },
   {
    "date": "2026-11-04",
-   "views": 4427
+   "views": 284
   },
   {
    "date": "2026-11-05",
-   "views": 5019
+   "views": 219
   },
   {
    "date": "2026-11-06",
-   "views": 5010
+   "views": 254
   },
   {
    "date": "2026-11-07",
-   "views": 11900
+   "views": 646
   },
   {
    "date": "2026-11-08",
-   "views": 8742
+   "views": 484
   },
   {
    "date": "2026-11-09",
-   "views": 5724
+   "views": 286
   },
   {
    "date": "2026-11-10",
-   "views": 4087
+   "views": 957
   },
   {
    "date": "2026-11-11",
-   "views": 6293
+   "views": 1697
   },
   {
    "date": "2026-11-12",
-   "views": 6219
+   "views": 1192
   },
   {
    "date": "2026-11-13",
-   "views": 4711
+   "views": 617
   },
   {
    "date": "2026-11-14",
-   "views": 4316
+   "views": 434
   },
   {
    "date": "2026-11-15",
-   "views": 3880
+   "views": 404
   },
   {
    "date": "2026-11-16",
-   "views": 2987
+   "views": 320
   },
   {
    "date": "2026-11-17",
-   "views": 2743
+   "views": 384
   },
   {
    "date": "2026-11-18",
-   "views": 2823
+   "views": 407
   },
   {
    "date": "2026-11-19",
-   "views": 2554
+   "views": 333
   },
   {
    "date": "2026-11-20",
-   "views": 3289
+   "views": 241
   },
   {
    "date": "2026-11-21",
-   "views": 4395
+   "views": 258
   },
   {
    "date": "2026-11-22",
-   "views": 3312
+   "views": 192
   },
   {
    "date": "2026-11-23",
-   "views": 3919
+   "views": 250
   },
   {
    "date": "2026-11-24",
-   "views": 5294
+   "views": 345
   },
   {
    "date": "2026-11-25",
-   "views": 38202
+   "views": 257
   },
   {
    "date": "2026-11-26",
-   "views": 65116
+   "views": 234
   },
   {
    "date": "2026-11-27",
-   "views": 69072
+   "views": 298
+  },
+  {
+   "date": "2026-11-28",
+   "views": 705423
   }
  ],
- "wikipedia_title": "The_Mosquito_Bowl",
+ "wikipedia_title": "Bronson_Reed",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

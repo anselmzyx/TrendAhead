@@ -1,197 +1,197 @@
 {
- "title": "John Tuggle",
- "slug": "john-tuggle",
- "score": 20,
- "status": "Peaked / fading",
- "change_percent": 549,
- "growth_ratio": 6.49,
- "recent_avg": 52314,
- "baseline_avg": 8063,
- "explanation": "Attention surged to 6.5\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "The Further Mis-Adventures of Cliff Booth",
+ "slug": "the-further-mis-adventures-of-cliff-booth",
+ "score": 26,
+ "status": "Elevated",
+ "change_percent": 188,
+ "growth_ratio": 2.88,
+ "recent_avg": 51627,
+ "baseline_avg": 17927,
+ "explanation": "Attention is 2.9\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 44251,
- "latest": 45048,
+ "abs_change": 33700,
+ "latest": 45228,
  "components": {
-  "acceleration": 0.478,
-  "anomaly": 0.351,
-  "persistence": 0.56,
-  "momentum": 0.398,
-  "volume": 0.859,
-  "spike_quality": 0.586
+  "acceleration": 0.27,
+  "anomaly": 0.34,
+  "persistence": 0.64,
+  "momentum": 0.531,
+  "volume": 0.856,
+  "spike_quality": 0.846
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 52,314 views/day over the last 3 days (30-day baseline: 8,063)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 51,627 views/day over the last 3 days (30-day baseline: 17,927)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 3484
-  },
-  {
    "date": "2026-10-20",
-   "views": 3602
+   "views": 6308
   },
   {
    "date": "2026-10-21",
-   "views": 3822
+   "views": 7124
   },
   {
    "date": "2026-10-22",
-   "views": 3309
+   "views": 6901
   },
   {
    "date": "2026-10-23",
-   "views": 3299
+   "views": 5400
   },
   {
    "date": "2026-10-24",
-   "views": 3652
+   "views": 7272
   },
   {
    "date": "2026-10-25",
-   "views": 6207
+   "views": 7309
   },
   {
    "date": "2026-10-26",
-   "views": 3057
+   "views": 5999
   },
   {
    "date": "2026-10-27",
-   "views": 3123
+   "views": 5269
   },
   {
    "date": "2026-10-28",
-   "views": 3197
+   "views": 5237
   },
   {
    "date": "2026-10-29",
-   "views": 2704
+   "views": 5483
   },
   {
    "date": "2026-10-30",
-   "views": 2663
+   "views": 5318
   },
   {
    "date": "2026-10-31",
-   "views": 3048
+   "views": 6744
   },
   {
    "date": "2026-11-01",
-   "views": 3378
+   "views": 8285
   },
   {
    "date": "2026-11-02",
-   "views": 2450
+   "views": 22123
   },
   {
    "date": "2026-11-03",
-   "views": 2368
+   "views": 28043
   },
   {
    "date": "2026-11-04",
-   "views": 2243
+   "views": 10812
   },
   {
    "date": "2026-11-05",
-   "views": 2310
+   "views": 9877
   },
   {
    "date": "2026-11-06",
-   "views": 2401
+   "views": 19246
   },
   {
    "date": "2026-11-07",
-   "views": 2940
+   "views": 16828
   },
   {
    "date": "2026-11-08",
-   "views": 3267
+   "views": 12658
   },
   {
    "date": "2026-11-09",
-   "views": 2692
+   "views": 18649
   },
   {
    "date": "2026-11-10",
-   "views": 2659
+   "views": 11929
   },
   {
    "date": "2026-11-11",
-   "views": 4948
+   "views": 11548
   },
   {
    "date": "2026-11-12",
-   "views": 4976
+   "views": 11025
   },
   {
    "date": "2026-11-13",
-   "views": 6084
+   "views": 11090
   },
   {
    "date": "2026-11-14",
-   "views": 12638
+   "views": 10905
   },
   {
    "date": "2026-11-15",
-   "views": 16207
+   "views": 21865
   },
   {
    "date": "2026-11-16",
-   "views": 11312
+   "views": 16991
   },
   {
    "date": "2026-11-17",
-   "views": 6738
+   "views": 31776
   },
   {
    "date": "2026-11-18",
-   "views": 7273
+   "views": 30114
   },
   {
    "date": "2026-11-19",
-   "views": 6720
+   "views": 28093
   },
   {
    "date": "2026-11-20",
-   "views": 5518
+   "views": 36526
   },
   {
    "date": "2026-11-21",
-   "views": 8869
+   "views": 22187
   },
   {
    "date": "2026-11-22",
-   "views": 71317
+   "views": 26547
   },
   {
    "date": "2026-11-23",
-   "views": 19469
+   "views": 24822
   },
   {
    "date": "2026-11-24",
-   "views": 15335
+   "views": 25127
   },
   {
    "date": "2026-11-25",
-   "views": 9960
+   "views": 42683
   },
   {
    "date": "2026-11-26",
-   "views": 101935
+   "views": 58402
   },
   {
    "date": "2026-11-27",
-   "views": 45048
+   "views": 51252
+  },
+  {
+   "date": "2026-11-28",
+   "views": 45228
   }
  ],
- "wikipedia_title": "John_Tuggle",
+ "wikipedia_title": "The_Further_Mis-Adventures_of_Cliff_Booth",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

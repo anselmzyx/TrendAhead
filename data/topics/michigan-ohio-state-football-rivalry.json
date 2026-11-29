@@ -1,197 +1,197 @@
 {
- "title": "Thanksgiving",
- "slug": "thanksgiving",
- "score": 39,
- "status": "Peaked / fading",
- "change_percent": 796,
- "growth_ratio": 8.96,
- "recent_avg": 64233,
- "baseline_avg": 7167,
- "explanation": "Attention surged to 9.0\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Michigan\u2013Ohio State football rivalry",
+ "slug": "michigan-ohio-state-football-rivalry",
+ "score": 48,
+ "status": "Breaking out",
+ "change_percent": 1764,
+ "growth_ratio": 18.63,
+ "recent_avg": 20111,
+ "baseline_avg": 1079,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 57066,
- "latest": 53104,
+ "abs_change": 19032,
+ "latest": 54041,
  "components": {
-  "acceleration": 0.561,
+  "acceleration": 0.748,
   "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 0.513,
-  "volume": 0.904,
-  "spike_quality": 0.615
+  "persistence": 0.84,
+  "momentum": 0.933,
+  "volume": 0.652,
+  "spike_quality": 0.647
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 64,233 views/day over the last 3 days (30-day baseline: 7,167)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 20,111 views/day over the last 3 days (30-day baseline: 1,079)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 1990
-  },
-  {
    "date": "2026-10-20",
-   "views": 1986
+   "views": 540
   },
   {
    "date": "2026-10-21",
-   "views": 1975
+   "views": 509
   },
   {
    "date": "2026-10-22",
-   "views": 2078
+   "views": 513
   },
   {
    "date": "2026-10-23",
-   "views": 2021
+   "views": 434
   },
   {
    "date": "2026-10-24",
-   "views": 1875
+   "views": 914
   },
   {
    "date": "2026-10-25",
-   "views": 2181
+   "views": 634
   },
   {
    "date": "2026-10-26",
-   "views": 2696
+   "views": 512
   },
   {
    "date": "2026-10-27",
-   "views": 2564
+   "views": 450
   },
   {
    "date": "2026-10-28",
-   "views": 2631
+   "views": 506
   },
   {
    "date": "2026-10-29",
-   "views": 2837
+   "views": 400
   },
   {
    "date": "2026-10-30",
-   "views": 2944
+   "views": 384
   },
   {
    "date": "2026-10-31",
-   "views": 3417
+   "views": 665
   },
   {
    "date": "2026-11-01",
-   "views": 5129
+   "views": 886
   },
   {
    "date": "2026-11-02",
-   "views": 5568
+   "views": 533
   },
   {
    "date": "2026-11-03",
-   "views": 4744
+   "views": 482
   },
   {
    "date": "2026-11-04",
-   "views": 4529
+   "views": 1170
   },
   {
    "date": "2026-11-05",
-   "views": 5078
+   "views": 960
   },
   {
    "date": "2026-11-06",
-   "views": 4973
+   "views": 626
   },
   {
    "date": "2026-11-07",
-   "views": 4334
+   "views": 988
   },
   {
    "date": "2026-11-08",
-   "views": 4732
+   "views": 1912
   },
   {
    "date": "2026-11-09",
-   "views": 5972
+   "views": 1085
   },
   {
    "date": "2026-11-10",
-   "views": 5723
+   "views": 713
   },
   {
    "date": "2026-11-11",
-   "views": 5899
+   "views": 579
   },
   {
    "date": "2026-11-12",
-   "views": 6155
+   "views": 470
   },
   {
    "date": "2026-11-13",
-   "views": 6434
+   "views": 441
   },
   {
    "date": "2026-11-14",
-   "views": 5906
+   "views": 956
   },
   {
    "date": "2026-11-15",
-   "views": 6713
+   "views": 878
   },
   {
    "date": "2026-11-16",
-   "views": 9080
+   "views": 653
   },
   {
    "date": "2026-11-17",
-   "views": 8914
+   "views": 578
   },
   {
    "date": "2026-11-18",
-   "views": 9347
+   "views": 586
   },
   {
    "date": "2026-11-19",
-   "views": 11132
+   "views": 593
   },
   {
    "date": "2026-11-20",
-   "views": 11714
+   "views": 629
   },
   {
    "date": "2026-11-21",
-   "views": 9830
+   "views": 2320
   },
   {
    "date": "2026-11-22",
-   "views": 13242
+   "views": 3285
   },
   {
    "date": "2026-11-23",
-   "views": 18682
+   "views": 2606
   },
   {
    "date": "2026-11-24",
-   "views": 24079
+   "views": 3253
   },
   {
    "date": "2026-11-25",
-   "views": 37893
+   "views": 2797
   },
   {
    "date": "2026-11-26",
-   "views": 101703
+   "views": 2684
   },
   {
    "date": "2026-11-27",
-   "views": 53104
+   "views": 3607
+  },
+  {
+   "date": "2026-11-28",
+   "views": 54041
   }
  ],
- "wikipedia_title": "Thanksgiving",
+ "wikipedia_title": "Michigan\u2013Ohio_State_football_rivalry",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

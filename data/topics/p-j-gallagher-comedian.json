@@ -1,36 +1,33 @@
 {
  "title": "P. J. Gallagher (comedian)",
  "slug": "p-j-gallagher-comedian",
- "score": 34,
+ "score": 58,
  "status": "Breaking out",
- "change_percent": 36667,
- "growth_ratio": 209.57,
- "recent_avg": 20957,
- "baseline_avg": 57,
- "explanation": "Attention is 210\u00d7 its 30-day baseline.",
+ "change_percent": 125671,
+ "growth_ratio": 729.47,
+ "recent_avg": 72947,
+ "baseline_avg": 58,
+ "explanation": "Attention is 729\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 20900,
- "latest": 62769,
+ "abs_change": 72889,
+ "latest": 156034,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.8,
-  "volume": 0.661,
-  "spike_quality": 0.504
+  "persistence": 0.6,
+  "momentum": 0.933,
+  "volume": 0.932,
+  "spike_quality": 0.668
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 20,957 views/day over the last 3 days (30-day baseline: 57)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 72,947 views/day over the last 3 days (30-day baseline: 58)."
  ],
  "history": [
-  {
-   "date": "2026-10-19",
-   "views": 54
-  },
   {
    "date": "2026-10-20",
    "views": 63
@@ -186,11 +183,15 @@
   {
    "date": "2026-11-27",
    "views": 62769
+  },
+  {
+   "date": "2026-11-28",
+   "views": 156034
   }
  ],
  "wikipedia_title": "P._J._Gallagher_(comedian)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

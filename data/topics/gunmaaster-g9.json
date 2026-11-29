@@ -1,197 +1,198 @@
 {
- "title": "Veruschka",
- "slug": "veruschka",
- "score": 30,
- "status": "Peaked / fading",
- "change_percent": 22371,
- "growth_ratio": 224.64,
- "recent_avg": 48987,
- "baseline_avg": 218,
- "explanation": "Attention surged to 225\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Gunmaaster G9",
+ "slug": "gunmaaster-g9",
+ "score": 71,
+ "status": "Building",
+ "change_percent": 2509,
+ "growth_ratio": 26.08,
+ "recent_avg": 36702,
+ "baseline_avg": 1407,
+ "explanation": "Attention is 26\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 48769,
- "latest": 33308,
+ "abs_change": 35295,
+ "latest": 60743,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.834,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.446,
-  "volume": 0.845,
-  "spike_quality": 0.468
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.782,
+  "spike_quality": 0.806
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 48,987 views/day over the last 3 days (30-day baseline: 218)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 36,702 views/day over the last 3 days (30-day baseline: 1,407)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 144
-  },
-  {
    "date": "2026-10-20",
-   "views": 123
+   "views": 0
   },
   {
    "date": "2026-10-21",
-   "views": 130
+   "views": 0
   },
   {
    "date": "2026-10-22",
-   "views": 135
+   "views": 0
   },
   {
    "date": "2026-10-23",
-   "views": 191
+   "views": 0
   },
   {
    "date": "2026-10-24",
-   "views": 207
+   "views": 0
   },
   {
    "date": "2026-10-25",
-   "views": 230
+   "views": 0
   },
   {
    "date": "2026-10-26",
-   "views": 187
+   "views": 0
   },
   {
    "date": "2026-10-27",
-   "views": 163
+   "views": 0
   },
   {
    "date": "2026-10-28",
-   "views": 215
+   "views": 0
   },
   {
    "date": "2026-10-29",
-   "views": 184
+   "views": 0
   },
   {
    "date": "2026-10-30",
-   "views": 185
+   "views": 0
   },
   {
    "date": "2026-10-31",
-   "views": 179
+   "views": 0
   },
   {
    "date": "2026-11-01",
-   "views": 160
+   "views": 0
   },
   {
    "date": "2026-11-02",
-   "views": 167
+   "views": 0
   },
   {
    "date": "2026-11-03",
-   "views": 147
+   "views": 276
   },
   {
    "date": "2026-11-04",
-   "views": 146
+   "views": 488
   },
   {
    "date": "2026-11-05",
-   "views": 188
+   "views": 508
   },
   {
    "date": "2026-11-06",
-   "views": 170
+   "views": 461
   },
   {
    "date": "2026-11-07",
-   "views": 172
+   "views": 426
   },
   {
    "date": "2026-11-08",
-   "views": 193
+   "views": 485
   },
   {
    "date": "2026-11-09",
-   "views": 160
+   "views": 1364
   },
   {
    "date": "2026-11-10",
-   "views": 250
+   "views": 1339
   },
   {
    "date": "2026-11-11",
-   "views": 430
+   "views": 2451
   },
   {
    "date": "2026-11-12",
-   "views": 244
+   "views": 2206
   },
   {
    "date": "2026-11-13",
-   "views": 267
+   "views": 1659
   },
   {
    "date": "2026-11-14",
-   "views": 220
+   "views": 1647
   },
   {
    "date": "2026-11-15",
-   "views": 263
+   "views": 1712
   },
   {
    "date": "2026-11-16",
-   "views": 277
+   "views": 1584
   },
   {
    "date": "2026-11-17",
-   "views": 285
+   "views": 1413
   },
   {
    "date": "2026-11-18",
-   "views": 234
+   "views": 1538
   },
   {
    "date": "2026-11-19",
-   "views": 218
+   "views": 1858
   },
   {
    "date": "2026-11-20",
-   "views": 225
+   "views": 1564
   },
   {
    "date": "2026-11-21",
-   "views": 239
+   "views": 1514
   },
   {
    "date": "2026-11-22",
-   "views": 336
+   "views": 1545
   },
   {
    "date": "2026-11-23",
-   "views": 225
+   "views": 4054
   },
   {
    "date": "2026-11-24",
-   "views": 213
+   "views": 5360
   },
   {
    "date": "2026-11-25",
-   "views": 32422
+   "views": 6770
   },
   {
    "date": "2026-11-26",
-   "views": 81230
+   "views": 8212
   },
   {
    "date": "2026-11-27",
-   "views": 33308
+   "views": 41151
+  },
+  {
+   "date": "2026-11-28",
+   "views": 60743
   }
  ],
- "wikipedia_title": "Veruschka",
+ "wikipedia_title": "Gunmaaster_G9",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

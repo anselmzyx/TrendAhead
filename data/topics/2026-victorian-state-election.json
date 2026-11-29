@@ -1,197 +1,197 @@
 {
- "title": "Mike McCarthy",
- "slug": "mike-mccarthy",
- "score": 37,
- "status": "Peaked / fading",
- "change_percent": 6971,
- "growth_ratio": 70.72,
- "recent_avg": 130602,
- "baseline_avg": 1847,
- "explanation": "Attention surged to 71\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "2026 Victorian state election",
+ "slug": "2026-victorian-state-election",
+ "score": 59,
+ "status": "Breaking out",
+ "change_percent": 1141,
+ "growth_ratio": 12.41,
+ "recent_avg": 42028,
+ "baseline_avg": 3387,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 128755,
- "latest": 84922,
+ "abs_change": 38641,
+ "latest": 106115,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.644,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.485,
-  "volume": 1.0,
-  "spike_quality": 0.558
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.812,
+  "spike_quality": 0.665
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 130,602 views/day over the last 3 days (30-day baseline: 1,847)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 42,028 views/day over the last 3 days (30-day baseline: 3,387)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 5586
-  },
-  {
    "date": "2026-10-20",
-   "views": 1538
+   "views": 1629
   },
   {
    "date": "2026-10-21",
-   "views": 913
+   "views": 1621
   },
   {
    "date": "2026-10-22",
-   "views": 791
+   "views": 1868
   },
   {
    "date": "2026-10-23",
-   "views": 763
+   "views": 1684
   },
   {
    "date": "2026-10-24",
-   "views": 668
+   "views": 1662
   },
   {
    "date": "2026-10-25",
-   "views": 7089
+   "views": 2538
   },
   {
    "date": "2026-10-26",
-   "views": 2125
+   "views": 3361
   },
   {
    "date": "2026-10-27",
-   "views": 1566
+   "views": 2291
   },
   {
    "date": "2026-10-28",
-   "views": 711
+   "views": 2090
   },
   {
    "date": "2026-10-29",
-   "views": 668
+   "views": 1847
   },
   {
    "date": "2026-10-30",
-   "views": 749
+   "views": 1776
   },
   {
    "date": "2026-10-31",
-   "views": 513
+   "views": 1922
   },
   {
    "date": "2026-11-01",
-   "views": 9476
+   "views": 2184
   },
   {
    "date": "2026-11-02",
-   "views": 5086
+   "views": 2224
   },
   {
    "date": "2026-11-03",
-   "views": 2278
+   "views": 2517
   },
   {
    "date": "2026-11-04",
-   "views": 1254
+   "views": 2813
   },
   {
    "date": "2026-11-05",
-   "views": 1054
+   "views": 2571
   },
   {
    "date": "2026-11-06",
-   "views": 1014
+   "views": 2648
   },
   {
    "date": "2026-11-07",
-   "views": 785
+   "views": 2545
   },
   {
    "date": "2026-11-08",
-   "views": 1053
+   "views": 2983
   },
   {
    "date": "2026-11-09",
-   "views": 1454
+   "views": 4605
   },
   {
    "date": "2026-11-10",
-   "views": 1143
+   "views": 3520
   },
   {
    "date": "2026-11-11",
-   "views": 802
+   "views": 3163
   },
   {
    "date": "2026-11-12",
-   "views": 711
+   "views": 2915
   },
   {
    "date": "2026-11-13",
-   "views": 819
+   "views": 2954
   },
   {
    "date": "2026-11-14",
-   "views": 637
+   "views": 2623
   },
   {
    "date": "2026-11-15",
-   "views": 1246
+   "views": 3345
   },
   {
    "date": "2026-11-16",
-   "views": 12037
+   "views": 3467
   },
   {
    "date": "2026-11-17",
-   "views": 1172
+   "views": 4485
   },
   {
    "date": "2026-11-18",
-   "views": 755
+   "views": 4777
   },
   {
    "date": "2026-11-19",
-   "views": 625
+   "views": 4365
   },
   {
    "date": "2026-11-20",
-   "views": 512
+   "views": 4007
   },
   {
    "date": "2026-11-21",
-   "views": 405
+   "views": 5145
   },
   {
    "date": "2026-11-22",
-   "views": 2734
+   "views": 5451
   },
   {
    "date": "2026-11-23",
-   "views": 1347
+   "views": 5283
   },
   {
    "date": "2026-11-24",
-   "views": 672
+   "views": 5406
   },
   {
    "date": "2026-11-25",
-   "views": 128019
+   "views": 5675
   },
   {
    "date": "2026-11-26",
-   "views": 178864
+   "views": 7929
   },
   {
    "date": "2026-11-27",
-   "views": 84922
+   "views": 12040
+  },
+  {
+   "date": "2026-11-28",
+   "views": 106115
   }
  ],
- "wikipedia_title": "Mike_McCarthy",
+ "wikipedia_title": "2026_Victorian_state_election",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

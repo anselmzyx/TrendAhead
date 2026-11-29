@@ -1,198 +1,197 @@
 {
- "title": "Jennifer Barreto",
- "slug": "jennifer-barreto",
- "score": 18,
- "status": "Peaked / fading",
- "change_percent": 9281,
- "growth_ratio": 93.79,
- "recent_avg": 69887,
- "baseline_avg": 745,
- "explanation": "Attention surged to 94\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Steve Harwell",
+ "slug": "steve-harwell",
+ "score": 27,
+ "status": "Breaking out",
+ "change_percent": 1141,
+ "growth_ratio": 12.42,
+ "recent_avg": 17542,
+ "baseline_avg": 1413,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 69142,
- "latest": 15350,
+ "abs_change": 16129,
+ "latest": 50040,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.644,
   "anomaly": 1.0,
-  "persistence": 0.76,
-  "momentum": 0.128,
-  "volume": 0.922,
-  "spike_quality": 0.239
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.622,
+  "spike_quality": 0.568
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 69,887 views/day over the last 3 days (30-day baseline: 745)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 17,542 views/day over the last 3 days (30-day baseline: 1,413)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 174
-  },
-  {
    "date": "2026-10-20",
-   "views": 142
+   "views": 925
   },
   {
    "date": "2026-10-21",
-   "views": 177
+   "views": 864
   },
   {
    "date": "2026-10-22",
-   "views": 274
+   "views": 876
   },
   {
    "date": "2026-10-23",
-   "views": 243
+   "views": 896
   },
   {
    "date": "2026-10-24",
-   "views": 210
+   "views": 1111
   },
   {
    "date": "2026-10-25",
-   "views": 177
+   "views": 1116
   },
   {
    "date": "2026-10-26",
-   "views": 195
+   "views": 1075
   },
   {
    "date": "2026-10-27",
-   "views": 153
+   "views": 956
   },
   {
    "date": "2026-10-28",
-   "views": 147
+   "views": 831
   },
   {
    "date": "2026-10-29",
-   "views": 146
+   "views": 1099
   },
   {
    "date": "2026-10-30",
-   "views": 135
+   "views": 2528
   },
   {
    "date": "2026-10-31",
-   "views": 132
+   "views": 4101
   },
   {
    "date": "2026-11-01",
-   "views": 155
+   "views": 2256
   },
   {
    "date": "2026-11-02",
-   "views": 139
+   "views": 1713
   },
   {
    "date": "2026-11-03",
-   "views": 212
+   "views": 1548
   },
   {
    "date": "2026-11-04",
-   "views": 212
+   "views": 2089
   },
   {
    "date": "2026-11-05",
-   "views": 218
+   "views": 1723
   },
   {
    "date": "2026-11-06",
-   "views": 311
+   "views": 1715
   },
   {
    "date": "2026-11-07",
-   "views": 294
+   "views": 1661
   },
   {
    "date": "2026-11-08",
-   "views": 614
+   "views": 1434
   },
   {
    "date": "2026-11-09",
-   "views": 699
+   "views": 1111
   },
   {
    "date": "2026-11-10",
-   "views": 501
+   "views": 1159
   },
   {
    "date": "2026-11-11",
-   "views": 524
+   "views": 1117
   },
   {
    "date": "2026-11-12",
-   "views": 633
+   "views": 1098
   },
   {
    "date": "2026-11-13",
-   "views": 599
+   "views": 1231
   },
   {
    "date": "2026-11-14",
-   "views": 892
+   "views": 1308
   },
   {
    "date": "2026-11-15",
-   "views": 738
+   "views": 1244
   },
   {
    "date": "2026-11-16",
-   "views": 663
+   "views": 1025
   },
   {
    "date": "2026-11-17",
-   "views": 614
+   "views": 904
   },
   {
    "date": "2026-11-18",
-   "views": 1031
+   "views": 1087
   },
   {
    "date": "2026-11-19",
-   "views": 641
+   "views": 1136
   },
   {
    "date": "2026-11-20",
-   "views": 637
+   "views": 1060
   },
   {
    "date": "2026-11-21",
-   "views": 823
+   "views": 1199
   },
   {
    "date": "2026-11-22",
-   "views": 2026
+   "views": 1130
   },
   {
    "date": "2026-11-23",
-   "views": 4375
+   "views": 911
   },
   {
    "date": "2026-11-24",
-   "views": 3895
+   "views": 985
   },
   {
    "date": "2026-11-25",
-   "views": 149785
+   "views": 1027
   },
   {
    "date": "2026-11-26",
-   "views": 44527
+   "views": 1294
   },
   {
    "date": "2026-11-27",
-   "views": 15350
+   "views": 1292
+  },
+  {
+   "date": "2026-11-28",
+   "views": 50040
   }
  ],
- "wikipedia_title": "Jennifer_Barreto",
+ "wikipedia_title": "Steve_Harwell",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

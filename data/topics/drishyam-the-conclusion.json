@@ -1,197 +1,198 @@
 {
- "title": "Joe Milton",
- "slug": "joe-milton",
- "score": 49,
+ "title": "Drishyam: The Conclusion",
+ "slug": "drishyam-the-conclusion",
+ "score": 42,
  "status": "Breaking out",
- "change_percent": 1772,
- "growth_ratio": 18.72,
- "recent_avg": 154513,
- "baseline_avg": 8254,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "change_percent": 277,
+ "growth_ratio": 3.77,
+ "recent_avg": 53678,
+ "baseline_avg": 14247,
+ "explanation": "Attention is 3.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 146259,
- "latest": 385182,
+ "abs_change": 39431,
+ "latest": 73223,
  "components": {
-  "acceleration": 0.749,
-  "anomaly": 1.0,
+  "acceleration": 0.339,
+  "anomaly": 0.91,
   "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.633
+  "volume": 0.865,
+  "spike_quality": 0.865
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 154,513 views/day over the last 3 days (30-day baseline: 8,254)."
+  "Averaging 53,678 views/day over the last 3 days (30-day baseline: 14,247)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 6646
-  },
-  {
    "date": "2026-10-20",
-   "views": 3777
+   "views": 37700
   },
   {
    "date": "2026-10-21",
-   "views": 2485
+   "views": 35353
   },
   {
    "date": "2026-10-22",
-   "views": 2021
+   "views": 30220
   },
   {
    "date": "2026-10-23",
-   "views": 1817
+   "views": 28501
   },
   {
    "date": "2026-10-24",
-   "views": 1514
+   "views": 29392
   },
   {
    "date": "2026-10-25",
-   "views": 1619
+   "views": 28485
   },
   {
    "date": "2026-10-26",
-   "views": 2795
+   "views": 24633
   },
   {
    "date": "2026-10-27",
-   "views": 7710
+   "views": 22647
   },
   {
    "date": "2026-10-28",
-   "views": 1957
+   "views": 21046
   },
   {
    "date": "2026-10-29",
-   "views": 1339
+   "views": 20035
   },
   {
    "date": "2026-10-30",
-   "views": 771
+   "views": 19300
   },
   {
    "date": "2026-10-31",
-   "views": 580
+   "views": 19937
   },
   {
    "date": "2026-11-01",
-   "views": 884
+   "views": 19557
   },
   {
    "date": "2026-11-02",
-   "views": 4575
+   "views": 16852
   },
   {
    "date": "2026-11-03",
-   "views": 1300
+   "views": 15386
   },
   {
    "date": "2026-11-04",
-   "views": 32660
+   "views": 14032
   },
   {
    "date": "2026-11-05",
-   "views": 37851
+   "views": 13531
   },
   {
    "date": "2026-11-06",
-   "views": 19706
+   "views": 14122
   },
   {
    "date": "2026-11-07",
-   "views": 10534
+   "views": 14396
   },
   {
    "date": "2026-11-08",
-   "views": 60051
+   "views": 15965
   },
   {
    "date": "2026-11-09",
-   "views": 12230
+   "views": 20307
   },
   {
    "date": "2026-11-10",
-   "views": 3587
+   "views": 17047
   },
   {
    "date": "2026-11-11",
-   "views": 1936
+   "views": 15389
   },
   {
    "date": "2026-11-12",
-   "views": 1467
+   "views": 15191
   },
   {
    "date": "2026-11-13",
-   "views": 1053
+   "views": 13401
   },
   {
    "date": "2026-11-14",
-   "views": 1013
+   "views": 14103
   },
   {
    "date": "2026-11-15",
-   "views": 1282
+   "views": 12996
   },
   {
    "date": "2026-11-16",
-   "views": 1199
+   "views": 11296
   },
   {
    "date": "2026-11-17",
-   "views": 1198
+   "views": 10057
   },
   {
    "date": "2026-11-18",
-   "views": 1514
+   "views": 10306
   },
   {
    "date": "2026-11-19",
-   "views": 1747
+   "views": 8360
   },
   {
    "date": "2026-11-20",
-   "views": 1331
+   "views": 7985
   },
   {
    "date": "2026-11-21",
-   "views": 1078
+   "views": 9296
   },
   {
    "date": "2026-11-22",
-   "views": 24014
+   "views": 10402
   },
   {
    "date": "2026-11-23",
-   "views": 7633
+   "views": 8737
   },
   {
    "date": "2026-11-24",
-   "views": 2635
+   "views": 8023
   },
   {
    "date": "2026-11-25",
-   "views": 2686
+   "views": 7718
   },
   {
    "date": "2026-11-26",
-   "views": 75672
+   "views": 16184
   },
   {
    "date": "2026-11-27",
-   "views": 385182
+   "views": 71627
+  },
+  {
+   "date": "2026-11-28",
+   "views": 73223
   }
  ],
- "wikipedia_title": "Joe_Milton",
+ "wikipedia_title": "Drishyam:_The_Conclusion",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

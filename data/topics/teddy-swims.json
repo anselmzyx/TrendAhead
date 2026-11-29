@@ -1,198 +1,197 @@
 {
- "title": "Zyri",
- "slug": "zyri",
+ "title": "Teddy Swims",
+ "slug": "teddy-swims",
  "score": 26,
- "status": "Peaked / fading",
- "change_percent": null,
- "growth_ratio": 602.88,
- "recent_avg": 60288,
- "baseline_avg": 0,
- "explanation": "Attention surged to 603\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "status": "Breaking out",
+ "change_percent": 472,
+ "growth_ratio": 5.72,
+ "recent_avg": 24106,
+ "baseline_avg": 4215,
+ "explanation": "Attention is 5.7\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 60288,
- "latest": 19843,
+ "abs_change": 19891,
+ "latest": 65068,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.446,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.334,
-  "volume": 0.89,
-  "spike_quality": 0.41
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.691,
+  "spike_quality": 0.616
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 60,288 views/day over the last 3 days (30-day baseline: 0)."
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 24,106 views/day over the last 3 days (30-day baseline: 4,215)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 0
-  },
-  {
    "date": "2026-10-20",
-   "views": 0
+   "views": 3281
   },
   {
    "date": "2026-10-21",
-   "views": 0
+   "views": 4637
   },
   {
    "date": "2026-10-22",
-   "views": 0
+   "views": 5303
   },
   {
    "date": "2026-10-23",
-   "views": 0
+   "views": 5534
   },
   {
    "date": "2026-10-24",
-   "views": 0
+   "views": 7050
   },
   {
    "date": "2026-10-25",
-   "views": 0
+   "views": 4214
   },
   {
    "date": "2026-10-26",
-   "views": 0
+   "views": 4155
   },
   {
    "date": "2026-10-27",
-   "views": 0
+   "views": 3354
   },
   {
    "date": "2026-10-28",
-   "views": 0
+   "views": 3761
   },
   {
    "date": "2026-10-29",
-   "views": 0
+   "views": 3668
   },
   {
    "date": "2026-10-30",
-   "views": 0
+   "views": 3953
   },
   {
    "date": "2026-10-31",
-   "views": 0
+   "views": 6768
   },
   {
    "date": "2026-11-01",
-   "views": 0
+   "views": 4004
   },
   {
    "date": "2026-11-02",
-   "views": 0
+   "views": 3976
   },
   {
    "date": "2026-11-03",
-   "views": 0
+   "views": 3775
   },
   {
    "date": "2026-11-04",
-   "views": 0
+   "views": 3924
   },
   {
    "date": "2026-11-05",
-   "views": 0
+   "views": 3679
   },
   {
    "date": "2026-11-06",
-   "views": 0
+   "views": 5932
   },
   {
    "date": "2026-11-07",
-   "views": 0
+   "views": 7041
   },
   {
    "date": "2026-11-08",
-   "views": 0
+   "views": 4766
   },
   {
    "date": "2026-11-09",
-   "views": 0
+   "views": 5039
   },
   {
    "date": "2026-11-10",
-   "views": 0
+   "views": 4014
   },
   {
    "date": "2026-11-11",
-   "views": 0
+   "views": 5704
   },
   {
    "date": "2026-11-12",
-   "views": 0
+   "views": 4606
   },
   {
    "date": "2026-11-13",
-   "views": 0
+   "views": 3959
   },
   {
    "date": "2026-11-14",
-   "views": 0
+   "views": 6002
   },
   {
    "date": "2026-11-15",
-   "views": 0
+   "views": 5479
   },
   {
    "date": "2026-11-16",
-   "views": 0
+   "views": 3668
   },
   {
    "date": "2026-11-17",
-   "views": 0
+   "views": 4942
   },
   {
    "date": "2026-11-18",
-   "views": 0
+   "views": 4240
   },
   {
    "date": "2026-11-19",
-   "views": 0
+   "views": 5152
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 3112
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 2956
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 2672
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 2156
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 1994
   },
   {
    "date": "2026-11-25",
-   "views": 72484
+   "views": 2147
   },
   {
    "date": "2026-11-26",
-   "views": 88538
+   "views": 4299
   },
   {
    "date": "2026-11-27",
-   "views": 19843
+   "views": 2951
+  },
+  {
+   "date": "2026-11-28",
+   "views": 65068
   }
  ],
- "wikipedia_title": "Zyri",
+ "wikipedia_title": "Teddy_Swims",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

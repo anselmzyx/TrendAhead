@@ -1,0 +1,198 @@
+{
+ "title": "Aadarsha Kutumbam House No: 47 - AK47",
+ "slug": "aadarsha-kutumbam-house-no-47-ak47",
+ "score": 31,
+ "status": "Breaking out",
+ "change_percent": 357,
+ "growth_ratio": 4.57,
+ "recent_avg": 39348,
+ "baseline_avg": 8605,
+ "explanation": "Attention is 4.6\u00d7 its 30-day baseline.",
+ "discovery": [
+  "new entrant"
+ ],
+ "abs_change": 30743,
+ "latest": 58573,
+ "components": {
+  "acceleration": 0.389,
+  "anomaly": 0.4,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.797,
+  "spike_quality": 0.827
+ },
+ "why": [
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 39,348 views/day over the last 3 days (30-day baseline: 8,605)."
+ ],
+ "history": [
+  {
+   "date": "2026-10-20",
+   "views": 704
+  },
+  {
+   "date": "2026-10-21",
+   "views": 625
+  },
+  {
+   "date": "2026-10-22",
+   "views": 530
+  },
+  {
+   "date": "2026-10-23",
+   "views": 1478
+  },
+  {
+   "date": "2026-10-24",
+   "views": 2739
+  },
+  {
+   "date": "2026-10-25",
+   "views": 2144
+  },
+  {
+   "date": "2026-10-26",
+   "views": 2149
+  },
+  {
+   "date": "2026-10-27",
+   "views": 2342
+  },
+  {
+   "date": "2026-10-28",
+   "views": 5334
+  },
+  {
+   "date": "2026-10-29",
+   "views": 7699
+  },
+  {
+   "date": "2026-10-30",
+   "views": 24134
+  },
+  {
+   "date": "2026-10-31",
+   "views": 30728
+  },
+  {
+   "date": "2026-11-01",
+   "views": 27567
+  },
+  {
+   "date": "2026-11-02",
+   "views": 22736
+  },
+  {
+   "date": "2026-11-03",
+   "views": 15647
+  },
+  {
+   "date": "2026-11-04",
+   "views": 13410
+  },
+  {
+   "date": "2026-11-05",
+   "views": 11411
+  },
+  {
+   "date": "2026-11-06",
+   "views": 9506
+  },
+  {
+   "date": "2026-11-07",
+   "views": 8281
+  },
+  {
+   "date": "2026-11-08",
+   "views": 7688
+  },
+  {
+   "date": "2026-11-09",
+   "views": 7325
+  },
+  {
+   "date": "2026-11-10",
+   "views": 6165
+  },
+  {
+   "date": "2026-11-11",
+   "views": 5536
+  },
+  {
+   "date": "2026-11-12",
+   "views": 5013
+  },
+  {
+   "date": "2026-11-13",
+   "views": 4563
+  },
+  {
+   "date": "2026-11-14",
+   "views": 4339
+  },
+  {
+   "date": "2026-11-15",
+   "views": 4236
+  },
+  {
+   "date": "2026-11-16",
+   "views": 3366
+  },
+  {
+   "date": "2026-11-17",
+   "views": 3383
+  },
+  {
+   "date": "2026-11-18",
+   "views": 2920
+  },
+  {
+   "date": "2026-11-19",
+   "views": 2867
+  },
+  {
+   "date": "2026-11-20",
+   "views": 3022
+  },
+  {
+   "date": "2026-11-21",
+   "views": 3662
+  },
+  {
+   "date": "2026-11-22",
+   "views": 4319
+  },
+  {
+   "date": "2026-11-23",
+   "views": 3511
+  },
+  {
+   "date": "2026-11-24",
+   "views": 3405
+  },
+  {
+   "date": "2026-11-25",
+   "views": 4022
+  },
+  {
+   "date": "2026-11-26",
+   "views": 9165
+  },
+  {
+   "date": "2026-11-27",
+   "views": 50305
+  },
+  {
+   "date": "2026-11-28",
+   "views": 58573
+  }
+ ],
+ "wikipedia_title": "Aadarsha_Kutumbam_House_No:_47_-_AK47",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
+}

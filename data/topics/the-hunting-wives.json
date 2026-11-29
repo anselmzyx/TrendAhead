@@ -1,197 +1,198 @@
 {
- "title": "Iowa lead azide detonation",
- "slug": "iowa-lead-azide-detonation",
- "score": 33,
- "status": "Peaked / fading",
- "change_percent": 133284,
- "growth_ratio": 653.58,
- "recent_avg": 65358,
- "baseline_avg": 49,
- "explanation": "Attention surged to 654\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "The Hunting Wives",
+ "slug": "the-hunting-wives",
+ "score": 74,
+ "status": "Building",
+ "change_percent": 1081,
+ "growth_ratio": 11.81,
+ "recent_avg": 55715,
+ "baseline_avg": 4718,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 65309,
- "latest": 28677,
+ "abs_change": 50997,
+ "latest": 71898,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.631,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.394,
-  "volume": 0.908,
-  "spike_quality": 0.484
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.873,
+  "spike_quality": 0.874
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 65,358 views/day over the last 3 days (30-day baseline: 49)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 55,715 views/day over the last 3 days (30-day baseline: 4,718)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 0
-  },
-  {
    "date": "2026-10-20",
-   "views": 0
+   "views": 7482
   },
   {
    "date": "2026-10-21",
-   "views": 0
+   "views": 8771
   },
   {
    "date": "2026-10-22",
-   "views": 0
+   "views": 5056
   },
   {
    "date": "2026-10-23",
-   "views": 0
+   "views": 4283
   },
   {
    "date": "2026-10-24",
-   "views": 0
+   "views": 3538
   },
   {
    "date": "2026-10-25",
-   "views": 0
+   "views": 3570
   },
   {
    "date": "2026-10-26",
-   "views": 0
+   "views": 3171
   },
   {
    "date": "2026-10-27",
-   "views": 0
+   "views": 2904
   },
   {
    "date": "2026-10-28",
-   "views": 0
+   "views": 2761
   },
   {
    "date": "2026-10-29",
-   "views": 0
+   "views": 2237
   },
   {
    "date": "2026-10-30",
-   "views": 0
+   "views": 2266
   },
   {
    "date": "2026-10-31",
-   "views": 0
+   "views": 2371
   },
   {
    "date": "2026-11-01",
-   "views": 0
+   "views": 3390
   },
   {
    "date": "2026-11-02",
-   "views": 0
+   "views": 3450
   },
   {
    "date": "2026-11-03",
-   "views": 0
+   "views": 3195
   },
   {
    "date": "2026-11-04",
-   "views": 0
+   "views": 2695
   },
   {
    "date": "2026-11-05",
-   "views": 0
+   "views": 2692
   },
   {
    "date": "2026-11-06",
-   "views": 0
+   "views": 3050
   },
   {
    "date": "2026-11-07",
-   "views": 0
+   "views": 3113
   },
   {
    "date": "2026-11-08",
-   "views": 0
+   "views": 4800
   },
   {
    "date": "2026-11-09",
-   "views": 0
+   "views": 3706
   },
   {
    "date": "2026-11-10",
-   "views": 0
+   "views": 3223
   },
   {
    "date": "2026-11-11",
-   "views": 0
+   "views": 3053
   },
   {
    "date": "2026-11-12",
-   "views": 0
+   "views": 4135
   },
   {
    "date": "2026-11-13",
-   "views": 0
+   "views": 5659
   },
   {
    "date": "2026-11-14",
-   "views": 0
+   "views": 5468
   },
   {
    "date": "2026-11-15",
-   "views": 0
+   "views": 5097
   },
   {
    "date": "2026-11-16",
-   "views": 0
+   "views": 4601
   },
   {
    "date": "2026-11-17",
-   "views": 0
+   "views": 5721
   },
   {
    "date": "2026-11-18",
-   "views": 0
+   "views": 8016
   },
   {
    "date": "2026-11-19",
-   "views": 0
+   "views": 7605
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 6511
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 6404
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 6883
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 7886
   },
   {
    "date": "2026-11-24",
-   "views": 1457
+   "views": 7931
   },
   {
    "date": "2026-11-25",
-   "views": 78852
+   "views": 10716
   },
   {
    "date": "2026-11-26",
-   "views": 88544
+   "views": 32718
   },
   {
    "date": "2026-11-27",
-   "views": 28677
+   "views": 62529
+  },
+  {
+   "date": "2026-11-28",
+   "views": 71898
   }
  ],
- "wikipedia_title": "Iowa_lead_azide_detonation",
+ "wikipedia_title": "The_Hunting_Wives",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }

@@ -1,198 +1,198 @@
 {
- "title": "Focker-in-Law",
- "slug": "focker-in-law",
- "score": 60,
- "status": "Building",
- "change_percent": 294,
- "growth_ratio": 3.94,
- "recent_avg": 62192,
- "baseline_avg": 15773,
- "explanation": "Attention is 3.9\u00d7 its 30-day baseline.",
+ "title": "John Madden",
+ "slug": "john-madden",
+ "score": 23,
+ "status": "Peaked / fading",
+ "change_percent": 233,
+ "growth_ratio": 3.33,
+ "recent_avg": 62521,
+ "baseline_avg": 18802,
+ "explanation": "Attention surged to 3.3\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 46419,
- "latest": 66605,
+ "abs_change": 43719,
+ "latest": 36611,
  "components": {
-  "acceleration": 0.351,
-  "anomaly": 0.527,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.897,
-  "spike_quality": 0.96
+  "acceleration": 0.307,
+  "anomaly": 0.154,
+  "persistence": 0.76,
+  "momentum": 0.488,
+  "volume": 0.898,
+  "spike_quality": 0.706
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 62,192 views/day over the last 3 days (30-day baseline: 15,773)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 62,521 views/day over the last 3 days (30-day baseline: 18,802)."
  ],
  "history": [
   {
-   "date": "2026-10-19",
-   "views": 3295
-  },
-  {
    "date": "2026-10-20",
-   "views": 4457
+   "views": 1807
   },
   {
    "date": "2026-10-21",
-   "views": 6237
+   "views": 1427
   },
   {
    "date": "2026-10-22",
-   "views": 4990
+   "views": 1744
   },
   {
    "date": "2026-10-23",
-   "views": 5823
+   "views": 1744
   },
   {
    "date": "2026-10-24",
-   "views": 8834
+   "views": 1334
   },
   {
    "date": "2026-10-25",
-   "views": 7119
+   "views": 1886
   },
   {
    "date": "2026-10-26",
-   "views": 5764
+   "views": 1903
   },
   {
    "date": "2026-10-27",
-   "views": 6361
+   "views": 3518
   },
   {
    "date": "2026-10-28",
-   "views": 7626
+   "views": 4485
   },
   {
    "date": "2026-10-29",
-   "views": 8530
+   "views": 2517
   },
   {
    "date": "2026-10-30",
-   "views": 4831
+   "views": 2001
   },
   {
    "date": "2026-10-31",
-   "views": 5324
+   "views": 1449
   },
   {
    "date": "2026-11-01",
-   "views": 7656
+   "views": 2648
   },
   {
    "date": "2026-11-02",
-   "views": 8939
+   "views": 1773
   },
   {
    "date": "2026-11-03",
-   "views": 12385
+   "views": 1929
   },
   {
    "date": "2026-11-04",
-   "views": 6911
+   "views": 1417
   },
   {
    "date": "2026-11-05",
-   "views": 11227
+   "views": 2529
   },
   {
    "date": "2026-11-06",
-   "views": 13962
+   "views": 3665
   },
   {
    "date": "2026-11-07",
-   "views": 13836
+   "views": 3109
   },
   {
    "date": "2026-11-08",
-   "views": 17064
+   "views": 2193
   },
   {
    "date": "2026-11-09",
-   "views": 18056
+   "views": 2993
   },
   {
    "date": "2026-11-10",
-   "views": 14795
+   "views": 2991
   },
   {
    "date": "2026-11-11",
-   "views": 14610
+   "views": 4189
   },
   {
    "date": "2026-11-12",
-   "views": 21691
+   "views": 3020
   },
   {
    "date": "2026-11-13",
-   "views": 19551
+   "views": 4771
   },
   {
    "date": "2026-11-14",
-   "views": 17873
+   "views": 2927
   },
   {
    "date": "2026-11-15",
-   "views": 19812
+   "views": 7052
   },
   {
    "date": "2026-11-16",
-   "views": 18579
+   "views": 4038
   },
   {
    "date": "2026-11-17",
-   "views": 17714
+   "views": 5392
   },
   {
    "date": "2026-11-18",
-   "views": 16344
+   "views": 46817
   },
   {
    "date": "2026-11-19",
-   "views": 16212
+   "views": 102039
   },
   {
    "date": "2026-11-20",
-   "views": 19773
+   "views": 76841
   },
   {
    "date": "2026-11-21",
-   "views": 19913
+   "views": 74612
   },
   {
    "date": "2026-11-22",
-   "views": 25611
+   "views": 76290
   },
   {
    "date": "2026-11-23",
-   "views": 36079
+   "views": 49150
   },
   {
    "date": "2026-11-24",
-   "views": 46153
+   "views": 35017
   },
   {
    "date": "2026-11-25",
-   "views": 56221
+   "views": 32675
   },
   {
    "date": "2026-11-26",
-   "views": 63751
+   "views": 74597
   },
   {
    "date": "2026-11-27",
-   "views": 66605
+   "views": 76355
+  },
+  {
+   "date": "2026-11-28",
+   "views": 36611
   }
  ],
- "wikipedia_title": "Focker-in-Law",
+ "wikipedia_title": "John_Madden",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-27",
- "generated_at_utc": "2026-11-28T14:28:47+00:00"
+ "data_through": "2026-11-28",
+ "generated_at_utc": "2026-11-29T14:30:19+00:00"
 }
