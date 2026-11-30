@@ -1,196 +1,197 @@
 {
- "title": "Medical complications",
- "slug": "medical-complications",
- "score": 30,
+ "title": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
+ "slug": "alberto-nunez-feijoo",
+ "score": 56,
  "status": "Breaking out",
- "change_percent": null,
- "growth_ratio": 186.62,
- "recent_avg": 18662,
- "baseline_avg": 0,
- "explanation": "Attention is 187\u00d7 its 30-day baseline.",
+ "change_percent": 1507,
+ "growth_ratio": 16.06,
+ "recent_avg": 22397,
+ "baseline_avg": 1394,
+ "explanation": "Attention is 16\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 18662,
- "latest": 55985,
+ "abs_change": 21003,
+ "latest": 55238,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.71,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.635,
-  "spike_quality": 0.5
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.675,
+  "spike_quality": 0.673
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 18,662 views/day over the last 3 days (30-day baseline: 0)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 22,397 views/day over the last 3 days (30-day baseline: 1,394)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 0
-  },
-  {
    "date": "2026-10-21",
-   "views": 0
+   "views": 533
   },
   {
    "date": "2026-10-22",
-   "views": 0
+   "views": 592
   },
   {
    "date": "2026-10-23",
-   "views": 0
+   "views": 694
   },
   {
    "date": "2026-10-24",
-   "views": 0
+   "views": 655
   },
   {
    "date": "2026-10-25",
-   "views": 0
+   "views": 664
   },
   {
    "date": "2026-10-26",
-   "views": 0
+   "views": 838
   },
   {
    "date": "2026-10-27",
-   "views": 0
+   "views": 808
   },
   {
    "date": "2026-10-28",
-   "views": 0
+   "views": 1391
   },
   {
    "date": "2026-10-29",
-   "views": 0
+   "views": 1325
   },
   {
    "date": "2026-10-30",
-   "views": 0
+   "views": 817
   },
   {
    "date": "2026-10-31",
-   "views": 0
+   "views": 597
   },
   {
    "date": "2026-11-01",
-   "views": 0
+   "views": 515
   },
   {
    "date": "2026-11-02",
-   "views": 0
+   "views": 609
   },
   {
    "date": "2026-11-03",
-   "views": 0
+   "views": 605
   },
   {
    "date": "2026-11-04",
-   "views": 0
+   "views": 711
   },
   {
    "date": "2026-11-05",
-   "views": 0
+   "views": 540
   },
   {
    "date": "2026-11-06",
-   "views": 0
+   "views": 693
   },
   {
    "date": "2026-11-07",
-   "views": 0
+   "views": 601
   },
   {
    "date": "2026-11-08",
-   "views": 1
+   "views": 654
   },
   {
    "date": "2026-11-09",
-   "views": 0
+   "views": 794
   },
   {
    "date": "2026-11-10",
-   "views": 0
+   "views": 836
   },
   {
    "date": "2026-11-11",
-   "views": 0
+   "views": 1187
   },
   {
    "date": "2026-11-12",
-   "views": 0
+   "views": 1360
   },
   {
    "date": "2026-11-13",
-   "views": 0
+   "views": 1883
   },
   {
    "date": "2026-11-14",
-   "views": 0
+   "views": 1396
   },
   {
    "date": "2026-11-15",
-   "views": 0
+   "views": 1199
   },
   {
    "date": "2026-11-16",
-   "views": 0
+   "views": 1223
   },
   {
    "date": "2026-11-17",
-   "views": 1
+   "views": 1244
   },
   {
    "date": "2026-11-18",
-   "views": 1
+   "views": 1252
   },
   {
    "date": "2026-11-19",
-   "views": 0
+   "views": 2107
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 3123
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 1974
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 1823
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 2165
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 2679
   },
   {
    "date": "2026-11-25",
-   "views": 1
+   "views": 2831
   },
   {
    "date": "2026-11-26",
-   "views": 1
+   "views": 3700
   },
   {
    "date": "2026-11-27",
-   "views": 0
+   "views": 5743
   },
   {
    "date": "2026-11-28",
-   "views": 55985
+   "views": 6211
+  },
+  {
+   "date": "2026-11-29",
+   "views": 55238
   }
  ],
- "wikipedia_title": "Medical_complications",
+ "wikipedia_title": "Alberto_N\u00fa\u00f1ez_Feij\u00f3o",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

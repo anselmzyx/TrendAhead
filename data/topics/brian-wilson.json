@@ -1,197 +1,197 @@
 {
- "title": "Michigan\u2013Ohio State football rivalry",
- "slug": "michigan-ohio-state-football-rivalry",
- "score": 48,
+ "title": "Brian Wilson",
+ "slug": "brian-wilson",
+ "score": 34,
  "status": "Breaking out",
- "change_percent": 1764,
- "growth_ratio": 18.63,
- "recent_avg": 20111,
- "baseline_avg": 1079,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "change_percent": 1608,
+ "growth_ratio": 17.08,
+ "recent_avg": 45295,
+ "baseline_avg": 2652,
+ "explanation": "Attention is 17\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 19032,
- "latest": 54041,
+ "abs_change": 42643,
+ "latest": 130253,
  "components": {
-  "acceleration": 0.748,
+  "acceleration": 0.725,
   "anomaly": 1.0,
-  "persistence": 0.84,
+  "persistence": 0.2,
   "momentum": 0.933,
-  "volume": 0.652,
-  "spike_quality": 0.647
+  "volume": 0.828,
+  "spike_quality": 0.56
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 20,111 views/day over the last 3 days (30-day baseline: 1,079)."
+  "Averaging 45,295 views/day over the last 3 days (30-day baseline: 2,652)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 540
-  },
-  {
    "date": "2026-10-21",
-   "views": 509
+   "views": 3067
   },
   {
    "date": "2026-10-22",
-   "views": 513
+   "views": 2977
   },
   {
    "date": "2026-10-23",
-   "views": 434
+   "views": 2846
   },
   {
    "date": "2026-10-24",
-   "views": 914
+   "views": 2961
   },
   {
    "date": "2026-10-25",
-   "views": 634
+   "views": 2691
   },
   {
    "date": "2026-10-26",
-   "views": 512
+   "views": 2465
   },
   {
    "date": "2026-10-27",
-   "views": 450
+   "views": 2228
   },
   {
    "date": "2026-10-28",
-   "views": 506
+   "views": 2817
   },
   {
    "date": "2026-10-29",
-   "views": 400
+   "views": 3097
   },
   {
    "date": "2026-10-30",
-   "views": 384
+   "views": 2443
   },
   {
    "date": "2026-10-31",
-   "views": 665
+   "views": 2773
   },
   {
    "date": "2026-11-01",
-   "views": 886
+   "views": 2535
   },
   {
    "date": "2026-11-02",
-   "views": 533
+   "views": 2629
   },
   {
    "date": "2026-11-03",
-   "views": 482
+   "views": 2707
   },
   {
    "date": "2026-11-04",
-   "views": 1170
+   "views": 2323
   },
   {
    "date": "2026-11-05",
-   "views": 960
+   "views": 2269
   },
   {
    "date": "2026-11-06",
-   "views": 626
+   "views": 2515
   },
   {
    "date": "2026-11-07",
-   "views": 988
+   "views": 3037
   },
   {
    "date": "2026-11-08",
-   "views": 1912
+   "views": 2744
   },
   {
    "date": "2026-11-09",
-   "views": 1085
+   "views": 2807
   },
   {
    "date": "2026-11-10",
-   "views": 713
+   "views": 2877
   },
   {
    "date": "2026-11-11",
-   "views": 579
+   "views": 2963
   },
   {
    "date": "2026-11-12",
-   "views": 470
+   "views": 2554
   },
   {
    "date": "2026-11-13",
-   "views": 441
+   "views": 2963
   },
   {
    "date": "2026-11-14",
-   "views": 956
+   "views": 3359
   },
   {
    "date": "2026-11-15",
-   "views": 878
+   "views": 3100
   },
   {
    "date": "2026-11-16",
-   "views": 653
+   "views": 2440
   },
   {
    "date": "2026-11-17",
-   "views": 578
+   "views": 2499
   },
   {
    "date": "2026-11-18",
-   "views": 586
+   "views": 2344
   },
   {
    "date": "2026-11-19",
-   "views": 593
+   "views": 2777
   },
   {
    "date": "2026-11-20",
-   "views": 629
+   "views": 2238
   },
   {
    "date": "2026-11-21",
-   "views": 2320
+   "views": 2749
   },
   {
    "date": "2026-11-22",
-   "views": 3285
+   "views": 2762
   },
   {
    "date": "2026-11-23",
-   "views": 2606
+   "views": 2365
   },
   {
    "date": "2026-11-24",
-   "views": 3253
+   "views": 2279
   },
   {
    "date": "2026-11-25",
-   "views": 2797
+   "views": 2126
   },
   {
    "date": "2026-11-26",
-   "views": 2684
+   "views": 2483
   },
   {
    "date": "2026-11-27",
-   "views": 3607
+   "views": 2372
   },
   {
    "date": "2026-11-28",
-   "views": 54041
+   "views": 3260
+  },
+  {
+   "date": "2026-11-29",
+   "views": 130253
   }
  ],
- "wikipedia_title": "Michigan\u2013Ohio_State_football_rivalry",
+ "wikipedia_title": "Brian_Wilson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

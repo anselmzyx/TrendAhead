@@ -1,38 +1,34 @@
 {
  "title": "Neem Karoli Baba",
  "slug": "neem-karoli-baba",
- "score": 51,
+ "score": 67,
  "status": "Building",
- "change_percent": 814,
- "growth_ratio": 9.14,
- "recent_avg": 33631,
- "baseline_avg": 3680,
- "explanation": "Attention is 9.1\u00d7 its 30-day baseline.",
+ "change_percent": 1424,
+ "growth_ratio": 15.24,
+ "recent_avg": 57430,
+ "baseline_avg": 3769,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 29951,
- "latest": 56797,
+ "abs_change": 53661,
+ "latest": 77300,
  "components": {
-  "acceleration": 0.566,
+  "acceleration": 0.696,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.763,
-  "spike_quality": 0.804
+  "volume": 0.88,
+  "spike_quality": 0.845
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,631 views/day over the last 3 days (30-day baseline: 3,680)."
+  "Averaging 57,430 views/day over the last 3 days (30-day baseline: 3,769)."
  ],
  "history": [
-  {
-   "date": "2026-10-20",
-   "views": 4118
-  },
   {
    "date": "2026-10-21",
    "views": 3585
@@ -188,11 +184,15 @@
   {
    "date": "2026-11-28",
    "views": 56797
+  },
+  {
+   "date": "2026-11-29",
+   "views": 77300
   }
  ],
  "wikipedia_title": "Neem_Karoli_Baba",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

@@ -1,198 +1,197 @@
 {
- "title": "Gunmaaster G9",
- "slug": "gunmaaster-g9",
- "score": 71,
- "status": "Building",
- "change_percent": 2509,
- "growth_ratio": 26.08,
- "recent_avg": 36702,
- "baseline_avg": 1407,
- "explanation": "Attention is 26\u00d7 its 30-day baseline.",
+ "title": "Al Jardine",
+ "slug": "al-jardine",
+ "score": 40,
+ "status": "Breaking out",
+ "change_percent": 6099,
+ "growth_ratio": 61.97,
+ "recent_avg": 47543,
+ "baseline_avg": 767,
+ "explanation": "Attention is 62\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 35295,
- "latest": 60743,
+ "abs_change": 46776,
+ "latest": 141007,
  "components": {
-  "acceleration": 0.834,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 1.0,
+  "persistence": 0.2,
   "momentum": 1.0,
-  "volume": 0.782,
-  "spike_quality": 0.806
+  "volume": 0.839,
+  "spike_quality": 0.516
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 36,702 views/day over the last 3 days (30-day baseline: 1,407)."
+  "Averaging 47,543 views/day over the last 3 days (30-day baseline: 767)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 0
-  },
-  {
    "date": "2026-10-21",
-   "views": 0
+   "views": 806
   },
   {
    "date": "2026-10-22",
-   "views": 0
+   "views": 762
   },
   {
    "date": "2026-10-23",
-   "views": 0
+   "views": 869
   },
   {
    "date": "2026-10-24",
-   "views": 0
+   "views": 813
   },
   {
    "date": "2026-10-25",
-   "views": 0
+   "views": 756
   },
   {
    "date": "2026-10-26",
-   "views": 0
+   "views": 649
   },
   {
    "date": "2026-10-27",
-   "views": 0
+   "views": 642
   },
   {
    "date": "2026-10-28",
-   "views": 0
+   "views": 812
   },
   {
    "date": "2026-10-29",
-   "views": 0
+   "views": 1264
   },
   {
    "date": "2026-10-30",
-   "views": 0
+   "views": 824
   },
   {
    "date": "2026-10-31",
-   "views": 0
+   "views": 830
   },
   {
    "date": "2026-11-01",
-   "views": 0
+   "views": 618
   },
   {
    "date": "2026-11-02",
-   "views": 0
+   "views": 646
   },
   {
    "date": "2026-11-03",
-   "views": 276
+   "views": 713
   },
   {
    "date": "2026-11-04",
-   "views": 488
+   "views": 530
   },
   {
    "date": "2026-11-05",
-   "views": 508
+   "views": 646
   },
   {
    "date": "2026-11-06",
-   "views": 461
+   "views": 694
   },
   {
    "date": "2026-11-07",
-   "views": 426
+   "views": 728
   },
   {
    "date": "2026-11-08",
-   "views": 485
+   "views": 670
   },
   {
    "date": "2026-11-09",
-   "views": 1364
+   "views": 748
   },
   {
    "date": "2026-11-10",
-   "views": 1339
+   "views": 891
   },
   {
    "date": "2026-11-11",
-   "views": 2451
+   "views": 988
   },
   {
    "date": "2026-11-12",
-   "views": 2206
+   "views": 794
   },
   {
    "date": "2026-11-13",
-   "views": 1659
+   "views": 1164
   },
   {
    "date": "2026-11-14",
-   "views": 1647
+   "views": 1081
   },
   {
    "date": "2026-11-15",
-   "views": 1712
+   "views": 730
   },
   {
    "date": "2026-11-16",
-   "views": 1584
+   "views": 647
   },
   {
    "date": "2026-11-17",
-   "views": 1413
+   "views": 806
   },
   {
    "date": "2026-11-18",
-   "views": 1538
+   "views": 662
   },
   {
    "date": "2026-11-19",
-   "views": 1858
+   "views": 710
   },
   {
    "date": "2026-11-20",
-   "views": 1564
+   "views": 696
   },
   {
    "date": "2026-11-21",
-   "views": 1514
+   "views": 1011
   },
   {
    "date": "2026-11-22",
-   "views": 1545
+   "views": 811
   },
   {
    "date": "2026-11-23",
-   "views": 4054
+   "views": 636
   },
   {
    "date": "2026-11-24",
-   "views": 5360
+   "views": 580
   },
   {
    "date": "2026-11-25",
-   "views": 6770
+   "views": 549
   },
   {
    "date": "2026-11-26",
-   "views": 8212
+   "views": 536
   },
   {
    "date": "2026-11-27",
-   "views": 41151
+   "views": 664
   },
   {
    "date": "2026-11-28",
-   "views": 60743
+   "views": 957
+  },
+  {
+   "date": "2026-11-29",
+   "views": 141007
   }
  ],
- "wikipedia_title": "Gunmaaster_G9",
+ "wikipedia_title": "Al_Jardine",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

@@ -1,198 +1,197 @@
 {
- "title": "Hunter Schafer",
- "slug": "hunter-schafer",
- "score": 38,
- "status": "Building",
- "change_percent": 208,
- "growth_ratio": 3.08,
- "recent_avg": 66155,
- "baseline_avg": 21446,
- "explanation": "Attention is 3.1\u00d7 its 30-day baseline.",
+ "title": "2026 Spanish general election",
+ "slug": "2026-spanish-general-election",
+ "score": 67,
+ "status": "Breaking out",
+ "change_percent": 1171,
+ "growth_ratio": 12.71,
+ "recent_avg": 111874,
+ "baseline_avg": 8801,
+ "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 44709,
- "latest": 67725,
+ "abs_change": 103073,
+ "latest": 275039,
  "components": {
-  "acceleration": 0.288,
-  "anomaly": 0.207,
-  "persistence": 0.72,
-  "momentum": 0.867,
-  "volume": 0.91,
-  "spike_quality": 0.969
+  "acceleration": 0.65,
+  "anomaly": 1.0,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 1.0,
+  "spike_quality": 0.682
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 66,155 views/day over the last 3 days (30-day baseline: 21,446)."
+  "Averaging 111,874 views/day over the last 3 days (30-day baseline: 8,801)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 121381
-  },
-  {
    "date": "2026-10-21",
-   "views": 57538
+   "views": 5544
   },
   {
    "date": "2026-10-22",
-   "views": 26462
+   "views": 5574
   },
   {
    "date": "2026-10-23",
-   "views": 15366
+   "views": 5906
   },
   {
    "date": "2026-10-24",
-   "views": 11755
+   "views": 5057
   },
   {
    "date": "2026-10-25",
-   "views": 15848
+   "views": 5790
   },
   {
    "date": "2026-10-26",
-   "views": 13290
+   "views": 8967
   },
   {
    "date": "2026-10-27",
-   "views": 8671
+   "views": 7562
   },
   {
    "date": "2026-10-28",
-   "views": 6905
+   "views": 9756
   },
   {
    "date": "2026-10-29",
-   "views": 8015
+   "views": 8922
   },
   {
    "date": "2026-10-30",
-   "views": 8728
+   "views": 6231
   },
   {
    "date": "2026-10-31",
-   "views": 6930
+   "views": 5048
   },
   {
    "date": "2026-11-01",
-   "views": 7638
+   "views": 5085
   },
   {
    "date": "2026-11-02",
-   "views": 7672
+   "views": 5895
   },
   {
    "date": "2026-11-03",
-   "views": 6355
+   "views": 5309
   },
   {
    "date": "2026-11-04",
-   "views": 5279
+   "views": 7477
   },
   {
    "date": "2026-11-05",
-   "views": 6718
+   "views": 6418
   },
   {
    "date": "2026-11-06",
-   "views": 8369
+   "views": 5826
   },
   {
    "date": "2026-11-07",
-   "views": 9946
+   "views": 6036
   },
   {
    "date": "2026-11-08",
-   "views": 10165
+   "views": 6717
   },
   {
    "date": "2026-11-09",
-   "views": 9738
+   "views": 7207
   },
   {
    "date": "2026-11-10",
-   "views": 9764
+   "views": 6262
   },
   {
    "date": "2026-11-11",
-   "views": 10224
+   "views": 8323
   },
   {
    "date": "2026-11-12",
-   "views": 10822
+   "views": 8691
   },
   {
    "date": "2026-11-13",
-   "views": 14258
+   "views": 8307
   },
   {
    "date": "2026-11-14",
-   "views": 14894
+   "views": 7320
   },
   {
    "date": "2026-11-15",
-   "views": 16979
+   "views": 8052
   },
   {
    "date": "2026-11-16",
-   "views": 15627
+   "views": 9454
   },
   {
    "date": "2026-11-17",
-   "views": 43124
+   "views": 9397
   },
   {
    "date": "2026-11-18",
-   "views": 101368
+   "views": 7949
   },
   {
    "date": "2026-11-19",
-   "views": 56290
+   "views": 8064
   },
   {
    "date": "2026-11-20",
-   "views": 46818
+   "views": 9532
   },
   {
    "date": "2026-11-21",
-   "views": 43669
+   "views": 10463
   },
   {
    "date": "2026-11-22",
-   "views": 36182
+   "views": 12403
   },
   {
    "date": "2026-11-23",
-   "views": 28062
+   "views": 15153
   },
   {
    "date": "2026-11-24",
-   "views": 26191
+   "views": 15493
   },
   {
    "date": "2026-11-25",
-   "views": 57970
+   "views": 15583
   },
   {
    "date": "2026-11-26",
-   "views": 65453
+   "views": 17643
   },
   {
    "date": "2026-11-27",
-   "views": 65287
+   "views": 26592
   },
   {
    "date": "2026-11-28",
-   "views": 67725
+   "views": 33992
+  },
+  {
+   "date": "2026-11-29",
+   "views": 275039
   }
  ],
- "wikipedia_title": "Hunter_Schafer",
+ "wikipedia_title": "2026_Spanish_general_election",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

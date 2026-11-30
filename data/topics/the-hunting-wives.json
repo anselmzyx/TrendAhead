@@ -1,38 +1,34 @@
 {
  "title": "The Hunting Wives",
  "slug": "the-hunting-wives",
- "score": 74,
+ "score": 79,
  "status": "Building",
- "change_percent": 1081,
- "growth_ratio": 11.81,
- "recent_avg": 55715,
- "baseline_avg": 4718,
+ "change_percent": 1126,
+ "growth_ratio": 12.26,
+ "recent_avg": 70007,
+ "baseline_avg": 5712,
  "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 50997,
- "latest": 71898,
+ "abs_change": 64295,
+ "latest": 75593,
  "components": {
-  "acceleration": 0.631,
+  "acceleration": 0.641,
   "anomaly": 1.0,
   "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.873,
-  "spike_quality": 0.874
+  "volume": 0.923,
+  "spike_quality": 0.92
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 55,715 views/day over the last 3 days (30-day baseline: 4,718)."
+  "Averaging 70,007 views/day over the last 3 days (30-day baseline: 5,712)."
  ],
  "history": [
-  {
-   "date": "2026-10-20",
-   "views": 7482
-  },
   {
    "date": "2026-10-21",
    "views": 8771
@@ -188,11 +184,15 @@
   {
    "date": "2026-11-28",
    "views": 71898
+  },
+  {
+   "date": "2026-11-29",
+   "views": 75593
   }
  ],
  "wikipedia_title": "The_Hunting_Wives",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

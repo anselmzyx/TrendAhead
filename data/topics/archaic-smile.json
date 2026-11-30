@@ -1,36 +1,32 @@
 {
  "title": "Archaic smile",
  "slug": "archaic-smile",
- "score": 37,
- "status": "Breaking out",
- "change_percent": 250131,
- "growth_ratio": 875.81,
- "recent_avg": 87581,
- "baseline_avg": 35,
- "explanation": "Attention is 876\u00d7 its 30-day baseline.",
+ "score": 34,
+ "status": "Elevated",
+ "change_percent": 423232,
+ "growth_ratio": 1439.33,
+ "recent_avg": 143933,
+ "baseline_avg": 34,
+ "explanation": "Attention is 1439\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 87546,
- "latest": 262694,
+ "abs_change": 143899,
+ "latest": 169086,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.971,
-  "spike_quality": 0.5
+  "persistence": 0.32,
+  "momentum": 0.52,
+  "volume": 1.0,
+  "spike_quality": 0.55
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 87,581 views/day over the last 3 days (30-day baseline: 35)."
+  "Averaging 143,933 views/day over the last 3 days (30-day baseline: 34)."
  ],
  "history": [
-  {
-   "date": "2026-10-20",
-   "views": 38
-  },
   {
    "date": "2026-10-21",
    "views": 46
@@ -186,11 +182,15 @@
   {
    "date": "2026-11-28",
    "views": 262694
+  },
+  {
+   "date": "2026-11-29",
+   "views": 169086
   }
  ],
  "wikipedia_title": "Archaic_smile",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

@@ -1,198 +1,198 @@
 {
- "title": "John Madden",
- "slug": "john-madden",
- "score": 23,
- "status": "Peaked / fading",
- "change_percent": 233,
- "growth_ratio": 3.33,
- "recent_avg": 62521,
- "baseline_avg": 18802,
- "explanation": "Attention surged to 3.3\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Vox (political party)",
+ "slug": "vox-political-party",
+ "score": 55,
+ "status": "Breaking out",
+ "change_percent": 1083,
+ "growth_ratio": 11.83,
+ "recent_avg": 21638,
+ "baseline_avg": 1829,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 43719,
- "latest": 36611,
+ "abs_change": 19809,
+ "latest": 50070,
  "components": {
-  "acceleration": 0.307,
-  "anomaly": 0.154,
-  "persistence": 0.76,
-  "momentum": 0.488,
-  "volume": 0.898,
+  "acceleration": 0.632,
+  "anomaly": 1.0,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.668,
   "spike_quality": 0.706
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 62,521 views/day over the last 3 days (30-day baseline: 18,802)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 21,638 views/day over the last 3 days (30-day baseline: 1,829)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 1807
-  },
-  {
    "date": "2026-10-21",
-   "views": 1427
+   "views": 1363
   },
   {
    "date": "2026-10-22",
-   "views": 1744
+   "views": 1396
   },
   {
    "date": "2026-10-23",
-   "views": 1744
+   "views": 1294
   },
   {
    "date": "2026-10-24",
-   "views": 1334
+   "views": 1332
   },
   {
    "date": "2026-10-25",
-   "views": 1886
+   "views": 1422
   },
   {
    "date": "2026-10-26",
-   "views": 1903
+   "views": 1702
   },
   {
    "date": "2026-10-27",
-   "views": 3518
+   "views": 1589
   },
   {
    "date": "2026-10-28",
-   "views": 4485
+   "views": 2219
   },
   {
    "date": "2026-10-29",
-   "views": 2517
+   "views": 3151
   },
   {
    "date": "2026-10-30",
-   "views": 2001
+   "views": 1791
   },
   {
    "date": "2026-10-31",
-   "views": 1449
+   "views": 1242
   },
   {
    "date": "2026-11-01",
-   "views": 2648
+   "views": 1320
   },
   {
    "date": "2026-11-02",
-   "views": 1773
+   "views": 1216
   },
   {
    "date": "2026-11-03",
-   "views": 1929
+   "views": 1121
   },
   {
    "date": "2026-11-04",
-   "views": 1417
+   "views": 1312
   },
   {
    "date": "2026-11-05",
-   "views": 2529
+   "views": 1122
   },
   {
    "date": "2026-11-06",
-   "views": 3665
+   "views": 1138
   },
   {
    "date": "2026-11-07",
-   "views": 3109
+   "views": 1057
   },
   {
    "date": "2026-11-08",
-   "views": 2193
+   "views": 1124
   },
   {
    "date": "2026-11-09",
-   "views": 2993
+   "views": 1351
   },
   {
    "date": "2026-11-10",
-   "views": 2991
+   "views": 1528
   },
   {
    "date": "2026-11-11",
-   "views": 4189
+   "views": 1995
   },
   {
    "date": "2026-11-12",
-   "views": 3020
+   "views": 1842
   },
   {
    "date": "2026-11-13",
-   "views": 4771
+   "views": 1686
   },
   {
    "date": "2026-11-14",
-   "views": 2927
+   "views": 1588
   },
   {
    "date": "2026-11-15",
-   "views": 7052
+   "views": 1678
   },
   {
    "date": "2026-11-16",
-   "views": 4038
+   "views": 1982
   },
   {
    "date": "2026-11-17",
-   "views": 5392
+   "views": 1800
   },
   {
    "date": "2026-11-18",
-   "views": 46817
+   "views": 1610
   },
   {
    "date": "2026-11-19",
-   "views": 102039
+   "views": 1400
   },
   {
    "date": "2026-11-20",
-   "views": 76841
+   "views": 1514
   },
   {
    "date": "2026-11-21",
-   "views": 74612
+   "views": 2292
   },
   {
    "date": "2026-11-22",
-   "views": 76290
+   "views": 2335
   },
   {
    "date": "2026-11-23",
-   "views": 49150
+   "views": 2720
   },
   {
    "date": "2026-11-24",
-   "views": 35017
+   "views": 2782
   },
   {
    "date": "2026-11-25",
-   "views": 32675
+   "views": 3149
   },
   {
    "date": "2026-11-26",
-   "views": 74597
+   "views": 3802
   },
   {
    "date": "2026-11-27",
-   "views": 76355
+   "views": 6593
   },
   {
    "date": "2026-11-28",
-   "views": 36611
+   "views": 8252
+  },
+  {
+   "date": "2026-11-29",
+   "views": 50070
   }
  ],
- "wikipedia_title": "John_Madden",
+ "wikipedia_title": "Vox_(political_party)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

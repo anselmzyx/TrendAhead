@@ -1,196 +1,197 @@
 {
- "title": "Bono",
- "slug": "bono",
- "score": 26,
- "status": "Elevated",
- "change_percent": 630,
- "growth_ratio": 7.3,
- "recent_avg": 37517,
- "baseline_avg": 5142,
- "explanation": "Attention is 7.3\u00d7 its 30-day baseline.",
+ "title": "Carl Wilson",
+ "slug": "carl-wilson",
+ "score": 41,
+ "status": "Breaking out",
+ "change_percent": 2822,
+ "growth_ratio": 29.22,
+ "recent_avg": 33481,
+ "baseline_avg": 1146,
+ "explanation": "Attention is 29\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 32375,
- "latest": 37848,
+ "abs_change": 32335,
+ "latest": 97576,
  "components": {
-  "acceleration": 0.508,
-  "anomaly": 0.969,
+  "acceleration": 0.863,
+  "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 0.605,
-  "volume": 0.787,
-  "spike_quality": 0.558
+  "momentum": 1.0,
+  "volume": 0.762,
+  "spike_quality": 0.538
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 37,517 views/day over the last 3 days (30-day baseline: 5,142)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 33,481 views/day over the last 3 days (30-day baseline: 1,146)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 3753
-  },
-  {
    "date": "2026-10-21",
-   "views": 3517
+   "views": 1261
   },
   {
    "date": "2026-10-22",
-   "views": 4575
+   "views": 1097
   },
   {
    "date": "2026-10-23",
-   "views": 3352
+   "views": 1082
   },
   {
    "date": "2026-10-24",
-   "views": 3258
+   "views": 1214
   },
   {
    "date": "2026-10-25",
-   "views": 3338
+   "views": 1077
   },
   {
    "date": "2026-10-26",
-   "views": 2837
+   "views": 1146
   },
   {
    "date": "2026-10-27",
-   "views": 2515
+   "views": 988
   },
   {
    "date": "2026-10-28",
-   "views": 2434
+   "views": 1085
   },
   {
    "date": "2026-10-29",
-   "views": 3142
+   "views": 1462
   },
   {
    "date": "2026-10-30",
-   "views": 3423
+   "views": 1106
   },
   {
    "date": "2026-10-31",
-   "views": 4957
+   "views": 1197
   },
   {
    "date": "2026-11-01",
-   "views": 3597
+   "views": 1033
   },
   {
    "date": "2026-11-02",
-   "views": 2913
+   "views": 1204
   },
   {
    "date": "2026-11-03",
-   "views": 2556
+   "views": 1201
   },
   {
    "date": "2026-11-04",
-   "views": 2460
+   "views": 836
   },
   {
    "date": "2026-11-05",
-   "views": 3337
+   "views": 962
   },
   {
    "date": "2026-11-06",
-   "views": 5584
+   "views": 1085
   },
   {
    "date": "2026-11-07",
-   "views": 7283
+   "views": 1239
   },
   {
    "date": "2026-11-08",
-   "views": 4313
+   "views": 1085
   },
   {
    "date": "2026-11-09",
-   "views": 3569
+   "views": 1146
   },
   {
    "date": "2026-11-10",
-   "views": 2963
+   "views": 1333
   },
   {
    "date": "2026-11-11",
-   "views": 3013
+   "views": 1315
   },
   {
    "date": "2026-11-12",
-   "views": 4435
+   "views": 1185
   },
   {
    "date": "2026-11-13",
-   "views": 15783
+   "views": 1411
   },
   {
    "date": "2026-11-14",
-   "views": 10139
+   "views": 1377
   },
   {
    "date": "2026-11-15",
-   "views": 14330
+   "views": 1227
   },
   {
    "date": "2026-11-16",
-   "views": 7980
+   "views": 1012
   },
   {
    "date": "2026-11-17",
-   "views": 10627
+   "views": 1104
   },
   {
    "date": "2026-11-18",
-   "views": 5010
+   "views": 1047
   },
   {
    "date": "2026-11-19",
-   "views": 4198
+   "views": 1095
   },
   {
    "date": "2026-11-20",
-   "views": 4413
+   "views": 1009
   },
   {
    "date": "2026-11-21",
-   "views": 4394
+   "views": 1431
   },
   {
    "date": "2026-11-22",
-   "views": 4035
+   "views": 1277
   },
   {
    "date": "2026-11-23",
-   "views": 3192
+   "views": 956
   },
   {
    "date": "2026-11-24",
-   "views": 3736
+   "views": 988
   },
   {
    "date": "2026-11-25",
-   "views": 3915
+   "views": 976
   },
   {
    "date": "2026-11-26",
-   "views": 67105
+   "views": 994
   },
   {
    "date": "2026-11-27",
-   "views": 7599
+   "views": 1077
   },
   {
    "date": "2026-11-28",
-   "views": 37848
+   "views": 1791
+  },
+  {
+   "date": "2026-11-29",
+   "views": 97576
   }
  ],
- "wikipedia_title": "Bono",
+ "wikipedia_title": "Carl_Wilson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

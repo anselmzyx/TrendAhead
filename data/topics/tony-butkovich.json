@@ -1,198 +1,198 @@
 {
- "title": "Billy Evans (businessman)",
- "slug": "billy-evans-businessman",
- "score": 24,
- "status": "Breaking out",
- "change_percent": 75,
- "growth_ratio": 1.75,
- "recent_avg": 66007,
- "baseline_avg": 37790,
- "explanation": "Recent attention is +75% vs its 30-day baseline.",
+ "title": "Tony Butkovich",
+ "slug": "tony-butkovich",
+ "score": 70,
+ "status": "Building",
+ "change_percent": 1681,
+ "growth_ratio": 17.81,
+ "recent_avg": 47347,
+ "baseline_avg": 2659,
+ "explanation": "Attention is 18\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 28217,
- "latest": 80963,
+ "abs_change": 44688,
+ "latest": 50843,
  "components": {
-  "acceleration": 0.143,
-  "anomaly": 0.22,
-  "persistence": 0.4,
+  "acceleration": 0.736,
+  "anomaly": 0.59,
+  "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.91,
-  "spike_quality": 0.951
+  "volume": 0.838,
+  "spike_quality": 0.937
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 66,007 views/day over the last 3 days (30-day baseline: 37,790)."
+  "Averaging 47,347 views/day over the last 3 days (30-day baseline: 2,659)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 5822
-  },
-  {
    "date": "2026-10-21",
-   "views": 53991
+   "views": 884
   },
   {
    "date": "2026-10-22",
-   "views": 56546
+   "views": 864
   },
   {
    "date": "2026-10-23",
-   "views": 57871
+   "views": 1011
   },
   {
    "date": "2026-10-24",
-   "views": 83334
+   "views": 1178
   },
   {
    "date": "2026-10-25",
-   "views": 96693
+   "views": 3893
   },
   {
    "date": "2026-10-26",
-   "views": 84818
+   "views": 2645
   },
   {
    "date": "2026-10-27",
-   "views": 58115
+   "views": 2305
   },
   {
    "date": "2026-10-28",
-   "views": 59717
+   "views": 1910
   },
   {
    "date": "2026-10-29",
-   "views": 49319
+   "views": 1592
   },
   {
    "date": "2026-10-30",
-   "views": 43860
+   "views": 1858
   },
   {
    "date": "2026-10-31",
-   "views": 57522
+   "views": 2034
   },
   {
    "date": "2026-11-01",
-   "views": 55040
+   "views": 1275
   },
   {
    "date": "2026-11-02",
-   "views": 54963
+   "views": 1048
   },
   {
    "date": "2026-11-03",
-   "views": 31124
+   "views": 671
   },
   {
    "date": "2026-11-04",
-   "views": 28777
+   "views": 555
   },
   {
    "date": "2026-11-05",
-   "views": 26645
+   "views": 660
   },
   {
    "date": "2026-11-06",
-   "views": 23930
+   "views": 513
   },
   {
    "date": "2026-11-07",
-   "views": 35998
+   "views": 1011
   },
   {
    "date": "2026-11-08",
-   "views": 48418
+   "views": 602
   },
   {
    "date": "2026-11-09",
-   "views": 38936
+   "views": 507
   },
   {
    "date": "2026-11-10",
-   "views": 24387
+   "views": 326
   },
   {
    "date": "2026-11-11",
-   "views": 32511
+   "views": 598
   },
   {
    "date": "2026-11-12",
-   "views": 29960
+   "views": 713
   },
   {
    "date": "2026-11-13",
-   "views": 24649
+   "views": 580
   },
   {
    "date": "2026-11-14",
-   "views": 36946
+   "views": 392
   },
   {
    "date": "2026-11-15",
-   "views": 55262
+   "views": 374
   },
   {
    "date": "2026-11-16",
-   "views": 39333
+   "views": 321
   },
   {
    "date": "2026-11-17",
-   "views": 22730
+   "views": 266
   },
   {
    "date": "2026-11-18",
-   "views": 20318
+   "views": 311
   },
   {
    "date": "2026-11-19",
-   "views": 18216
+   "views": 370
   },
   {
    "date": "2026-11-20",
-   "views": 23195
+   "views": 391
   },
   {
    "date": "2026-11-21",
-   "views": 34750
+   "views": 569
   },
   {
    "date": "2026-11-22",
-   "views": 41166
+   "views": 360
   },
   {
    "date": "2026-11-23",
-   "views": 28611
+   "views": 439
   },
   {
    "date": "2026-11-24",
-   "views": 33764
+   "views": 727
   },
   {
    "date": "2026-11-25",
-   "views": 55544
+   "views": 19796
   },
   {
    "date": "2026-11-26",
-   "views": 56542
+   "views": 38997
   },
   {
    "date": "2026-11-27",
-   "views": 60516
+   "views": 41831
   },
   {
    "date": "2026-11-28",
-   "views": 80963
+   "views": 49368
+  },
+  {
+   "date": "2026-11-29",
+   "views": 50843
   }
  ],
- "wikipedia_title": "Billy_Evans_(businessman)",
+ "wikipedia_title": "Tony_Butkovich",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

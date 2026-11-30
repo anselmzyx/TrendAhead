@@ -1,197 +1,196 @@
 {
- "title": "P. J. Gallagher (comedian)",
- "slug": "p-j-gallagher-comedian",
- "score": 58,
+ "title": "Rideau Street McDonald's",
+ "slug": "rideau-street-mcdonald-s",
+ "score": 32,
  "status": "Breaking out",
- "change_percent": 125671,
- "growth_ratio": 729.47,
- "recent_avg": 72947,
- "baseline_avg": 58,
- "explanation": "Attention is 729\u00d7 its 30-day baseline.",
+ "change_percent": 65715,
+ "growth_ratio": 263.26,
+ "recent_avg": 26326,
+ "baseline_avg": 40,
+ "explanation": "Attention is 263\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 72889,
- "latest": 156034,
+ "abs_change": 26286,
+ "latest": 78917,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.6,
-  "momentum": 0.933,
-  "volume": 0.932,
-  "spike_quality": 0.668
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.71,
+  "spike_quality": 0.502
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 72,947 views/day over the last 3 days (30-day baseline: 58)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "Averaging 26,326 views/day over the last 3 days (30-day baseline: 40)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 63
-  },
-  {
    "date": "2026-10-21",
-   "views": 55
+   "views": 34
   },
   {
    "date": "2026-10-22",
-   "views": 152
-  },
-  {
-   "date": "2026-10-23",
-   "views": 188
-  },
-  {
-   "date": "2026-10-24",
-   "views": 139
-  },
-  {
-   "date": "2026-10-25",
-   "views": 110
-  },
-  {
-   "date": "2026-10-26",
-   "views": 57
-  },
-  {
-   "date": "2026-10-27",
-   "views": 67
-  },
-  {
-   "date": "2026-10-28",
-   "views": 59
-  },
-  {
-   "date": "2026-10-29",
-   "views": 123
-  },
-  {
-   "date": "2026-10-30",
-   "views": 114
-  },
-  {
-   "date": "2026-10-31",
-   "views": 64
-  },
-  {
-   "date": "2026-11-01",
-   "views": 76
-  },
-  {
-   "date": "2026-11-02",
-   "views": 70
-  },
-  {
-   "date": "2026-11-03",
-   "views": 43
-  },
-  {
-   "date": "2026-11-04",
-   "views": 62
-  },
-  {
-   "date": "2026-11-05",
-   "views": 42
-  },
-  {
-   "date": "2026-11-06",
-   "views": 45
-  },
-  {
-   "date": "2026-11-07",
-   "views": 49
-  },
-  {
-   "date": "2026-11-08",
-   "views": 34
-  },
-  {
-   "date": "2026-11-09",
-   "views": 30
-  },
-  {
-   "date": "2026-11-10",
-   "views": 40
-  },
-  {
-   "date": "2026-11-11",
-   "views": 67
-  },
-  {
-   "date": "2026-11-12",
-   "views": 43
-  },
-  {
-   "date": "2026-11-13",
-   "views": 41
-  },
-  {
-   "date": "2026-11-14",
-   "views": 25
-  },
-  {
-   "date": "2026-11-15",
    "views": 32
   },
   {
-   "date": "2026-11-16",
+   "date": "2026-10-23",
    "views": 41
   },
   {
-   "date": "2026-11-17",
-   "views": 31
-  },
-  {
-   "date": "2026-11-18",
+   "date": "2026-10-24",
    "views": 42
   },
   {
-   "date": "2026-11-19",
-   "views": 59
+   "date": "2026-10-25",
+   "views": 46
   },
   {
-   "date": "2026-11-20",
-   "views": 33
+   "date": "2026-10-26",
+   "views": 48
   },
   {
-   "date": "2026-11-21",
-   "views": 36
+   "date": "2026-10-27",
+   "views": 51
   },
   {
-   "date": "2026-11-22",
-   "views": 31
-  },
-  {
-   "date": "2026-11-23",
+   "date": "2026-10-28",
    "views": 34
   },
   {
-   "date": "2026-11-24",
-   "views": 232
+   "date": "2026-10-29",
+   "views": 17
   },
   {
-   "date": "2026-11-25",
-   "views": 64
+   "date": "2026-10-30",
+   "views": 21
   },
   {
-   "date": "2026-11-26",
+   "date": "2026-10-31",
+   "views": 31
+  },
+  {
+   "date": "2026-11-01",
+   "views": 28
+  },
+  {
+   "date": "2026-11-02",
+   "views": 31
+  },
+  {
+   "date": "2026-11-03",
+   "views": 20
+  },
+  {
+   "date": "2026-11-04",
+   "views": 29
+  },
+  {
+   "date": "2026-11-05",
+   "views": 46
+  },
+  {
+   "date": "2026-11-06",
+   "views": 65
+  },
+  {
+   "date": "2026-11-07",
+   "views": 53
+  },
+  {
+   "date": "2026-11-08",
+   "views": 67
+  },
+  {
+   "date": "2026-11-09",
+   "views": 41
+  },
+  {
+   "date": "2026-11-10",
+   "views": 44
+  },
+  {
+   "date": "2026-11-11",
+   "views": 46
+  },
+  {
+   "date": "2026-11-12",
+   "views": 46
+  },
+  {
+   "date": "2026-11-13",
+   "views": 25
+  },
+  {
+   "date": "2026-11-14",
+   "views": 19
+  },
+  {
+   "date": "2026-11-15",
+   "views": 40
+  },
+  {
+   "date": "2026-11-16",
+   "views": 44
+  },
+  {
+   "date": "2026-11-17",
+   "views": 33
+  },
+  {
+   "date": "2026-11-18",
+   "views": 47
+  },
+  {
+   "date": "2026-11-19",
+   "views": 33
+  },
+  {
+   "date": "2026-11-20",
    "views": 39
   },
   {
+   "date": "2026-11-21",
+   "views": 45
+  },
+  {
+   "date": "2026-11-22",
+   "views": 35
+  },
+  {
+   "date": "2026-11-23",
+   "views": 60
+  },
+  {
+   "date": "2026-11-24",
+   "views": 74
+  },
+  {
+   "date": "2026-11-25",
+   "views": 35
+  },
+  {
+   "date": "2026-11-26",
+   "views": 37
+  },
+  {
    "date": "2026-11-27",
-   "views": 62769
+   "views": 35
   },
   {
    "date": "2026-11-28",
-   "views": 156034
+   "views": 27
+  },
+  {
+   "date": "2026-11-29",
+   "views": 78917
   }
  ],
- "wikipedia_title": "P._J._Gallagher_(comedian)",
+ "wikipedia_title": "Rideau_Street_McDonald's",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

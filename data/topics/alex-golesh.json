@@ -1,197 +1,197 @@
 {
- "title": "Teddy Swims",
- "slug": "teddy-swims",
- "score": 26,
+ "title": "Alex Golesh",
+ "slug": "alex-golesh",
+ "score": 34,
  "status": "Breaking out",
- "change_percent": 472,
- "growth_ratio": 5.72,
- "recent_avg": 24106,
- "baseline_avg": 4215,
- "explanation": "Attention is 5.7\u00d7 its 30-day baseline.",
+ "change_percent": 2963,
+ "growth_ratio": 30.64,
+ "recent_avg": 22055,
+ "baseline_avg": 720,
+ "explanation": "Attention is 31\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 19891,
- "latest": 65068,
+ "abs_change": 21335,
+ "latest": 64198,
  "components": {
-  "acceleration": 0.446,
+  "acceleration": 0.875,
   "anomaly": 1.0,
   "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.691,
-  "spike_quality": 0.616
+  "momentum": 1.0,
+  "volume": 0.672,
+  "spike_quality": 0.537
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 24,106 views/day over the last 3 days (30-day baseline: 4,215)."
+  "Averaging 22,055 views/day over the last 3 days (30-day baseline: 720)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 3281
-  },
-  {
    "date": "2026-10-21",
-   "views": 4637
+   "views": 1582
   },
   {
    "date": "2026-10-22",
-   "views": 5303
+   "views": 1046
   },
   {
    "date": "2026-10-23",
-   "views": 5534
+   "views": 784
   },
   {
    "date": "2026-10-24",
-   "views": 7050
+   "views": 17212
   },
   {
    "date": "2026-10-25",
-   "views": 4214
+   "views": 1727
   },
   {
    "date": "2026-10-26",
-   "views": 4155
+   "views": 700
   },
   {
    "date": "2026-10-27",
-   "views": 3354
+   "views": 461
   },
   {
    "date": "2026-10-28",
-   "views": 3761
+   "views": 1181
   },
   {
    "date": "2026-10-29",
-   "views": 3668
+   "views": 1447
   },
   {
    "date": "2026-10-30",
-   "views": 3953
+   "views": 469
   },
   {
    "date": "2026-10-31",
-   "views": 6768
+   "views": 3376
   },
   {
    "date": "2026-11-01",
-   "views": 4004
+   "views": 675
   },
   {
    "date": "2026-11-02",
-   "views": 3976
+   "views": 533
   },
   {
    "date": "2026-11-03",
-   "views": 3775
+   "views": 343
   },
   {
    "date": "2026-11-04",
-   "views": 3924
+   "views": 251
   },
   {
    "date": "2026-11-05",
-   "views": 3679
+   "views": 213
   },
   {
    "date": "2026-11-06",
-   "views": 5932
+   "views": 247
   },
   {
    "date": "2026-11-07",
-   "views": 7041
+   "views": 1594
   },
   {
    "date": "2026-11-08",
-   "views": 4766
+   "views": 913
   },
   {
    "date": "2026-11-09",
-   "views": 5039
+   "views": 522
   },
   {
    "date": "2026-11-10",
-   "views": 4014
+   "views": 363
   },
   {
    "date": "2026-11-11",
-   "views": 5704
+   "views": 285
   },
   {
    "date": "2026-11-12",
-   "views": 4606
+   "views": 273
   },
   {
    "date": "2026-11-13",
-   "views": 3959
+   "views": 458
   },
   {
    "date": "2026-11-14",
-   "views": 6002
+   "views": 1336
   },
   {
    "date": "2026-11-15",
-   "views": 5479
+   "views": 1130
   },
   {
    "date": "2026-11-16",
-   "views": 3668
+   "views": 597
   },
   {
    "date": "2026-11-17",
-   "views": 4942
+   "views": 396
   },
   {
    "date": "2026-11-18",
-   "views": 4240
+   "views": 352
   },
   {
    "date": "2026-11-19",
-   "views": 5152
+   "views": 321
   },
   {
    "date": "2026-11-20",
-   "views": 3112
+   "views": 243
   },
   {
    "date": "2026-11-21",
-   "views": 2956
+   "views": 608
   },
   {
    "date": "2026-11-22",
-   "views": 2672
+   "views": 1048
   },
   {
    "date": "2026-11-23",
-   "views": 2156
+   "views": 854
   },
   {
    "date": "2026-11-24",
-   "views": 1994
+   "views": 636
   },
   {
    "date": "2026-11-25",
-   "views": 2147
+   "views": 526
   },
   {
    "date": "2026-11-26",
-   "views": 4299
+   "views": 404
   },
   {
    "date": "2026-11-27",
-   "views": 2951
+   "views": 900
   },
   {
    "date": "2026-11-28",
-   "views": 65068
+   "views": 1067
+  },
+  {
+   "date": "2026-11-29",
+   "views": 64198
   }
  ],
- "wikipedia_title": "Teddy_Swims",
+ "wikipedia_title": "Alex_Golesh",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Hexed (2026 film)",
- "slug": "hexed-2026-film",
- "score": 41,
- "status": "Elevated",
- "change_percent": 329,
- "growth_ratio": 4.29,
- "recent_avg": 51842,
- "baseline_avg": 12078,
- "explanation": "Attention is 4.3\u00d7 its 30-day baseline.",
+ "title": "Spider-Man: Brand New Day",
+ "slug": "spider-man-brand-new-day",
+ "score": 39,
+ "status": "Building",
+ "change_percent": 97,
+ "growth_ratio": 1.97,
+ "recent_avg": 46311,
+ "baseline_avg": 23482,
+ "explanation": "Recent attention is +97% vs its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 39764,
- "latest": 51610,
+ "abs_change": 22829,
+ "latest": 47609,
  "components": {
-  "acceleration": 0.372,
-  "anomaly": 0.406,
-  "persistence": 0.84,
-  "momentum": 0.691,
-  "volume": 0.857,
-  "spike_quality": 0.932
+  "acceleration": 0.174,
+  "anomaly": 0.615,
+  "persistence": 0.72,
+  "momentum": 0.784,
+  "volume": 0.833,
+  "spike_quality": 0.954
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is close to this topic's usual level.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 51,842 views/day over the last 3 days (30-day baseline: 12,078)."
+  "Averaging 46,311 views/day over the last 3 days (30-day baseline: 23,482)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 7096
-  },
-  {
    "date": "2026-10-21",
-   "views": 7092
+   "views": 25804
   },
   {
    "date": "2026-10-22",
-   "views": 6103
+   "views": 23591
   },
   {
    "date": "2026-10-23",
-   "views": 6900
+   "views": 23781
   },
   {
    "date": "2026-10-24",
-   "views": 7000
+   "views": 28297
   },
   {
    "date": "2026-10-25",
-   "views": 6506
+   "views": 30765
   },
   {
    "date": "2026-10-26",
-   "views": 5824
+   "views": 24775
   },
   {
    "date": "2026-10-27",
-   "views": 5938
+   "views": 22101
   },
   {
    "date": "2026-10-28",
-   "views": 6848
+   "views": 21526
   },
   {
    "date": "2026-10-29",
-   "views": 7461
+   "views": 21131
   },
   {
    "date": "2026-10-30",
-   "views": 7404
+   "views": 21052
   },
   {
    "date": "2026-10-31",
-   "views": 7392
+   "views": 22360
   },
   {
    "date": "2026-11-01",
-   "views": 7546
+   "views": 25350
   },
   {
    "date": "2026-11-02",
-   "views": 6304
+   "views": 21959
   },
   {
    "date": "2026-11-03",
-   "views": 8175
+   "views": 21551
   },
   {
    "date": "2026-11-04",
-   "views": 6236
+   "views": 21038
   },
   {
    "date": "2026-11-05",
-   "views": 6567
+   "views": 21918
   },
   {
    "date": "2026-11-06",
-   "views": 6952
+   "views": 21764
   },
   {
    "date": "2026-11-07",
-   "views": 6836
+   "views": 25183
   },
   {
    "date": "2026-11-08",
-   "views": 7097
+   "views": 25162
   },
   {
    "date": "2026-11-09",
-   "views": 6689
+   "views": 23452
   },
   {
    "date": "2026-11-10",
-   "views": 7570
+   "views": 21894
   },
   {
    "date": "2026-11-11",
-   "views": 8902
+   "views": 23537
   },
   {
    "date": "2026-11-12",
-   "views": 10408
+   "views": 22016
   },
   {
    "date": "2026-11-13",
-   "views": 14173
+   "views": 23355
   },
   {
    "date": "2026-11-14",
-   "views": 14733
+   "views": 25899
   },
   {
    "date": "2026-11-15",
-   "views": 11133
+   "views": 27269
   },
   {
    "date": "2026-11-16",
-   "views": 11081
+   "views": 23713
   },
   {
    "date": "2026-11-17",
-   "views": 10733
+   "views": 26775
   },
   {
    "date": "2026-11-18",
-   "views": 11139
+   "views": 21651
   },
   {
    "date": "2026-11-19",
-   "views": 11475
+   "views": 20476
   },
   {
    "date": "2026-11-20",
-   "views": 14310
+   "views": 21175
   },
   {
    "date": "2026-11-21",
-   "views": 14284
+   "views": 22384
   },
   {
    "date": "2026-11-22",
-   "views": 15708
+   "views": 22499
   },
   {
    "date": "2026-11-23",
-   "views": 19593
+   "views": 22102
   },
   {
    "date": "2026-11-24",
-   "views": 34110
+   "views": 22657
   },
   {
    "date": "2026-11-25",
-   "views": 55545
+   "views": 22500
   },
   {
    "date": "2026-11-26",
-   "views": 50949
+   "views": 41111
   },
   {
    "date": "2026-11-27",
-   "views": 52968
+   "views": 42377
   },
   {
    "date": "2026-11-28",
-   "views": 51610
+   "views": 48946
+  },
+  {
+   "date": "2026-11-29",
+   "views": 47609
   }
  ],
- "wikipedia_title": "Hexed_(2026_film)",
+ "wikipedia_title": "Spider-Man:_Brand_New_Day",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

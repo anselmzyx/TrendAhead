@@ -1,197 +1,197 @@
 {
- "title": "Blade Runner 2099",
- "slug": "blade-runner-2099",
- "score": 35,
- "status": "Elevated",
- "change_percent": 699,
- "growth_ratio": 7.99,
- "recent_avg": 75279,
- "baseline_avg": 9421,
- "explanation": "Attention is 8.0\u00d7 its 30-day baseline.",
+ "title": "Yeh Prem Mol Liya",
+ "slug": "yeh-prem-mol-liya",
+ "score": 42,
+ "status": "Building",
+ "change_percent": 468,
+ "growth_ratio": 5.68,
+ "recent_avg": 49519,
+ "baseline_avg": 8722,
+ "explanation": "Attention is 5.7\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 65858,
- "latest": 68607,
+ "abs_change": 40797,
+ "latest": 49307,
  "components": {
-  "acceleration": 0.531,
-  "anomaly": 0.435,
-  "persistence": 0.76,
-  "momentum": 0.479,
-  "volume": 0.938,
-  "spike_quality": 0.847
+  "acceleration": 0.444,
+  "anomaly": 0.6,
+  "persistence": 0.72,
+  "momentum": 0.739,
+  "volume": 0.847,
+  "spike_quality": 0.869
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 75,279 views/day over the last 3 days (30-day baseline: 9,421)."
+  "Averaging 49,519 views/day over the last 3 days (30-day baseline: 8,722)."
  ],
  "history": [
   {
-   "date": "2026-10-20",
-   "views": 3929
-  },
-  {
    "date": "2026-10-21",
-   "views": 2705
+   "views": 2350
   },
   {
    "date": "2026-10-22",
-   "views": 2237
+   "views": 2132
   },
   {
    "date": "2026-10-23",
-   "views": 2115
+   "views": 2657
   },
   {
    "date": "2026-10-24",
-   "views": 2009
+   "views": 2736
   },
   {
    "date": "2026-10-25",
-   "views": 2272
+   "views": 2965
   },
   {
    "date": "2026-10-26",
-   "views": 3952
+   "views": 2969
   },
   {
    "date": "2026-10-27",
-   "views": 4456
+   "views": 2847
   },
   {
    "date": "2026-10-28",
-   "views": 2920
+   "views": 2904
   },
   {
    "date": "2026-10-29",
-   "views": 2415
+   "views": 2692
   },
   {
    "date": "2026-10-30",
-   "views": 2599
+   "views": 2489
   },
   {
    "date": "2026-10-31",
-   "views": 2293
+   "views": 2639
   },
   {
    "date": "2026-11-01",
-   "views": 2921
+   "views": 2766
   },
   {
    "date": "2026-11-02",
-   "views": 3115
+   "views": 2378
   },
   {
    "date": "2026-11-03",
-   "views": 2689
+   "views": 2997
   },
   {
    "date": "2026-11-04",
-   "views": 2197
+   "views": 3471
   },
   {
    "date": "2026-11-05",
-   "views": 2440
+   "views": 3296
   },
   {
    "date": "2026-11-06",
-   "views": 2346
+   "views": 2884
   },
   {
    "date": "2026-11-07",
-   "views": 6424
+   "views": 3267
   },
   {
    "date": "2026-11-08",
-   "views": 4610
+   "views": 3837
   },
   {
    "date": "2026-11-09",
-   "views": 5855
+   "views": 4482
   },
   {
    "date": "2026-11-10",
-   "views": 6757
+   "views": 4328
   },
   {
    "date": "2026-11-11",
-   "views": 4956
+   "views": 5438
   },
   {
    "date": "2026-11-12",
-   "views": 4303
+   "views": 6033
   },
   {
    "date": "2026-11-13",
-   "views": 6438
+   "views": 6522
   },
   {
    "date": "2026-11-14",
-   "views": 5754
+   "views": 19052
   },
   {
    "date": "2026-11-15",
-   "views": 6400
+   "views": 29560
   },
   {
    "date": "2026-11-16",
-   "views": 6082
+   "views": 19275
   },
   {
    "date": "2026-11-17",
-   "views": 7053
+   "views": 14220
   },
   {
    "date": "2026-11-18",
-   "views": 8851
+   "views": 14820
   },
   {
    "date": "2026-11-19",
-   "views": 8258
+   "views": 19365
   },
   {
    "date": "2026-11-20",
-   "views": 11561
+   "views": 13468
   },
   {
    "date": "2026-11-21",
-   "views": 13580
+   "views": 11842
   },
   {
    "date": "2026-11-22",
-   "views": 15390
+   "views": 10655
   },
   {
    "date": "2026-11-23",
-   "views": 19547
+   "views": 10127
   },
   {
    "date": "2026-11-24",
-   "views": 24411
+   "views": 9756
   },
   {
    "date": "2026-11-25",
-   "views": 86001
+   "views": 11231
   },
   {
    "date": "2026-11-26",
-   "views": 82520
+   "views": 15879
   },
   {
    "date": "2026-11-27",
-   "views": 74709
+   "views": 44402
   },
   {
    "date": "2026-11-28",
-   "views": 68607
+   "views": 54848
+  },
+  {
+   "date": "2026-11-29",
+   "views": 49307
   }
  ],
- "wikipedia_title": "Blade_Runner_2099",
+ "wikipedia_title": "Yeh_Prem_Mol_Liya",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }

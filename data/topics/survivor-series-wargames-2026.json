@@ -1,38 +1,34 @@
 {
  "title": "Survivor Series: WarGames (2026)",
  "slug": "survivor-series-wargames-2026",
- "score": 24,
+ "score": 43,
  "status": "Breaking out",
- "change_percent": 180,
- "growth_ratio": 2.8,
- "recent_avg": 66960,
- "baseline_avg": 23889,
- "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
+ "change_percent": 663,
+ "growth_ratio": 7.63,
+ "recent_avg": 187085,
+ "baseline_avg": 24534,
+ "explanation": "Attention is 7.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 43071,
- "latest": 142922,
+ "abs_change": 162551,
+ "latest": 385037,
  "components": {
-  "acceleration": 0.263,
-  "anomaly": 0.193,
+  "acceleration": 0.519,
+  "anomaly": 0.738,
   "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.913,
-  "spike_quality": 0.851
+  "momentum": 1.0,
+  "volume": 1.0,
+  "spike_quality": 0.767
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 66,960 views/day over the last 3 days (30-day baseline: 23,889)."
+  "Averaging 187,085 views/day over the last 3 days (30-day baseline: 24,534)."
  ],
  "history": [
-  {
-   "date": "2026-10-20",
-   "views": 7470
-  },
   {
    "date": "2026-10-21",
    "views": 3868
@@ -188,11 +184,15 @@
   {
    "date": "2026-11-28",
    "views": 142922
+  },
+  {
+   "date": "2026-11-29",
+   "views": 385037
   }
  ],
  "wikipedia_title": "Survivor_Series:_WarGames_(2026)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-28",
- "generated_at_utc": "2026-11-29T14:30:19+00:00"
+ "data_through": "2026-11-29",
+ "generated_at_utc": "2026-11-30T17:21:33+00:00"
 }
