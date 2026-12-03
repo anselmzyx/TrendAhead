@@ -1,0 +1,197 @@
+{
+ "title": "Star Wars: Starfighter",
+ "slug": "star-wars-starfighter",
+ "score": 30,
+ "status": "Peaked / fading",
+ "change_percent": 2709,
+ "growth_ratio": 28.09,
+ "recent_avg": 92252,
+ "baseline_avg": 3284,
+ "explanation": "Attention surged to 28\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "discovery": [
+  "new entrant"
+ ],
+ "abs_change": 88968,
+ "latest": 38114,
+ "components": {
+  "acceleration": 0.853,
+  "anomaly": 1.0,
+  "persistence": 0.52,
+  "momentum": 0.391,
+  "volume": 0.982,
+  "spike_quality": 0.502
+ },
+ "why": [
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 92,252 views/day over the last 3 days (30-day baseline: 3,284)."
+ ],
+ "history": [
+  {
+   "date": "2026-10-24",
+   "views": 4032
+  },
+  {
+   "date": "2026-10-25",
+   "views": 3552
+  },
+  {
+   "date": "2026-10-26",
+   "views": 3411
+  },
+  {
+   "date": "2026-10-27",
+   "views": 3332
+  },
+  {
+   "date": "2026-10-28",
+   "views": 3833
+  },
+  {
+   "date": "2026-10-29",
+   "views": 3055
+  },
+  {
+   "date": "2026-10-30",
+   "views": 2753
+  },
+  {
+   "date": "2026-10-31",
+   "views": 2814
+  },
+  {
+   "date": "2026-11-01",
+   "views": 3100
+  },
+  {
+   "date": "2026-11-02",
+   "views": 2983
+  },
+  {
+   "date": "2026-11-03",
+   "views": 2672
+  },
+  {
+   "date": "2026-11-04",
+   "views": 2369
+  },
+  {
+   "date": "2026-11-05",
+   "views": 3616
+  },
+  {
+   "date": "2026-11-06",
+   "views": 3010
+  },
+  {
+   "date": "2026-11-07",
+   "views": 3294
+  },
+  {
+   "date": "2026-11-08",
+   "views": 3135
+  },
+  {
+   "date": "2026-11-09",
+   "views": 3281
+  },
+  {
+   "date": "2026-11-10",
+   "views": 2910
+  },
+  {
+   "date": "2026-11-11",
+   "views": 2974
+  },
+  {
+   "date": "2026-11-12",
+   "views": 3767
+  },
+  {
+   "date": "2026-11-13",
+   "views": 3981
+  },
+  {
+   "date": "2026-11-14",
+   "views": 3586
+  },
+  {
+   "date": "2026-11-15",
+   "views": 4444
+  },
+  {
+   "date": "2026-11-16",
+   "views": 4012
+  },
+  {
+   "date": "2026-11-17",
+   "views": 3686
+  },
+  {
+   "date": "2026-11-18",
+   "views": 3028
+  },
+  {
+   "date": "2026-11-19",
+   "views": 2806
+  },
+  {
+   "date": "2026-11-20",
+   "views": 2837
+  },
+  {
+   "date": "2026-11-21",
+   "views": 3138
+  },
+  {
+   "date": "2026-11-22",
+   "views": 3431
+  },
+  {
+   "date": "2026-11-23",
+   "views": 3413
+  },
+  {
+   "date": "2026-11-24",
+   "views": 3247
+  },
+  {
+   "date": "2026-11-25",
+   "views": 2997
+  },
+  {
+   "date": "2026-11-26",
+   "views": 3294
+  },
+  {
+   "date": "2026-11-27",
+   "views": 3104
+  },
+  {
+   "date": "2026-11-28",
+   "views": 3185
+  },
+  {
+   "date": "2026-11-29",
+   "views": 4408
+  },
+  {
+   "date": "2026-11-30",
+   "views": 118726
+  },
+  {
+   "date": "2026-12-01",
+   "views": 119915
+  },
+  {
+   "date": "2026-12-02",
+   "views": 38114
+  }
+ ],
+ "wikipedia_title": "Star_Wars:_Starfighter",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
+}

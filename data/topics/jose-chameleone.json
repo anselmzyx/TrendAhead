@@ -1,197 +1,197 @@
 {
- "title": "2023 Spanish general election",
- "slug": "2023-spanish-general-election",
- "score": 53,
+ "title": "Jose Chameleone",
+ "slug": "jose-chameleone",
+ "score": 45,
  "status": "Breaking out",
- "change_percent": 1136,
- "growth_ratio": 12.36,
- "recent_avg": 22504,
- "baseline_avg": 1821,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "change_percent": 31717,
+ "growth_ratio": 299.08,
+ "recent_avg": 29908,
+ "baseline_avg": 94,
+ "explanation": "Attention is 299\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 20683,
- "latest": 54777,
+ "abs_change": 29814,
+ "latest": 70132,
  "components": {
-  "acceleration": 0.643,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 1.0,
-  "volume": 0.676,
-  "spike_quality": 0.691
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.738,
+  "spike_quality": 0.63
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 22,504 views/day over the last 3 days (30-day baseline: 1,821)."
+  "Averaging 29,908 views/day over the last 3 days (30-day baseline: 94)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 1192
-  },
-  {
-   "date": "2026-10-22",
-   "views": 1219
-  },
-  {
-   "date": "2026-10-23",
-   "views": 1317
-  },
-  {
    "date": "2026-10-24",
-   "views": 1105
+   "views": 55
   },
   {
    "date": "2026-10-25",
-   "views": 1218
+   "views": 74
   },
   {
    "date": "2026-10-26",
-   "views": 1847
+   "views": 77
   },
   {
    "date": "2026-10-27",
-   "views": 1538
+   "views": 59
   },
   {
    "date": "2026-10-28",
-   "views": 2075
+   "views": 77
   },
   {
    "date": "2026-10-29",
-   "views": 1920
+   "views": 68
   },
   {
    "date": "2026-10-30",
-   "views": 1348
+   "views": 75
   },
   {
    "date": "2026-10-31",
-   "views": 1117
+   "views": 69
   },
   {
    "date": "2026-11-01",
-   "views": 1058
+   "views": 101
   },
   {
    "date": "2026-11-02",
-   "views": 1198
+   "views": 101
   },
   {
    "date": "2026-11-03",
-   "views": 1032
+   "views": 87
   },
   {
    "date": "2026-11-04",
-   "views": 1279
+   "views": 76
   },
   {
    "date": "2026-11-05",
-   "views": 1188
+   "views": 122
   },
   {
    "date": "2026-11-06",
-   "views": 1088
+   "views": 77
   },
   {
    "date": "2026-11-07",
-   "views": 1055
+   "views": 98
   },
   {
    "date": "2026-11-08",
-   "views": 1255
+   "views": 88
   },
   {
    "date": "2026-11-09",
-   "views": 1347
+   "views": 71
   },
   {
    "date": "2026-11-10",
-   "views": 1231
+   "views": 98
   },
   {
    "date": "2026-11-11",
-   "views": 1639
+   "views": 90
   },
   {
    "date": "2026-11-12",
-   "views": 1852
+   "views": 83
   },
   {
    "date": "2026-11-13",
-   "views": 1716
+   "views": 76
   },
   {
    "date": "2026-11-14",
-   "views": 1524
+   "views": 64
   },
   {
    "date": "2026-11-15",
-   "views": 1632
+   "views": 89
   },
   {
    "date": "2026-11-16",
-   "views": 2019
+   "views": 66
   },
   {
    "date": "2026-11-17",
-   "views": 2010
+   "views": 80
   },
   {
    "date": "2026-11-18",
-   "views": 1708
+   "views": 70
   },
   {
    "date": "2026-11-19",
-   "views": 1561
+   "views": 86
   },
   {
    "date": "2026-11-20",
-   "views": 2071
+   "views": 80
   },
   {
    "date": "2026-11-21",
-   "views": 2235
+   "views": 63
   },
   {
    "date": "2026-11-22",
-   "views": 2555
+   "views": 68
   },
   {
    "date": "2026-11-23",
-   "views": 3330
+   "views": 70
   },
   {
    "date": "2026-11-24",
-   "views": 3417
+   "views": 92
   },
   {
    "date": "2026-11-25",
-   "views": 3298
+   "views": 162
   },
   {
    "date": "2026-11-26",
-   "views": 3863
+   "views": 155
   },
   {
    "date": "2026-11-27",
-   "views": 5731
+   "views": 187
   },
   {
    "date": "2026-11-28",
-   "views": 7005
+   "views": 149
   },
   {
    "date": "2026-11-29",
-   "views": 54777
+   "views": 100
+  },
+  {
+   "date": "2026-11-30",
+   "views": 84
+  },
+  {
+   "date": "2026-12-01",
+   "views": 19508
+  },
+  {
+   "date": "2026-12-02",
+   "views": 70132
   }
  ],
- "wikipedia_title": "2023_Spanish_general_election",
+ "wikipedia_title": "Jose_Chameleone",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

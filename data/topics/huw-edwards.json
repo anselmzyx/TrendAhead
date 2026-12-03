@@ -1,197 +1,197 @@
 {
- "title": "2026 Spanish general election",
- "slug": "2026-spanish-general-election",
- "score": 67,
- "status": "Breaking out",
- "change_percent": 1171,
- "growth_ratio": 12.71,
- "recent_avg": 111874,
- "baseline_avg": 8801,
+ "title": "Huw Edwards",
+ "slug": "huw-edwards",
+ "score": 54,
+ "status": "Elevated",
+ "change_percent": 1247,
+ "growth_ratio": 13.47,
+ "recent_avg": 77201,
+ "baseline_avg": 5733,
  "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 103073,
- "latest": 275039,
+ "abs_change": 71468,
+ "latest": 79222,
  "components": {
-  "acceleration": 0.65,
-  "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.682
+  "acceleration": 0.665,
+  "anomaly": 0.791,
+  "persistence": 0.84,
+  "momentum": 0.707,
+  "volume": 0.944,
+  "spike_quality": 0.846
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 111,874 views/day over the last 3 days (30-day baseline: 8,801)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 77,201 views/day over the last 3 days (30-day baseline: 5,733)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 5544
-  },
-  {
-   "date": "2026-10-22",
-   "views": 5574
-  },
-  {
-   "date": "2026-10-23",
-   "views": 5906
-  },
-  {
    "date": "2026-10-24",
-   "views": 5057
+   "views": 617
   },
   {
    "date": "2026-10-25",
-   "views": 5790
+   "views": 644
   },
   {
    "date": "2026-10-26",
-   "views": 8967
+   "views": 514
   },
   {
    "date": "2026-10-27",
-   "views": 7562
+   "views": 718
   },
   {
    "date": "2026-10-28",
-   "views": 9756
+   "views": 868
   },
   {
    "date": "2026-10-29",
-   "views": 8922
+   "views": 687
   },
   {
    "date": "2026-10-30",
-   "views": 6231
+   "views": 757
   },
   {
    "date": "2026-10-31",
-   "views": 5048
+   "views": 687
   },
   {
    "date": "2026-11-01",
-   "views": 5085
+   "views": 637
   },
   {
    "date": "2026-11-02",
-   "views": 5895
+   "views": 809
   },
   {
    "date": "2026-11-03",
-   "views": 5309
+   "views": 1483
   },
   {
    "date": "2026-11-04",
-   "views": 7477
+   "views": 944
   },
   {
    "date": "2026-11-05",
-   "views": 6418
+   "views": 2520
   },
   {
    "date": "2026-11-06",
-   "views": 5826
+   "views": 3214
   },
   {
    "date": "2026-11-07",
-   "views": 6036
+   "views": 2652
   },
   {
    "date": "2026-11-08",
-   "views": 6717
+   "views": 2287
   },
   {
    "date": "2026-11-09",
-   "views": 7207
+   "views": 6186
   },
   {
    "date": "2026-11-10",
-   "views": 6262
+   "views": 9968
   },
   {
    "date": "2026-11-11",
-   "views": 8323
+   "views": 7635
   },
   {
    "date": "2026-11-12",
-   "views": 8691
+   "views": 4051
   },
   {
    "date": "2026-11-13",
-   "views": 8307
+   "views": 3056
   },
   {
    "date": "2026-11-14",
-   "views": 7320
+   "views": 2349
   },
   {
    "date": "2026-11-15",
-   "views": 8052
+   "views": 1903
   },
   {
    "date": "2026-11-16",
-   "views": 9454
+   "views": 1418
   },
   {
    "date": "2026-11-17",
-   "views": 9397
+   "views": 1151
   },
   {
    "date": "2026-11-18",
-   "views": 7949
+   "views": 895
   },
   {
    "date": "2026-11-19",
-   "views": 8064
+   "views": 833
   },
   {
    "date": "2026-11-20",
-   "views": 9532
+   "views": 1086
   },
   {
    "date": "2026-11-21",
-   "views": 10463
+   "views": 1147
   },
   {
    "date": "2026-11-22",
-   "views": 12403
+   "views": 1021
   },
   {
    "date": "2026-11-23",
-   "views": 15153
+   "views": 1013
   },
   {
    "date": "2026-11-24",
-   "views": 15493
+   "views": 1092
   },
   {
    "date": "2026-11-25",
-   "views": 15583
+   "views": 794
   },
   {
    "date": "2026-11-26",
-   "views": 17643
+   "views": 25659
   },
   {
    "date": "2026-11-27",
-   "views": 26592
+   "views": 31135
   },
   {
    "date": "2026-11-28",
-   "views": 33992
+   "views": 22000
   },
   {
    "date": "2026-11-29",
-   "views": 275039
+   "views": 32372
+  },
+  {
+   "date": "2026-11-30",
+   "views": 58556
+  },
+  {
+   "date": "2026-12-01",
+   "views": 93825
+  },
+  {
+   "date": "2026-12-02",
+   "views": 79222
   }
  ],
- "wikipedia_title": "2026_Spanish_general_election",
+ "wikipedia_title": "Huw_Edwards",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

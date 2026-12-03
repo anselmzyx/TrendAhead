@@ -1,197 +1,197 @@
 {
- "title": "People's Party (Spain)",
- "slug": "people-s-party-spain",
- "score": 55,
+ "title": "Howard Graham Buffett",
+ "slug": "howard-graham-buffett",
+ "score": 48,
  "status": "Breaking out",
- "change_percent": 1119,
- "growth_ratio": 12.19,
- "recent_avg": 23134,
- "baseline_avg": 1898,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "change_percent": 8083,
+ "growth_ratio": 81.79,
+ "recent_avg": 75283,
+ "baseline_avg": 920,
+ "explanation": "Attention is 82\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 21236,
- "latest": 55947,
+ "abs_change": 74363,
+ "latest": 198497,
  "components": {
-  "acceleration": 0.639,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.682,
-  "spike_quality": 0.685
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.938,
+  "spike_quality": 0.578
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 23,134 views/day over the last 3 days (30-day baseline: 1,898)."
+  "Averaging 75,283 views/day over the last 3 days (30-day baseline: 920)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 1127
-  },
-  {
-   "date": "2026-10-22",
-   "views": 1251
-  },
-  {
-   "date": "2026-10-23",
-   "views": 1202
-  },
-  {
    "date": "2026-10-24",
-   "views": 1280
+   "views": 769
   },
   {
    "date": "2026-10-25",
-   "views": 1441
+   "views": 721
   },
   {
    "date": "2026-10-26",
-   "views": 1844
+   "views": 786
   },
   {
    "date": "2026-10-27",
-   "views": 1550
+   "views": 749
   },
   {
    "date": "2026-10-28",
-   "views": 3166
+   "views": 671
   },
   {
    "date": "2026-10-29",
-   "views": 2848
+   "views": 658
   },
   {
    "date": "2026-10-30",
-   "views": 1596
+   "views": 760
   },
   {
    "date": "2026-10-31",
-   "views": 1293
+   "views": 702
   },
   {
    "date": "2026-11-01",
-   "views": 1298
+   "views": 1008
   },
   {
    "date": "2026-11-02",
-   "views": 1237
+   "views": 808
   },
   {
    "date": "2026-11-03",
-   "views": 1225
+   "views": 707
   },
   {
    "date": "2026-11-04",
-   "views": 1561
+   "views": 668
   },
   {
    "date": "2026-11-05",
-   "views": 1324
+   "views": 736
   },
   {
    "date": "2026-11-06",
-   "views": 1313
+   "views": 554
   },
   {
    "date": "2026-11-07",
-   "views": 1173
+   "views": 606
   },
   {
    "date": "2026-11-08",
-   "views": 1200
+   "views": 628
   },
   {
    "date": "2026-11-09",
-   "views": 1343
+   "views": 746
   },
   {
    "date": "2026-11-10",
-   "views": 1314
+   "views": 791
   },
   {
    "date": "2026-11-11",
-   "views": 1802
+   "views": 695
   },
   {
    "date": "2026-11-12",
-   "views": 1850
+   "views": 809
   },
   {
    "date": "2026-11-13",
-   "views": 1939
+   "views": 745
   },
   {
    "date": "2026-11-14",
-   "views": 1636
+   "views": 837
   },
   {
    "date": "2026-11-15",
-   "views": 1675
+   "views": 586
   },
   {
    "date": "2026-11-16",
-   "views": 1870
+   "views": 1261
   },
   {
    "date": "2026-11-17",
-   "views": 1967
+   "views": 1445
   },
   {
    "date": "2026-11-18",
-   "views": 1690
+   "views": 790
   },
   {
    "date": "2026-11-19",
-   "views": 1537
+   "views": 601
   },
   {
    "date": "2026-11-20",
-   "views": 1938
+   "views": 562
   },
   {
    "date": "2026-11-21",
-   "views": 2296
+   "views": 1125
   },
   {
    "date": "2026-11-22",
-   "views": 2315
+   "views": 3568
   },
   {
    "date": "2026-11-23",
-   "views": 2602
+   "views": 1937
   },
   {
    "date": "2026-11-24",
-   "views": 3000
+   "views": 866
   },
   {
    "date": "2026-11-25",
-   "views": 3210
+   "views": 643
   },
   {
    "date": "2026-11-26",
-   "views": 3729
+   "views": 727
   },
   {
    "date": "2026-11-27",
-   "views": 6063
+   "views": 888
   },
   {
    "date": "2026-11-28",
-   "views": 7392
+   "views": 690
   },
   {
    "date": "2026-11-29",
-   "views": 55947
+   "views": 885
+  },
+  {
+   "date": "2026-11-30",
+   "views": 585
+  },
+  {
+   "date": "2026-12-01",
+   "views": 26767
+  },
+  {
+   "date": "2026-12-02",
+   "views": 198497
   }
  ],
- "wikipedia_title": "People's_Party_(Spain)",
+ "wikipedia_title": "Howard_Graham_Buffett",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

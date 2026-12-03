@@ -1,197 +1,197 @@
 {
- "title": "Carl Wilson",
- "slug": "carl-wilson",
- "score": 41,
+ "title": "Peter Buffett",
+ "slug": "peter-buffett",
+ "score": 46,
  "status": "Breaking out",
- "change_percent": 2822,
- "growth_ratio": 29.22,
- "recent_avg": 33481,
- "baseline_avg": 1146,
- "explanation": "Attention is 29\u00d7 its 30-day baseline.",
+ "change_percent": 11355,
+ "growth_ratio": 114.47,
+ "recent_avg": 53378,
+ "baseline_avg": 466,
+ "explanation": "Attention is 114\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 32335,
- "latest": 97576,
+ "abs_change": 52912,
+ "latest": 141885,
  "components": {
-  "acceleration": 0.863,
+  "acceleration": 1.0,
   "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.762,
-  "spike_quality": 0.538
+  "momentum": 0.933,
+  "volume": 0.864,
+  "spike_quality": 0.572
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,481 views/day over the last 3 days (30-day baseline: 1,146)."
+  "Averaging 53,378 views/day over the last 3 days (30-day baseline: 466)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 1261
-  },
-  {
-   "date": "2026-10-22",
-   "views": 1097
-  },
-  {
-   "date": "2026-10-23",
-   "views": 1082
-  },
-  {
    "date": "2026-10-24",
-   "views": 1214
+   "views": 370
   },
   {
    "date": "2026-10-25",
-   "views": 1077
+   "views": 475
   },
   {
    "date": "2026-10-26",
-   "views": 1146
+   "views": 349
   },
   {
    "date": "2026-10-27",
-   "views": 988
+   "views": 316
   },
   {
    "date": "2026-10-28",
-   "views": 1085
+   "views": 295
   },
   {
    "date": "2026-10-29",
-   "views": 1462
+   "views": 303
   },
   {
    "date": "2026-10-30",
-   "views": 1106
+   "views": 387
   },
   {
    "date": "2026-10-31",
-   "views": 1197
+   "views": 339
   },
   {
    "date": "2026-11-01",
-   "views": 1033
+   "views": 467
   },
   {
    "date": "2026-11-02",
-   "views": 1204
+   "views": 393
   },
   {
    "date": "2026-11-03",
-   "views": 1201
+   "views": 343
   },
   {
    "date": "2026-11-04",
-   "views": 836
+   "views": 336
   },
   {
    "date": "2026-11-05",
-   "views": 962
+   "views": 348
   },
   {
    "date": "2026-11-06",
-   "views": 1085
+   "views": 289
   },
   {
    "date": "2026-11-07",
-   "views": 1239
+   "views": 351
   },
   {
    "date": "2026-11-08",
-   "views": 1085
+   "views": 418
   },
   {
    "date": "2026-11-09",
-   "views": 1146
+   "views": 428
   },
   {
    "date": "2026-11-10",
-   "views": 1333
+   "views": 590
   },
   {
    "date": "2026-11-11",
-   "views": 1315
+   "views": 397
   },
   {
    "date": "2026-11-12",
-   "views": 1185
+   "views": 505
   },
   {
    "date": "2026-11-13",
-   "views": 1411
+   "views": 412
   },
   {
    "date": "2026-11-14",
-   "views": 1377
+   "views": 506
   },
   {
    "date": "2026-11-15",
-   "views": 1227
+   "views": 367
   },
   {
    "date": "2026-11-16",
-   "views": 1012
+   "views": 833
   },
   {
    "date": "2026-11-17",
-   "views": 1104
+   "views": 1005
   },
   {
    "date": "2026-11-18",
-   "views": 1047
+   "views": 456
   },
   {
    "date": "2026-11-19",
-   "views": 1095
+   "views": 329
   },
   {
    "date": "2026-11-20",
-   "views": 1009
+   "views": 338
   },
   {
    "date": "2026-11-21",
-   "views": 1431
+   "views": 439
   },
   {
    "date": "2026-11-22",
-   "views": 1277
+   "views": 940
   },
   {
    "date": "2026-11-23",
-   "views": 956
+   "views": 668
   },
   {
    "date": "2026-11-24",
-   "views": 988
+   "views": 441
   },
   {
    "date": "2026-11-25",
-   "views": 976
+   "views": 356
   },
   {
    "date": "2026-11-26",
-   "views": 994
+   "views": 411
   },
   {
    "date": "2026-11-27",
-   "views": 1077
+   "views": 399
   },
   {
    "date": "2026-11-28",
-   "views": 1791
+   "views": 348
   },
   {
    "date": "2026-11-29",
-   "views": 97576
+   "views": 537
+  },
+  {
+   "date": "2026-11-30",
+   "views": 368
+  },
+  {
+   "date": "2026-12-01",
+   "views": 17880
+  },
+  {
+   "date": "2026-12-02",
+   "views": 141885
   }
  ],
- "wikipedia_title": "Carl_Wilson",
+ "wikipedia_title": "Peter_Buffett",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

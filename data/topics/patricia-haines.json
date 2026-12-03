@@ -1,198 +1,198 @@
 {
- "title": "Vox (political party)",
- "slug": "vox-political-party",
- "score": 55,
+ "title": "Patricia Haines",
+ "slug": "patricia-haines",
+ "score": 61,
  "status": "Breaking out",
- "change_percent": 1083,
- "growth_ratio": 11.83,
- "recent_avg": 21638,
- "baseline_avg": 1829,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "change_percent": 26360,
+ "growth_ratio": 264.62,
+ "recent_avg": 148972,
+ "baseline_avg": 563,
+ "explanation": "Attention is 265\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 19809,
- "latest": 50070,
+ "abs_change": 148409,
+ "latest": 228938,
  "components": {
-  "acceleration": 0.632,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.668,
-  "spike_quality": 0.706
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 1.0,
+  "spike_quality": 0.786
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 21,638 views/day over the last 3 days (30-day baseline: 1,829)."
+  "Averaging 148,972 views/day over the last 3 days (30-day baseline: 563)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 1363
-  },
-  {
-   "date": "2026-10-22",
-   "views": 1396
-  },
-  {
-   "date": "2026-10-23",
-   "views": 1294
-  },
-  {
    "date": "2026-10-24",
-   "views": 1332
+   "views": 635
   },
   {
    "date": "2026-10-25",
-   "views": 1422
+   "views": 677
   },
   {
    "date": "2026-10-26",
-   "views": 1702
+   "views": 578
   },
   {
    "date": "2026-10-27",
-   "views": 1589
+   "views": 363
   },
   {
    "date": "2026-10-28",
-   "views": 2219
+   "views": 426
   },
   {
    "date": "2026-10-29",
-   "views": 3151
+   "views": 477
   },
   {
    "date": "2026-10-30",
-   "views": 1791
+   "views": 399
   },
   {
    "date": "2026-10-31",
-   "views": 1242
+   "views": 610
   },
   {
    "date": "2026-11-01",
-   "views": 1320
+   "views": 491
   },
   {
    "date": "2026-11-02",
-   "views": 1216
+   "views": 356
   },
   {
    "date": "2026-11-03",
-   "views": 1121
+   "views": 412
   },
   {
    "date": "2026-11-04",
-   "views": 1312
+   "views": 404
   },
   {
    "date": "2026-11-05",
-   "views": 1122
+   "views": 402
   },
   {
    "date": "2026-11-06",
-   "views": 1138
+   "views": 395
   },
   {
    "date": "2026-11-07",
-   "views": 1057
+   "views": 808
   },
   {
    "date": "2026-11-08",
-   "views": 1124
+   "views": 767
   },
   {
    "date": "2026-11-09",
-   "views": 1351
+   "views": 598
   },
   {
    "date": "2026-11-10",
-   "views": 1528
+   "views": 446
   },
   {
    "date": "2026-11-11",
-   "views": 1995
+   "views": 398
   },
   {
    "date": "2026-11-12",
-   "views": 1842
+   "views": 390
   },
   {
    "date": "2026-11-13",
-   "views": 1686
+   "views": 437
   },
   {
    "date": "2026-11-14",
-   "views": 1588
+   "views": 663
   },
   {
    "date": "2026-11-15",
-   "views": 1678
+   "views": 683
   },
   {
    "date": "2026-11-16",
-   "views": 1982
+   "views": 531
   },
   {
    "date": "2026-11-17",
-   "views": 1800
+   "views": 670
   },
   {
    "date": "2026-11-18",
-   "views": 1610
+   "views": 521
   },
   {
    "date": "2026-11-19",
-   "views": 1400
+   "views": 767
   },
   {
    "date": "2026-11-20",
-   "views": 1514
+   "views": 537
   },
   {
    "date": "2026-11-21",
-   "views": 2292
+   "views": 972
   },
   {
    "date": "2026-11-22",
-   "views": 2335
+   "views": 735
   },
   {
    "date": "2026-11-23",
-   "views": 2720
+   "views": 484
   },
   {
    "date": "2026-11-24",
-   "views": 2782
+   "views": 616
   },
   {
    "date": "2026-11-25",
-   "views": 3149
+   "views": 386
   },
   {
    "date": "2026-11-26",
-   "views": 3802
+   "views": 489
   },
   {
    "date": "2026-11-27",
-   "views": 6593
+   "views": 530
   },
   {
    "date": "2026-11-28",
-   "views": 8252
+   "views": 754
   },
   {
    "date": "2026-11-29",
-   "views": 50070
+   "views": 637
+  },
+  {
+   "date": "2026-11-30",
+   "views": 481
+  },
+  {
+   "date": "2026-12-01",
+   "views": 217496
+  },
+  {
+   "date": "2026-12-02",
+   "views": 228938
   }
  ],
- "wikipedia_title": "Vox_(political_party)",
+ "wikipedia_title": "Patricia_Haines",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

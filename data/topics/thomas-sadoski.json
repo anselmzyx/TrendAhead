@@ -1,197 +1,198 @@
 {
- "title": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
- "slug": "alberto-nunez-feijoo",
- "score": 56,
- "status": "Breaking out",
- "change_percent": 1507,
- "growth_ratio": 16.06,
- "recent_avg": 22397,
- "baseline_avg": 1394,
- "explanation": "Attention is 16\u00d7 its 30-day baseline.",
+ "title": "Thomas Sadoski",
+ "slug": "thomas-sadoski",
+ "score": 40,
+ "status": "Building",
+ "change_percent": 206,
+ "growth_ratio": 3.06,
+ "recent_avg": 20015,
+ "baseline_avg": 6531,
+ "explanation": "Attention is 3.1\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 21003,
- "latest": 55238,
+ "abs_change": 13484,
+ "latest": 29664,
  "components": {
-  "acceleration": 0.71,
-  "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.675,
-  "spike_quality": 0.673
+  "acceleration": 0.286,
+  "anomaly": 0.54,
+  "persistence": 0.8,
+  "momentum": 0.933,
+  "volume": 0.651,
+  "spike_quality": 0.918
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 22,397 views/day over the last 3 days (30-day baseline: 1,394)."
+  "Averaging 20,015 views/day over the last 3 days (30-day baseline: 6,531)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 533
-  },
-  {
-   "date": "2026-10-22",
-   "views": 592
-  },
-  {
-   "date": "2026-10-23",
-   "views": 694
-  },
-  {
    "date": "2026-10-24",
-   "views": 655
+   "views": 9111
   },
   {
    "date": "2026-10-25",
-   "views": 664
+   "views": 11686
   },
   {
    "date": "2026-10-26",
-   "views": 838
+   "views": 10949
   },
   {
    "date": "2026-10-27",
-   "views": 808
+   "views": 7721
   },
   {
    "date": "2026-10-28",
-   "views": 1391
+   "views": 7100
   },
   {
    "date": "2026-10-29",
-   "views": 1325
+   "views": 5875
   },
   {
    "date": "2026-10-30",
-   "views": 817
+   "views": 5127
   },
   {
    "date": "2026-10-31",
-   "views": 597
+   "views": 6950
   },
   {
    "date": "2026-11-01",
-   "views": 515
+   "views": 6849
   },
   {
    "date": "2026-11-02",
-   "views": 609
+   "views": 6522
   },
   {
    "date": "2026-11-03",
-   "views": 605
+   "views": 4302
   },
   {
    "date": "2026-11-04",
-   "views": 711
+   "views": 3570
   },
   {
    "date": "2026-11-05",
-   "views": 540
+   "views": 3603
   },
   {
    "date": "2026-11-06",
-   "views": 693
+   "views": 3559
   },
   {
    "date": "2026-11-07",
-   "views": 601
+   "views": 5462
   },
   {
    "date": "2026-11-08",
-   "views": 654
+   "views": 6230
   },
   {
    "date": "2026-11-09",
-   "views": 794
+   "views": 9883
   },
   {
    "date": "2026-11-10",
-   "views": 836
+   "views": 8038
   },
   {
    "date": "2026-11-11",
-   "views": 1187
+   "views": 6990
   },
   {
    "date": "2026-11-12",
-   "views": 1360
+   "views": 5525
   },
   {
    "date": "2026-11-13",
-   "views": 1883
+   "views": 4194
   },
   {
    "date": "2026-11-14",
-   "views": 1396
+   "views": 4886
   },
   {
    "date": "2026-11-15",
-   "views": 1199
+   "views": 6694
   },
   {
    "date": "2026-11-16",
-   "views": 1223
+   "views": 7604
   },
   {
    "date": "2026-11-17",
-   "views": 1244
+   "views": 4897
   },
   {
    "date": "2026-11-18",
-   "views": 1252
+   "views": 3907
   },
   {
    "date": "2026-11-19",
-   "views": 2107
+   "views": 3489
   },
   {
    "date": "2026-11-20",
-   "views": 3123
+   "views": 4459
   },
   {
    "date": "2026-11-21",
-   "views": 1974
+   "views": 5676
   },
   {
    "date": "2026-11-22",
-   "views": 1823
+   "views": 6941
   },
   {
    "date": "2026-11-23",
-   "views": 2165
+   "views": 5382
   },
   {
    "date": "2026-11-24",
-   "views": 2679
+   "views": 5413
   },
   {
    "date": "2026-11-25",
-   "views": 2831
+   "views": 10211
   },
   {
    "date": "2026-11-26",
-   "views": 3700
+   "views": 10637
   },
   {
    "date": "2026-11-27",
-   "views": 5743
+   "views": 9782
   },
   {
    "date": "2026-11-28",
-   "views": 6211
+   "views": 12014
   },
   {
    "date": "2026-11-29",
-   "views": 55238
+   "views": 12264
+  },
+  {
+   "date": "2026-11-30",
+   "views": 8610
+  },
+  {
+   "date": "2026-12-01",
+   "views": 21770
+  },
+  {
+   "date": "2026-12-02",
+   "views": 29664
   }
  ],
- "wikipedia_title": "Alberto_N\u00fa\u00f1ez_Feij\u00f3o",
+ "wikipedia_title": "Thomas_Sadoski",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

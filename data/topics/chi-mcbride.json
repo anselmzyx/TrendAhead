@@ -1,196 +1,197 @@
 {
- "title": "Archaic smile",
- "slug": "archaic-smile",
- "score": 34,
- "status": "Elevated",
- "change_percent": 423232,
- "growth_ratio": 1439.33,
- "recent_avg": 143933,
- "baseline_avg": 34,
- "explanation": "Attention is 1439\u00d7 its 30-day baseline.",
+ "title": "Chi McBride",
+ "slug": "chi-mcbride",
+ "score": 36,
+ "status": "Breaking out",
+ "change_percent": 3970,
+ "growth_ratio": 40.72,
+ "recent_avg": 34022,
+ "baseline_avg": 836,
+ "explanation": "Attention is 41\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 143899,
- "latest": 169086,
+ "abs_change": 33186,
+ "latest": 100372,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.947,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.52,
-  "volume": 1.0,
-  "spike_quality": 0.55
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 0.766,
+  "spike_quality": 0.527
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 143,933 views/day over the last 3 days (30-day baseline: 34)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 34,022 views/day over the last 3 days (30-day baseline: 836)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 46
-  },
-  {
-   "date": "2026-10-22",
-   "views": 63
-  },
-  {
-   "date": "2026-10-23",
-   "views": 36
-  },
-  {
    "date": "2026-10-24",
-   "views": 27
+   "views": 946
   },
   {
    "date": "2026-10-25",
-   "views": 41
+   "views": 1051
   },
   {
    "date": "2026-10-26",
-   "views": 39
+   "views": 1037
   },
   {
    "date": "2026-10-27",
-   "views": 39
+   "views": 1096
   },
   {
    "date": "2026-10-28",
-   "views": 46
+   "views": 953
   },
   {
    "date": "2026-10-29",
-   "views": 49
+   "views": 862
   },
   {
    "date": "2026-10-30",
-   "views": 39
+   "views": 858
   },
   {
    "date": "2026-10-31",
-   "views": 29
+   "views": 1016
   },
   {
    "date": "2026-11-01",
-   "views": 26
+   "views": 945
   },
   {
    "date": "2026-11-02",
-   "views": 53
+   "views": 868
   },
   {
    "date": "2026-11-03",
-   "views": 43
+   "views": 862
   },
   {
    "date": "2026-11-04",
-   "views": 38
+   "views": 762
   },
   {
    "date": "2026-11-05",
-   "views": 24
+   "views": 703
   },
   {
    "date": "2026-11-06",
-   "views": 49
+   "views": 807
   },
   {
    "date": "2026-11-07",
-   "views": 52
+   "views": 888
   },
   {
    "date": "2026-11-08",
-   "views": 27
+   "views": 921
   },
   {
    "date": "2026-11-09",
-   "views": 30
+   "views": 1017
   },
   {
    "date": "2026-11-10",
-   "views": 30
+   "views": 818
   },
   {
    "date": "2026-11-11",
-   "views": 26
+   "views": 852
   },
   {
    "date": "2026-11-12",
-   "views": 31
+   "views": 812
   },
   {
    "date": "2026-11-13",
-   "views": 37
+   "views": 832
   },
   {
    "date": "2026-11-14",
-   "views": 35
+   "views": 882
   },
   {
    "date": "2026-11-15",
-   "views": 29
+   "views": 958
   },
   {
    "date": "2026-11-16",
-   "views": 29
+   "views": 942
   },
   {
    "date": "2026-11-17",
-   "views": 35
+   "views": 868
   },
   {
    "date": "2026-11-18",
-   "views": 31
+   "views": 843
   },
   {
    "date": "2026-11-19",
-   "views": 32
+   "views": 737
   },
   {
    "date": "2026-11-20",
-   "views": 29
+   "views": 651
   },
   {
    "date": "2026-11-21",
-   "views": 36
+   "views": 758
   },
   {
    "date": "2026-11-22",
-   "views": 28
+   "views": 917
   },
   {
    "date": "2026-11-23",
-   "views": 26
+   "views": 770
   },
   {
    "date": "2026-11-24",
-   "views": 33
+   "views": 706
   },
   {
    "date": "2026-11-25",
-   "views": 35
+   "views": 781
   },
   {
    "date": "2026-11-26",
-   "views": 28
+   "views": 652
   },
   {
    "date": "2026-11-27",
-   "views": 20
+   "views": 709
   },
   {
    "date": "2026-11-28",
-   "views": 262694
+   "views": 794
   },
   {
    "date": "2026-11-29",
-   "views": 169086
+   "views": 997
+  },
+  {
+   "date": "2026-11-30",
+   "views": 783
+  },
+  {
+   "date": "2026-12-01",
+   "views": 912
+  },
+  {
+   "date": "2026-12-02",
+   "views": 100372
   }
  ],
- "wikipedia_title": "Archaic_smile",
+ "wikipedia_title": "Chi_McBride",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

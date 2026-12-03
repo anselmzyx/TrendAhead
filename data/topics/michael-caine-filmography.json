@@ -1,196 +1,196 @@
 {
- "title": "Rideau Street McDonald's",
- "slug": "rideau-street-mcdonald-s",
- "score": 32,
- "status": "Breaking out",
- "change_percent": 65715,
- "growth_ratio": 263.26,
- "recent_avg": 26326,
- "baseline_avg": 40,
- "explanation": "Attention is 263\u00d7 its 30-day baseline.",
+ "title": "Michael Caine filmography",
+ "slug": "michael-caine-filmography",
+ "score": 33,
+ "status": "Elevated",
+ "change_percent": 27192,
+ "growth_ratio": 273.05,
+ "recent_avg": 268010,
+ "baseline_avg": 982,
+ "explanation": "Attention is 273\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 26286,
- "latest": 78917,
+ "abs_change": 267028,
+ "latest": 301516,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.71,
-  "spike_quality": 0.502
+  "persistence": 0.32,
+  "momentum": 0.494,
+  "volume": 1.0,
+  "spike_quality": 0.523
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 26,326 views/day over the last 3 days (30-day baseline: 40)."
+  "Averaging 268,010 views/day over the last 3 days (30-day baseline: 982)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 34
-  },
-  {
-   "date": "2026-10-22",
-   "views": 32
-  },
-  {
-   "date": "2026-10-23",
-   "views": 41
-  },
-  {
    "date": "2026-10-24",
-   "views": 42
+   "views": 1089
   },
   {
    "date": "2026-10-25",
-   "views": 46
+   "views": 948
   },
   {
    "date": "2026-10-26",
-   "views": 48
+   "views": 915
   },
   {
    "date": "2026-10-27",
-   "views": 51
+   "views": 666
   },
   {
    "date": "2026-10-28",
-   "views": 34
+   "views": 748
   },
   {
    "date": "2026-10-29",
-   "views": 17
+   "views": 765
   },
   {
    "date": "2026-10-30",
-   "views": 21
+   "views": 752
   },
   {
    "date": "2026-10-31",
-   "views": 31
+   "views": 1045
   },
   {
    "date": "2026-11-01",
-   "views": 28
+   "views": 925
   },
   {
    "date": "2026-11-02",
-   "views": 31
+   "views": 766
   },
   {
    "date": "2026-11-03",
-   "views": 20
+   "views": 815
   },
   {
    "date": "2026-11-04",
-   "views": 29
+   "views": 751
   },
   {
    "date": "2026-11-05",
-   "views": 46
+   "views": 709
   },
   {
    "date": "2026-11-06",
-   "views": 65
+   "views": 779
   },
   {
    "date": "2026-11-07",
-   "views": 53
+   "views": 1113
   },
   {
    "date": "2026-11-08",
-   "views": 67
+   "views": 1107
   },
   {
    "date": "2026-11-09",
-   "views": 41
+   "views": 868
   },
   {
    "date": "2026-11-10",
-   "views": 44
+   "views": 834
   },
   {
    "date": "2026-11-11",
-   "views": 46
+   "views": 831
   },
   {
    "date": "2026-11-12",
-   "views": 46
+   "views": 756
   },
   {
    "date": "2026-11-13",
-   "views": 25
+   "views": 941
   },
   {
    "date": "2026-11-14",
-   "views": 19
+   "views": 1200
   },
   {
    "date": "2026-11-15",
-   "views": 40
+   "views": 1230
   },
   {
    "date": "2026-11-16",
-   "views": 44
+   "views": 901
   },
   {
    "date": "2026-11-17",
-   "views": 33
+   "views": 912
   },
   {
    "date": "2026-11-18",
-   "views": 47
+   "views": 1162
   },
   {
    "date": "2026-11-19",
-   "views": 33
+   "views": 858
   },
   {
    "date": "2026-11-20",
-   "views": 39
+   "views": 802
   },
   {
    "date": "2026-11-21",
-   "views": 45
+   "views": 1142
   },
   {
    "date": "2026-11-22",
-   "views": 35
+   "views": 1285
   },
   {
    "date": "2026-11-23",
-   "views": 60
+   "views": 820
   },
   {
    "date": "2026-11-24",
-   "views": 74
+   "views": 786
   },
   {
    "date": "2026-11-25",
-   "views": 35
+   "views": 743
   },
   {
    "date": "2026-11-26",
-   "views": 37
+   "views": 888
   },
   {
    "date": "2026-11-27",
-   "views": 35
+   "views": 1794
   },
   {
    "date": "2026-11-28",
-   "views": 27
+   "views": 1397
   },
   {
    "date": "2026-11-29",
-   "views": 78917
+   "views": 1286
+  },
+  {
+   "date": "2026-11-30",
+   "views": 1034
+  },
+  {
+   "date": "2026-12-01",
+   "views": 501481
+  },
+  {
+   "date": "2026-12-02",
+   "views": 301516
   }
  ],
- "wikipedia_title": "Rideau_Street_McDonald's",
+ "wikipedia_title": "Michael_Caine_filmography",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

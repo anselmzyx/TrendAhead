@@ -1,198 +1,197 @@
 {
- "title": "Survivor Series: WarGames (2026)",
- "slug": "survivor-series-wargames-2026",
- "score": 43,
+ "title": "Howard Warren Buffett",
+ "slug": "howard-warren-buffett",
+ "score": 44,
  "status": "Breaking out",
- "change_percent": 663,
- "growth_ratio": 7.63,
- "recent_avg": 187085,
- "baseline_avg": 24534,
- "explanation": "Attention is 7.6\u00d7 its 30-day baseline.",
+ "change_percent": 9055,
+ "growth_ratio": 91.63,
+ "recent_avg": 35430,
+ "baseline_avg": 387,
+ "explanation": "Attention is 92\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 162551,
- "latest": 385037,
+ "abs_change": 35043,
+ "latest": 93476,
  "components": {
-  "acceleration": 0.519,
-  "anomaly": 0.738,
+  "acceleration": 1.0,
+  "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.767
+  "momentum": 0.933,
+  "volume": 0.775,
+  "spike_quality": 0.577
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 187,085 views/day over the last 3 days (30-day baseline: 24,534)."
+  "Averaging 35,430 views/day over the last 3 days (30-day baseline: 387)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 3868
-  },
-  {
-   "date": "2026-10-22",
-   "views": 3060
-  },
-  {
-   "date": "2026-10-23",
-   "views": 3303
-  },
-  {
    "date": "2026-10-24",
-   "views": 5561
+   "views": 275
   },
   {
    "date": "2026-10-25",
-   "views": 3462
+   "views": 270
   },
   {
    "date": "2026-10-26",
-   "views": 3203
+   "views": 338
   },
   {
    "date": "2026-10-27",
-   "views": 5306
+   "views": 447
   },
   {
    "date": "2026-10-28",
-   "views": 3507
+   "views": 266
   },
   {
    "date": "2026-10-29",
-   "views": 3162
+   "views": 228
   },
   {
    "date": "2026-10-30",
-   "views": 3084
+   "views": 306
   },
   {
    "date": "2026-10-31",
-   "views": 5640
+   "views": 321
   },
   {
    "date": "2026-11-01",
-   "views": 5712
+   "views": 365
   },
   {
    "date": "2026-11-02",
-   "views": 4637
+   "views": 330
   },
   {
    "date": "2026-11-03",
-   "views": 13399
+   "views": 319
   },
   {
    "date": "2026-11-04",
-   "views": 5285
+   "views": 240
   },
   {
    "date": "2026-11-05",
-   "views": 5494
+   "views": 297
   },
   {
    "date": "2026-11-06",
-   "views": 13019
+   "views": 264
   },
   {
    "date": "2026-11-07",
-   "views": 32847
+   "views": 292
   },
   {
    "date": "2026-11-08",
-   "views": 22250
+   "views": 268
   },
   {
    "date": "2026-11-09",
-   "views": 13030
+   "views": 321
   },
   {
    "date": "2026-11-10",
-   "views": 82896
+   "views": 383
   },
   {
    "date": "2026-11-11",
-   "views": 22552
+   "views": 338
   },
   {
    "date": "2026-11-12",
-   "views": 14745
+   "views": 378
   },
   {
    "date": "2026-11-13",
-   "views": 13074
+   "views": 317
   },
   {
    "date": "2026-11-14",
-   "views": 55872
+   "views": 371
   },
   {
    "date": "2026-11-15",
-   "views": 20561
+   "views": 287
   },
   {
    "date": "2026-11-16",
-   "views": 15631
+   "views": 552
   },
   {
    "date": "2026-11-17",
-   "views": 54386
+   "views": 706
   },
   {
    "date": "2026-11-18",
-   "views": 21885
+   "views": 373
   },
   {
    "date": "2026-11-19",
-   "views": 19876
+   "views": 275
   },
   {
    "date": "2026-11-20",
-   "views": 19282
+   "views": 278
   },
   {
    "date": "2026-11-21",
-   "views": 82093
+   "views": 420
   },
   {
    "date": "2026-11-22",
-   "views": 33974
+   "views": 1224
   },
   {
    "date": "2026-11-23",
-   "views": 29702
+   "views": 706
   },
   {
    "date": "2026-11-24",
-   "views": 67057
+   "views": 379
   },
   {
    "date": "2026-11-25",
-   "views": 26722
+   "views": 241
   },
   {
    "date": "2026-11-26",
-   "views": 24661
+   "views": 295
   },
   {
    "date": "2026-11-27",
-   "views": 33297
+   "views": 340
   },
   {
    "date": "2026-11-28",
-   "views": 142922
+   "views": 293
   },
   {
    "date": "2026-11-29",
-   "views": 385037
+   "views": 427
+  },
+  {
+   "date": "2026-11-30",
+   "views": 302
+  },
+  {
+   "date": "2026-12-01",
+   "views": 12511
+  },
+  {
+   "date": "2026-12-02",
+   "views": 93476
   }
  ],
- "wikipedia_title": "Survivor_Series:_WarGames_(2026)",
+ "wikipedia_title": "Howard_Warren_Buffett",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

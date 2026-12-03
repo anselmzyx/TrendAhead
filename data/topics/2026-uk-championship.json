@@ -1,197 +1,198 @@
 {
- "title": "Yeh Prem Mol Liya",
- "slug": "yeh-prem-mol-liya",
- "score": 42,
+ "title": "2026 UK Championship",
+ "slug": "2026-uk-championship",
+ "score": 46,
  "status": "Building",
- "change_percent": 468,
- "growth_ratio": 5.68,
- "recent_avg": 49519,
- "baseline_avg": 8722,
- "explanation": "Attention is 5.7\u00d7 its 30-day baseline.",
+ "change_percent": 554,
+ "growth_ratio": 6.54,
+ "recent_avg": 20555,
+ "baseline_avg": 3144,
+ "explanation": "Attention is 6.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 40797,
- "latest": 49307,
+ "abs_change": 17411,
+ "latest": 22984,
  "components": {
-  "acceleration": 0.444,
-  "anomaly": 0.6,
-  "persistence": 0.72,
-  "momentum": 0.739,
-  "volume": 0.847,
-  "spike_quality": 0.869
+  "acceleration": 0.48,
+  "anomaly": 0.417,
+  "persistence": 0.92,
+  "momentum": 0.867,
+  "volume": 0.656,
+  "spike_quality": 0.961
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 49,519 views/day over the last 3 days (30-day baseline: 8,722)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 20,555 views/day over the last 3 days (30-day baseline: 3,144)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 2350
-  },
-  {
-   "date": "2026-10-22",
-   "views": 2132
-  },
-  {
-   "date": "2026-10-23",
-   "views": 2657
-  },
-  {
    "date": "2026-10-24",
-   "views": 2736
+   "views": 167
   },
   {
    "date": "2026-10-25",
-   "views": 2965
+   "views": 281
   },
   {
    "date": "2026-10-26",
-   "views": 2969
+   "views": 320
   },
   {
    "date": "2026-10-27",
-   "views": 2847
+   "views": 254
   },
   {
    "date": "2026-10-28",
-   "views": 2904
+   "views": 191
   },
   {
    "date": "2026-10-29",
-   "views": 2692
+   "views": 213
   },
   {
    "date": "2026-10-30",
-   "views": 2489
+   "views": 180
   },
   {
    "date": "2026-10-31",
-   "views": 2639
+   "views": 208
   },
   {
    "date": "2026-11-01",
-   "views": 2766
+   "views": 288
   },
   {
    "date": "2026-11-02",
-   "views": 2378
+   "views": 432
   },
   {
    "date": "2026-11-03",
-   "views": 2997
+   "views": 446
   },
   {
    "date": "2026-11-04",
-   "views": 3471
+   "views": 510
   },
   {
    "date": "2026-11-05",
-   "views": 3296
+   "views": 480
   },
   {
    "date": "2026-11-06",
-   "views": 2884
+   "views": 742
   },
   {
    "date": "2026-11-07",
-   "views": 3267
+   "views": 1060
   },
   {
    "date": "2026-11-08",
-   "views": 3837
+   "views": 862
   },
   {
    "date": "2026-11-09",
-   "views": 4482
+   "views": 835
   },
   {
    "date": "2026-11-10",
-   "views": 4328
+   "views": 770
   },
   {
    "date": "2026-11-11",
-   "views": 5438
+   "views": 1080
   },
   {
    "date": "2026-11-12",
-   "views": 6033
+   "views": 907
   },
   {
    "date": "2026-11-13",
-   "views": 6522
+   "views": 766
   },
   {
    "date": "2026-11-14",
-   "views": 19052
+   "views": 753
   },
   {
    "date": "2026-11-15",
-   "views": 29560
+   "views": 1196
   },
   {
    "date": "2026-11-16",
-   "views": 19275
+   "views": 1982
   },
   {
    "date": "2026-11-17",
-   "views": 14220
+   "views": 1268
   },
   {
    "date": "2026-11-18",
-   "views": 14820
+   "views": 1212
   },
   {
    "date": "2026-11-19",
-   "views": 19365
+   "views": 1571
   },
   {
    "date": "2026-11-20",
-   "views": 13468
+   "views": 1686
   },
   {
    "date": "2026-11-21",
-   "views": 11842
+   "views": 2810
   },
   {
    "date": "2026-11-22",
-   "views": 10655
+   "views": 4724
   },
   {
    "date": "2026-11-23",
-   "views": 10127
+   "views": 5557
   },
   {
    "date": "2026-11-24",
-   "views": 9756
+   "views": 6499
   },
   {
    "date": "2026-11-25",
-   "views": 11231
+   "views": 7373
   },
   {
    "date": "2026-11-26",
-   "views": 15879
+   "views": 10344
   },
   {
    "date": "2026-11-27",
-   "views": 44402
+   "views": 7489
   },
   {
    "date": "2026-11-28",
-   "views": 54848
+   "views": 12772
   },
   {
    "date": "2026-11-29",
-   "views": 49307
+   "views": 17708
+  },
+  {
+   "date": "2026-11-30",
+   "views": 19768
+  },
+  {
+   "date": "2026-12-01",
+   "views": 18912
+  },
+  {
+   "date": "2026-12-02",
+   "views": 22984
   }
  ],
- "wikipedia_title": "Yeh_Prem_Mol_Liya",
+ "wikipedia_title": "2026_UK_Championship",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

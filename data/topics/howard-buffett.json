@@ -1,136 +1,124 @@
 {
- "title": "Al Jardine",
- "slug": "al-jardine",
- "score": 40,
+ "title": "Howard Buffett",
+ "slug": "howard-buffett",
+ "score": 44,
  "status": "Breaking out",
- "change_percent": 6099,
- "growth_ratio": 61.97,
- "recent_avg": 47543,
- "baseline_avg": 767,
- "explanation": "Attention is 62\u00d7 its 30-day baseline.",
+ "change_percent": 8350,
+ "growth_ratio": 84.41,
+ "recent_avg": 32869,
+ "baseline_avg": 389,
+ "explanation": "Attention is 84\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 46776,
- "latest": 141007,
+ "abs_change": 32480,
+ "latest": 86400,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 1.0,
-  "volume": 0.839,
-  "spike_quality": 0.516
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.758,
+  "spike_quality": 0.58
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 47,543 views/day over the last 3 days (30-day baseline: 767)."
+  "Averaging 32,869 views/day over the last 3 days (30-day baseline: 389)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 806
-  },
-  {
-   "date": "2026-10-22",
-   "views": 762
-  },
-  {
-   "date": "2026-10-23",
-   "views": 869
-  },
-  {
    "date": "2026-10-24",
-   "views": 813
+   "views": 284
   },
   {
    "date": "2026-10-25",
-   "views": 756
+   "views": 266
   },
   {
    "date": "2026-10-26",
-   "views": 649
+   "views": 250
   },
   {
    "date": "2026-10-27",
-   "views": 642
+   "views": 265
   },
   {
    "date": "2026-10-28",
-   "views": 812
+   "views": 287
   },
   {
    "date": "2026-10-29",
-   "views": 1264
+   "views": 233
   },
   {
    "date": "2026-10-30",
-   "views": 824
+   "views": 299
   },
   {
    "date": "2026-10-31",
-   "views": 830
+   "views": 324
   },
   {
    "date": "2026-11-01",
-   "views": 618
+   "views": 403
   },
   {
    "date": "2026-11-02",
-   "views": 646
+   "views": 358
   },
   {
    "date": "2026-11-03",
-   "views": 713
+   "views": 330
   },
   {
    "date": "2026-11-04",
-   "views": 530
+   "views": 306
   },
   {
    "date": "2026-11-05",
-   "views": 646
+   "views": 353
   },
   {
    "date": "2026-11-06",
-   "views": 694
+   "views": 324
   },
   {
    "date": "2026-11-07",
-   "views": 728
+   "views": 296
   },
   {
    "date": "2026-11-08",
-   "views": 670
+   "views": 303
   },
   {
    "date": "2026-11-09",
-   "views": 748
+   "views": 340
   },
   {
    "date": "2026-11-10",
-   "views": 891
+   "views": 382
   },
   {
    "date": "2026-11-11",
-   "views": 988
+   "views": 353
   },
   {
    "date": "2026-11-12",
-   "views": 794
+   "views": 414
   },
   {
    "date": "2026-11-13",
-   "views": 1164
+   "views": 358
   },
   {
    "date": "2026-11-14",
-   "views": 1081
+   "views": 404
   },
   {
    "date": "2026-11-15",
-   "views": 730
+   "views": 343
   },
   {
    "date": "2026-11-16",
@@ -138,60 +126,72 @@
   },
   {
    "date": "2026-11-17",
-   "views": 806
+   "views": 688
   },
   {
    "date": "2026-11-18",
-   "views": 662
+   "views": 403
   },
   {
    "date": "2026-11-19",
-   "views": 710
+   "views": 267
   },
   {
    "date": "2026-11-20",
-   "views": 696
+   "views": 286
   },
   {
    "date": "2026-11-21",
-   "views": 1011
+   "views": 395
   },
   {
    "date": "2026-11-22",
-   "views": 811
+   "views": 751
   },
   {
    "date": "2026-11-23",
-   "views": 636
+   "views": 532
   },
   {
    "date": "2026-11-24",
-   "views": 580
+   "views": 343
   },
   {
    "date": "2026-11-25",
-   "views": 549
+   "views": 292
   },
   {
    "date": "2026-11-26",
-   "views": 536
+   "views": 345
   },
   {
    "date": "2026-11-27",
-   "views": 664
+   "views": 396
   },
   {
    "date": "2026-11-28",
-   "views": 957
+   "views": 309
   },
   {
    "date": "2026-11-29",
-   "views": 141007
+   "views": 437
+  },
+  {
+   "date": "2026-11-30",
+   "views": 310
+  },
+  {
+   "date": "2026-12-01",
+   "views": 11898
+  },
+  {
+   "date": "2026-12-02",
+   "views": 86400
   }
  ],
- "wikipedia_title": "Al_Jardine",
+ "wikipedia_title": "Howard_Buffett",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }

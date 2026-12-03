@@ -1,197 +1,196 @@
 {
- "title": "Santa Muerte",
- "slug": "santa-muerte",
- "score": 37,
+ "title": "The Great Escaper",
+ "slug": "the-great-escaper",
+ "score": 46,
  "status": "Breaking out",
- "change_percent": 2331,
- "growth_ratio": 24.31,
- "recent_avg": 26693,
- "baseline_avg": 1098,
- "explanation": "Attention is 24\u00d7 its 30-day baseline.",
+ "change_percent": 13247,
+ "growth_ratio": 133.49,
+ "recent_avg": 52587,
+ "baseline_avg": 394,
+ "explanation": "Attention is 133\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 25595,
- "latest": 76503,
+ "abs_change": 52193,
+ "latest": 72264,
  "components": {
-  "acceleration": 0.816,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.713,
-  "spike_quality": 0.549
+  "persistence": 0.52,
+  "momentum": 0.644,
+  "volume": 0.86,
+  "spike_quality": 0.699
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 26,693 views/day over the last 3 days (30-day baseline: 1,098)."
+  "Interest has stayed elevated for more than one day.",
+  "Averaging 52,587 views/day over the last 3 days (30-day baseline: 394)."
  ],
  "history": [
   {
-   "date": "2026-10-21",
-   "views": 1124
-  },
-  {
-   "date": "2026-10-22",
-   "views": 1108
-  },
-  {
-   "date": "2026-10-23",
-   "views": 1346
-  },
-  {
    "date": "2026-10-24",
-   "views": 1212
+   "views": 451
   },
   {
    "date": "2026-10-25",
-   "views": 1185
+   "views": 381
   },
   {
    "date": "2026-10-26",
-   "views": 1259
+   "views": 347
   },
   {
    "date": "2026-10-27",
-   "views": 1325
+   "views": 304
   },
   {
    "date": "2026-10-28",
-   "views": 1318
+   "views": 265
   },
   {
    "date": "2026-10-29",
-   "views": 1325
+   "views": 276
   },
   {
    "date": "2026-10-30",
-   "views": 1305
+   "views": 368
   },
   {
    "date": "2026-10-31",
-   "views": 1568
+   "views": 375
   },
   {
    "date": "2026-11-01",
-   "views": 1773
+   "views": 460
   },
   {
    "date": "2026-11-02",
-   "views": 1601
+   "views": 347
   },
   {
    "date": "2026-11-03",
-   "views": 1394
+   "views": 320
   },
   {
    "date": "2026-11-04",
-   "views": 1097
+   "views": 262
   },
   {
    "date": "2026-11-05",
-   "views": 1109
+   "views": 292
   },
   {
    "date": "2026-11-06",
-   "views": 976
+   "views": 319
   },
   {
    "date": "2026-11-07",
-   "views": 1016
+   "views": 495
   },
   {
    "date": "2026-11-08",
-   "views": 1091
+   "views": 540
   },
   {
    "date": "2026-11-09",
-   "views": 1220
+   "views": 382
   },
   {
    "date": "2026-11-10",
-   "views": 1231
+   "views": 295
   },
   {
    "date": "2026-11-11",
-   "views": 1188
+   "views": 338
   },
   {
    "date": "2026-11-12",
-   "views": 985
+   "views": 298
   },
   {
    "date": "2026-11-13",
-   "views": 922
+   "views": 360
   },
   {
    "date": "2026-11-14",
-   "views": 954
+   "views": 432
   },
   {
    "date": "2026-11-15",
-   "views": 963
+   "views": 464
   },
   {
    "date": "2026-11-16",
-   "views": 1026
+   "views": 322
   },
   {
    "date": "2026-11-17",
-   "views": 977
+   "views": 431
   },
   {
    "date": "2026-11-18",
-   "views": 914
+   "views": 343
   },
   {
    "date": "2026-11-19",
-   "views": 933
+   "views": 297
   },
   {
    "date": "2026-11-20",
-   "views": 812
+   "views": 316
   },
   {
    "date": "2026-11-21",
-   "views": 892
+   "views": 454
   },
   {
    "date": "2026-11-22",
-   "views": 965
+   "views": 488
   },
   {
    "date": "2026-11-23",
-   "views": 873
+   "views": 351
   },
   {
    "date": "2026-11-24",
-   "views": 843
+   "views": 405
   },
   {
    "date": "2026-11-25",
-   "views": 859
+   "views": 292
   },
   {
    "date": "2026-11-26",
-   "views": 809
+   "views": 353
   },
   {
    "date": "2026-11-27",
-   "views": 766
+   "views": 582
   },
   {
    "date": "2026-11-28",
-   "views": 2809
+   "views": 574
   },
   {
    "date": "2026-11-29",
-   "views": 76503
+   "views": 631
+  },
+  {
+   "date": "2026-11-30",
+   "views": 549
+  },
+  {
+   "date": "2026-12-01",
+   "views": 84948
+  },
+  {
+   "date": "2026-12-02",
+   "views": 72264
   }
  ],
- "wikipedia_title": "Santa_Muerte",
+ "wikipedia_title": "The_Great_Escaper",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-11-29",
- "generated_at_utc": "2026-11-30T17:21:33+00:00"
+ "data_through": "2026-12-02",
+ "generated_at_utc": "2026-12-03T05:31:16+00:00"
 }
