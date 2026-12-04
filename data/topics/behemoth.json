@@ -1,197 +1,198 @@
 {
- "title": "Lok Sabha",
- "slug": "lok-sabha",
- "score": 32,
- "status": "Peaked / fading",
- "change_percent": 688,
- "growth_ratio": 7.88,
- "recent_avg": 35972,
- "baseline_avg": 4566,
- "explanation": "Attention surged to 7.9\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Behemoth!",
+ "slug": "behemoth",
+ "score": 48,
+ "status": "Building",
+ "change_percent": 219,
+ "growth_ratio": 3.19,
+ "recent_avg": 21911,
+ "baseline_avg": 6871,
+ "explanation": "Attention is 3.2\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 31406,
- "latest": 26730,
+ "abs_change": 15040,
+ "latest": 25479,
  "components": {
-  "acceleration": 0.528,
-  "anomaly": 0.562,
-  "persistence": 0.92,
-  "momentum": 0.507,
-  "volume": 0.778,
-  "spike_quality": 0.665
+  "acceleration": 0.296,
+  "anomaly": 0.405,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.67,
+  "spike_quality": 0.959
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 35,972 views/day over the last 3 days (30-day baseline: 4,566)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 21,911 views/day over the last 3 days (30-day baseline: 6,871)."
  ],
  "history": [
   {
-   "date": "2026-10-24",
-   "views": 2458
-  },
-  {
    "date": "2026-10-25",
-   "views": 2509
+   "views": 2216
   },
   {
    "date": "2026-10-26",
-   "views": 2385
+   "views": 2344
   },
   {
    "date": "2026-10-27",
-   "views": 2410
+   "views": 1910
   },
   {
    "date": "2026-10-28",
-   "views": 2421
+   "views": 7179
   },
   {
    "date": "2026-10-29",
-   "views": 2398
+   "views": 5900
   },
   {
    "date": "2026-10-30",
-   "views": 2460
+   "views": 3438
   },
   {
    "date": "2026-10-31",
-   "views": 2789
+   "views": 2938
   },
   {
    "date": "2026-11-01",
-   "views": 3190
+   "views": 3247
   },
   {
    "date": "2026-11-02",
-   "views": 2868
+   "views": 2617
   },
   {
    "date": "2026-11-03",
-   "views": 3466
+   "views": 2188
   },
   {
    "date": "2026-11-04",
-   "views": 3259
+   "views": 1726
   },
   {
    "date": "2026-11-05",
-   "views": 2720
+   "views": 1842
   },
   {
    "date": "2026-11-06",
-   "views": 2558
+   "views": 1884
   },
   {
    "date": "2026-11-07",
-   "views": 2200
+   "views": 2232
   },
   {
    "date": "2026-11-08",
-   "views": 2070
+   "views": 2560
   },
   {
    "date": "2026-11-09",
-   "views": 2215
+   "views": 4812
   },
   {
    "date": "2026-11-10",
-   "views": 2452
+   "views": 7532
   },
   {
    "date": "2026-11-11",
-   "views": 2613
+   "views": 5893
   },
   {
    "date": "2026-11-12",
-   "views": 2885
+   "views": 5409
   },
   {
    "date": "2026-11-13",
-   "views": 2675
+   "views": 5942
   },
   {
    "date": "2026-11-14",
-   "views": 2501
+   "views": 5815
   },
   {
    "date": "2026-11-15",
-   "views": 2574
+   "views": 6661
   },
   {
    "date": "2026-11-16",
-   "views": 2448
+   "views": 6348
   },
   {
    "date": "2026-11-17",
-   "views": 2146
+   "views": 10210
   },
   {
    "date": "2026-11-18",
-   "views": 2072
+   "views": 8432
   },
   {
    "date": "2026-11-19",
-   "views": 2286
+   "views": 7475
   },
   {
    "date": "2026-11-20",
-   "views": 2041
+   "views": 7218
   },
   {
    "date": "2026-11-21",
-   "views": 2289
+   "views": 7767
   },
   {
    "date": "2026-11-22",
-   "views": 2252
+   "views": 9209
   },
   {
    "date": "2026-11-23",
-   "views": 2157
+   "views": 7451
   },
   {
    "date": "2026-11-24",
-   "views": 5996
+   "views": 9841
   },
   {
    "date": "2026-11-25",
-   "views": 3728
+   "views": 7825
   },
   {
    "date": "2026-11-26",
-   "views": 5378
+   "views": 9898
   },
   {
    "date": "2026-11-27",
-   "views": 13990
+   "views": 11098
   },
   {
    "date": "2026-11-28",
-   "views": 20609
+   "views": 11862
   },
   {
    "date": "2026-11-29",
-   "views": 26541
+   "views": 15518
   },
   {
    "date": "2026-11-30",
-   "views": 29003
+   "views": 15610
   },
   {
    "date": "2026-12-01",
-   "views": 52184
+   "views": 17335
   },
   {
    "date": "2026-12-02",
-   "views": 26730
+   "views": 22918
+  },
+  {
+   "date": "2026-12-03",
+   "views": 25479
   }
  ],
- "wikipedia_title": "Lok_Sabha",
+ "wikipedia_title": "Behemoth!",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-02",
- "generated_at_utc": "2026-12-03T05:31:16+00:00"
+ "data_through": "2026-12-03",
+ "generated_at_utc": "2026-12-04T06:17:46+00:00"
 }

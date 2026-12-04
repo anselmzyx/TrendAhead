@@ -1,197 +1,198 @@
 {
- "title": "Howard Warren Buffett",
- "slug": "howard-warren-buffett",
- "score": 44,
+ "title": "Jason Momoa",
+ "slug": "jason-momoa",
+ "score": 28,
  "status": "Breaking out",
- "change_percent": 9055,
- "growth_ratio": 91.63,
- "recent_avg": 35430,
- "baseline_avg": 387,
- "explanation": "Attention is 92\u00d7 its 30-day baseline.",
+ "change_percent": 167,
+ "growth_ratio": 2.67,
+ "recent_avg": 20219,
+ "baseline_avg": 7582,
+ "explanation": "Attention is 2.7\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 35043,
- "latest": 93476,
+ "abs_change": 12637,
+ "latest": 44517,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.251,
   "anomaly": 1.0,
-  "persistence": 0.4,
+  "persistence": 0.2,
   "momentum": 0.933,
-  "volume": 0.775,
-  "spike_quality": 0.577
+  "volume": 0.653,
+  "spike_quality": 0.801
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 35,430 views/day over the last 3 days (30-day baseline: 387)."
+  "Averaging 20,219 views/day over the last 3 days (30-day baseline: 7,582)."
  ],
  "history": [
   {
-   "date": "2026-10-24",
-   "views": 275
-  },
-  {
    "date": "2026-10-25",
-   "views": 270
+   "views": 12116
   },
   {
    "date": "2026-10-26",
-   "views": 338
+   "views": 9118
   },
   {
    "date": "2026-10-27",
-   "views": 447
+   "views": 8750
   },
   {
    "date": "2026-10-28",
-   "views": 266
+   "views": 8130
   },
   {
    "date": "2026-10-29",
-   "views": 228
+   "views": 7214
   },
   {
    "date": "2026-10-30",
-   "views": 306
+   "views": 6473
   },
   {
    "date": "2026-10-31",
-   "views": 321
+   "views": 8112
   },
   {
    "date": "2026-11-01",
-   "views": 365
+   "views": 9506
   },
   {
    "date": "2026-11-02",
-   "views": 330
+   "views": 8660
   },
   {
    "date": "2026-11-03",
-   "views": 319
+   "views": 6457
   },
   {
    "date": "2026-11-04",
-   "views": 240
+   "views": 7821
   },
   {
    "date": "2026-11-05",
-   "views": 297
+   "views": 6757
   },
   {
    "date": "2026-11-06",
-   "views": 264
+   "views": 7733
   },
   {
    "date": "2026-11-07",
-   "views": 292
+   "views": 9461
   },
   {
    "date": "2026-11-08",
-   "views": 268
+   "views": 8752
   },
   {
    "date": "2026-11-09",
-   "views": 321
+   "views": 7226
   },
   {
    "date": "2026-11-10",
-   "views": 383
+   "views": 7168
   },
   {
    "date": "2026-11-11",
-   "views": 338
+   "views": 6818
   },
   {
    "date": "2026-11-12",
-   "views": 378
+   "views": 7224
   },
   {
    "date": "2026-11-13",
-   "views": 317
+   "views": 9392
   },
   {
    "date": "2026-11-14",
-   "views": 371
+   "views": 9971
   },
   {
    "date": "2026-11-15",
-   "views": 287
+   "views": 8622
   },
   {
    "date": "2026-11-16",
-   "views": 552
+   "views": 8287
   },
   {
    "date": "2026-11-17",
-   "views": 706
+   "views": 8907
   },
   {
    "date": "2026-11-18",
-   "views": 373
+   "views": 6766
   },
   {
    "date": "2026-11-19",
-   "views": 275
+   "views": 6336
   },
   {
    "date": "2026-11-20",
-   "views": 278
+   "views": 6003
   },
   {
    "date": "2026-11-21",
-   "views": 420
+   "views": 7027
   },
   {
    "date": "2026-11-22",
-   "views": 1224
+   "views": 7289
   },
   {
    "date": "2026-11-23",
-   "views": 706
+   "views": 6357
   },
   {
    "date": "2026-11-24",
-   "views": 379
+   "views": 5670
   },
   {
    "date": "2026-11-25",
-   "views": 241
+   "views": 5657
   },
   {
    "date": "2026-11-26",
-   "views": 295
+   "views": 6360
   },
   {
    "date": "2026-11-27",
-   "views": 340
+   "views": 6514
   },
   {
    "date": "2026-11-28",
-   "views": 293
+   "views": 8247
   },
   {
    "date": "2026-11-29",
-   "views": 427
+   "views": 8981
   },
   {
    "date": "2026-11-30",
-   "views": 302
+   "views": 7480
   },
   {
    "date": "2026-12-01",
-   "views": 12511
+   "views": 7340
   },
   {
    "date": "2026-12-02",
-   "views": 93476
+   "views": 8800
+  },
+  {
+   "date": "2026-12-03",
+   "views": 44517
   }
  ],
- "wikipedia_title": "Howard_Warren_Buffett",
+ "wikipedia_title": "Jason_Momoa",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-02",
- "generated_at_utc": "2026-12-03T05:31:16+00:00"
+ "data_through": "2026-12-03",
+ "generated_at_utc": "2026-12-04T06:17:46+00:00"
 }

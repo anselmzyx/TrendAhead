@@ -1,38 +1,33 @@
 {
  "title": "Patricia Haines",
  "slug": "patricia-haines",
- "score": 61,
- "status": "Breaking out",
- "change_percent": 26360,
- "growth_ratio": 264.62,
- "recent_avg": 148972,
- "baseline_avg": 563,
- "explanation": "Attention is 265\u00d7 its 30-day baseline.",
+ "score": 29,
+ "status": "Peaked / fading",
+ "change_percent": 30131,
+ "growth_ratio": 302.49,
+ "recent_avg": 168990,
+ "baseline_avg": 559,
+ "explanation": "Attention surged to 302\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 148409,
- "latest": 228938,
+ "abs_change": 168431,
+ "latest": 60536,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
+  "persistence": 0.52,
+  "momentum": 0.359,
   "volume": 1.0,
-  "spike_quality": 0.786
+  "spike_quality": 0.453
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 148,972 views/day over the last 3 days (30-day baseline: 563)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 168,990 views/day over the last 3 days (30-day baseline: 559)."
  ],
  "history": [
-  {
-   "date": "2026-10-24",
-   "views": 635
-  },
   {
    "date": "2026-10-25",
    "views": 677
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-02",
    "views": 228938
+  },
+  {
+   "date": "2026-12-03",
+   "views": 60536
   }
  ],
  "wikipedia_title": "Patricia_Haines",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-02",
- "generated_at_utc": "2026-12-03T05:31:16+00:00"
+ "data_through": "2026-12-03",
+ "generated_at_utc": "2026-12-04T06:17:46+00:00"
 }

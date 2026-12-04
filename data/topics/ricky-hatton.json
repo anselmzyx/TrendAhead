@@ -1,197 +1,196 @@
 {
- "title": "Star Wars: Starfighter",
- "slug": "star-wars-starfighter",
- "score": 30,
- "status": "Peaked / fading",
- "change_percent": 2709,
- "growth_ratio": 28.09,
- "recent_avg": 92252,
- "baseline_avg": 3284,
- "explanation": "Attention surged to 28\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Ricky Hatton",
+ "slug": "ricky-hatton",
+ "score": 36,
+ "status": "Breaking out",
+ "change_percent": 932,
+ "growth_ratio": 10.32,
+ "recent_avg": 25168,
+ "baseline_avg": 2438,
+ "explanation": "Attention is 10\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 88968,
- "latest": 38114,
+ "abs_change": 22730,
+ "latest": 68842,
  "components": {
-  "acceleration": 0.853,
+  "acceleration": 0.597,
   "anomaly": 1.0,
   "persistence": 0.52,
-  "momentum": 0.391,
-  "volume": 0.982,
-  "spike_quality": 0.502
+  "momentum": 0.8,
+  "volume": 0.7,
+  "spike_quality": 0.633
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 92,252 views/day over the last 3 days (30-day baseline: 3,284)."
+  "Averaging 25,168 views/day over the last 3 days (30-day baseline: 2,438)."
  ],
  "history": [
   {
-   "date": "2026-10-24",
-   "views": 4032
-  },
-  {
    "date": "2026-10-25",
-   "views": 3552
+   "views": 1115
   },
   {
    "date": "2026-10-26",
-   "views": 3411
+   "views": 1138
   },
   {
    "date": "2026-10-27",
-   "views": 3332
+   "views": 998
   },
   {
    "date": "2026-10-28",
-   "views": 3833
+   "views": 1236
   },
   {
    "date": "2026-10-29",
-   "views": 3055
+   "views": 1181
   },
   {
    "date": "2026-10-30",
-   "views": 2753
+   "views": 1164
   },
   {
    "date": "2026-10-31",
-   "views": 2814
+   "views": 1379
   },
   {
    "date": "2026-11-01",
-   "views": 3100
+   "views": 1272
   },
   {
    "date": "2026-11-02",
-   "views": 2983
+   "views": 1250
   },
   {
    "date": "2026-11-03",
-   "views": 2672
+   "views": 1210
   },
   {
    "date": "2026-11-04",
-   "views": 2369
+   "views": 1001
   },
   {
    "date": "2026-11-05",
-   "views": 3616
+   "views": 1085
   },
   {
    "date": "2026-11-06",
-   "views": 3010
+   "views": 993
   },
   {
    "date": "2026-11-07",
-   "views": 3294
+   "views": 1456
   },
   {
    "date": "2026-11-08",
-   "views": 3135
+   "views": 1346
   },
   {
    "date": "2026-11-09",
-   "views": 3281
+   "views": 1968
   },
   {
    "date": "2026-11-10",
-   "views": 2910
+   "views": 2435
   },
   {
    "date": "2026-11-11",
-   "views": 2974
+   "views": 2358
   },
   {
    "date": "2026-11-12",
-   "views": 3767
+   "views": 1973
   },
   {
    "date": "2026-11-13",
-   "views": 3981
+   "views": 2222
   },
   {
    "date": "2026-11-14",
-   "views": 3586
+   "views": 2161
   },
   {
    "date": "2026-11-15",
-   "views": 4444
+   "views": 9697
   },
   {
    "date": "2026-11-16",
-   "views": 4012
+   "views": 3972
   },
   {
    "date": "2026-11-17",
-   "views": 3686
+   "views": 2893
   },
   {
    "date": "2026-11-18",
-   "views": 3028
+   "views": 1973
   },
   {
    "date": "2026-11-19",
-   "views": 2806
+   "views": 2446
   },
   {
    "date": "2026-11-20",
-   "views": 2837
+   "views": 2699
   },
   {
    "date": "2026-11-21",
-   "views": 3138
+   "views": 1935
   },
   {
    "date": "2026-11-22",
-   "views": 3431
+   "views": 2530
   },
   {
    "date": "2026-11-23",
-   "views": 3413
+   "views": 3038
   },
   {
    "date": "2026-11-24",
-   "views": 3247
+   "views": 2425
   },
   {
    "date": "2026-11-25",
-   "views": 2997
+   "views": 1751
   },
   {
    "date": "2026-11-26",
-   "views": 3294
+   "views": 1463
   },
   {
    "date": "2026-11-27",
-   "views": 3104
+   "views": 2957
   },
   {
    "date": "2026-11-28",
-   "views": 3185
+   "views": 2587
   },
   {
    "date": "2026-11-29",
-   "views": 4408
+   "views": 2272
   },
   {
    "date": "2026-11-30",
-   "views": 118726
+   "views": 5768
   },
   {
    "date": "2026-12-01",
-   "views": 119915
+   "views": 4357
   },
   {
    "date": "2026-12-02",
-   "views": 38114
+   "views": 2305
+  },
+  {
+   "date": "2026-12-03",
+   "views": 68842
   }
  ],
- "wikipedia_title": "Star_Wars:_Starfighter",
+ "wikipedia_title": "Ricky_Hatton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-02",
- "generated_at_utc": "2026-12-03T05:31:16+00:00"
+ "data_through": "2026-12-03",
+ "generated_at_utc": "2026-12-04T06:17:46+00:00"
 }

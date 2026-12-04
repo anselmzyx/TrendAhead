@@ -1,196 +1,197 @@
 {
- "title": "Voltron (film)",
- "slug": "voltron-film",
- "score": 36,
- "status": "Elevated",
- "change_percent": 4058,
- "growth_ratio": 41.59,
- "recent_avg": 42864,
- "baseline_avg": 1031,
- "explanation": "Attention is 42\u00d7 its 30-day baseline.",
+ "title": "Prairie madness",
+ "slug": "prairie-madness",
+ "score": 41,
+ "status": "Breaking out",
+ "change_percent": 53095,
+ "growth_ratio": 532.99,
+ "recent_avg": 117560,
+ "baseline_avg": 221,
+ "explanation": "Attention is 533\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 41833,
- "latest": 40555,
+ "abs_change": 117339,
+ "latest": 352365,
  "components": {
-  "acceleration": 0.953,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.555,
-  "volume": 0.816,
-  "spike_quality": 0.577
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 1.0,
+  "spike_quality": 0.502
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 42,864 views/day over the last 3 days (30-day baseline: 1,031)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 117,560 views/day over the last 3 days (30-day baseline: 221)."
  ],
  "history": [
   {
-   "date": "2026-10-24",
-   "views": 816
-  },
-  {
    "date": "2026-10-25",
-   "views": 868
+   "views": 545
   },
   {
    "date": "2026-10-26",
-   "views": 797
+   "views": 211
   },
   {
    "date": "2026-10-27",
-   "views": 738
+   "views": 195
   },
   {
    "date": "2026-10-28",
-   "views": 714
+   "views": 268
   },
   {
    "date": "2026-10-29",
-   "views": 695
+   "views": 549
   },
   {
    "date": "2026-10-30",
-   "views": 649
+   "views": 281
   },
   {
    "date": "2026-10-31",
-   "views": 634
+   "views": 222
   },
   {
    "date": "2026-11-01",
-   "views": 693
+   "views": 234
   },
   {
    "date": "2026-11-02",
-   "views": 749
+   "views": 213
   },
   {
    "date": "2026-11-03",
-   "views": 810
+   "views": 331
   },
   {
    "date": "2026-11-04",
-   "views": 747
+   "views": 279
   },
   {
    "date": "2026-11-05",
-   "views": 770
+   "views": 232
   },
   {
    "date": "2026-11-06",
-   "views": 734
+   "views": 289
   },
   {
    "date": "2026-11-07",
-   "views": 878
+   "views": 262
   },
   {
    "date": "2026-11-08",
-   "views": 844
+   "views": 363
   },
   {
    "date": "2026-11-09",
-   "views": 1018
+   "views": 313
   },
   {
    "date": "2026-11-10",
-   "views": 994
+   "views": 358
   },
   {
    "date": "2026-11-11",
-   "views": 1091
+   "views": 308
   },
   {
    "date": "2026-11-12",
-   "views": 1070
+   "views": 265
   },
   {
    "date": "2026-11-13",
-   "views": 956
+   "views": 214
   },
   {
    "date": "2026-11-14",
-   "views": 1008
+   "views": 284
   },
   {
    "date": "2026-11-15",
-   "views": 1048
+   "views": 222
   },
   {
    "date": "2026-11-16",
-   "views": 1928
+   "views": 212
   },
   {
    "date": "2026-11-17",
-   "views": 2256
+   "views": 185
   },
   {
    "date": "2026-11-18",
-   "views": 1544
+   "views": 142
   },
   {
    "date": "2026-11-19",
-   "views": 1261
+   "views": 161
   },
   {
    "date": "2026-11-20",
-   "views": 1089
+   "views": 202
   },
   {
    "date": "2026-11-21",
-   "views": 1042
+   "views": 122
   },
   {
    "date": "2026-11-22",
-   "views": 1041
+   "views": 146
   },
   {
    "date": "2026-11-23",
-   "views": 948
+   "views": 117
   },
   {
    "date": "2026-11-24",
-   "views": 963
+   "views": 166
   },
   {
    "date": "2026-11-25",
-   "views": 869
+   "views": 145
   },
   {
    "date": "2026-11-26",
-   "views": 951
+   "views": 114
   },
   {
    "date": "2026-11-27",
-   "views": 1132
+   "views": 190
   },
   {
    "date": "2026-11-28",
-   "views": 982
+   "views": 176
   },
   {
    "date": "2026-11-29",
-   "views": 869
+   "views": 216
   },
   {
    "date": "2026-11-30",
-   "views": 19455
+   "views": 156
   },
   {
    "date": "2026-12-01",
-   "views": 68583
+   "views": 153
   },
   {
    "date": "2026-12-02",
-   "views": 40555
+   "views": 163
+  },
+  {
+   "date": "2026-12-03",
+   "views": 352365
   }
  ],
- "wikipedia_title": "Voltron_(film)",
+ "wikipedia_title": "Prairie_madness",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-02",
- "generated_at_utc": "2026-12-03T05:31:16+00:00"
+ "data_through": "2026-12-03",
+ "generated_at_utc": "2026-12-04T06:17:46+00:00"
 }

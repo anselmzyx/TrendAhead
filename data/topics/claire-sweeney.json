@@ -1,196 +1,198 @@
 {
- "title": "The Great Escaper",
- "slug": "the-great-escaper",
- "score": 46,
- "status": "Breaking out",
- "change_percent": 13247,
- "growth_ratio": 133.49,
- "recent_avg": 52587,
- "baseline_avg": 394,
- "explanation": "Attention is 133\u00d7 its 30-day baseline.",
+ "title": "Claire Sweeney",
+ "slug": "claire-sweeney",
+ "score": 30,
+ "status": "Building",
+ "change_percent": 334,
+ "growth_ratio": 4.34,
+ "recent_avg": 42044,
+ "baseline_avg": 9693,
+ "explanation": "Attention is 4.3\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 52193,
- "latest": 72264,
+ "abs_change": 32351,
+ "latest": 78023,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
+  "acceleration": 0.375,
+  "anomaly": 0.321,
   "persistence": 0.52,
-  "momentum": 0.644,
-  "volume": 0.86,
-  "spike_quality": 0.699
+  "momentum": 0.867,
+  "volume": 0.812,
+  "spike_quality": 0.834
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Averaging 52,587 views/day over the last 3 days (30-day baseline: 394)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 42,044 views/day over the last 3 days (30-day baseline: 9,693)."
  ],
  "history": [
   {
-   "date": "2026-10-24",
-   "views": 451
-  },
-  {
    "date": "2026-10-25",
-   "views": 381
+   "views": 225
   },
   {
    "date": "2026-10-26",
-   "views": 347
+   "views": 280
   },
   {
    "date": "2026-10-27",
-   "views": 304
+   "views": 277
   },
   {
    "date": "2026-10-28",
-   "views": 265
+   "views": 699
   },
   {
    "date": "2026-10-29",
-   "views": 276
+   "views": 258
   },
   {
    "date": "2026-10-30",
-   "views": 368
+   "views": 300
   },
   {
    "date": "2026-10-31",
-   "views": 375
+   "views": 1326
   },
   {
    "date": "2026-11-01",
-   "views": 460
+   "views": 378
   },
   {
    "date": "2026-11-02",
-   "views": 347
+   "views": 4289
   },
   {
    "date": "2026-11-03",
-   "views": 320
+   "views": 2135
   },
   {
    "date": "2026-11-04",
-   "views": 262
+   "views": 780
   },
   {
    "date": "2026-11-05",
-   "views": 292
+   "views": 621
   },
   {
    "date": "2026-11-06",
-   "views": 319
+   "views": 511
   },
   {
    "date": "2026-11-07",
-   "views": 495
+   "views": 547
   },
   {
    "date": "2026-11-08",
-   "views": 540
+   "views": 566
   },
   {
    "date": "2026-11-09",
-   "views": 382
+   "views": 718
   },
   {
    "date": "2026-11-10",
-   "views": 295
+   "views": 2938
   },
   {
    "date": "2026-11-11",
-   "views": 338
+   "views": 7180
   },
   {
    "date": "2026-11-12",
-   "views": 298
+   "views": 3315
   },
   {
    "date": "2026-11-13",
-   "views": 360
+   "views": 2077
   },
   {
    "date": "2026-11-14",
-   "views": 432
+   "views": 1961
   },
   {
    "date": "2026-11-15",
-   "views": 464
+   "views": 3043
   },
   {
    "date": "2026-11-16",
-   "views": 322
+   "views": 42842
   },
   {
    "date": "2026-11-17",
-   "views": 431
+   "views": 29781
   },
   {
    "date": "2026-11-18",
-   "views": 343
+   "views": 13666
   },
   {
    "date": "2026-11-19",
-   "views": 297
+   "views": 13858
   },
   {
    "date": "2026-11-20",
-   "views": 316
+   "views": 13600
   },
   {
    "date": "2026-11-21",
-   "views": 454
+   "views": 12683
   },
   {
    "date": "2026-11-22",
-   "views": 488
+   "views": 11887
   },
   {
    "date": "2026-11-23",
-   "views": 351
+   "views": 25965
   },
   {
    "date": "2026-11-24",
-   "views": 405
+   "views": 21128
   },
   {
    "date": "2026-11-25",
-   "views": 292
+   "views": 11261
   },
   {
    "date": "2026-11-26",
-   "views": 353
+   "views": 7007
   },
   {
    "date": "2026-11-27",
-   "views": 582
+   "views": 20952
   },
   {
    "date": "2026-11-28",
-   "views": 574
+   "views": 15561
   },
   {
    "date": "2026-11-29",
-   "views": 631
+   "views": 9694
   },
   {
    "date": "2026-11-30",
-   "views": 549
+   "views": 9851
   },
   {
    "date": "2026-12-01",
-   "views": 84948
+   "views": 31730
   },
   {
    "date": "2026-12-02",
-   "views": 72264
+   "views": 16378
+  },
+  {
+   "date": "2026-12-03",
+   "views": 78023
   }
  ],
- "wikipedia_title": "The_Great_Escaper",
+ "wikipedia_title": "Claire_Sweeney",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-02",
- "generated_at_utc": "2026-12-03T05:31:16+00:00"
+ "data_through": "2026-12-03",
+ "generated_at_utc": "2026-12-04T06:17:46+00:00"
 }

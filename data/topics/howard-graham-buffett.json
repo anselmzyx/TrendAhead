@@ -1,37 +1,34 @@
 {
  "title": "Howard Graham Buffett",
  "slug": "howard-graham-buffett",
- "score": 48,
- "status": "Breaking out",
- "change_percent": 8083,
- "growth_ratio": 81.79,
- "recent_avg": 75283,
- "baseline_avg": 920,
- "explanation": "Attention is 82\u00d7 its 30-day baseline.",
+ "score": 23,
+ "status": "Peaked / fading",
+ "change_percent": 9989,
+ "growth_ratio": 100.93,
+ "recent_avg": 92512,
+ "baseline_avg": 917,
+ "explanation": "Attention surged to 101\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 74363,
- "latest": 198497,
+ "abs_change": 91595,
+ "latest": 52273,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.938,
-  "spike_quality": 0.578
+  "persistence": 0.52,
+  "momentum": 0.358,
+  "volume": 0.983,
+  "spike_quality": 0.302
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 75,283 views/day over the last 3 days (30-day baseline: 920)."
+  "Interest has stayed elevated for more than one day.",
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 92,512 views/day over the last 3 days (30-day baseline: 917)."
  ],
  "history": [
-  {
-   "date": "2026-10-24",
-   "views": 769
-  },
   {
    "date": "2026-10-25",
    "views": 721
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-02",
    "views": 198497
+  },
+  {
+   "date": "2026-12-03",
+   "views": 52273
   }
  ],
  "wikipedia_title": "Howard_Graham_Buffett",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-02",
- "generated_at_utc": "2026-12-03T05:31:16+00:00"
+ "data_through": "2026-12-03",
+ "generated_at_utc": "2026-12-04T06:17:46+00:00"
 }

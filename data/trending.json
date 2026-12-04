@@ -2,25 +2,272 @@
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
  "experimental": true,
- "data_through": "2026-12-02",
- "generated_at_utc": "2026-12-03T05:31:16+00:00",
+ "data_through": "2026-12-03",
+ "generated_at_utc": "2026-12-04T06:17:46+00:00",
  "topics": [
   {
    "rank": 1,
-   "title": "Patricia Haines",
-   "slug": "patricia-haines",
-   "score": 61,
+   "title": "Chi McBride",
+   "slug": "chi-mcbride",
+   "score": 55,
    "status": "Breaking out",
-   "change_percent": 26360,
-   "growth_ratio": 264.62,
-   "recent_avg": 148972,
-   "baseline_avg": 563,
-   "explanation": "Attention is 265\u00d7 its 30-day baseline.",
+   "change_percent": 18127,
+   "growth_ratio": 182.31,
+   "recent_avg": 150922,
+   "baseline_avg": 828,
+   "explanation": "Attention is 182\u00d7 its 30-day baseline.",
    "discovery": [
     "new entrant"
    ],
    "sparkline": [
-    767,
+    651,
+    758,
+    917,
+    770,
+    706,
+    781,
+    652,
+    709,
+    794,
+    997,
+    783,
+    912,
+    100372,
+    351483
+   ]
+  },
+  {
+   "rank": 2,
+   "title": "Behemoth!",
+   "slug": "behemoth",
+   "score": 48,
+   "status": "Building",
+   "change_percent": 219,
+   "growth_ratio": 3.19,
+   "recent_avg": 21911,
+   "baseline_avg": 6871,
+   "explanation": "Attention is 3.2\u00d7 its 30-day baseline.",
+   "discovery": [
+    "improver"
+   ],
+   "sparkline": [
+    7218,
+    7767,
+    9209,
+    7451,
+    9841,
+    7825,
+    9898,
+    11098,
+    11862,
+    15518,
+    15610,
+    17335,
+    22918,
+    25479
+   ]
+  },
+  {
+   "rank": 3,
+   "title": "Prairie madness",
+   "slug": "prairie-madness",
+   "score": 41,
+   "status": "Breaking out",
+   "change_percent": 53095,
+   "growth_ratio": 532.99,
+   "recent_avg": 117560,
+   "baseline_avg": 221,
+   "explanation": "Attention is 533\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    202,
+    122,
+    146,
+    117,
+    166,
+    145,
+    114,
+    190,
+    176,
+    216,
+    156,
+    153,
+    163,
+    352365
+   ]
+  },
+  {
+   "rank": 4,
+   "title": "Sam Lloyd",
+   "slug": "sam-lloyd",
+   "score": 41,
+   "status": "Breaking out",
+   "change_percent": 1380,
+   "growth_ratio": 14.8,
+   "recent_avg": 23551,
+   "baseline_avg": 1591,
+   "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    725,
+    689,
+    715,
+    659,
+    2621,
+    1570,
+    816,
+    740,
+    794,
+    776,
+    3300,
+    4282,
+    3769,
+    62601
+   ]
+  },
+  {
+   "rank": 5,
+   "title": "John Wayne",
+   "slug": "john-wayne",
+   "score": 40,
+   "status": "Elevated",
+   "change_percent": 952,
+   "growth_ratio": 10.52,
+   "recent_avg": 57028,
+   "baseline_avg": 5420,
+   "explanation": "Attention is 11\u00d7 its 30-day baseline.",
+   "discovery": [
+    "improver"
+   ],
+   "sparkline": [
+    3865,
+    5099,
+    4265,
+    4360,
+    3785,
+    4029,
+    4142,
+    5472,
+    6283,
+    10003,
+    21513,
+    40921,
+    83731,
+    46432
+   ]
+  },
+  {
+   "rank": 6,
+   "title": "Ricky Hatton",
+   "slug": "ricky-hatton",
+   "score": 36,
+   "status": "Breaking out",
+   "change_percent": 932,
+   "growth_ratio": 10.32,
+   "recent_avg": 25168,
+   "baseline_avg": 2438,
+   "explanation": "Attention is 10\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    2699,
+    1935,
+    2530,
+    3038,
+    2425,
+    1751,
+    1463,
+    2957,
+    2587,
+    2272,
+    5768,
+    4357,
+    2305,
+    68842
+   ]
+  },
+  {
+   "rank": 7,
+   "title": "Alan Ritchson",
+   "slug": "alan-ritchson",
+   "score": 35,
+   "status": "Building",
+   "change_percent": 119,
+   "growth_ratio": 2.19,
+   "recent_avg": 26213,
+   "baseline_avg": 11944,
+   "explanation": "Attention is 2.2\u00d7 its 30-day baseline.",
+   "discovery": [
+    "improver"
+   ],
+   "sparkline": [
+    10151,
+    12755,
+    14633,
+    11177,
+    10665,
+    10174,
+    11195,
+    12459,
+    17058,
+    19729,
+    13800,
+    11842,
+    24960,
+    41837
+   ]
+  },
+  {
+   "rank": 8,
+   "title": "Claire Sweeney",
+   "slug": "claire-sweeney",
+   "score": 30,
+   "status": "Building",
+   "change_percent": 334,
+   "growth_ratio": 4.34,
+   "recent_avg": 42044,
+   "baseline_avg": 9693,
+   "explanation": "Attention is 4.3\u00d7 its 30-day baseline.",
+   "discovery": [
+    "improver"
+   ],
+   "sparkline": [
+    13600,
+    12683,
+    11887,
+    25965,
+    21128,
+    11261,
+    7007,
+    20952,
+    15561,
+    9694,
+    9851,
+    31730,
+    16378,
+    78023
+   ]
+  },
+  {
+   "rank": 9,
+   "title": "Patricia Haines",
+   "slug": "patricia-haines",
+   "score": 29,
+   "status": "Peaked / fading",
+   "change_percent": 30131,
+   "growth_ratio": 302.49,
+   "recent_avg": 168990,
+   "baseline_avg": 559,
+   "explanation": "Attention surged to 302\u00d7 its 30-day baseline but has fallen back from its peak.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
     537,
     972,
     735,
@@ -33,25 +280,87 @@
     637,
     481,
     217496,
-    228938
+    228938,
+    60536
    ]
   },
   {
-   "rank": 2,
-   "title": "Shakira Caine",
-   "slug": "shakira-caine",
-   "score": 55,
+   "rank": 10,
+   "title": "Lisa Bonet",
+   "slug": "lisa-bonet",
+   "score": 29,
    "status": "Breaking out",
-   "change_percent": 47086,
-   "growth_ratio": 471.49,
-   "recent_avg": 263768,
-   "baseline_avg": 559,
-   "explanation": "Attention is 471\u00d7 its 30-day baseline.",
+   "change_percent": 345,
+   "growth_ratio": 4.45,
+   "recent_avg": 24814,
+   "baseline_avg": 5579,
+   "explanation": "Attention is 4.5\u00d7 its 30-day baseline.",
    "discovery": [
     "new entrant"
    ],
    "sparkline": [
-    1122,
+    4516,
+    6258,
+    5287,
+    4353,
+    3986,
+    4286,
+    4508,
+    4392,
+    5889,
+    6576,
+    5372,
+    5019,
+    7306,
+    62118
+   ]
+  },
+  {
+   "rank": 11,
+   "title": "Arnold Schwarzenegger",
+   "slug": "arnold-schwarzenegger",
+   "score": 29,
+   "status": "Breaking out",
+   "change_percent": 100,
+   "growth_ratio": 2.0,
+   "recent_avg": 34662,
+   "baseline_avg": 17321,
+   "explanation": "Attention is 2.0\u00d7 its 30-day baseline.",
+   "discovery": [
+    "improver"
+   ],
+   "sparkline": [
+    12733,
+    18141,
+    15491,
+    13334,
+    14296,
+    12550,
+    18516,
+    18730,
+    18046,
+    19741,
+    16599,
+    16861,
+    40873,
+    46253
+   ]
+  },
+  {
+   "rank": 12,
+   "title": "Shakira Caine",
+   "slug": "shakira-caine",
+   "score": 28,
+   "status": "Peaked / fading",
+   "change_percent": 57440,
+   "growth_ratio": 575.19,
+   "recent_avg": 320497,
+   "baseline_avg": 557,
+   "explanation": "Attention surged to 575\u00d7 its 30-day baseline but has fallen back from its peak.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
     515,
     622,
     628,
@@ -64,317 +373,8 @@
     642,
     447,
     225760,
-    565097
-   ]
-  },
-  {
-   "rank": 3,
-   "title": "Huw Edwards",
-   "slug": "huw-edwards",
-   "score": 54,
-   "status": "Elevated",
-   "change_percent": 1247,
-   "growth_ratio": 13.47,
-   "recent_avg": 77201,
-   "baseline_avg": 5733,
-   "explanation": "Attention is 13\u00d7 its 30-day baseline.",
-   "discovery": [
-    "improver"
-   ],
-   "sparkline": [
-    833,
-    1086,
-    1147,
-    1021,
-    1013,
-    1092,
-    794,
-    25659,
-    31135,
-    22000,
-    32372,
-    58556,
-    93825,
-    79222
-   ]
-  },
-  {
-   "rank": 4,
-   "title": "Warren Buffett",
-   "slug": "warren-buffett",
-   "score": 51,
-   "status": "Breaking out",
-   "change_percent": 12134,
-   "growth_ratio": 122.34,
-   "recent_avg": 749186,
-   "baseline_avg": 6124,
-   "explanation": "Attention is 122\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    5648,
-    5309,
-    5316,
-    6920,
-    6971,
-    5670,
-    4662,
-    5500,
-    5424,
-    4769,
-    5986,
-    5046,
-    339423,
-    1903088
-   ]
-  },
-  {
-   "rank": 5,
-   "title": "Susan Buffett",
-   "slug": "susan-buffett",
-   "score": 49,
-   "status": "Breaking out",
-   "change_percent": 11045,
-   "growth_ratio": 111.48,
-   "recent_avg": 91722,
-   "baseline_avg": 823,
-   "explanation": "Attention is 111\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    667,
-    608,
-    836,
-    1118,
-    916,
-    670,
-    522,
-    613,
-    565,
-    548,
-    830,
-    617,
-    30144,
-    244405
-   ]
-  },
-  {
-   "rank": 6,
-   "title": "Howard Graham Buffett",
-   "slug": "howard-graham-buffett",
-   "score": 48,
-   "status": "Breaking out",
-   "change_percent": 8083,
-   "growth_ratio": 81.79,
-   "recent_avg": 75283,
-   "baseline_avg": 920,
-   "explanation": "Attention is 82\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    601,
-    562,
-    1125,
-    3568,
-    1937,
-    866,
-    643,
-    727,
-    888,
-    690,
-    885,
-    585,
-    26767,
-    198497
-   ]
-  },
-  {
-   "rank": 7,
-   "title": "Berkshire Hathaway",
-   "slug": "berkshire-hathaway",
-   "score": 48,
-   "status": "Breaking out",
-   "change_percent": 2707,
-   "growth_ratio": 28.07,
-   "recent_avg": 71636,
-   "baseline_avg": 2552,
-   "explanation": "Attention is 28\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    2415,
-    2498,
-    2203,
-    2390,
-    2794,
-    2751,
-    2227,
-    2194,
-    2062,
-    2036,
-    2048,
-    2326,
-    27724,
-    184857
-   ]
-  },
-  {
-   "rank": 8,
-   "title": "Susan Alice Buffett",
-   "slug": "susan-alice-buffett",
-   "score": 47,
-   "status": "Breaking out",
-   "change_percent": 12737,
-   "growth_ratio": 128.24,
-   "recent_avg": 61233,
-   "baseline_avg": 477,
-   "explanation": "Attention is 128\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    366,
-    367,
-    452,
-    969,
-    686,
-    389,
-    315,
-    438,
-    439,
-    370,
-    606,
-    361,
-    21029,
-    162308
-   ]
-  },
-  {
-   "rank": 9,
-   "title": "Peter Buffett",
-   "slug": "peter-buffett",
-   "score": 46,
-   "status": "Breaking out",
-   "change_percent": 11355,
-   "growth_ratio": 114.47,
-   "recent_avg": 53378,
-   "baseline_avg": 466,
-   "explanation": "Attention is 114\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    329,
-    338,
-    439,
-    940,
-    668,
-    441,
-    356,
-    411,
-    399,
-    348,
-    537,
-    368,
-    17880,
-    141885
-   ]
-  },
-  {
-   "rank": 10,
-   "title": "The Great Escaper",
-   "slug": "the-great-escaper",
-   "score": 46,
-   "status": "Breaking out",
-   "change_percent": 13247,
-   "growth_ratio": 133.49,
-   "recent_avg": 52587,
-   "baseline_avg": 394,
-   "explanation": "Attention is 133\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    297,
-    316,
-    454,
-    488,
-    351,
-    405,
-    292,
-    353,
-    582,
-    574,
-    631,
-    549,
-    84948,
-    72264
-   ]
-  },
-  {
-   "rank": 11,
-   "title": "2026 UK Championship",
-   "slug": "2026-uk-championship",
-   "score": 46,
-   "status": "Building",
-   "change_percent": 554,
-   "growth_ratio": 6.54,
-   "recent_avg": 20555,
-   "baseline_avg": 3144,
-   "explanation": "Attention is 6.5\u00d7 its 30-day baseline.",
-   "discovery": [
-    "improver"
-   ],
-   "sparkline": [
-    1571,
-    1686,
-    2810,
-    4724,
-    5557,
-    6499,
-    7373,
-    10344,
-    7489,
-    12772,
-    17708,
-    19768,
-    18912,
-    22984
-   ]
-  },
-  {
-   "rank": 12,
-   "title": "Jose Chameleone",
-   "slug": "jose-chameleone",
-   "score": 45,
-   "status": "Breaking out",
-   "change_percent": 31717,
-   "growth_ratio": 299.08,
-   "recent_avg": 29908,
-   "baseline_avg": 94,
-   "explanation": "Attention is 299\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    86,
-    80,
-    63,
-    68,
-    70,
-    92,
-    162,
-    155,
-    187,
-    149,
-    100,
-    84,
-    19508,
-    70132
+    565097,
+    170634
    ]
   }
  ]
