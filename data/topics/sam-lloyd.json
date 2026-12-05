@@ -2,36 +2,31 @@
  "title": "Sam Lloyd",
  "slug": "sam-lloyd",
  "score": 41,
- "status": "Breaking out",
- "change_percent": 1380,
- "growth_ratio": 14.8,
- "recent_avg": 23551,
- "baseline_avg": 1591,
- "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+ "status": "Elevated",
+ "change_percent": 2097,
+ "growth_ratio": 21.97,
+ "recent_avg": 37168,
+ "baseline_avg": 1692,
+ "explanation": "Attention is 22\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 21960,
- "latest": 62601,
+ "abs_change": 35476,
+ "latest": 45133,
  "components": {
-  "acceleration": 0.689,
-  "anomaly": 0.949,
-  "persistence": 0.72,
-  "momentum": 0.867,
-  "volume": 0.686,
-  "spike_quality": 0.604
+  "acceleration": 0.79,
+  "anomaly": 1.0,
+  "persistence": 0.84,
+  "momentum": 0.566,
+  "volume": 0.785,
+  "spike_quality": 0.641
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 23,551 views/day over the last 3 days (30-day baseline: 1,591)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Averaging 37,168 views/day over the last 3 days (30-day baseline: 1,692)."
  ],
  "history": [
-  {
-   "date": "2026-10-25",
-   "views": 782
-  },
   {
    "date": "2026-10-26",
    "views": 1109
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-03",
    "views": 62601
+  },
+  {
+   "date": "2026-12-04",
+   "views": 45133
   }
  ],
  "wikipedia_title": "Sam_Lloyd",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

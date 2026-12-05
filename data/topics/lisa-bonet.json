@@ -1,38 +1,34 @@
 {
  "title": "Lisa Bonet",
  "slug": "lisa-bonet",
- "score": 29,
+ "score": 48,
  "status": "Breaking out",
- "change_percent": 345,
- "growth_ratio": 4.45,
- "recent_avg": 24814,
- "baseline_avg": 5579,
- "explanation": "Attention is 4.5\u00d7 its 30-day baseline.",
+ "change_percent": 858,
+ "growth_ratio": 9.58,
+ "recent_avg": 52241,
+ "baseline_avg": 5455,
+ "explanation": "Attention is 9.6\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 19235,
- "latest": 62118,
+ "abs_change": 46786,
+ "latest": 87300,
  "components": {
-  "acceleration": 0.381,
+  "acceleration": 0.578,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.697,
-  "spike_quality": 0.709
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.859,
+  "spike_quality": 0.8
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 24,814 views/day over the last 3 days (30-day baseline: 5,579)."
+  "Averaging 52,241 views/day over the last 3 days (30-day baseline: 5,455)."
  ],
  "history": [
-  {
-   "date": "2026-10-25",
-   "views": 6177
-  },
   {
    "date": "2026-10-26",
    "views": 5087
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-03",
    "views": 62118
+  },
+  {
+   "date": "2026-12-04",
+   "views": 87300
   }
  ],
  "wikipedia_title": "Lisa_Bonet",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

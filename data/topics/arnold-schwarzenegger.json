@@ -1,38 +1,33 @@
 {
  "title": "Arnold Schwarzenegger",
  "slug": "arnold-schwarzenegger",
- "score": 29,
- "status": "Breaking out",
- "change_percent": 100,
- "growth_ratio": 2.0,
- "recent_avg": 34662,
- "baseline_avg": 17321,
- "explanation": "Attention is 2.0\u00d7 its 30-day baseline.",
+ "score": 34,
+ "status": "Building",
+ "change_percent": 148,
+ "growth_ratio": 2.48,
+ "recent_avg": 43040,
+ "baseline_avg": 17384,
+ "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 17341,
- "latest": 46253,
+ "abs_change": 25656,
+ "latest": 41995,
  "components": {
-  "acceleration": 0.177,
-  "anomaly": 0.505,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.77,
-  "spike_quality": 0.931
+  "acceleration": 0.232,
+  "anomaly": 0.753,
+  "persistence": 0.52,
+  "momentum": 0.745,
+  "volume": 0.817,
+  "spike_quality": 0.903
  },
  "why": [
   "Recent attention is close to this topic's usual level.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 34,662 views/day over the last 3 days (30-day baseline: 17,321)."
+  "Averaging 43,040 views/day over the last 3 days (30-day baseline: 17,384)."
  ],
  "history": [
-  {
-   "date": "2026-10-25",
-   "views": 12929
-  },
   {
    "date": "2026-10-26",
    "views": 10894
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-03",
    "views": 46253
+  },
+  {
+   "date": "2026-12-04",
+   "views": 41995
   }
  ],
  "wikipedia_title": "Arnold_Schwarzenegger",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

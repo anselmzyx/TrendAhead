@@ -1,198 +1,198 @@
 {
- "title": "Behemoth!",
- "slug": "behemoth",
- "score": 48,
- "status": "Building",
- "change_percent": 219,
- "growth_ratio": 3.19,
- "recent_avg": 21911,
- "baseline_avg": 6871,
- "explanation": "Attention is 3.2\u00d7 its 30-day baseline.",
+ "title": "Maatrubhumi: May War Rest in Peace",
+ "slug": "maatrubhumi-may-war-rest-in-peace",
+ "score": 58,
+ "status": "Breaking out",
+ "change_percent": 705,
+ "growth_ratio": 8.05,
+ "recent_avg": 68121,
+ "baseline_avg": 8465,
+ "explanation": "Attention is 8.1\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 15040,
- "latest": 25479,
+ "abs_change": 59656,
+ "latest": 162602,
  "components": {
-  "acceleration": 0.296,
-  "anomaly": 0.405,
-  "persistence": 1.0,
+  "acceleration": 0.533,
+  "anomaly": 1.0,
+  "persistence": 0.84,
   "momentum": 1.0,
-  "volume": 0.67,
-  "spike_quality": 0.959
+  "volume": 0.917,
+  "spike_quality": 0.719
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 21,911 views/day over the last 3 days (30-day baseline: 6,871)."
+  "Averaging 68,121 views/day over the last 3 days (30-day baseline: 8,465)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 2216
-  },
-  {
    "date": "2026-10-26",
-   "views": 2344
+   "views": 1388
   },
   {
    "date": "2026-10-27",
-   "views": 1910
+   "views": 1422
   },
   {
    "date": "2026-10-28",
-   "views": 7179
+   "views": 1332
   },
   {
    "date": "2026-10-29",
-   "views": 5900
+   "views": 1059
   },
   {
    "date": "2026-10-30",
-   "views": 3438
+   "views": 1085
   },
   {
    "date": "2026-10-31",
-   "views": 2938
+   "views": 1371
   },
   {
    "date": "2026-11-01",
-   "views": 3247
+   "views": 1361
   },
   {
    "date": "2026-11-02",
-   "views": 2617
+   "views": 1565
   },
   {
    "date": "2026-11-03",
-   "views": 2188
+   "views": 1390
   },
   {
    "date": "2026-11-04",
-   "views": 1726
+   "views": 3729
   },
   {
    "date": "2026-11-05",
-   "views": 1842
+   "views": 3461
   },
   {
    "date": "2026-11-06",
-   "views": 1884
+   "views": 15207
   },
   {
    "date": "2026-11-07",
-   "views": 2232
+   "views": 14437
   },
   {
    "date": "2026-11-08",
-   "views": 2560
+   "views": 7783
   },
   {
    "date": "2026-11-09",
-   "views": 4812
+   "views": 6776
   },
   {
    "date": "2026-11-10",
-   "views": 7532
+   "views": 15878
   },
   {
    "date": "2026-11-11",
-   "views": 5893
+   "views": 23214
   },
   {
    "date": "2026-11-12",
-   "views": 5409
+   "views": 11891
   },
   {
    "date": "2026-11-13",
-   "views": 5942
+   "views": 7754
   },
   {
    "date": "2026-11-14",
-   "views": 5815
+   "views": 5809
   },
   {
    "date": "2026-11-15",
-   "views": 6661
+   "views": 5188
   },
   {
    "date": "2026-11-16",
-   "views": 6348
+   "views": 4507
   },
   {
    "date": "2026-11-17",
-   "views": 10210
+   "views": 4011
   },
   {
    "date": "2026-11-18",
-   "views": 8432
+   "views": 4773
   },
   {
    "date": "2026-11-19",
-   "views": 7475
+   "views": 6258
   },
   {
    "date": "2026-11-20",
-   "views": 7218
+   "views": 7170
   },
   {
    "date": "2026-11-21",
-   "views": 7767
+   "views": 9532
   },
   {
    "date": "2026-11-22",
-   "views": 9209
+   "views": 7790
   },
   {
    "date": "2026-11-23",
-   "views": 7451
+   "views": 6207
   },
   {
    "date": "2026-11-24",
-   "views": 9841
+   "views": 5589
   },
   {
    "date": "2026-11-25",
-   "views": 7825
+   "views": 5910
   },
   {
    "date": "2026-11-26",
-   "views": 9898
+   "views": 5924
   },
   {
    "date": "2026-11-27",
-   "views": 11098
+   "views": 6126
   },
   {
    "date": "2026-11-28",
-   "views": 11862
+   "views": 8259
   },
   {
    "date": "2026-11-29",
-   "views": 15518
+   "views": 19981
   },
   {
    "date": "2026-11-30",
-   "views": 15610
+   "views": 15114
   },
   {
    "date": "2026-12-01",
-   "views": 17335
+   "views": 12717
   },
   {
    "date": "2026-12-02",
-   "views": 22918
+   "views": 15881
   },
   {
    "date": "2026-12-03",
-   "views": 25479
+   "views": 25880
+  },
+  {
+   "date": "2026-12-04",
+   "views": 162602
   }
  ],
- "wikipedia_title": "Behemoth!",
+ "wikipedia_title": "Maatrubhumi:_May_War_Rest_in_Peace",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

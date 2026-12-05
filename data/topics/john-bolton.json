@@ -1,198 +1,197 @@
 {
- "title": "Susan Buffett",
- "slug": "susan-buffett",
- "score": 25,
- "status": "Peaked / fading",
- "change_percent": 14017,
- "growth_ratio": 141.26,
- "recent_avg": 116325,
- "baseline_avg": 824,
- "explanation": "Attention surged to 141\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "John Bolton",
+ "slug": "john-bolton",
+ "score": 37,
+ "status": "Breaking out",
+ "change_percent": 2961,
+ "growth_ratio": 30.63,
+ "recent_avg": 19284,
+ "baseline_avg": 630,
+ "explanation": "Attention is 31\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 115501,
- "latest": 74425,
+ "abs_change": 18654,
+ "latest": 56193,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.875,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.383,
-  "volume": 1.0,
-  "spike_quality": 0.33
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.643,
+  "spike_quality": 0.53
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 116,325 views/day over the last 3 days (30-day baseline: 824)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 19,284 views/day over the last 3 days (30-day baseline: 630)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 522
-  },
-  {
    "date": "2026-10-26",
-   "views": 504
+   "views": 567
   },
   {
    "date": "2026-10-27",
-   "views": 504
+   "views": 545
   },
   {
    "date": "2026-10-28",
-   "views": 481
+   "views": 852
   },
   {
    "date": "2026-10-29",
-   "views": 500
+   "views": 496
   },
   {
    "date": "2026-10-30",
-   "views": 637
+   "views": 447
   },
   {
    "date": "2026-10-31",
-   "views": 594
+   "views": 498
   },
   {
    "date": "2026-11-01",
-   "views": 903
+   "views": 433
   },
   {
    "date": "2026-11-02",
-   "views": 704
+   "views": 851
   },
   {
    "date": "2026-11-03",
-   "views": 635
+   "views": 1312
   },
   {
    "date": "2026-11-04",
-   "views": 451
+   "views": 1409
   },
   {
    "date": "2026-11-05",
-   "views": 609
+   "views": 1057
   },
   {
    "date": "2026-11-06",
-   "views": 530
+   "views": 1107
   },
   {
    "date": "2026-11-07",
-   "views": 599
+   "views": 872
   },
   {
    "date": "2026-11-08",
-   "views": 639
+   "views": 921
   },
   {
    "date": "2026-11-09",
-   "views": 1092
+   "views": 863
   },
   {
    "date": "2026-11-10",
-   "views": 916
+   "views": 711
   },
   {
    "date": "2026-11-11",
-   "views": 771
+   "views": 759
   },
   {
    "date": "2026-11-12",
-   "views": 1139
+   "views": 612
   },
   {
    "date": "2026-11-13",
-   "views": 959
+   "views": 430
   },
   {
    "date": "2026-11-14",
-   "views": 971
+   "views": 557
   },
   {
    "date": "2026-11-15",
-   "views": 738
+   "views": 458
   },
   {
    "date": "2026-11-16",
-   "views": 1823
+   "views": 435
   },
   {
    "date": "2026-11-17",
-   "views": 1746
+   "views": 533
   },
   {
    "date": "2026-11-18",
-   "views": 970
-  },
-  {
-   "date": "2026-11-19",
-   "views": 667
-  },
-  {
-   "date": "2026-11-20",
-   "views": 608
-  },
-  {
-   "date": "2026-11-21",
-   "views": 836
-  },
-  {
-   "date": "2026-11-22",
-   "views": 1118
-  },
-  {
-   "date": "2026-11-23",
-   "views": 916
-  },
-  {
-   "date": "2026-11-24",
-   "views": 670
-  },
-  {
-   "date": "2026-11-25",
-   "views": 522
-  },
-  {
-   "date": "2026-11-26",
-   "views": 613
-  },
-  {
-   "date": "2026-11-27",
-   "views": 565
-  },
-  {
-   "date": "2026-11-28",
    "views": 548
   },
   {
+   "date": "2026-11-19",
+   "views": 683
+  },
+  {
+   "date": "2026-11-20",
+   "views": 726
+  },
+  {
+   "date": "2026-11-21",
+   "views": 438
+  },
+  {
+   "date": "2026-11-22",
+   "views": 463
+  },
+  {
+   "date": "2026-11-23",
+   "views": 404
+  },
+  {
+   "date": "2026-11-24",
+   "views": 341
+  },
+  {
+   "date": "2026-11-25",
+   "views": 375
+  },
+  {
+   "date": "2026-11-26",
+   "views": 338
+  },
+  {
+   "date": "2026-11-27",
+   "views": 338
+  },
+  {
+   "date": "2026-11-28",
+   "views": 322
+  },
+  {
    "date": "2026-11-29",
-   "views": 830
+   "views": 318
   },
   {
    "date": "2026-11-30",
-   "views": 617
+   "views": 331
   },
   {
    "date": "2026-12-01",
-   "views": 30144
+   "views": 377
   },
   {
    "date": "2026-12-02",
-   "views": 244405
+   "views": 648
   },
   {
    "date": "2026-12-03",
-   "views": 74425
+   "views": 1012
+  },
+  {
+   "date": "2026-12-04",
+   "views": 56193
   }
  ],
- "wikipedia_title": "Susan_Buffett",
+ "wikipedia_title": "John_Bolton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

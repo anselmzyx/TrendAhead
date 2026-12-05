@@ -1,38 +1,34 @@
 {
  "title": "Zendaya",
  "slug": "zendaya",
- "score": 26,
- "status": "Breaking out",
- "change_percent": 92,
- "growth_ratio": 1.92,
- "recent_avg": 32961,
- "baseline_avg": 17131,
- "explanation": "Recent attention is +92% vs its 30-day baseline.",
+ "score": 43,
+ "status": "Building",
+ "change_percent": 157,
+ "growth_ratio": 2.57,
+ "recent_avg": 44029,
+ "baseline_avg": 17144,
+ "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 15830,
- "latest": 42955,
+ "abs_change": 26885,
+ "latest": 49570,
  "components": {
-  "acceleration": 0.167,
-  "anomaly": 0.399,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.759,
+  "acceleration": 0.241,
+  "anomaly": 0.678,
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.822,
   "spike_quality": 0.949
  },
  "why": [
   "Recent attention is close to this topic's usual level.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 32,961 views/day over the last 3 days (30-day baseline: 17,131)."
+  "Averaging 44,029 views/day over the last 3 days (30-day baseline: 17,144)."
  ],
  "history": [
-  {
-   "date": "2026-10-25",
-   "views": 18783
-  },
   {
    "date": "2026-10-26",
    "views": 16044
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-03",
    "views": 42955
+  },
+  {
+   "date": "2026-12-04",
+   "views": 49570
   }
  ],
  "wikipedia_title": "Zendaya",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

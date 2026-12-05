@@ -1,198 +1,197 @@
 {
- "title": "Charlie Munger",
- "slug": "charlie-munger",
- "score": 27,
- "status": "Peaked / fading",
- "change_percent": 4078,
- "growth_ratio": 41.76,
- "recent_avg": 46707,
- "baseline_avg": 1118,
- "explanation": "Attention surged to 42\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Johnson Wen",
+ "slug": "johnson-wen",
+ "score": 33,
+ "status": "Breaking out",
+ "change_percent": 93143,
+ "growth_ratio": 214.46,
+ "recent_avg": 21446,
+ "baseline_avg": 23,
+ "explanation": "Attention is 214\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 45589,
- "latest": 37361,
+ "abs_change": 21423,
+ "latest": 64311,
  "components": {
-  "acceleration": 0.954,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.445,
-  "volume": 0.835,
-  "spike_quality": 0.422
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 0.666,
+  "spike_quality": 0.501
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 46,707 views/day over the last 3 days (30-day baseline: 1,118)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 21,446 views/day over the last 3 days (30-day baseline: 23)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 754
-  },
-  {
    "date": "2026-10-26",
-   "views": 928
+   "views": 19
   },
   {
    "date": "2026-10-27",
-   "views": 919
+   "views": 38
   },
   {
    "date": "2026-10-28",
-   "views": 940
+   "views": 23
   },
   {
    "date": "2026-10-29",
-   "views": 1081
+   "views": 29
   },
   {
    "date": "2026-10-30",
-   "views": 1067
+   "views": 24
   },
   {
    "date": "2026-10-31",
-   "views": 876
+   "views": 9
   },
   {
    "date": "2026-11-01",
-   "views": 807
+   "views": 22
   },
   {
    "date": "2026-11-02",
-   "views": 958
+   "views": 19
   },
   {
    "date": "2026-11-03",
-   "views": 1056
+   "views": 19
   },
   {
    "date": "2026-11-04",
-   "views": 858
+   "views": 20
   },
   {
    "date": "2026-11-05",
-   "views": 1028
+   "views": 18
   },
   {
    "date": "2026-11-06",
-   "views": 1226
+   "views": 13
   },
   {
    "date": "2026-11-07",
-   "views": 968
+   "views": 11
   },
   {
    "date": "2026-11-08",
-   "views": 864
+   "views": 13
   },
   {
    "date": "2026-11-09",
-   "views": 1328
+   "views": 15
   },
   {
    "date": "2026-11-10",
-   "views": 1355
+   "views": 19
   },
   {
    "date": "2026-11-11",
-   "views": 1150
+   "views": 33
   },
   {
    "date": "2026-11-12",
-   "views": 1621
+   "views": 21
   },
   {
    "date": "2026-11-13",
-   "views": 1312
+   "views": 29
   },
   {
    "date": "2026-11-14",
-   "views": 1281
+   "views": 103
   },
   {
    "date": "2026-11-15",
-   "views": 1239
+   "views": 34
   },
   {
    "date": "2026-11-16",
-   "views": 1283
+   "views": 17
   },
   {
    "date": "2026-11-17",
-   "views": 1130
+   "views": 30
   },
   {
    "date": "2026-11-18",
-   "views": 973
+   "views": 51
   },
   {
    "date": "2026-11-19",
-   "views": 908
+   "views": 18
   },
   {
    "date": "2026-11-20",
-   "views": 845
+   "views": 15
   },
   {
    "date": "2026-11-21",
-   "views": 814
+   "views": 19
   },
   {
    "date": "2026-11-22",
-   "views": 1028
+   "views": 11
   },
   {
    "date": "2026-11-23",
-   "views": 1154
+   "views": 29
   },
   {
    "date": "2026-11-24",
-   "views": 1010
+   "views": 8
   },
   {
    "date": "2026-11-25",
-   "views": 1038
+   "views": 10
   },
   {
    "date": "2026-11-26",
-   "views": 821
+   "views": 21
   },
   {
    "date": "2026-11-27",
-   "views": 1151
+   "views": 17
   },
   {
    "date": "2026-11-28",
-   "views": 1306
+   "views": 17
   },
   {
    "date": "2026-11-29",
-   "views": 1449
+   "views": 23
   },
   {
    "date": "2026-11-30",
-   "views": 1591
+   "views": 12
   },
   {
    "date": "2026-12-01",
-   "views": 11381
+   "views": 17
   },
   {
    "date": "2026-12-02",
-   "views": 91378
+   "views": 12
   },
   {
    "date": "2026-12-03",
-   "views": 37361
+   "views": 15
+  },
+  {
+   "date": "2026-12-04",
+   "views": 64311
   }
  ],
- "wikipedia_title": "Charlie_Munger",
+ "wikipedia_title": "Johnson_Wen",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

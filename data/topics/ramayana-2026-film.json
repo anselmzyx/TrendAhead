@@ -1,197 +1,197 @@
 {
- "title": "Prairie madness",
- "slug": "prairie-madness",
- "score": 41,
- "status": "Breaking out",
- "change_percent": 53095,
- "growth_ratio": 532.99,
- "recent_avg": 117560,
- "baseline_avg": 221,
- "explanation": "Attention is 533\u00d7 its 30-day baseline.",
+ "title": "Ramayana (2026 film)",
+ "slug": "ramayana-2026-film",
+ "score": 62,
+ "status": "Elevated",
+ "change_percent": 2749,
+ "growth_ratio": 28.49,
+ "recent_avg": 73541,
+ "baseline_avg": 2581,
+ "explanation": "Attention is 28\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 117339,
- "latest": 352365,
+ "abs_change": 70960,
+ "latest": 107289,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 1.0,
-  "spike_quality": 0.502
+  "acceleration": 0.856,
+  "anomaly": 0.675,
+  "persistence": 0.84,
+  "momentum": 0.8,
+  "volume": 0.933,
+  "spike_quality": 0.868
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 117,560 views/day over the last 3 days (30-day baseline: 221)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 73,541 views/day over the last 3 days (30-day baseline: 2,581)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 545
-  },
-  {
    "date": "2026-10-26",
-   "views": 211
+   "views": 47
   },
   {
    "date": "2026-10-27",
-   "views": 195
+   "views": 58
   },
   {
    "date": "2026-10-28",
-   "views": 268
+   "views": 78
   },
   {
    "date": "2026-10-29",
-   "views": 549
+   "views": 76
   },
   {
    "date": "2026-10-30",
-   "views": 281
+   "views": 66
   },
   {
    "date": "2026-10-31",
-   "views": 222
+   "views": 82
   },
   {
    "date": "2026-11-01",
-   "views": 234
+   "views": 87
   },
   {
    "date": "2026-11-02",
-   "views": 213
+   "views": 72
   },
   {
    "date": "2026-11-03",
-   "views": 331
+   "views": 102
   },
   {
    "date": "2026-11-04",
-   "views": 279
+   "views": 120
   },
   {
    "date": "2026-11-05",
-   "views": 232
+   "views": 418
   },
   {
    "date": "2026-11-06",
-   "views": 289
+   "views": 422
   },
   {
    "date": "2026-11-07",
-   "views": 262
+   "views": 333
   },
   {
    "date": "2026-11-08",
-   "views": 363
+   "views": 378
   },
   {
    "date": "2026-11-09",
-   "views": 313
+   "views": 446
   },
   {
    "date": "2026-11-10",
-   "views": 358
+   "views": 414
   },
   {
    "date": "2026-11-11",
-   "views": 308
+   "views": 381
   },
   {
    "date": "2026-11-12",
-   "views": 265
+   "views": 335
   },
   {
    "date": "2026-11-13",
-   "views": 214
+   "views": 300
   },
   {
    "date": "2026-11-14",
-   "views": 284
+   "views": 340
   },
   {
    "date": "2026-11-15",
-   "views": 222
+   "views": 328
   },
   {
    "date": "2026-11-16",
-   "views": 212
+   "views": 273
   },
   {
    "date": "2026-11-17",
-   "views": 185
+   "views": 200
   },
   {
    "date": "2026-11-18",
-   "views": 142
+   "views": 201
   },
   {
    "date": "2026-11-19",
-   "views": 161
+   "views": 187
   },
   {
    "date": "2026-11-20",
-   "views": 202
-  },
-  {
-   "date": "2026-11-21",
-   "views": 122
-  },
-  {
-   "date": "2026-11-22",
-   "views": 146
-  },
-  {
-   "date": "2026-11-23",
-   "views": 117
-  },
-  {
-   "date": "2026-11-24",
-   "views": 166
-  },
-  {
-   "date": "2026-11-25",
-   "views": 145
-  },
-  {
-   "date": "2026-11-26",
-   "views": 114
-  },
-  {
-   "date": "2026-11-27",
-   "views": 190
-  },
-  {
-   "date": "2026-11-28",
-   "views": 176
-  },
-  {
-   "date": "2026-11-29",
-   "views": 216
-  },
-  {
-   "date": "2026-11-30",
-   "views": 156
-  },
-  {
-   "date": "2026-12-01",
    "views": 153
   },
   {
+   "date": "2026-11-21",
+   "views": 158
+  },
+  {
+   "date": "2026-11-22",
+   "views": 372
+  },
+  {
+   "date": "2026-11-23",
+   "views": 549
+  },
+  {
+   "date": "2026-11-24",
+   "views": 461
+  },
+  {
+   "date": "2026-11-25",
+   "views": 407
+  },
+  {
+   "date": "2026-11-26",
+   "views": 375
+  },
+  {
+   "date": "2026-11-27",
+   "views": 365
+  },
+  {
+   "date": "2026-11-28",
+   "views": 332
+  },
+  {
+   "date": "2026-11-29",
+   "views": 373
+  },
+  {
+   "date": "2026-11-30",
+   "views": 10277
+  },
+  {
+   "date": "2026-12-01",
+   "views": 58365
+  },
+  {
    "date": "2026-12-02",
-   "views": 163
+   "views": 58018
   },
   {
    "date": "2026-12-03",
-   "views": 352365
+   "views": 55317
+  },
+  {
+   "date": "2026-12-04",
+   "views": 107289
   }
  ],
- "wikipedia_title": "Prairie_madness",
+ "wikipedia_title": "Ramayana_(2026_film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

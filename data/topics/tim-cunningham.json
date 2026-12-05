@@ -1,198 +1,196 @@
 {
- "title": "Warren Buffett",
- "slug": "warren-buffett",
- "score": 23,
- "status": "Peaked / fading",
- "change_percent": 14669,
- "growth_ratio": 147.68,
- "recent_avg": 903544,
- "baseline_avg": 6118,
- "explanation": "Attention surged to 148\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Tim Cunningham",
+ "slug": "tim-cunningham",
+ "score": 35,
+ "status": "Elevated",
+ "change_percent": 311112,
+ "growth_ratio": 248.97,
+ "recent_avg": 24897,
+ "baseline_avg": 8,
+ "explanation": "Attention is 249\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 897426,
- "latest": 468121,
+ "abs_change": 24889,
+ "latest": 29347,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
   "persistence": 0.52,
-  "momentum": 0.348,
-  "volume": 1.0,
-  "spike_quality": 0.3
+  "momentum": 0.602,
+  "volume": 0.698,
+  "spike_quality": 0.576
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 903,544 views/day over the last 3 days (30-day baseline: 6,118)."
+  "Averaging 24,897 views/day over the last 3 days (30-day baseline: 8)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 4013
-  },
-  {
    "date": "2026-10-26",
-   "views": 4175
+   "views": 1
   },
   {
    "date": "2026-10-27",
-   "views": 4268
+   "views": 5
   },
   {
    "date": "2026-10-28",
-   "views": 4591
+   "views": 4
   },
   {
    "date": "2026-10-29",
-   "views": 4802
+   "views": 5
   },
   {
    "date": "2026-10-30",
-   "views": 5293
+   "views": 2
   },
   {
    "date": "2026-10-31",
-   "views": 5204
+   "views": 5
   },
   {
    "date": "2026-11-01",
-   "views": 6122
+   "views": 4
   },
   {
    "date": "2026-11-02",
-   "views": 6088
+   "views": 6
   },
   {
    "date": "2026-11-03",
-   "views": 5418
+   "views": 4
   },
   {
    "date": "2026-11-04",
-   "views": 5167
+   "views": 3
   },
   {
    "date": "2026-11-05",
-   "views": 5618
+   "views": 5
   },
   {
    "date": "2026-11-06",
-   "views": 4892
+   "views": 5
   },
   {
    "date": "2026-11-07",
-   "views": 4777
+   "views": 2
   },
   {
    "date": "2026-11-08",
-   "views": 4807
+   "views": 3
   },
   {
    "date": "2026-11-09",
-   "views": 7060
+   "views": 4
   },
   {
    "date": "2026-11-10",
-   "views": 7051
+   "views": 5
   },
   {
    "date": "2026-11-11",
-   "views": 6256
+   "views": 9
   },
   {
    "date": "2026-11-12",
-   "views": 8571
+   "views": 8
   },
   {
    "date": "2026-11-13",
-   "views": 7574
+   "views": 4
   },
   {
    "date": "2026-11-14",
-   "views": 6634
+   "views": 6
   },
   {
    "date": "2026-11-15",
-   "views": 5238
+   "views": 4
   },
   {
    "date": "2026-11-16",
-   "views": 8625
+   "views": 2
   },
   {
    "date": "2026-11-17",
-   "views": 10178
+   "views": 7
   },
   {
    "date": "2026-11-18",
-   "views": 6252
+   "views": 2
   },
   {
    "date": "2026-11-19",
-   "views": 5648
+   "views": 9
   },
   {
    "date": "2026-11-20",
-   "views": 5309
+   "views": 2
   },
   {
    "date": "2026-11-21",
-   "views": 5316
+   "views": 29
   },
   {
    "date": "2026-11-22",
-   "views": 6920
+   "views": 4
   },
   {
    "date": "2026-11-23",
-   "views": 6971
+   "views": 0
   },
   {
    "date": "2026-11-24",
-   "views": 5670
+   "views": 50
   },
   {
    "date": "2026-11-25",
-   "views": 4662
+   "views": 20
   },
   {
    "date": "2026-11-26",
-   "views": 5500
+   "views": 15
   },
   {
    "date": "2026-11-27",
-   "views": 5424
+   "views": 15
   },
   {
    "date": "2026-11-28",
-   "views": 4769
+   "views": 8
   },
   {
    "date": "2026-11-29",
-   "views": 5986
+   "views": 6
   },
   {
    "date": "2026-11-30",
-   "views": 5046
+   "views": 6
   },
   {
    "date": "2026-12-01",
-   "views": 339423
+   "views": 9
   },
   {
    "date": "2026-12-02",
-   "views": 1903088
+   "views": 1490
   },
   {
    "date": "2026-12-03",
-   "views": 468121
+   "views": 43855
+  },
+  {
+   "date": "2026-12-04",
+   "views": 29347
   }
  ],
- "wikipedia_title": "Warren_Buffett",
+ "wikipedia_title": "Tim_Cunningham",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

@@ -1,36 +1,32 @@
 {
  "title": "Ricky Hatton",
  "slug": "ricky-hatton",
- "score": 36,
- "status": "Breaking out",
- "change_percent": 932,
- "growth_ratio": 10.32,
- "recent_avg": 25168,
- "baseline_avg": 2438,
- "explanation": "Attention is 10\u00d7 its 30-day baseline.",
+ "score": 35,
+ "status": "Elevated",
+ "change_percent": 1446,
+ "growth_ratio": 15.46,
+ "recent_avg": 39282,
+ "baseline_avg": 2541,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 22730,
- "latest": 68842,
+ "abs_change": 36741,
+ "latest": 46699,
  "components": {
-  "acceleration": 0.597,
+  "acceleration": 0.7,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.8,
-  "volume": 0.7,
-  "spike_quality": 0.633
+  "persistence": 0.64,
+  "momentum": 0.54,
+  "volume": 0.797,
+  "spike_quality": 0.62
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Averaging 25,168 views/day over the last 3 days (30-day baseline: 2,438)."
+  "Averaging 39,282 views/day over the last 3 days (30-day baseline: 2,541)."
  ],
  "history": [
-  {
-   "date": "2026-10-25",
-   "views": 1115
-  },
   {
    "date": "2026-10-26",
    "views": 1138
@@ -186,11 +182,15 @@
   {
    "date": "2026-12-03",
    "views": 68842
+  },
+  {
+   "date": "2026-12-04",
+   "views": 46699
   }
  ],
  "wikipedia_title": "Ricky_Hatton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

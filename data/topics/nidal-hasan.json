@@ -1,197 +1,197 @@
 {
- "title": "Patricia Haines",
- "slug": "patricia-haines",
- "score": 29,
- "status": "Peaked / fading",
- "change_percent": 30131,
- "growth_ratio": 302.49,
- "recent_avg": 168990,
- "baseline_avg": 559,
- "explanation": "Attention surged to 302\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Nidal Hasan",
+ "slug": "nidal-hasan",
+ "score": 50,
+ "status": "Elevated",
+ "change_percent": 987,
+ "growth_ratio": 10.87,
+ "recent_avg": 63905,
+ "baseline_avg": 5878,
+ "explanation": "Attention is 11\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 168431,
- "latest": 60536,
+ "abs_change": 58027,
+ "latest": 83110,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.359,
-  "volume": 1.0,
-  "spike_quality": 0.453
+  "acceleration": 0.61,
+  "anomaly": 0.849,
+  "persistence": 0.84,
+  "momentum": 0.663,
+  "volume": 0.903,
+  "spike_quality": 0.813
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 168,990 views/day over the last 3 days (30-day baseline: 559)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 63,905 views/day over the last 3 days (30-day baseline: 5,878)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 677
-  },
-  {
    "date": "2026-10-26",
-   "views": 578
+   "views": 5260
   },
   {
    "date": "2026-10-27",
-   "views": 363
+   "views": 4630
   },
   {
    "date": "2026-10-28",
-   "views": 426
+   "views": 4335
   },
   {
    "date": "2026-10-29",
-   "views": 477
+   "views": 4312
   },
   {
    "date": "2026-10-30",
-   "views": 399
+   "views": 3938
   },
   {
    "date": "2026-10-31",
-   "views": 610
+   "views": 3201
   },
   {
    "date": "2026-11-01",
-   "views": 491
+   "views": 3090
   },
   {
    "date": "2026-11-02",
-   "views": 356
+   "views": 3464
   },
   {
    "date": "2026-11-03",
-   "views": 412
+   "views": 3516
   },
   {
    "date": "2026-11-04",
-   "views": 404
+   "views": 4276
   },
   {
    "date": "2026-11-05",
-   "views": 402
+   "views": 6592
   },
   {
    "date": "2026-11-06",
-   "views": 395
+   "views": 5444
   },
   {
    "date": "2026-11-07",
-   "views": 808
+   "views": 3945
   },
   {
    "date": "2026-11-08",
-   "views": 767
+   "views": 3455
   },
   {
    "date": "2026-11-09",
-   "views": 598
+   "views": 3752
   },
   {
    "date": "2026-11-10",
-   "views": 446
+   "views": 3763
   },
   {
    "date": "2026-11-11",
-   "views": 398
+   "views": 3171
   },
   {
    "date": "2026-11-12",
-   "views": 390
+   "views": 6157
   },
   {
    "date": "2026-11-13",
-   "views": 437
+   "views": 8255
   },
   {
    "date": "2026-11-14",
-   "views": 663
+   "views": 4012
   },
   {
    "date": "2026-11-15",
-   "views": 683
+   "views": 3416
   },
   {
    "date": "2026-11-16",
-   "views": 531
+   "views": 3605
   },
   {
    "date": "2026-11-17",
-   "views": 670
+   "views": 3287
   },
   {
    "date": "2026-11-18",
-   "views": 521
+   "views": 3113
   },
   {
    "date": "2026-11-19",
-   "views": 767
+   "views": 2848
   },
   {
    "date": "2026-11-20",
-   "views": 537
+   "views": 3200
   },
   {
    "date": "2026-11-21",
-   "views": 972
+   "views": 2968
   },
   {
    "date": "2026-11-22",
-   "views": 735
+   "views": 2424
   },
   {
    "date": "2026-11-23",
-   "views": 484
+   "views": 2530
   },
   {
    "date": "2026-11-24",
-   "views": 616
+   "views": 2832
   },
   {
    "date": "2026-11-25",
-   "views": 386
+   "views": 9364
   },
   {
    "date": "2026-11-26",
-   "views": 489
+   "views": 4762
   },
   {
    "date": "2026-11-27",
-   "views": 530
+   "views": 4040
   },
   {
    "date": "2026-11-28",
-   "views": 754
+   "views": 3514
   },
   {
    "date": "2026-11-29",
-   "views": 637
+   "views": 6155
   },
   {
    "date": "2026-11-30",
-   "views": 481
+   "views": 20457
   },
   {
    "date": "2026-12-01",
-   "views": 217496
+   "views": 38018
   },
   {
    "date": "2026-12-02",
-   "views": 228938
+   "views": 14433
   },
   {
    "date": "2026-12-03",
-   "views": 60536
+   "views": 94171
+  },
+  {
+   "date": "2026-12-04",
+   "views": 83110
   }
  ],
- "wikipedia_title": "Patricia_Haines",
+ "wikipedia_title": "Nidal_Hasan",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

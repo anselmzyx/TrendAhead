@@ -1,197 +1,198 @@
 {
- "title": "Chi McBride",
- "slug": "chi-mcbride",
- "score": 55,
+ "title": "John Kennedy (Louisiana politician)",
+ "slug": "john-kennedy-louisiana-politician",
+ "score": 45,
  "status": "Breaking out",
- "change_percent": 18127,
- "growth_ratio": 182.31,
- "recent_avg": 150922,
- "baseline_avg": 828,
- "explanation": "Attention is 182\u00d7 its 30-day baseline.",
+ "change_percent": 656,
+ "growth_ratio": 7.56,
+ "recent_avg": 57482,
+ "baseline_avg": 7600,
+ "explanation": "Attention is 7.6\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 150094,
- "latest": 351483,
+ "abs_change": 49882,
+ "latest": 106377,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.517,
   "anomaly": 1.0,
   "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.634
+  "volume": 0.88,
+  "spike_quality": 0.75
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 150,922 views/day over the last 3 days (30-day baseline: 828)."
+  "Averaging 57,482 views/day over the last 3 days (30-day baseline: 7,600)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 1051
-  },
-  {
    "date": "2026-10-26",
-   "views": 1037
+   "views": 2263
   },
   {
    "date": "2026-10-27",
-   "views": 1096
+   "views": 2207
   },
   {
    "date": "2026-10-28",
-   "views": 953
+   "views": 2267
   },
   {
    "date": "2026-10-29",
-   "views": 862
+   "views": 2427
   },
   {
    "date": "2026-10-30",
-   "views": 858
+   "views": 2339
   },
   {
    "date": "2026-10-31",
-   "views": 1016
+   "views": 2719
   },
   {
    "date": "2026-11-01",
-   "views": 945
+   "views": 2563
   },
   {
    "date": "2026-11-02",
-   "views": 868
+   "views": 3183
   },
   {
    "date": "2026-11-03",
-   "views": 862
+   "views": 4238
   },
   {
    "date": "2026-11-04",
-   "views": 762
+   "views": 17425
   },
   {
    "date": "2026-11-05",
-   "views": 703
+   "views": 12897
   },
   {
    "date": "2026-11-06",
-   "views": 807
+   "views": 10343
   },
   {
    "date": "2026-11-07",
-   "views": 888
+   "views": 8522
   },
   {
    "date": "2026-11-08",
-   "views": 921
+   "views": 6070
   },
   {
    "date": "2026-11-09",
-   "views": 1017
+   "views": 5701
   },
   {
    "date": "2026-11-10",
-   "views": 818
+   "views": 6493
   },
   {
    "date": "2026-11-11",
-   "views": 852
+   "views": 5540
   },
   {
    "date": "2026-11-12",
-   "views": 812
+   "views": 11830
   },
   {
    "date": "2026-11-13",
-   "views": 832
+   "views": 17661
   },
   {
    "date": "2026-11-14",
-   "views": 882
+   "views": 11248
   },
   {
    "date": "2026-11-15",
-   "views": 958
+   "views": 7063
   },
   {
    "date": "2026-11-16",
-   "views": 942
+   "views": 7213
   },
   {
    "date": "2026-11-17",
-   "views": 868
+   "views": 6240
   },
   {
    "date": "2026-11-18",
-   "views": 843
+   "views": 6780
   },
   {
    "date": "2026-11-19",
-   "views": 737
+   "views": 6117
   },
   {
    "date": "2026-11-20",
-   "views": 651
+   "views": 5879
   },
   {
    "date": "2026-11-21",
-   "views": 758
+   "views": 4153
   },
   {
    "date": "2026-11-22",
-   "views": 917
+   "views": 13853
   },
   {
    "date": "2026-11-23",
-   "views": 770
+   "views": 11428
   },
   {
    "date": "2026-11-24",
-   "views": 706
+   "views": 9397
   },
   {
    "date": "2026-11-25",
-   "views": 781
+   "views": 7114
   },
   {
    "date": "2026-11-26",
-   "views": 652
+   "views": 4182
   },
   {
    "date": "2026-11-27",
-   "views": 709
+   "views": 3955
   },
   {
    "date": "2026-11-28",
-   "views": 794
+   "views": 4046
   },
   {
    "date": "2026-11-29",
-   "views": 997
+   "views": 2949
   },
   {
    "date": "2026-11-30",
-   "views": 783
+   "views": 2687
   },
   {
    "date": "2026-12-01",
-   "views": 912
+   "views": 3783
   },
   {
    "date": "2026-12-02",
-   "views": 100372
+   "views": 5995
   },
   {
    "date": "2026-12-03",
-   "views": 351483
+   "views": 60075
+  },
+  {
+   "date": "2026-12-04",
+   "views": 106377
   }
  ],
- "wikipedia_title": "Chi_McBride",
+ "wikipedia_title": "John_Kennedy_(Louisiana_politician)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

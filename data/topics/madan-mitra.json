@@ -1,41 +1,36 @@
 {
- "title": "Jose Chameleone",
- "slug": "jose-chameleone",
- "score": 24,
- "status": "Peaked / fading",
- "change_percent": 39586,
- "growth_ratio": 373.05,
- "recent_avg": 37305,
- "baseline_avg": 94,
- "explanation": "Attention surged to 373\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Madan Mitra",
+ "slug": "madan-mitra",
+ "score": 32,
+ "status": "Breaking out",
+ "change_percent": 45410,
+ "growth_ratio": 232.1,
+ "recent_avg": 23210,
+ "baseline_avg": 51,
+ "explanation": "Attention is 232\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 37211,
- "latest": 22275,
+ "abs_change": 23159,
+ "latest": 69503,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.391,
-  "volume": 0.786,
-  "spike_quality": 0.378
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.683,
+  "spike_quality": 0.503
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 37,305 views/day over the last 3 days (30-day baseline: 94)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 23,210 views/day over the last 3 days (30-day baseline: 51)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 74
-  },
-  {
    "date": "2026-10-26",
-   "views": 77
+   "views": 61
   },
   {
    "date": "2026-10-27",
@@ -43,156 +38,160 @@
   },
   {
    "date": "2026-10-28",
-   "views": 77
-  },
-  {
-   "date": "2026-10-29",
-   "views": 68
-  },
-  {
-   "date": "2026-10-30",
-   "views": 75
-  },
-  {
-   "date": "2026-10-31",
-   "views": 69
-  },
-  {
-   "date": "2026-11-01",
-   "views": 101
-  },
-  {
-   "date": "2026-11-02",
-   "views": 101
-  },
-  {
-   "date": "2026-11-03",
-   "views": 87
-  },
-  {
-   "date": "2026-11-04",
-   "views": 76
-  },
-  {
-   "date": "2026-11-05",
-   "views": 122
-  },
-  {
-   "date": "2026-11-06",
-   "views": 77
-  },
-  {
-   "date": "2026-11-07",
-   "views": 98
-  },
-  {
-   "date": "2026-11-08",
-   "views": 88
-  },
-  {
-   "date": "2026-11-09",
    "views": 71
   },
   {
-   "date": "2026-11-10",
-   "views": 98
+   "date": "2026-10-29",
+   "views": 59
   },
   {
-   "date": "2026-11-11",
+   "date": "2026-10-30",
+   "views": 61
+  },
+  {
+   "date": "2026-10-31",
    "views": 90
   },
   {
+   "date": "2026-11-01",
+   "views": 54
+  },
+  {
+   "date": "2026-11-02",
+   "views": 55
+  },
+  {
+   "date": "2026-11-03",
+   "views": 44
+  },
+  {
+   "date": "2026-11-04",
+   "views": 42
+  },
+  {
+   "date": "2026-11-05",
+   "views": 47
+  },
+  {
+   "date": "2026-11-06",
+   "views": 43
+  },
+  {
+   "date": "2026-11-07",
+   "views": 41
+  },
+  {
+   "date": "2026-11-08",
+   "views": 43
+  },
+  {
+   "date": "2026-11-09",
+   "views": 40
+  },
+  {
+   "date": "2026-11-10",
+   "views": 38
+  },
+  {
+   "date": "2026-11-11",
+   "views": 50
+  },
+  {
    "date": "2026-11-12",
-   "views": 83
+   "views": 58
   },
   {
    "date": "2026-11-13",
-   "views": 76
+   "views": 61
   },
   {
    "date": "2026-11-14",
-   "views": 64
+   "views": 43
   },
   {
    "date": "2026-11-15",
-   "views": 89
+   "views": 73
   },
   {
    "date": "2026-11-16",
-   "views": 66
-  },
-  {
-   "date": "2026-11-17",
-   "views": 80
-  },
-  {
-   "date": "2026-11-18",
-   "views": 70
-  },
-  {
-   "date": "2026-11-19",
    "views": 86
   },
   {
+   "date": "2026-11-17",
+   "views": 59
+  },
+  {
+   "date": "2026-11-18",
+   "views": 47
+  },
+  {
+   "date": "2026-11-19",
+   "views": 49
+  },
+  {
    "date": "2026-11-20",
-   "views": 80
+   "views": 59
   },
   {
    "date": "2026-11-21",
-   "views": 63
+   "views": 56
   },
   {
    "date": "2026-11-22",
-   "views": 68
+   "views": 64
   },
   {
    "date": "2026-11-23",
-   "views": 70
+   "views": 49
   },
   {
    "date": "2026-11-24",
-   "views": 92
+   "views": 39
   },
   {
    "date": "2026-11-25",
-   "views": 162
+   "views": 34
   },
   {
    "date": "2026-11-26",
-   "views": 155
+   "views": 35
   },
   {
    "date": "2026-11-27",
-   "views": 187
+   "views": 80
   },
   {
    "date": "2026-11-28",
-   "views": 149
+   "views": 59
   },
   {
    "date": "2026-11-29",
-   "views": 100
+   "views": 42
   },
   {
    "date": "2026-11-30",
-   "views": 84
+   "views": 52
   },
   {
    "date": "2026-12-01",
-   "views": 19508
+   "views": 52
   },
   {
    "date": "2026-12-02",
-   "views": 70132
+   "views": 69
   },
   {
    "date": "2026-12-03",
-   "views": 22275
+   "views": 59
+  },
+  {
+   "date": "2026-12-04",
+   "views": 69503
   }
  ],
- "wikipedia_title": "Jose_Chameleone",
+ "wikipedia_title": "Madan_Mitra",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }

@@ -1,0 +1,198 @@
+{
+ "title": "Eetha",
+ "slug": "eetha",
+ "score": 61,
+ "status": "Breaking out",
+ "change_percent": 590,
+ "growth_ratio": 6.9,
+ "recent_avg": 42342,
+ "baseline_avg": 6139,
+ "explanation": "Attention is 6.9\u00d7 its 30-day baseline.",
+ "discovery": [
+  "improver"
+ ],
+ "abs_change": 36203,
+ "latest": 90311,
+ "components": {
+  "acceleration": 0.494,
+  "anomaly": 1.0,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.813,
+  "spike_quality": 0.772
+ },
+ "why": [
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 42,342 views/day over the last 3 days (30-day baseline: 6,139)."
+ ],
+ "history": [
+  {
+   "date": "2026-10-26",
+   "views": 846
+  },
+  {
+   "date": "2026-10-27",
+   "views": 1486
+  },
+  {
+   "date": "2026-10-28",
+   "views": 1951
+  },
+  {
+   "date": "2026-10-29",
+   "views": 5594
+  },
+  {
+   "date": "2026-10-30",
+   "views": 16231
+  },
+  {
+   "date": "2026-10-31",
+   "views": 14505
+  },
+  {
+   "date": "2026-11-01",
+   "views": 7905
+  },
+  {
+   "date": "2026-11-02",
+   "views": 5116
+  },
+  {
+   "date": "2026-11-03",
+   "views": 3545
+  },
+  {
+   "date": "2026-11-04",
+   "views": 3141
+  },
+  {
+   "date": "2026-11-05",
+   "views": 3280
+  },
+  {
+   "date": "2026-11-06",
+   "views": 3841
+  },
+  {
+   "date": "2026-11-07",
+   "views": 3603
+  },
+  {
+   "date": "2026-11-08",
+   "views": 3002
+  },
+  {
+   "date": "2026-11-09",
+   "views": 3532
+  },
+  {
+   "date": "2026-11-10",
+   "views": 3418
+  },
+  {
+   "date": "2026-11-11",
+   "views": 3334
+  },
+  {
+   "date": "2026-11-12",
+   "views": 3435
+  },
+  {
+   "date": "2026-11-13",
+   "views": 3716
+  },
+  {
+   "date": "2026-11-14",
+   "views": 3007
+  },
+  {
+   "date": "2026-11-15",
+   "views": 3033
+  },
+  {
+   "date": "2026-11-16",
+   "views": 3969
+  },
+  {
+   "date": "2026-11-17",
+   "views": 7078
+  },
+  {
+   "date": "2026-11-18",
+   "views": 7588
+  },
+  {
+   "date": "2026-11-19",
+   "views": 6325
+  },
+  {
+   "date": "2026-11-20",
+   "views": 6485
+  },
+  {
+   "date": "2026-11-21",
+   "views": 7449
+  },
+  {
+   "date": "2026-11-22",
+   "views": 7579
+  },
+  {
+   "date": "2026-11-23",
+   "views": 7250
+  },
+  {
+   "date": "2026-11-24",
+   "views": 7897
+  },
+  {
+   "date": "2026-11-25",
+   "views": 10843
+  },
+  {
+   "date": "2026-11-26",
+   "views": 10539
+  },
+  {
+   "date": "2026-11-27",
+   "views": 10146
+  },
+  {
+   "date": "2026-11-28",
+   "views": 9444
+  },
+  {
+   "date": "2026-11-29",
+   "views": 9029
+  },
+  {
+   "date": "2026-11-30",
+   "views": 9558
+  },
+  {
+   "date": "2026-12-01",
+   "views": 13980
+  },
+  {
+   "date": "2026-12-02",
+   "views": 15364
+  },
+  {
+   "date": "2026-12-03",
+   "views": 21352
+  },
+  {
+   "date": "2026-12-04",
+   "views": 90311
+  }
+ ],
+ "wikipedia_title": "Eetha",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
+}

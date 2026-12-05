@@ -1,198 +1,197 @@
 {
- "title": "Peter Buffett",
- "slug": "peter-buffett",
- "score": 23,
- "status": "Peaked / fading",
- "change_percent": 14199,
- "growth_ratio": 142.91,
- "recent_avg": 66778,
- "baseline_avg": 467,
- "explanation": "Attention surged to 143\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Panic Carefully",
+ "slug": "panic-carefully",
+ "score": 34,
+ "status": "Breaking out",
+ "change_percent": 1813,
+ "growth_ratio": 19.13,
+ "recent_avg": 16703,
+ "baseline_avg": 873,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 66311,
- "latest": 40569,
+ "abs_change": 15830,
+ "latest": 46551,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.754,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.372,
-  "volume": 0.912,
-  "spike_quality": 0.317
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.611,
+  "spike_quality": 0.573
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 66,778 views/day over the last 3 days (30-day baseline: 467)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 16,703 views/day over the last 3 days (30-day baseline: 873)."
  ],
  "history": [
   {
-   "date": "2026-10-25",
-   "views": 475
-  },
-  {
    "date": "2026-10-26",
-   "views": 349
+   "views": 723
   },
   {
    "date": "2026-10-27",
-   "views": 316
+   "views": 687
   },
   {
    "date": "2026-10-28",
-   "views": 295
+   "views": 796
   },
   {
    "date": "2026-10-29",
-   "views": 303
+   "views": 937
   },
   {
    "date": "2026-10-30",
-   "views": 387
+   "views": 717
   },
   {
    "date": "2026-10-31",
-   "views": 339
+   "views": 720
   },
   {
    "date": "2026-11-01",
-   "views": 467
+   "views": 730
   },
   {
    "date": "2026-11-02",
-   "views": 393
+   "views": 849
   },
   {
    "date": "2026-11-03",
-   "views": 343
+   "views": 823
   },
   {
    "date": "2026-11-04",
-   "views": 336
+   "views": 795
   },
   {
    "date": "2026-11-05",
-   "views": 348
+   "views": 722
   },
   {
    "date": "2026-11-06",
-   "views": 289
+   "views": 795
   },
   {
    "date": "2026-11-07",
-   "views": 351
+   "views": 866
   },
   {
    "date": "2026-11-08",
-   "views": 418
+   "views": 802
   },
   {
    "date": "2026-11-09",
-   "views": 428
+   "views": 927
   },
   {
    "date": "2026-11-10",
-   "views": 590
+   "views": 761
   },
   {
    "date": "2026-11-11",
-   "views": 397
+   "views": 1624
   },
   {
    "date": "2026-11-12",
-   "views": 505
+   "views": 1237
   },
   {
    "date": "2026-11-13",
-   "views": 412
+   "views": 969
   },
   {
    "date": "2026-11-14",
-   "views": 506
+   "views": 992
   },
   {
    "date": "2026-11-15",
-   "views": 367
+   "views": 1048
   },
   {
    "date": "2026-11-16",
-   "views": 833
+   "views": 894
   },
   {
    "date": "2026-11-17",
-   "views": 1005
+   "views": 974
   },
   {
    "date": "2026-11-18",
-   "views": 456
+   "views": 821
   },
   {
    "date": "2026-11-19",
-   "views": 329
+   "views": 848
   },
   {
    "date": "2026-11-20",
-   "views": 338
+   "views": 899
   },
   {
    "date": "2026-11-21",
-   "views": 439
+   "views": 819
   },
   {
    "date": "2026-11-22",
-   "views": 940
+   "views": 847
   },
   {
    "date": "2026-11-23",
-   "views": 668
+   "views": 724
   },
   {
    "date": "2026-11-24",
-   "views": 441
+   "views": 763
   },
   {
    "date": "2026-11-25",
-   "views": 356
+   "views": 734
   },
   {
    "date": "2026-11-26",
-   "views": 411
+   "views": 752
   },
   {
    "date": "2026-11-27",
-   "views": 399
+   "views": 787
   },
   {
    "date": "2026-11-28",
-   "views": 348
+   "views": 699
   },
   {
    "date": "2026-11-29",
-   "views": 537
+   "views": 790
   },
   {
    "date": "2026-11-30",
-   "views": 368
+   "views": 796
   },
   {
    "date": "2026-12-01",
-   "views": 17880
+   "views": 833
   },
   {
    "date": "2026-12-02",
-   "views": 141885
+   "views": 778
   },
   {
    "date": "2026-12-03",
-   "views": 40569
+   "views": 2779
+  },
+  {
+   "date": "2026-12-04",
+   "views": 46551
   }
  ],
- "wikipedia_title": "Peter_Buffett",
+ "wikipedia_title": "Panic_Carefully",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-03",
- "generated_at_utc": "2026-12-04T06:17:46+00:00"
+ "data_through": "2026-12-04",
+ "generated_at_utc": "2026-12-05T14:40:04+00:00"
 }
