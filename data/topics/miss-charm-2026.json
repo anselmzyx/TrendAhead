@@ -1,196 +1,197 @@
 {
- "title": "Tim Cunningham",
- "slug": "tim-cunningham",
- "score": 35,
- "status": "Elevated",
- "change_percent": 311112,
- "growth_ratio": 248.97,
- "recent_avg": 24897,
- "baseline_avg": 8,
- "explanation": "Attention is 249\u00d7 its 30-day baseline.",
+ "title": "Miss Charm 2026",
+ "slug": "miss-charm-2026",
+ "score": 53,
+ "status": "Breaking out",
+ "change_percent": 3376,
+ "growth_ratio": 34.74,
+ "recent_avg": 20995,
+ "baseline_avg": 604,
+ "explanation": "Attention is 35\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 24889,
- "latest": 29347,
+ "abs_change": 20391,
+ "latest": 57851,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.907,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.602,
-  "volume": 0.698,
-  "spike_quality": 0.576
+  "persistence": 0.92,
+  "momentum": 1.0,
+  "volume": 0.661,
+  "spike_quality": 0.589
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 24,897 views/day over the last 3 days (30-day baseline: 8)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 20,995 views/day over the last 3 days (30-day baseline: 604)."
  ],
  "history": [
   {
-   "date": "2026-10-26",
-   "views": 1
-  },
-  {
    "date": "2026-10-27",
-   "views": 5
+   "views": 185
   },
   {
    "date": "2026-10-28",
-   "views": 4
+   "views": 187
   },
   {
    "date": "2026-10-29",
-   "views": 5
+   "views": 201
   },
   {
    "date": "2026-10-30",
-   "views": 2
+   "views": 204
   },
   {
    "date": "2026-10-31",
-   "views": 5
+   "views": 252
   },
   {
    "date": "2026-11-01",
-   "views": 4
+   "views": 220
   },
   {
    "date": "2026-11-02",
-   "views": 6
+   "views": 257
   },
   {
    "date": "2026-11-03",
-   "views": 4
+   "views": 295
   },
   {
    "date": "2026-11-04",
-   "views": 3
+   "views": 260
   },
   {
    "date": "2026-11-05",
-   "views": 5
+   "views": 212
   },
   {
    "date": "2026-11-06",
-   "views": 5
+   "views": 270
   },
   {
    "date": "2026-11-07",
-   "views": 2
+   "views": 240
   },
   {
    "date": "2026-11-08",
-   "views": 3
+   "views": 222
   },
   {
    "date": "2026-11-09",
-   "views": 4
+   "views": 188
   },
   {
    "date": "2026-11-10",
-   "views": 5
+   "views": 209
   },
   {
    "date": "2026-11-11",
-   "views": 9
+   "views": 219
   },
   {
    "date": "2026-11-12",
-   "views": 8
+   "views": 235
   },
   {
    "date": "2026-11-13",
-   "views": 4
+   "views": 338
   },
   {
    "date": "2026-11-14",
-   "views": 6
+   "views": 473
   },
   {
    "date": "2026-11-15",
-   "views": 4
+   "views": 494
   },
   {
    "date": "2026-11-16",
-   "views": 2
+   "views": 577
   },
   {
    "date": "2026-11-17",
-   "views": 7
+   "views": 615
   },
   {
    "date": "2026-11-18",
-   "views": 2
+   "views": 366
   },
   {
    "date": "2026-11-19",
-   "views": 9
+   "views": 469
   },
   {
    "date": "2026-11-20",
-   "views": 2
+   "views": 818
   },
   {
    "date": "2026-11-21",
-   "views": 29
+   "views": 554
   },
   {
    "date": "2026-11-22",
-   "views": 4
+   "views": 554
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 548
   },
   {
    "date": "2026-11-24",
-   "views": 50
+   "views": 676
   },
   {
    "date": "2026-11-25",
-   "views": 20
+   "views": 1434
   },
   {
    "date": "2026-11-26",
-   "views": 15
+   "views": 927
   },
   {
    "date": "2026-11-27",
-   "views": 15
+   "views": 777
   },
   {
    "date": "2026-11-28",
-   "views": 8
+   "views": 864
   },
   {
    "date": "2026-11-29",
-   "views": 6
+   "views": 915
   },
   {
    "date": "2026-11-30",
-   "views": 6
+   "views": 1035
   },
   {
    "date": "2026-12-01",
-   "views": 9
+   "views": 1014
   },
   {
    "date": "2026-12-02",
-   "views": 1490
+   "views": 2330
   },
   {
    "date": "2026-12-03",
-   "views": 43855
+   "views": 2477
   },
   {
    "date": "2026-12-04",
-   "views": 29347
+   "views": 2656
+  },
+  {
+   "date": "2026-12-05",
+   "views": 57851
   }
  ],
- "wikipedia_title": "Tim_Cunningham",
+ "wikipedia_title": "Miss_Charm_2026",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

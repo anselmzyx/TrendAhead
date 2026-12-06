@@ -1,38 +1,33 @@
 {
  "title": "John Kennedy (Louisiana politician)",
  "slug": "john-kennedy-louisiana-politician",
- "score": 45,
- "status": "Breaking out",
- "change_percent": 656,
- "growth_ratio": 7.56,
- "recent_avg": 57482,
- "baseline_avg": 7600,
- "explanation": "Attention is 7.6\u00d7 its 30-day baseline.",
+ "score": 28,
+ "status": "Peaked / fading",
+ "change_percent": 831,
+ "growth_ratio": 9.31,
+ "recent_avg": 71627,
+ "baseline_avg": 7693,
+ "explanation": "Attention surged to 9.3\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 49882,
- "latest": 106377,
+ "abs_change": 63934,
+ "latest": 48429,
  "components": {
-  "acceleration": 0.517,
+  "acceleration": 0.57,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.88,
-  "spike_quality": 0.75
+  "persistence": 0.52,
+  "momentum": 0.473,
+  "volume": 0.928,
+  "spike_quality": 0.542
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 57,482 views/day over the last 3 days (30-day baseline: 7,600)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 71,627 views/day over the last 3 days (30-day baseline: 7,693)."
  ],
  "history": [
-  {
-   "date": "2026-10-26",
-   "views": 2263
-  },
   {
    "date": "2026-10-27",
    "views": 2207
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-04",
    "views": 106377
+  },
+  {
+   "date": "2026-12-05",
+   "views": 48429
   }
  ],
  "wikipedia_title": "John_Kennedy_(Louisiana_politician)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

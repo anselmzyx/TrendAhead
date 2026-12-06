@@ -1,37 +1,34 @@
 {
  "title": "Ramayana (2026 film)",
  "slug": "ramayana-2026-film",
- "score": 62,
- "status": "Elevated",
- "change_percent": 2749,
- "growth_ratio": 28.49,
- "recent_avg": 73541,
- "baseline_avg": 2581,
- "explanation": "Attention is 28\u00d7 its 30-day baseline.",
+ "score": 69,
+ "status": "Building",
+ "change_percent": 2174,
+ "growth_ratio": 22.74,
+ "recent_avg": 102606,
+ "baseline_avg": 4513,
+ "explanation": "Attention is 23\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 70960,
- "latest": 107289,
+ "abs_change": 98093,
+ "latest": 145213,
  "components": {
-  "acceleration": 0.856,
-  "anomaly": 0.675,
+  "acceleration": 0.799,
+  "anomaly": 0.679,
   "persistence": 0.84,
-  "momentum": 0.8,
-  "volume": 0.933,
-  "spike_quality": 0.868
+  "momentum": 0.933,
+  "volume": 1.0,
+  "spike_quality": 0.889
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 73,541 views/day over the last 3 days (30-day baseline: 2,581)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 102,606 views/day over the last 3 days (30-day baseline: 4,513)."
  ],
  "history": [
-  {
-   "date": "2026-10-26",
-   "views": 47
-  },
   {
    "date": "2026-10-27",
    "views": 58
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-04",
    "views": 107289
+  },
+  {
+   "date": "2026-12-05",
+   "views": 145213
   }
  ],
  "wikipedia_title": "Ramayana_(2026_film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

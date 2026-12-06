@@ -1,197 +1,197 @@
 {
- "title": "Madan Mitra",
- "slug": "madan-mitra",
- "score": 32,
+ "title": "Billie Holiday",
+ "slug": "billie-holiday",
+ "score": 37,
  "status": "Breaking out",
- "change_percent": 45410,
- "growth_ratio": 232.1,
- "recent_avg": 23210,
- "baseline_avg": 51,
- "explanation": "Attention is 232\u00d7 its 30-day baseline.",
+ "change_percent": 1279,
+ "growth_ratio": 13.79,
+ "recent_avg": 24705,
+ "baseline_avg": 1791,
+ "explanation": "Attention is 14\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 23159,
- "latest": 69503,
+ "abs_change": 22914,
+ "latest": 63502,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.671,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.683,
-  "spike_quality": 0.503
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.696,
+  "spike_quality": 0.625
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 23,210 views/day over the last 3 days (30-day baseline: 51)."
+  "Averaging 24,705 views/day over the last 3 days (30-day baseline: 1,791)."
  ],
  "history": [
   {
-   "date": "2026-10-26",
-   "views": 61
-  },
-  {
    "date": "2026-10-27",
-   "views": 59
+   "views": 1607
   },
   {
    "date": "2026-10-28",
-   "views": 71
+   "views": 1636
   },
   {
    "date": "2026-10-29",
-   "views": 59
+   "views": 1606
   },
   {
    "date": "2026-10-30",
-   "views": 61
+   "views": 1616
   },
   {
    "date": "2026-10-31",
-   "views": 90
+   "views": 1550
   },
   {
    "date": "2026-11-01",
-   "views": 54
+   "views": 1487
   },
   {
    "date": "2026-11-02",
-   "views": 55
+   "views": 1535
   },
   {
    "date": "2026-11-03",
-   "views": 44
+   "views": 1466
   },
   {
    "date": "2026-11-04",
-   "views": 42
+   "views": 1405
   },
   {
    "date": "2026-11-05",
-   "views": 47
+   "views": 2384
   },
   {
    "date": "2026-11-06",
-   "views": 43
+   "views": 2274
   },
   {
    "date": "2026-11-07",
-   "views": 41
+   "views": 1841
   },
   {
    "date": "2026-11-08",
-   "views": 43
+   "views": 1806
   },
   {
    "date": "2026-11-09",
-   "views": 40
+   "views": 1910
   },
   {
    "date": "2026-11-10",
-   "views": 38
+   "views": 1812
   },
   {
    "date": "2026-11-11",
-   "views": 50
+   "views": 1734
   },
   {
    "date": "2026-11-12",
-   "views": 58
+   "views": 1800
   },
   {
    "date": "2026-11-13",
-   "views": 61
+   "views": 1932
   },
   {
    "date": "2026-11-14",
-   "views": 43
+   "views": 1870
   },
   {
    "date": "2026-11-15",
-   "views": 73
+   "views": 1982
   },
   {
    "date": "2026-11-16",
-   "views": 86
+   "views": 1643
   },
   {
    "date": "2026-11-17",
-   "views": 59
+   "views": 1536
   },
   {
    "date": "2026-11-18",
-   "views": 47
+   "views": 1667
   },
   {
    "date": "2026-11-19",
-   "views": 49
+   "views": 2029
   },
   {
    "date": "2026-11-20",
-   "views": 59
+   "views": 1857
   },
   {
    "date": "2026-11-21",
-   "views": 56
+   "views": 1885
   },
   {
    "date": "2026-11-22",
-   "views": 64
+   "views": 1973
   },
   {
    "date": "2026-11-23",
-   "views": 49
+   "views": 1647
   },
   {
    "date": "2026-11-24",
-   "views": 39
+   "views": 1717
   },
   {
    "date": "2026-11-25",
-   "views": 34
+   "views": 1546
   },
   {
    "date": "2026-11-26",
-   "views": 35
+   "views": 1605
   },
   {
    "date": "2026-11-27",
-   "views": 80
+   "views": 1769
   },
   {
    "date": "2026-11-28",
-   "views": 59
+   "views": 1868
   },
   {
    "date": "2026-11-29",
-   "views": 42
+   "views": 1767
   },
   {
    "date": "2026-11-30",
-   "views": 52
+   "views": 1717
   },
   {
    "date": "2026-12-01",
-   "views": 52
+   "views": 1568
   },
   {
    "date": "2026-12-02",
-   "views": 69
+   "views": 1727
   },
   {
    "date": "2026-12-03",
-   "views": 59
+   "views": 1572
   },
   {
    "date": "2026-12-04",
-   "views": 69503
+   "views": 9041
+  },
+  {
+   "date": "2026-12-05",
+   "views": 63502
   }
  ],
- "wikipedia_title": "Madan_Mitra",
+ "wikipedia_title": "Billie_Holiday",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

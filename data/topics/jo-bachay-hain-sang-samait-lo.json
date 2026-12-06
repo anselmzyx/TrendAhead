@@ -1,197 +1,198 @@
 {
- "title": "Panchayat (TV series)",
- "slug": "panchayat-tv-series",
- "score": 47,
+ "title": "Jo Bachay Hain Sang Samait Lo",
+ "slug": "jo-bachay-hain-sang-samait-lo",
+ "score": 34,
  "status": "Building",
- "change_percent": 1296,
- "growth_ratio": 13.96,
- "recent_avg": 30146,
- "baseline_avg": 2159,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "change_percent": 667,
+ "growth_ratio": 7.68,
+ "recent_avg": 32647,
+ "baseline_avg": 4254,
+ "explanation": "Attention is 7.7\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 27987,
- "latest": 38160,
+ "abs_change": 28393,
+ "latest": 57517,
  "components": {
-  "acceleration": 0.674,
-  "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.729,
-  "volume": 0.74,
-  "spike_quality": 0.783
+  "acceleration": 0.521,
+  "anomaly": 0.446,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.757,
+  "spike_quality": 0.811
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 30,146 views/day over the last 3 days (30-day baseline: 2,159)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 32,647 views/day over the last 3 days (30-day baseline: 4,254)."
  ],
  "history": [
   {
-   "date": "2026-10-26",
-   "views": 967
-  },
-  {
    "date": "2026-10-27",
-   "views": 839
+   "views": 160
   },
   {
    "date": "2026-10-28",
-   "views": 792
+   "views": 180
   },
   {
    "date": "2026-10-29",
-   "views": 870
+   "views": 164
   },
   {
    "date": "2026-10-30",
-   "views": 1130
+   "views": 155
   },
   {
    "date": "2026-10-31",
-   "views": 1157
+   "views": 178
   },
   {
    "date": "2026-11-01",
-   "views": 1133
+   "views": 187
   },
   {
    "date": "2026-11-02",
-   "views": 1098
+   "views": 169
   },
   {
    "date": "2026-11-03",
-   "views": 1047
+   "views": 211
   },
   {
    "date": "2026-11-04",
-   "views": 922
+   "views": 156
   },
   {
    "date": "2026-11-05",
-   "views": 951
+   "views": 140
   },
   {
    "date": "2026-11-06",
-   "views": 816
+   "views": 136
   },
   {
    "date": "2026-11-07",
-   "views": 1018
+   "views": 162
   },
   {
    "date": "2026-11-08",
-   "views": 1038
+   "views": 169
   },
   {
    "date": "2026-11-09",
-   "views": 1047
+   "views": 184
   },
   {
    "date": "2026-11-10",
-   "views": 1025
+   "views": 186
   },
   {
    "date": "2026-11-11",
-   "views": 922
+   "views": 193
   },
   {
    "date": "2026-11-12",
-   "views": 968
+   "views": 228
   },
   {
    "date": "2026-11-13",
-   "views": 942
+   "views": 252
   },
   {
    "date": "2026-11-14",
-   "views": 1037
+   "views": 185
   },
   {
    "date": "2026-11-15",
-   "views": 1324
+   "views": 204
   },
   {
    "date": "2026-11-16",
-   "views": 2259
+   "views": 456
   },
   {
    "date": "2026-11-17",
-   "views": 2508
+   "views": 848
   },
   {
    "date": "2026-11-18",
-   "views": 4042
+   "views": 976
   },
   {
    "date": "2026-11-19",
-   "views": 2562
+   "views": 887
   },
   {
    "date": "2026-11-20",
-   "views": 1859
+   "views": 841
   },
   {
    "date": "2026-11-21",
-   "views": 1521
+   "views": 765
   },
   {
    "date": "2026-11-22",
-   "views": 1743
+   "views": 5363
   },
   {
    "date": "2026-11-23",
-   "views": 4042
+   "views": 7958
   },
   {
    "date": "2026-11-24",
-   "views": 5067
+   "views": 17836
   },
   {
    "date": "2026-11-25",
-   "views": 3982
+   "views": 24766
   },
   {
    "date": "2026-11-26",
-   "views": 3736
+   "views": 18886
   },
   {
    "date": "2026-11-27",
-   "views": 3109
+   "views": 12084
   },
   {
    "date": "2026-11-28",
-   "views": 3490
+   "views": 8193
   },
   {
    "date": "2026-11-29",
-   "views": 3526
+   "views": 7128
   },
   {
    "date": "2026-11-30",
-   "views": 3162
+   "views": 6933
   },
   {
    "date": "2026-12-01",
-   "views": 4005
+   "views": 6072
   },
   {
    "date": "2026-12-02",
-   "views": 9015
+   "views": 5209
   },
   {
    "date": "2026-12-03",
-   "views": 43264
+   "views": 6328
   },
   {
    "date": "2026-12-04",
-   "views": 38160
+   "views": 34096
+  },
+  {
+   "date": "2026-12-05",
+   "views": 57517
   }
  ],
- "wikipedia_title": "Panchayat_(TV_series)",
+ "wikipedia_title": "Jo_Bachay_Hain_Sang_Samait_Lo",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

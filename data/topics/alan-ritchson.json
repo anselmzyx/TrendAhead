@@ -1,38 +1,34 @@
 {
  "title": "Alan Ritchson",
  "slug": "alan-ritchson",
- "score": 50,
+ "score": 62,
  "status": "Building",
- "change_percent": 244,
- "growth_ratio": 3.44,
- "recent_avg": 41055,
- "baseline_avg": 11938,
- "explanation": "Attention is 3.4\u00d7 its 30-day baseline.",
+ "change_percent": 323,
+ "growth_ratio": 4.23,
+ "recent_avg": 52405,
+ "baseline_avg": 12378,
+ "explanation": "Attention is 4.2\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 29117,
- "latest": 56369,
+ "abs_change": 40027,
+ "latest": 59008,
  "components": {
-  "acceleration": 0.316,
+  "acceleration": 0.369,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.807,
-  "spike_quality": 0.906
+  "volume": 0.86,
+  "spike_quality": 0.932
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 41,055 views/day over the last 3 days (30-day baseline: 11,938)."
+  "Averaging 52,405 views/day over the last 3 days (30-day baseline: 12,378)."
  ],
  "history": [
-  {
-   "date": "2026-10-26",
-   "views": 11687
-  },
   {
    "date": "2026-10-27",
    "views": 11424
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-04",
    "views": 56369
+  },
+  {
+   "date": "2026-12-05",
+   "views": 59008
   }
  ],
  "wikipedia_title": "Alan_Ritchson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

@@ -1,37 +1,32 @@
 {
  "title": "John Bolton",
  "slug": "john-bolton",
- "score": 37,
- "status": "Breaking out",
- "change_percent": 2961,
- "growth_ratio": 30.63,
- "recent_avg": 19284,
- "baseline_avg": 630,
- "explanation": "Attention is 31\u00d7 its 30-day baseline.",
+ "score": 35,
+ "status": "Elevated",
+ "change_percent": 4871,
+ "growth_ratio": 49.72,
+ "recent_avg": 30967,
+ "baseline_avg": 623,
+ "explanation": "Attention is 50\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 18654,
- "latest": 56193,
+ "abs_change": 30344,
+ "latest": 35695,
  "components": {
-  "acceleration": 0.875,
+  "acceleration": 0.999,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.643,
-  "spike_quality": 0.53
+  "persistence": 0.52,
+  "momentum": 0.581,
+  "volume": 0.745,
+  "spike_quality": 0.554
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 19,284 views/day over the last 3 days (30-day baseline: 630)."
+  "Interest has stayed elevated for more than one day.",
+  "Averaging 30,967 views/day over the last 3 days (30-day baseline: 623)."
  ],
  "history": [
-  {
-   "date": "2026-10-26",
-   "views": 567
-  },
   {
    "date": "2026-10-27",
    "views": 545
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-04",
    "views": 56193
+  },
+  {
+   "date": "2026-12-05",
+   "views": 35695
   }
  ],
  "wikipedia_title": "John_Bolton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

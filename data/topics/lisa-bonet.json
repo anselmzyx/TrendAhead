@@ -1,38 +1,33 @@
 {
  "title": "Lisa Bonet",
  "slug": "lisa-bonet",
- "score": 48,
- "status": "Breaking out",
- "change_percent": 858,
- "growth_ratio": 9.58,
- "recent_avg": 52241,
- "baseline_avg": 5455,
- "explanation": "Attention is 9.6\u00d7 its 30-day baseline.",
+ "score": 28,
+ "status": "Peaked / fading",
+ "change_percent": 1053,
+ "growth_ratio": 11.53,
+ "recent_avg": 61838,
+ "baseline_avg": 5362,
+ "explanation": "Attention surged to 12\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 46786,
- "latest": 87300,
+ "abs_change": 56476,
+ "latest": 36097,
  "components": {
-  "acceleration": 0.578,
+  "acceleration": 0.625,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.859,
-  "spike_quality": 0.8
+  "persistence": 0.52,
+  "momentum": 0.448,
+  "volume": 0.896,
+  "spike_quality": 0.547
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 52,241 views/day over the last 3 days (30-day baseline: 5,455)."
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 61,838 views/day over the last 3 days (30-day baseline: 5,362)."
  ],
  "history": [
-  {
-   "date": "2026-10-26",
-   "views": 5087
-  },
   {
    "date": "2026-10-27",
    "views": 4850
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-04",
    "views": 87300
+  },
+  {
+   "date": "2026-12-05",
+   "views": 36097
   }
  ],
  "wikipedia_title": "Lisa_Bonet",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

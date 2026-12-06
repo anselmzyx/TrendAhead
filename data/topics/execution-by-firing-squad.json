@@ -1,198 +1,197 @@
 {
- "title": "Zendaya",
- "slug": "zendaya",
- "score": 43,
- "status": "Building",
- "change_percent": 157,
- "growth_ratio": 2.57,
- "recent_avg": 44029,
- "baseline_avg": 17144,
- "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
+ "title": "Execution by firing squad",
+ "slug": "execution-by-firing-squad",
+ "score": 60,
+ "status": "Breaking out",
+ "change_percent": 2555,
+ "growth_ratio": 26.56,
+ "recent_avg": 28703,
+ "baseline_avg": 1081,
+ "explanation": "Attention is 27\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 26885,
- "latest": 49570,
+ "abs_change": 27622,
+ "latest": 62732,
  "components": {
-  "acceleration": 0.241,
-  "anomaly": 0.678,
-  "persistence": 0.6,
+  "acceleration": 0.838,
+  "anomaly": 1.0,
+  "persistence": 0.92,
   "momentum": 1.0,
-  "volume": 0.822,
-  "spike_quality": 0.949
+  "volume": 0.729,
+  "spike_quality": 0.695
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 44,029 views/day over the last 3 days (30-day baseline: 17,144)."
+  "Averaging 28,703 views/day over the last 3 days (30-day baseline: 1,081)."
  ],
  "history": [
   {
-   "date": "2026-10-26",
-   "views": 16044
-  },
-  {
    "date": "2026-10-27",
-   "views": 23329
+   "views": 1128
   },
   {
    "date": "2026-10-28",
-   "views": 15846
+   "views": 1085
   },
   {
    "date": "2026-10-29",
-   "views": 15050
+   "views": 995
   },
   {
    "date": "2026-10-30",
-   "views": 14175
+   "views": 1120
   },
   {
    "date": "2026-10-31",
-   "views": 15157
+   "views": 1024
   },
   {
    "date": "2026-11-01",
-   "views": 15949
+   "views": 869
   },
   {
    "date": "2026-11-02",
-   "views": 12582
+   "views": 1008
   },
   {
    "date": "2026-11-03",
-   "views": 11708
+   "views": 974
   },
   {
    "date": "2026-11-04",
-   "views": 11044
+   "views": 895
   },
   {
    "date": "2026-11-05",
-   "views": 11522
+   "views": 944
   },
   {
    "date": "2026-11-06",
-   "views": 12130
+   "views": 1218
   },
   {
    "date": "2026-11-07",
-   "views": 15750
+   "views": 884
   },
   {
    "date": "2026-11-08",
-   "views": 15654
+   "views": 854
   },
   {
    "date": "2026-11-09",
-   "views": 15680
+   "views": 900
   },
   {
    "date": "2026-11-10",
-   "views": 13616
+   "views": 936
   },
   {
    "date": "2026-11-11",
-   "views": 13542
+   "views": 885
   },
   {
    "date": "2026-11-12",
-   "views": 13055
+   "views": 982
   },
   {
    "date": "2026-11-13",
-   "views": 15375
+   "views": 1073
   },
   {
    "date": "2026-11-14",
-   "views": 16221
+   "views": 972
   },
   {
    "date": "2026-11-15",
-   "views": 17770
+   "views": 940
   },
   {
    "date": "2026-11-16",
-   "views": 20747
+   "views": 942
   },
   {
    "date": "2026-11-17",
-   "views": 22229
+   "views": 939
   },
   {
    "date": "2026-11-18",
-   "views": 21287
+   "views": 789
   },
   {
    "date": "2026-11-19",
-   "views": 18905
+   "views": 740
   },
   {
    "date": "2026-11-20",
-   "views": 17289
+   "views": 974
   },
   {
    "date": "2026-11-21",
-   "views": 23758
+   "views": 922
   },
   {
    "date": "2026-11-22",
-   "views": 23464
+   "views": 870
   },
   {
    "date": "2026-11-23",
-   "views": 16123
+   "views": 844
   },
   {
    "date": "2026-11-24",
-   "views": 14334
+   "views": 905
   },
   {
    "date": "2026-11-25",
-   "views": 16848
+   "views": 1331
   },
   {
    "date": "2026-11-26",
-   "views": 20122
+   "views": 908
   },
   {
    "date": "2026-11-27",
-   "views": 19859
+   "views": 876
   },
   {
    "date": "2026-11-28",
-   "views": 24707
+   "views": 840
   },
   {
    "date": "2026-11-29",
-   "views": 23976
+   "views": 977
   },
   {
    "date": "2026-11-30",
-   "views": 18672
+   "views": 2302
   },
   {
    "date": "2026-12-01",
-   "views": 16366
+   "views": 2968
   },
   {
    "date": "2026-12-02",
-   "views": 39562
+   "views": 1832
   },
   {
    "date": "2026-12-03",
-   "views": 42955
+   "views": 10394
   },
   {
    "date": "2026-12-04",
-   "views": 49570
+   "views": 12983
+  },
+  {
+   "date": "2026-12-05",
+   "views": 62732
   }
  ],
- "wikipedia_title": "Zendaya",
+ "wikipedia_title": "Execution_by_firing_squad",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

@@ -1,196 +1,197 @@
 {
- "title": "Ricky Hatton",
- "slug": "ricky-hatton",
- "score": 35,
- "status": "Elevated",
- "change_percent": 1446,
- "growth_ratio": 15.46,
- "recent_avg": 39282,
- "baseline_avg": 2541,
- "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+ "title": "Marlyne Barrett",
+ "slug": "marlyne-barrett",
+ "score": 34,
+ "status": "Breaking out",
+ "change_percent": 13634,
+ "growth_ratio": 137.27,
+ "recent_avg": 33374,
+ "baseline_avg": 243,
+ "explanation": "Attention is 137\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 36741,
- "latest": 46699,
+ "abs_change": 33131,
+ "latest": 99776,
  "components": {
-  "acceleration": 0.7,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.64,
-  "momentum": 0.54,
-  "volume": 0.797,
-  "spike_quality": 0.62
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.762,
+  "spike_quality": 0.506
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 39,282 views/day over the last 3 days (30-day baseline: 2,541)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 33,374 views/day over the last 3 days (30-day baseline: 243)."
  ],
  "history": [
   {
-   "date": "2026-10-26",
-   "views": 1138
-  },
-  {
    "date": "2026-10-27",
-   "views": 998
+   "views": 295
   },
   {
    "date": "2026-10-28",
-   "views": 1236
+   "views": 216
   },
   {
    "date": "2026-10-29",
-   "views": 1181
+   "views": 364
   },
   {
    "date": "2026-10-30",
-   "views": 1164
+   "views": 293
   },
   {
    "date": "2026-10-31",
-   "views": 1379
+   "views": 225
   },
   {
    "date": "2026-11-01",
-   "views": 1272
+   "views": 246
   },
   {
    "date": "2026-11-02",
-   "views": 1250
+   "views": 272
   },
   {
    "date": "2026-11-03",
-   "views": 1210
+   "views": 276
   },
   {
    "date": "2026-11-04",
-   "views": 1001
+   "views": 214
   },
   {
    "date": "2026-11-05",
-   "views": 1085
+   "views": 369
   },
   {
    "date": "2026-11-06",
-   "views": 993
+   "views": 265
   },
   {
    "date": "2026-11-07",
-   "views": 1456
+   "views": 223
   },
   {
    "date": "2026-11-08",
-   "views": 1346
+   "views": 296
   },
   {
    "date": "2026-11-09",
-   "views": 1968
+   "views": 228
   },
   {
    "date": "2026-11-10",
-   "views": 2435
+   "views": 205
   },
   {
    "date": "2026-11-11",
-   "views": 2358
+   "views": 222
   },
   {
    "date": "2026-11-12",
-   "views": 1973
+   "views": 504
   },
   {
    "date": "2026-11-13",
-   "views": 2222
+   "views": 293
   },
   {
    "date": "2026-11-14",
-   "views": 2161
+   "views": 298
   },
   {
    "date": "2026-11-15",
-   "views": 9697
+   "views": 308
   },
   {
    "date": "2026-11-16",
-   "views": 3972
+   "views": 217
   },
   {
    "date": "2026-11-17",
-   "views": 2893
+   "views": 216
   },
   {
    "date": "2026-11-18",
-   "views": 1973
+   "views": 197
   },
   {
    "date": "2026-11-19",
-   "views": 2446
+   "views": 418
   },
   {
    "date": "2026-11-20",
-   "views": 2699
+   "views": 258
   },
   {
    "date": "2026-11-21",
-   "views": 1935
+   "views": 219
   },
   {
    "date": "2026-11-22",
-   "views": 2530
+   "views": 212
   },
   {
    "date": "2026-11-23",
-   "views": 3038
+   "views": 187
   },
   {
    "date": "2026-11-24",
-   "views": 2425
+   "views": 197
   },
   {
    "date": "2026-11-25",
-   "views": 1751
+   "views": 194
   },
   {
    "date": "2026-11-26",
-   "views": 1463
+   "views": 188
   },
   {
    "date": "2026-11-27",
-   "views": 2957
+   "views": 186
   },
   {
    "date": "2026-11-28",
-   "views": 2587
+   "views": 212
   },
   {
    "date": "2026-11-29",
-   "views": 2272
+   "views": 165
   },
   {
    "date": "2026-11-30",
-   "views": 5768
+   "views": 191
   },
   {
    "date": "2026-12-01",
-   "views": 4357
+   "views": 174
   },
   {
    "date": "2026-12-02",
-   "views": 2305
+   "views": 162
   },
   {
    "date": "2026-12-03",
-   "views": 68842
+   "views": 180
   },
   {
    "date": "2026-12-04",
-   "views": 46699
+   "views": 166
+  },
+  {
+   "date": "2026-12-05",
+   "views": 99776
   }
  ],
- "wikipedia_title": "Ricky_Hatton",
+ "wikipedia_title": "Marlyne_Barrett",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

@@ -1,38 +1,34 @@
 {
  "title": "Maatrubhumi: May War Rest in Peace",
  "slug": "maatrubhumi-may-war-rest-in-peace",
- "score": 58,
- "status": "Breaking out",
- "change_percent": 705,
- "growth_ratio": 8.05,
- "recent_avg": 68121,
- "baseline_avg": 8465,
- "explanation": "Attention is 8.1\u00d7 its 30-day baseline.",
+ "score": 70,
+ "status": "Building",
+ "change_percent": 1416,
+ "growth_ratio": 15.16,
+ "recent_avg": 135568,
+ "baseline_avg": 8942,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 59656,
- "latest": 162602,
+ "abs_change": 126626,
+ "latest": 218221,
  "components": {
-  "acceleration": 0.533,
+  "acceleration": 0.695,
   "anomaly": 1.0,
-  "persistence": 0.84,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.917,
-  "spike_quality": 0.719
+  "volume": 1.0,
+  "spike_quality": 0.813
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 68,121 views/day over the last 3 days (30-day baseline: 8,465)."
+  "Averaging 135,568 views/day over the last 3 days (30-day baseline: 8,942)."
  ],
  "history": [
-  {
-   "date": "2026-10-26",
-   "views": 1388
-  },
   {
    "date": "2026-10-27",
    "views": 1422
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-04",
    "views": 162602
+  },
+  {
+   "date": "2026-12-05",
+   "views": 218221
   }
  ],
  "wikipedia_title": "Maatrubhumi:_May_War_Rest_in_Peace",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

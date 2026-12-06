@@ -1,196 +1,197 @@
 {
- "title": "Shinkichi Sakurada",
- "slug": "shinkichi-sakurada",
- "score": 30,
+ "title": "Blaise Metreweli",
+ "slug": "blaise-metreweli",
+ "score": 41,
  "status": "Breaking out",
- "change_percent": 696767,
- "growth_ratio": 209.06,
- "recent_avg": 20906,
- "baseline_avg": 3,
- "explanation": "Attention is 209\u00d7 its 30-day baseline.",
+ "change_percent": 5847,
+ "growth_ratio": 59.51,
+ "recent_avg": 34848,
+ "baseline_avg": 586,
+ "explanation": "Attention is 60\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 20903,
- "latest": 62714,
+ "abs_change": 34262,
+ "latest": 101764,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.66,
-  "spike_quality": 0.5
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.771,
+  "spike_quality": 0.528
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 20,906 views/day over the last 3 days (30-day baseline: 3)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 34,848 views/day over the last 3 days (30-day baseline: 586)."
  ],
  "history": [
   {
-   "date": "2026-10-26",
-   "views": 2
-  },
-  {
    "date": "2026-10-27",
-   "views": 1
+   "views": 464
   },
   {
    "date": "2026-10-28",
-   "views": 5
+   "views": 553
   },
   {
    "date": "2026-10-29",
-   "views": 5
+   "views": 452
   },
   {
    "date": "2026-10-30",
-   "views": 5
+   "views": 405
   },
   {
    "date": "2026-10-31",
-   "views": 4
+   "views": 423
   },
   {
    "date": "2026-11-01",
-   "views": 6
+   "views": 525
   },
   {
    "date": "2026-11-02",
-   "views": 6
+   "views": 509
   },
   {
    "date": "2026-11-03",
-   "views": 1
+   "views": 480
   },
   {
    "date": "2026-11-04",
-   "views": 1
+   "views": 374
   },
   {
    "date": "2026-11-05",
-   "views": 5
+   "views": 387
   },
   {
    "date": "2026-11-06",
-   "views": 4
+   "views": 393
   },
   {
    "date": "2026-11-07",
-   "views": 7
+   "views": 495
   },
   {
    "date": "2026-11-08",
-   "views": 1
+   "views": 542
   },
   {
    "date": "2026-11-09",
-   "views": 1
+   "views": 1100
   },
   {
    "date": "2026-11-10",
-   "views": 2
+   "views": 609
   },
   {
    "date": "2026-11-11",
-   "views": 6
+   "views": 504
   },
   {
    "date": "2026-11-12",
-   "views": 2
+   "views": 389
   },
   {
    "date": "2026-11-13",
-   "views": 3
+   "views": 440
   },
   {
    "date": "2026-11-14",
-   "views": 4
+   "views": 464
   },
   {
    "date": "2026-11-15",
-   "views": 3
+   "views": 463
   },
   {
    "date": "2026-11-16",
-   "views": 5
+   "views": 730
   },
   {
    "date": "2026-11-17",
-   "views": 2
+   "views": 1074
   },
   {
    "date": "2026-11-18",
-   "views": 3
+   "views": 770
   },
   {
    "date": "2026-11-19",
-   "views": 4
+   "views": 624
   },
   {
    "date": "2026-11-20",
-   "views": 4
+   "views": 554
   },
   {
    "date": "2026-11-21",
-   "views": 1
+   "views": 567
   },
   {
    "date": "2026-11-22",
-   "views": 1
+   "views": 660
   },
   {
    "date": "2026-11-23",
-   "views": 4
+   "views": 654
   },
   {
    "date": "2026-11-24",
-   "views": 1
+   "views": 634
   },
   {
    "date": "2026-11-25",
-   "views": 5
+   "views": 548
   },
   {
    "date": "2026-11-26",
-   "views": 3
+   "views": 557
   },
   {
    "date": "2026-11-27",
-   "views": 2
+   "views": 604
   },
   {
    "date": "2026-11-28",
-   "views": 3
+   "views": 646
   },
   {
    "date": "2026-11-29",
-   "views": 3
+   "views": 590
   },
   {
    "date": "2026-11-30",
-   "views": 3
+   "views": 550
   },
   {
    "date": "2026-12-01",
-   "views": 4
+   "views": 512
   },
   {
    "date": "2026-12-02",
-   "views": 3
+   "views": 654
   },
   {
    "date": "2026-12-03",
-   "views": 0
+   "views": 543
   },
   {
    "date": "2026-12-04",
-   "views": 62714
+   "views": 2238
+  },
+  {
+   "date": "2026-12-05",
+   "views": 101764
   }
  ],
- "wikipedia_title": "Shinkichi_Sakurada",
+ "wikipedia_title": "Blaise_Metreweli",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

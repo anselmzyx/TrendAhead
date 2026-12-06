@@ -1,198 +1,197 @@
 {
- "title": "Mahhi Vij",
- "slug": "mahhi-vij",
- "score": 36,
+ "title": "Murder of Tara Lynn Grant",
+ "slug": "murder-of-tara-lynn-grant",
+ "score": 48,
  "status": "Breaking out",
- "change_percent": 504,
- "growth_ratio": 6.04,
- "recent_avg": 19247,
- "baseline_avg": 3187,
- "explanation": "Attention is 6.0\u00d7 its 30-day baseline.",
+ "change_percent": 11305,
+ "growth_ratio": 114.03,
+ "recent_avg": 40146,
+ "baseline_avg": 352,
+ "explanation": "Attention is 114\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 16060,
- "latest": 40750,
+ "abs_change": 39794,
+ "latest": 93464,
  "components": {
-  "acceleration": 0.46,
-  "anomaly": 0.957,
+  "acceleration": 1.0,
+  "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.642,
-  "spike_quality": 0.725
+  "momentum": 0.933,
+  "volume": 0.802,
+  "spike_quality": 0.637
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 19,247 views/day over the last 3 days (30-day baseline: 3,187)."
+  "Averaging 40,146 views/day over the last 3 days (30-day baseline: 352)."
  ],
  "history": [
   {
-   "date": "2026-10-26",
-   "views": 4097
-  },
-  {
    "date": "2026-10-27",
-   "views": 3234
+   "views": 64
   },
   {
    "date": "2026-10-28",
-   "views": 3321
+   "views": 82
   },
   {
    "date": "2026-10-29",
-   "views": 2995
+   "views": 81
   },
   {
    "date": "2026-10-30",
-   "views": 3039
+   "views": 71
   },
   {
    "date": "2026-10-31",
-   "views": 4575
+   "views": 61
   },
   {
    "date": "2026-11-01",
-   "views": 4359
+   "views": 39
   },
   {
    "date": "2026-11-02",
-   "views": 3245
+   "views": 110
   },
   {
    "date": "2026-11-03",
-   "views": 3240
+   "views": 150
   },
   {
    "date": "2026-11-04",
-   "views": 5375
+   "views": 78
   },
   {
    "date": "2026-11-05",
-   "views": 6747
+   "views": 87
   },
   {
    "date": "2026-11-06",
-   "views": 4478
+   "views": 76
   },
   {
    "date": "2026-11-07",
-   "views": 2547
+   "views": 77
   },
   {
    "date": "2026-11-08",
-   "views": 3999
+   "views": 98
   },
   {
    "date": "2026-11-09",
-   "views": 6164
+   "views": 96
   },
   {
    "date": "2026-11-10",
-   "views": 3806
+   "views": 60
   },
   {
    "date": "2026-11-11",
-   "views": 7345
+   "views": 111
   },
   {
    "date": "2026-11-12",
-   "views": 7259
+   "views": 74
   },
   {
    "date": "2026-11-13",
-   "views": 3127
+   "views": 53
   },
   {
    "date": "2026-11-14",
-   "views": 2291
+   "views": 46
   },
   {
    "date": "2026-11-15",
-   "views": 2101
+   "views": 1087
   },
   {
    "date": "2026-11-16",
-   "views": 2316
+   "views": 100
   },
   {
    "date": "2026-11-17",
-   "views": 2437
+   "views": 68
   },
   {
    "date": "2026-11-18",
-   "views": 2221
+   "views": 75
   },
   {
    "date": "2026-11-19",
-   "views": 2129
+   "views": 96
   },
   {
    "date": "2026-11-20",
-   "views": 2219
+   "views": 65
   },
   {
    "date": "2026-11-21",
-   "views": 2572
+   "views": 50
   },
   {
    "date": "2026-11-22",
-   "views": 2151
+   "views": 62
   },
   {
    "date": "2026-11-23",
-   "views": 1907
+   "views": 65
   },
   {
    "date": "2026-11-24",
-   "views": 1727
+   "views": 2954
   },
   {
    "date": "2026-11-25",
-   "views": 1761
+   "views": 1460
   },
   {
    "date": "2026-11-26",
-   "views": 1789
+   "views": 819
   },
   {
    "date": "2026-11-27",
-   "views": 2138
+   "views": 524
   },
   {
    "date": "2026-11-28",
-   "views": 2205
+   "views": 505
   },
   {
    "date": "2026-11-29",
-   "views": 1922
+   "views": 471
   },
   {
    "date": "2026-11-30",
-   "views": 2261
+   "views": 472
   },
   {
    "date": "2026-12-01",
-   "views": 2118
+   "views": 367
   },
   {
    "date": "2026-12-02",
-   "views": 3375
+   "views": 316
   },
   {
    "date": "2026-12-03",
-   "views": 13615
+   "views": 272
   },
   {
    "date": "2026-12-04",
-   "views": 40750
+   "views": 26701
+  },
+  {
+   "date": "2026-12-05",
+   "views": 93464
   }
  ],
- "wikipedia_title": "Mahhi_Vij",
+ "wikipedia_title": "Murder_of_Tara_Lynn_Grant",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Johnson Wen",
- "slug": "johnson-wen",
- "score": 33,
+ "title": "Mike Waltz",
+ "slug": "mike-waltz",
+ "score": 36,
  "status": "Breaking out",
- "change_percent": 93143,
- "growth_ratio": 214.46,
- "recent_avg": 21446,
- "baseline_avg": 23,
- "explanation": "Attention is 214\u00d7 its 30-day baseline.",
+ "change_percent": 2800,
+ "growth_ratio": 29.0,
+ "recent_avg": 38943,
+ "baseline_avg": 1343,
+ "explanation": "Attention is 29\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 21423,
- "latest": 64311,
+ "abs_change": 37600,
+ "latest": 115128,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.861,
   "anomaly": 1.0,
   "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.666,
-  "spike_quality": 0.501
+  "momentum": 1.0,
+  "volume": 0.795,
+  "spike_quality": 0.52
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 21,446 views/day over the last 3 days (30-day baseline: 23)."
+  "Averaging 38,943 views/day over the last 3 days (30-day baseline: 1,343)."
  ],
  "history": [
   {
-   "date": "2026-10-26",
-   "views": 19
-  },
-  {
    "date": "2026-10-27",
-   "views": 38
+   "views": 7313
   },
   {
    "date": "2026-10-28",
-   "views": 23
+   "views": 19704
   },
   {
    "date": "2026-10-29",
-   "views": 29
+   "views": 6348
   },
   {
    "date": "2026-10-30",
-   "views": 24
+   "views": 2664
   },
   {
    "date": "2026-10-31",
-   "views": 9
+   "views": 1778
   },
   {
    "date": "2026-11-01",
-   "views": 22
+   "views": 1862
   },
   {
    "date": "2026-11-02",
-   "views": 19
+   "views": 1674
   },
   {
    "date": "2026-11-03",
-   "views": 19
+   "views": 1406
   },
   {
    "date": "2026-11-04",
-   "views": 20
+   "views": 3850
   },
   {
    "date": "2026-11-05",
-   "views": 18
+   "views": 2918
   },
   {
    "date": "2026-11-06",
-   "views": 13
+   "views": 2234
   },
   {
    "date": "2026-11-07",
-   "views": 11
+   "views": 1554
   },
   {
    "date": "2026-11-08",
-   "views": 13
+   "views": 1328
   },
   {
    "date": "2026-11-09",
-   "views": 15
+   "views": 1534
   },
   {
    "date": "2026-11-10",
-   "views": 19
+   "views": 1623
   },
   {
    "date": "2026-11-11",
-   "views": 33
+   "views": 1165
   },
   {
    "date": "2026-11-12",
-   "views": 21
+   "views": 1110
   },
   {
    "date": "2026-11-13",
-   "views": 29
+   "views": 937
   },
   {
    "date": "2026-11-14",
-   "views": 103
+   "views": 1043
   },
   {
    "date": "2026-11-15",
-   "views": 34
+   "views": 978
   },
   {
    "date": "2026-11-16",
-   "views": 17
+   "views": 1083
   },
   {
    "date": "2026-11-17",
-   "views": 30
+   "views": 2734
   },
   {
    "date": "2026-11-18",
-   "views": 51
+   "views": 3320
   },
   {
    "date": "2026-11-19",
-   "views": 18
+   "views": 1636
   },
   {
    "date": "2026-11-20",
-   "views": 15
+   "views": 1546
   },
   {
    "date": "2026-11-21",
-   "views": 19
+   "views": 1131
   },
   {
    "date": "2026-11-22",
-   "views": 11
+   "views": 985
   },
   {
    "date": "2026-11-23",
-   "views": 29
+   "views": 773
   },
   {
    "date": "2026-11-24",
-   "views": 8
+   "views": 664
   },
   {
    "date": "2026-11-25",
-   "views": 10
+   "views": 649
   },
   {
    "date": "2026-11-26",
-   "views": 21
+   "views": 551
   },
   {
    "date": "2026-11-27",
-   "views": 17
+   "views": 509
   },
   {
    "date": "2026-11-28",
-   "views": 17
+   "views": 614
   },
   {
    "date": "2026-11-29",
-   "views": 23
+   "views": 526
   },
   {
    "date": "2026-11-30",
-   "views": 12
+   "views": 566
   },
   {
    "date": "2026-12-01",
-   "views": 17
+   "views": 750
   },
   {
    "date": "2026-12-02",
-   "views": 12
+   "views": 566
   },
   {
    "date": "2026-12-03",
-   "views": 15
+   "views": 698
   },
   {
    "date": "2026-12-04",
-   "views": 64311
+   "views": 1002
+  },
+  {
+   "date": "2026-12-05",
+   "views": 115128
   }
  ],
- "wikipedia_title": "Johnson_Wen",
+ "wikipedia_title": "Mike_Waltz",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-04",
- "generated_at_utc": "2026-12-05T14:40:04+00:00"
+ "data_through": "2026-12-05",
+ "generated_at_utc": "2026-12-06T14:39:33+00:00"
 }
