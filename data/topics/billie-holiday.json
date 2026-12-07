@@ -1,37 +1,34 @@
 {
  "title": "Billie Holiday",
  "slug": "billie-holiday",
- "score": 37,
- "status": "Breaking out",
- "change_percent": 1279,
- "growth_ratio": 13.79,
- "recent_avg": 24705,
- "baseline_avg": 1791,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "score": 24,
+ "status": "Peaked / fading",
+ "change_percent": 1735,
+ "growth_ratio": 18.35,
+ "recent_avg": 32942,
+ "baseline_avg": 1795,
+ "explanation": "Attention surged to 18\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 22914,
- "latest": 63502,
+ "abs_change": 31147,
+ "latest": 26284,
  "components": {
-  "acceleration": 0.671,
+  "acceleration": 0.744,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.696,
-  "spike_quality": 0.625
+  "persistence": 0.52,
+  "momentum": 0.448,
+  "volume": 0.759,
+  "spike_quality": 0.439
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 24,705 views/day over the last 3 days (30-day baseline: 1,791)."
+  "Interest has stayed elevated for more than one day.",
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 32,942 views/day over the last 3 days (30-day baseline: 1,795)."
  ],
  "history": [
-  {
-   "date": "2026-10-27",
-   "views": 1607
-  },
   {
    "date": "2026-10-28",
    "views": 1636
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-05",
    "views": 63502
+  },
+  {
+   "date": "2026-12-06",
+   "views": 26284
   }
  ],
  "wikipedia_title": "Billie_Holiday",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }

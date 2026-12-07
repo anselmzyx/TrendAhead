@@ -1,37 +1,33 @@
 {
  "title": "Nidal Hasan",
  "slug": "nidal-hasan",
- "score": 64,
- "status": "Breaking out",
- "change_percent": 3653,
- "growth_ratio": 37.53,
- "recent_avg": 234325,
- "baseline_avg": 6243,
+ "score": 57,
+ "status": "Elevated",
+ "change_percent": 3724,
+ "growth_ratio": 38.24,
+ "recent_avg": 354323,
+ "baseline_avg": 9265,
  "explanation": "Attention is 38\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 228082,
- "latest": 525694,
+ "abs_change": 345058,
+ "latest": 454166,
  "components": {
-  "acceleration": 0.927,
+  "acceleration": 0.931,
   "anomaly": 1.0,
-  "persistence": 0.84,
-  "momentum": 0.867,
+  "persistence": 0.76,
+  "momentum": 0.652,
   "volume": 1.0,
-  "spike_quality": 0.691
+  "spike_quality": 0.766
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 234,325 views/day over the last 3 days (30-day baseline: 6,243)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 354,323 views/day over the last 3 days (30-day baseline: 9,265)."
  ],
  "history": [
-  {
-   "date": "2026-10-27",
-   "views": 4630
-  },
   {
    "date": "2026-10-28",
    "views": 4335
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-05",
    "views": 525694
+  },
+  {
+   "date": "2026-12-06",
+   "views": 454166
   }
  ],
  "wikipedia_title": "Nidal_Hasan",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }

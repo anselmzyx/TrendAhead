@@ -1,197 +1,197 @@
 {
- "title": "Sam Lloyd",
- "slug": "sam-lloyd",
- "score": 29,
+ "title": "Jake Dickert",
+ "slug": "jake-dickert",
+ "score": 21,
  "status": "Peaked / fading",
- "change_percent": 2381,
- "growth_ratio": 24.81,
- "recent_avg": 44426,
- "baseline_avg": 1791,
- "explanation": "Attention surged to 25\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 917,
+ "growth_ratio": 10.17,
+ "recent_avg": 35230,
+ "baseline_avg": 3463,
+ "explanation": "Attention surged to 10\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 42635,
- "latest": 25544,
+ "abs_change": 31767,
+ "latest": 35066,
  "components": {
-  "acceleration": 0.821,
-  "anomaly": 1.0,
-  "persistence": 0.76,
-  "momentum": 0.311,
-  "volume": 0.824,
-  "spike_quality": 0.536
+  "acceleration": 0.593,
+  "anomaly": 0.819,
+  "persistence": 0.32,
+  "momentum": 0.508,
+  "volume": 0.773,
+  "spike_quality": 0.495
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 44,426 views/day over the last 3 days (30-day baseline: 1,791)."
+  "Averaging 35,230 views/day over the last 3 days (30-day baseline: 3,463)."
  ],
  "history": [
   {
-   "date": "2026-10-27",
-   "views": 1718
-  },
-  {
    "date": "2026-10-28",
-   "views": 2818
+   "views": 1230
   },
   {
    "date": "2026-10-29",
-   "views": 1913
+   "views": 795
   },
   {
    "date": "2026-10-30",
-   "views": 2736
+   "views": 870
   },
   {
    "date": "2026-10-31",
-   "views": 1351
+   "views": 2640
   },
   {
    "date": "2026-11-01",
-   "views": 1266
+   "views": 5128
   },
   {
    "date": "2026-11-02",
-   "views": 804
+   "views": 6814
   },
   {
    "date": "2026-11-03",
-   "views": 756
+   "views": 2987
   },
   {
    "date": "2026-11-04",
-   "views": 584
+   "views": 1368
   },
   {
    "date": "2026-11-05",
-   "views": 603
+   "views": 1041
   },
   {
    "date": "2026-11-06",
-   "views": 659
+   "views": 927
   },
   {
    "date": "2026-11-07",
-   "views": 674
+   "views": 1747
   },
   {
    "date": "2026-11-08",
-   "views": 693
+   "views": 3012
   },
   {
    "date": "2026-11-09",
-   "views": 570
+   "views": 2171
   },
   {
    "date": "2026-11-10",
-   "views": 573
+   "views": 1567
   },
   {
    "date": "2026-11-11",
-   "views": 887
+   "views": 1348
   },
   {
    "date": "2026-11-12",
-   "views": 11567
+   "views": 2895
   },
   {
    "date": "2026-11-13",
-   "views": 8000
+   "views": 2476
   },
   {
    "date": "2026-11-14",
-   "views": 1607
+   "views": 20643
   },
   {
    "date": "2026-11-15",
-   "views": 1192
+   "views": 7713
   },
   {
    "date": "2026-11-16",
-   "views": 1062
+   "views": 4776
   },
   {
    "date": "2026-11-17",
-   "views": 1089
+   "views": 2996
   },
   {
    "date": "2026-11-18",
-   "views": 909
+   "views": 3624
   },
   {
    "date": "2026-11-19",
-   "views": 843
+   "views": 1834
   },
   {
    "date": "2026-11-20",
-   "views": 725
+   "views": 1416
   },
   {
    "date": "2026-11-21",
-   "views": 689
+   "views": 6212
   },
   {
    "date": "2026-11-22",
-   "views": 715
+   "views": 3370
   },
   {
    "date": "2026-11-23",
-   "views": 659
+   "views": 1943
   },
   {
    "date": "2026-11-24",
-   "views": 2621
+   "views": 1285
   },
   {
    "date": "2026-11-25",
-   "views": 1570
+   "views": 1206
   },
   {
    "date": "2026-11-26",
-   "views": 816
+   "views": 787
   },
   {
    "date": "2026-11-27",
-   "views": 740
+   "views": 904
   },
   {
    "date": "2026-11-28",
-   "views": 794
+   "views": 10802
   },
   {
    "date": "2026-11-29",
-   "views": 776
+   "views": 5981
   },
   {
    "date": "2026-11-30",
-   "views": 3300
+   "views": 2988
   },
   {
    "date": "2026-12-01",
-   "views": 4282
+   "views": 2364
   },
   {
    "date": "2026-12-02",
-   "views": 3769
+   "views": 2258
   },
   {
    "date": "2026-12-03",
-   "views": 62601
+   "views": 2243
   },
   {
    "date": "2026-12-04",
-   "views": 45133
+   "views": 2321
   },
   {
    "date": "2026-12-05",
-   "views": 25544
+   "views": 68304
+  },
+  {
+   "date": "2026-12-06",
+   "views": 35066
   }
  ],
- "wikipedia_title": "Sam_Lloyd",
+ "wikipedia_title": "Jake_Dickert",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }

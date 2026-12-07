@@ -1,196 +1,196 @@
 {
- "title": "John Bolton",
- "slug": "john-bolton",
- "score": 35,
- "status": "Elevated",
- "change_percent": 4871,
- "growth_ratio": 49.72,
- "recent_avg": 30967,
- "baseline_avg": 623,
- "explanation": "Attention is 50\u00d7 its 30-day baseline.",
+ "title": "Killing of Jacky Jie Cai Liang",
+ "slug": "killing-of-jacky-jie-cai-liang",
+ "score": 31,
+ "status": "Breaking out",
+ "change_percent": null,
+ "growth_ratio": 229.96,
+ "recent_avg": 22996,
+ "baseline_avg": 0,
+ "explanation": "Attention is 230\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 30344,
- "latest": 35695,
+ "abs_change": 22996,
+ "latest": 68987,
  "components": {
-  "acceleration": 0.999,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.581,
-  "volume": 0.745,
-  "spike_quality": 0.554
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.681,
+  "spike_quality": 0.5
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 30,967 views/day over the last 3 days (30-day baseline: 623)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "Averaging 22,996 views/day over the last 3 days (30-day baseline: 0)."
  ],
  "history": [
   {
-   "date": "2026-10-27",
-   "views": 545
-  },
-  {
    "date": "2026-10-28",
-   "views": 852
+   "views": 0
   },
   {
    "date": "2026-10-29",
-   "views": 496
+   "views": 0
   },
   {
    "date": "2026-10-30",
-   "views": 447
+   "views": 0
   },
   {
    "date": "2026-10-31",
-   "views": 498
+   "views": 0
   },
   {
    "date": "2026-11-01",
-   "views": 433
+   "views": 0
   },
   {
    "date": "2026-11-02",
-   "views": 851
+   "views": 0
   },
   {
    "date": "2026-11-03",
-   "views": 1312
+   "views": 0
   },
   {
    "date": "2026-11-04",
-   "views": 1409
+   "views": 0
   },
   {
    "date": "2026-11-05",
-   "views": 1057
+   "views": 0
   },
   {
    "date": "2026-11-06",
-   "views": 1107
+   "views": 0
   },
   {
    "date": "2026-11-07",
-   "views": 872
+   "views": 0
   },
   {
    "date": "2026-11-08",
-   "views": 921
+   "views": 0
   },
   {
    "date": "2026-11-09",
-   "views": 863
+   "views": 0
   },
   {
    "date": "2026-11-10",
-   "views": 711
+   "views": 0
   },
   {
    "date": "2026-11-11",
-   "views": 759
+   "views": 0
   },
   {
    "date": "2026-11-12",
-   "views": 612
+   "views": 0
   },
   {
    "date": "2026-11-13",
-   "views": 430
+   "views": 0
   },
   {
    "date": "2026-11-14",
-   "views": 557
+   "views": 0
   },
   {
    "date": "2026-11-15",
-   "views": 458
+   "views": 0
   },
   {
    "date": "2026-11-16",
-   "views": 435
+   "views": 0
   },
   {
    "date": "2026-11-17",
-   "views": 533
+   "views": 0
   },
   {
    "date": "2026-11-18",
-   "views": 548
+   "views": 0
   },
   {
    "date": "2026-11-19",
-   "views": 683
+   "views": 0
   },
   {
    "date": "2026-11-20",
-   "views": 726
+   "views": 0
   },
   {
    "date": "2026-11-21",
-   "views": 438
+   "views": 0
   },
   {
    "date": "2026-11-22",
-   "views": 463
+   "views": 0
   },
   {
    "date": "2026-11-23",
-   "views": 404
+   "views": 0
   },
   {
    "date": "2026-11-24",
-   "views": 341
+   "views": 0
   },
   {
    "date": "2026-11-25",
-   "views": 375
+   "views": 0
   },
   {
    "date": "2026-11-26",
-   "views": 338
+   "views": 0
   },
   {
    "date": "2026-11-27",
-   "views": 338
+   "views": 0
   },
   {
    "date": "2026-11-28",
-   "views": 322
+   "views": 0
   },
   {
    "date": "2026-11-29",
-   "views": 318
+   "views": 0
   },
   {
    "date": "2026-11-30",
-   "views": 331
+   "views": 0
   },
   {
    "date": "2026-12-01",
-   "views": 377
+   "views": 0
   },
   {
    "date": "2026-12-02",
-   "views": 648
+   "views": 0
   },
   {
    "date": "2026-12-03",
-   "views": 1012
+   "views": 0
   },
   {
    "date": "2026-12-04",
-   "views": 56193
+   "views": 0
   },
   {
    "date": "2026-12-05",
-   "views": 35695
+   "views": 0
+  },
+  {
+   "date": "2026-12-06",
+   "views": 68987
   }
  ],
- "wikipedia_title": "John_Bolton",
+ "wikipedia_title": "Killing_of_Jacky_Jie_Cai_Liang",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }

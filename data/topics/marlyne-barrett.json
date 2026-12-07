@@ -1,37 +1,33 @@
 {
  "title": "Marlyne Barrett",
  "slug": "marlyne-barrett",
- "score": 34,
+ "score": 54,
  "status": "Breaking out",
- "change_percent": 13634,
- "growth_ratio": 137.27,
- "recent_avg": 33374,
- "baseline_avg": 243,
- "explanation": "Attention is 137\u00d7 its 30-day baseline.",
+ "change_percent": 53173,
+ "growth_ratio": 532.88,
+ "recent_avg": 127856,
+ "baseline_avg": 240,
+ "explanation": "Attention is 533\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 33131,
- "latest": 99776,
+ "abs_change": 127616,
+ "latest": 283626,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.762,
-  "spike_quality": 0.506
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 1.0,
+  "spike_quality": 0.653
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,374 views/day over the last 3 days (30-day baseline: 243)."
+  "Averaging 127,856 views/day over the last 3 days (30-day baseline: 240)."
  ],
  "history": [
-  {
-   "date": "2026-10-27",
-   "views": 295
-  },
   {
    "date": "2026-10-28",
    "views": 216
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-05",
    "views": 99776
+  },
+  {
+   "date": "2026-12-06",
+   "views": 283626
   }
  ],
  "wikipedia_title": "Marlyne_Barrett",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }

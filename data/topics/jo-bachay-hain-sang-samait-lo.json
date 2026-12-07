@@ -1,38 +1,33 @@
 {
  "title": "Jo Bachay Hain Sang Samait Lo",
  "slug": "jo-bachay-hain-sang-samait-lo",
- "score": 34,
+ "score": 38,
  "status": "Building",
- "change_percent": 667,
- "growth_ratio": 7.68,
- "recent_avg": 32647,
- "baseline_avg": 4254,
- "explanation": "Attention is 7.7\u00d7 its 30-day baseline.",
+ "change_percent": 955,
+ "growth_ratio": 10.55,
+ "recent_avg": 47006,
+ "baseline_avg": 4457,
+ "explanation": "Attention is 11\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 28393,
- "latest": 57517,
+ "abs_change": 42549,
+ "latest": 49405,
  "components": {
-  "acceleration": 0.521,
-  "anomaly": 0.446,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.757,
-  "spike_quality": 0.811
+  "acceleration": 0.602,
+  "anomaly": 0.671,
+  "persistence": 0.52,
+  "momentum": 0.715,
+  "volume": 0.836,
+  "spike_quality": 0.81
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 32,647 views/day over the last 3 days (30-day baseline: 4,254)."
+  "Averaging 47,006 views/day over the last 3 days (30-day baseline: 4,457)."
  ],
  "history": [
-  {
-   "date": "2026-10-27",
-   "views": 160
-  },
   {
    "date": "2026-10-28",
    "views": 180
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-05",
    "views": 57517
+  },
+  {
+   "date": "2026-12-06",
+   "views": 49405
   }
  ],
  "wikipedia_title": "Jo_Bachay_Hain_Sang_Samait_Lo",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }

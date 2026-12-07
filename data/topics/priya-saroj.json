@@ -1,38 +1,33 @@
 {
  "title": "Priya Saroj",
  "slug": "priya-saroj",
- "score": 79,
- "status": "Building",
- "change_percent": 2518,
- "growth_ratio": 26.18,
- "recent_avg": 66413,
- "baseline_avg": 2537,
- "explanation": "Attention is 26\u00d7 its 30-day baseline.",
+ "score": 41,
+ "status": "Peaked / fading",
+ "change_percent": 1827,
+ "growth_ratio": 19.27,
+ "recent_avg": 70415,
+ "baseline_avg": 3655,
+ "explanation": "Attention surged to 19\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 63876,
- "latest": 89935,
+ "abs_change": 66760,
+ "latest": 45740,
  "components": {
-  "acceleration": 0.835,
-  "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 1.0,
-  "volume": 0.911,
-  "spike_quality": 0.874
+  "acceleration": 0.756,
+  "anomaly": 0.874,
+  "persistence": 0.84,
+  "momentum": 0.505,
+  "volume": 0.924,
+  "spike_quality": 0.66
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 66,413 views/day over the last 3 days (30-day baseline: 2,537)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 70,415 views/day over the last 3 days (30-day baseline: 3,655)."
  ],
  "history": [
-  {
-   "date": "2026-10-27",
-   "views": 212
-  },
   {
    "date": "2026-10-28",
    "views": 140
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-05",
    "views": 89935
+  },
+  {
+   "date": "2026-12-06",
+   "views": 45740
   }
  ],
  "wikipedia_title": "Priya_Saroj",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Lisa Bonet",
- "slug": "lisa-bonet",
- "score": 28,
- "status": "Peaked / fading",
- "change_percent": 1053,
- "growth_ratio": 11.53,
- "recent_avg": 61838,
- "baseline_avg": 5362,
- "explanation": "Attention surged to 12\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Kevin Godley",
+ "slug": "kevin-godley",
+ "score": 37,
+ "status": "Breaking out",
+ "change_percent": 6980,
+ "growth_ratio": 70.87,
+ "recent_avg": 17770,
+ "baseline_avg": 251,
+ "explanation": "Attention is 71\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 56476,
- "latest": 36097,
+ "abs_change": 17519,
+ "latest": 52640,
  "components": {
-  "acceleration": 0.625,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.448,
-  "volume": 0.896,
-  "spike_quality": 0.547
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.625,
+  "spike_quality": 0.516
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 61,838 views/day over the last 3 days (30-day baseline: 5,362)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 17,770 views/day over the last 3 days (30-day baseline: 251)."
  ],
  "history": [
   {
-   "date": "2026-10-27",
-   "views": 4850
-  },
-  {
    "date": "2026-10-28",
-   "views": 4379
+   "views": 203
   },
   {
    "date": "2026-10-29",
-   "views": 4214
+   "views": 229
   },
   {
    "date": "2026-10-30",
-   "views": 4150
+   "views": 254
   },
   {
    "date": "2026-10-31",
-   "views": 6573
+   "views": 191
   },
   {
    "date": "2026-11-01",
-   "views": 8732
+   "views": 233
   },
   {
    "date": "2026-11-02",
-   "views": 10096
+   "views": 169
   },
   {
    "date": "2026-11-03",
-   "views": 5592
+   "views": 161
   },
   {
    "date": "2026-11-04",
-   "views": 5141
+   "views": 167
   },
   {
    "date": "2026-11-05",
-   "views": 4319
+   "views": 172
   },
   {
    "date": "2026-11-06",
-   "views": 4725
+   "views": 252
   },
   {
    "date": "2026-11-07",
-   "views": 5824
+   "views": 271
   },
   {
    "date": "2026-11-08",
-   "views": 5559
+   "views": 192
   },
   {
    "date": "2026-11-09",
-   "views": 4755
+   "views": 184
   },
   {
    "date": "2026-11-10",
-   "views": 5105
+   "views": 188
   },
   {
    "date": "2026-11-11",
-   "views": 5097
+   "views": 188
   },
   {
    "date": "2026-11-12",
-   "views": 4883
+   "views": 209
   },
   {
    "date": "2026-11-13",
-   "views": 5350
+   "views": 170
   },
   {
    "date": "2026-11-14",
-   "views": 7033
+   "views": 1189
   },
   {
    "date": "2026-11-15",
-   "views": 6304
+   "views": 401
   },
   {
    "date": "2026-11-16",
-   "views": 7180
+   "views": 187
   },
   {
    "date": "2026-11-17",
-   "views": 6448
+   "views": 234
   },
   {
    "date": "2026-11-18",
-   "views": 5307
+   "views": 201
   },
   {
    "date": "2026-11-19",
-   "views": 4494
+   "views": 212
   },
   {
    "date": "2026-11-20",
-   "views": 4516
+   "views": 210
   },
   {
    "date": "2026-11-21",
-   "views": 6258
+   "views": 216
   },
   {
    "date": "2026-11-22",
-   "views": 5287
+   "views": 225
   },
   {
    "date": "2026-11-23",
-   "views": 4353
+   "views": 210
   },
   {
    "date": "2026-11-24",
-   "views": 3986
+   "views": 214
   },
   {
    "date": "2026-11-25",
-   "views": 4286
+   "views": 209
   },
   {
    "date": "2026-11-26",
-   "views": 4508
+   "views": 286
   },
   {
    "date": "2026-11-27",
-   "views": 4392
+   "views": 263
   },
   {
    "date": "2026-11-28",
-   "views": 5889
+   "views": 270
   },
   {
    "date": "2026-11-29",
-   "views": 6576
+   "views": 176
   },
   {
    "date": "2026-11-30",
-   "views": 5372
+   "views": 205
   },
   {
    "date": "2026-12-01",
-   "views": 5019
+   "views": 215
   },
   {
    "date": "2026-12-02",
-   "views": 7306
+   "views": 194
   },
   {
    "date": "2026-12-03",
-   "views": 62118
+   "views": 212
   },
   {
    "date": "2026-12-04",
-   "views": 87300
+   "views": 186
   },
   {
    "date": "2026-12-05",
-   "views": 36097
+   "views": 484
+  },
+  {
+   "date": "2026-12-06",
+   "views": 52640
   }
  ],
- "wikipedia_title": "Lisa_Bonet",
+ "wikipedia_title": "Kevin_Godley",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }

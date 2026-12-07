@@ -1,38 +1,32 @@
 {
  "title": "Panic Carefully",
  "slug": "panic-carefully",
- "score": 60,
- "status": "Breaking out",
- "change_percent": 3909,
- "growth_ratio": 40.11,
- "recent_avg": 34922,
- "baseline_avg": 871,
- "explanation": "Attention is 40\u00d7 its 30-day baseline.",
+ "score": 41,
+ "status": "Elevated",
+ "change_percent": 4627,
+ "growth_ratio": 47.27,
+ "recent_avg": 44241,
+ "baseline_avg": 936,
+ "explanation": "Attention is 47\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 34051,
- "latest": 55435,
+ "abs_change": 43305,
+ "latest": 30737,
  "components": {
-  "acceleration": 0.944,
+  "acceleration": 0.986,
   "anomaly": 1.0,
-  "persistence": 0.6,
-  "momentum": 1.0,
-  "volume": 0.772,
-  "spike_quality": 0.784
+  "persistence": 0.72,
+  "momentum": 0.533,
+  "volume": 0.823,
+  "spike_quality": 0.626
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 34,922 views/day over the last 3 days (30-day baseline: 871)."
+  "Averaging 44,241 views/day over the last 3 days (30-day baseline: 936)."
  ],
  "history": [
-  {
-   "date": "2026-10-27",
-   "views": 687
-  },
   {
    "date": "2026-10-28",
    "views": 796
@@ -188,11 +182,15 @@
   {
    "date": "2026-12-05",
    "views": 55435
+  },
+  {
+   "date": "2026-12-06",
+   "views": 30737
   }
  ],
  "wikipedia_title": "Panic_Carefully",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-05",
- "generated_at_utc": "2026-12-06T14:39:33+00:00"
+ "data_through": "2026-12-06",
+ "generated_at_utc": "2026-12-07T17:29:08+00:00"
 }
