@@ -1,37 +1,33 @@
 {
  "title": "Kevin Godley",
  "slug": "kevin-godley",
- "score": 37,
+ "score": 60,
  "status": "Breaking out",
- "change_percent": 6980,
- "growth_ratio": 70.87,
- "recent_avg": 17770,
+ "change_percent": 22677,
+ "growth_ratio": 227.44,
+ "recent_avg": 57171,
  "baseline_avg": 251,
- "explanation": "Attention is 71\u00d7 its 30-day baseline.",
+ "explanation": "Attention is 227\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17519,
- "latest": 52640,
+ "abs_change": 56920,
+ "latest": 118389,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.625,
-  "spike_quality": 0.516
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.879,
+  "spike_quality": 0.683
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 17,770 views/day over the last 3 days (30-day baseline: 251)."
+  "Averaging 57,171 views/day over the last 3 days (30-day baseline: 251)."
  ],
  "history": [
-  {
-   "date": "2026-10-28",
-   "views": 203
-  },
   {
    "date": "2026-10-29",
    "views": 229
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-06",
    "views": 52640
+  },
+  {
+   "date": "2026-12-07",
+   "views": 118389
   }
  ],
  "wikipedia_title": "Kevin_Godley",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

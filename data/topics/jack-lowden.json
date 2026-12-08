@@ -1,38 +1,33 @@
 {
  "title": "Jack Lowden",
  "slug": "jack-lowden",
- "score": 49,
- "status": "Building",
- "change_percent": 288,
- "growth_ratio": 3.88,
- "recent_avg": 55147,
- "baseline_avg": 14219,
- "explanation": "Attention is 3.9\u00d7 its 30-day baseline.",
+ "score": 39,
+ "status": "Elevated",
+ "change_percent": 254,
+ "growth_ratio": 3.54,
+ "recent_avg": 54836,
+ "baseline_avg": 15471,
+ "explanation": "Attention is 3.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 40928,
- "latest": 60433,
+ "abs_change": 39365,
+ "latest": 49025,
  "components": {
-  "acceleration": 0.346,
-  "anomaly": 0.456,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.871,
-  "spike_quality": 0.935
+  "acceleration": 0.323,
+  "anomaly": 0.357,
+  "persistence": 0.92,
+  "momentum": 0.687,
+  "volume": 0.87,
+  "spike_quality": 0.861
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 55,147 views/day over the last 3 days (30-day baseline: 14,219)."
+  "Averaging 54,836 views/day over the last 3 days (30-day baseline: 15,471)."
  ],
  "history": [
-  {
-   "date": "2026-10-28",
-   "views": 19157
-  },
   {
    "date": "2026-10-29",
    "views": 21952
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-06",
    "views": 60433
+  },
+  {
+   "date": "2026-12-07",
+   "views": 49025
   }
  ],
  "wikipedia_title": "Jack_Lowden",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

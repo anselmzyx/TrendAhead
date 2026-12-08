@@ -1,197 +1,197 @@
 {
- "title": "Vithabai Bhau Mang Narayangaonkar",
- "slug": "vithabai-bhau-mang-narayangaonkar",
- "score": 54,
- "status": "Elevated",
- "change_percent": 968,
- "growth_ratio": 10.68,
- "recent_avg": 49020,
- "baseline_avg": 4588,
- "explanation": "Attention is 11\u00d7 its 30-day baseline.",
+ "title": "10cc",
+ "slug": "10cc",
+ "score": 41,
+ "status": "Breaking out",
+ "change_percent": 1862,
+ "growth_ratio": 19.62,
+ "recent_avg": 20722,
+ "baseline_avg": 1056,
+ "explanation": "Attention is 20\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 44432,
- "latest": 51137,
+ "abs_change": 19666,
+ "latest": 48134,
  "components": {
-  "acceleration": 0.606,
+  "acceleration": 0.761,
   "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 0.705,
-  "volume": 0.845,
-  "spike_quality": 0.809
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.658,
+  "spike_quality": 0.655
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 49,020 views/day over the last 3 days (30-day baseline: 4,588)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 20,722 views/day over the last 3 days (30-day baseline: 1,056)."
  ],
  "history": [
   {
-   "date": "2026-10-28",
-   "views": 712
-  },
-  {
    "date": "2026-10-29",
-   "views": 2300
+   "views": 990
   },
   {
    "date": "2026-10-30",
-   "views": 16109
+   "views": 1032
   },
   {
    "date": "2026-10-31",
-   "views": 16039
+   "views": 933
   },
   {
    "date": "2026-11-01",
-   "views": 8674
+   "views": 966
   },
   {
    "date": "2026-11-02",
-   "views": 4818
+   "views": 925
   },
   {
    "date": "2026-11-03",
-   "views": 3071
+   "views": 845
   },
   {
    "date": "2026-11-04",
-   "views": 2346
+   "views": 816
   },
   {
    "date": "2026-11-05",
-   "views": 2628
+   "views": 861
   },
   {
    "date": "2026-11-06",
-   "views": 2612
+   "views": 1113
   },
   {
    "date": "2026-11-07",
-   "views": 2273
+   "views": 1133
   },
   {
    "date": "2026-11-08",
-   "views": 1710
+   "views": 895
   },
   {
    "date": "2026-11-09",
-   "views": 1949
+   "views": 826
   },
   {
    "date": "2026-11-10",
-   "views": 1742
+   "views": 871
   },
   {
    "date": "2026-11-11",
-   "views": 1633
+   "views": 882
   },
   {
    "date": "2026-11-12",
-   "views": 1514
+   "views": 968
   },
   {
    "date": "2026-11-13",
-   "views": 1471
+   "views": 909
   },
   {
    "date": "2026-11-14",
-   "views": 1320
+   "views": 3317
   },
   {
    "date": "2026-11-15",
-   "views": 1452
+   "views": 1454
   },
   {
    "date": "2026-11-16",
-   "views": 1998
+   "views": 875
   },
   {
    "date": "2026-11-17",
-   "views": 5955
+   "views": 1010
   },
   {
    "date": "2026-11-18",
-   "views": 7119
+   "views": 951
   },
   {
    "date": "2026-11-19",
-   "views": 5829
+   "views": 1042
   },
   {
    "date": "2026-11-20",
-   "views": 5458
+   "views": 1124
   },
   {
    "date": "2026-11-21",
-   "views": 5012
+   "views": 1048
   },
   {
    "date": "2026-11-22",
-   "views": 4442
+   "views": 1029
   },
   {
    "date": "2026-11-23",
-   "views": 4350
+   "views": 1082
   },
   {
    "date": "2026-11-24",
-   "views": 5084
+   "views": 1045
   },
   {
    "date": "2026-11-25",
-   "views": 6794
+   "views": 915
   },
   {
    "date": "2026-11-26",
-   "views": 7034
+   "views": 992
   },
   {
    "date": "2026-11-27",
-   "views": 8233
+   "views": 1113
   },
   {
    "date": "2026-11-28",
-   "views": 7578
+   "views": 1068
   },
   {
    "date": "2026-11-29",
-   "views": 5883
+   "views": 941
   },
   {
    "date": "2026-11-30",
-   "views": 5912
+   "views": 831
   },
   {
    "date": "2026-12-01",
-   "views": 8811
+   "views": 819
   },
   {
    "date": "2026-12-02",
-   "views": 9408
+   "views": 828
   },
   {
    "date": "2026-12-03",
-   "views": 10085
+   "views": 808
   },
   {
    "date": "2026-12-04",
-   "views": 35165
+   "views": 927
   },
   {
    "date": "2026-12-05",
-   "views": 60757
+   "views": 1106
   },
   {
    "date": "2026-12-06",
-   "views": 51137
+   "views": 12926
+  },
+  {
+   "date": "2026-12-07",
+   "views": 48134
   }
  ],
- "wikipedia_title": "Vithabai_Bhau_Mang_Narayangaonkar",
+ "wikipedia_title": "10cc",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

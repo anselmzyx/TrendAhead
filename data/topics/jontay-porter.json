@@ -1,198 +1,197 @@
 {
- "title": "UFC Fight Night: Adesanya vs. Kopylov",
- "slug": "ufc-fight-night-adesanya-vs-kopylov",
- "score": 26,
- "status": "Peaked / fading",
- "change_percent": 53955,
- "growth_ratio": 502.71,
- "recent_avg": 50271,
- "baseline_avg": 93,
- "explanation": "Attention surged to 503\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Jontay Porter",
+ "slug": "jontay-porter",
+ "score": 48,
+ "status": "Breaking out",
+ "change_percent": 2060,
+ "growth_ratio": 21.6,
+ "recent_avg": 30608,
+ "baseline_avg": 1417,
+ "explanation": "Attention is 22\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 50178,
- "latest": 35132,
+ "abs_change": 29191,
+ "latest": 79260,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.785,
   "anomaly": 1.0,
   "persistence": 0.72,
-  "momentum": 0.396,
-  "volume": 0.851,
-  "spike_quality": 0.338
+  "momentum": 0.933,
+  "volume": 0.743,
+  "spike_quality": 0.613
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 50,271 views/day over the last 3 days (30-day baseline: 93)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 30,608 views/day over the last 3 days (30-day baseline: 1,417)."
  ],
  "history": [
   {
-   "date": "2026-10-28",
-   "views": 0
-  },
-  {
    "date": "2026-10-29",
-   "views": 0
+   "views": 336
   },
   {
    "date": "2026-10-30",
-   "views": 0
+   "views": 268
   },
   {
    "date": "2026-10-31",
-   "views": 0
+   "views": 240
   },
   {
    "date": "2026-11-01",
-   "views": 0
+   "views": 280
   },
   {
    "date": "2026-11-02",
-   "views": 0
+   "views": 311
   },
   {
    "date": "2026-11-03",
-   "views": 0
+   "views": 369
   },
   {
    "date": "2026-11-04",
-   "views": 0
+   "views": 292
   },
   {
    "date": "2026-11-05",
-   "views": 0
+   "views": 276
   },
   {
    "date": "2026-11-06",
-   "views": 0
+   "views": 224
   },
   {
    "date": "2026-11-07",
-   "views": 0
+   "views": 197
   },
   {
    "date": "2026-11-08",
-   "views": 0
+   "views": 1152
   },
   {
    "date": "2026-11-09",
-   "views": 0
+   "views": 3700
   },
   {
    "date": "2026-11-10",
-   "views": 0
+   "views": 5215
   },
   {
    "date": "2026-11-11",
-   "views": 0
+   "views": 2886
   },
   {
    "date": "2026-11-12",
-   "views": 0
+   "views": 2236
   },
   {
    "date": "2026-11-13",
-   "views": 0
+   "views": 4200
   },
   {
    "date": "2026-11-14",
-   "views": 0
+   "views": 2910
   },
   {
    "date": "2026-11-15",
-   "views": 0
+   "views": 1831
   },
   {
    "date": "2026-11-16",
-   "views": 0
+   "views": 1655
   },
   {
    "date": "2026-11-17",
-   "views": 0
+   "views": 1343
   },
   {
    "date": "2026-11-18",
-   "views": 0
+   "views": 1077
   },
   {
    "date": "2026-11-19",
-   "views": 0
+   "views": 977
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 673
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 498
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 497
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 653
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 647
   },
   {
    "date": "2026-11-25",
-   "views": 0
+   "views": 609
   },
   {
    "date": "2026-11-26",
-   "views": 0
+   "views": 416
   },
   {
    "date": "2026-11-27",
-   "views": 0
+   "views": 442
   },
   {
    "date": "2026-11-28",
-   "views": 0
+   "views": 779
   },
   {
    "date": "2026-11-29",
-   "views": 0
+   "views": 513
   },
   {
    "date": "2026-11-30",
-   "views": 0
+   "views": 514
   },
   {
    "date": "2026-12-01",
-   "views": 0
+   "views": 379
   },
   {
    "date": "2026-12-02",
-   "views": 0
+   "views": 325
   },
   {
    "date": "2026-12-03",
-   "views": 2776
+   "views": 1142
   },
   {
    "date": "2026-12-04",
-   "views": 8059
+   "views": 4554
   },
   {
    "date": "2026-12-05",
-   "views": 107621
+   "views": 4034
   },
   {
    "date": "2026-12-06",
-   "views": 35132
+   "views": 8530
+  },
+  {
+   "date": "2026-12-07",
+   "views": 79260
   }
  ],
- "wikipedia_title": "UFC_Fight_Night:_Adesanya_vs._Kopylov",
+ "wikipedia_title": "Jontay_Porter",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

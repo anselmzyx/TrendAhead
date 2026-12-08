@@ -1,37 +1,33 @@
 {
  "title": "Emma Corrin",
  "slug": "emma-corrin",
- "score": 63,
- "status": "Building",
- "change_percent": 1118,
- "growth_ratio": 12.18,
- "recent_avg": 82475,
- "baseline_avg": 6769,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "score": 38,
+ "status": "Elevated",
+ "change_percent": 721,
+ "growth_ratio": 8.21,
+ "recent_avg": 76840,
+ "baseline_avg": 9354,
+ "explanation": "Attention is 8.2\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 75706,
- "latest": 82654,
+ "abs_change": 67486,
+ "latest": 63289,
  "components": {
-  "acceleration": 0.639,
-  "anomaly": 0.899,
+  "acceleration": 0.538,
+  "anomaly": 0.433,
   "persistence": 0.84,
-  "momentum": 0.786,
-  "volume": 0.958,
-  "spike_quality": 0.924
+  "momentum": 0.516,
+  "volume": 0.943,
+  "spike_quality": 0.83
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 82,475 views/day over the last 3 days (30-day baseline: 6,769)."
+  "Averaging 76,840 views/day over the last 3 days (30-day baseline: 9,354)."
  ],
  "history": [
-  {
-   "date": "2026-10-28",
-   "views": 6651
-  },
   {
    "date": "2026-10-29",
    "views": 7992
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-06",
    "views": 82654
+  },
+  {
+   "date": "2026-12-07",
+   "views": 63289
   }
  ],
  "wikipedia_title": "Emma_Corrin",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

@@ -1,197 +1,198 @@
 {
- "title": "Priya Saroj",
- "slug": "priya-saroj",
- "score": 41,
- "status": "Peaked / fading",
- "change_percent": 1827,
- "growth_ratio": 19.27,
- "recent_avg": 70415,
- "baseline_avg": 3655,
- "explanation": "Attention surged to 19\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Kalen DeBoer",
+ "slug": "kalen-deboer",
+ "score": 55,
+ "status": "Building",
+ "change_percent": 1122,
+ "growth_ratio": 12.22,
+ "recent_avg": 36866,
+ "baseline_avg": 3017,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 66760,
- "latest": 45740,
+ "abs_change": 33849,
+ "latest": 62584,
  "components": {
-  "acceleration": 0.756,
-  "anomaly": 0.874,
+  "acceleration": 0.64,
+  "anomaly": 0.639,
   "persistence": 0.84,
-  "momentum": 0.505,
-  "volume": 0.924,
-  "spike_quality": 0.66
+  "momentum": 1.0,
+  "volume": 0.783,
+  "spike_quality": 0.812
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 70,415 views/day over the last 3 days (30-day baseline: 3,655)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 36,866 views/day over the last 3 days (30-day baseline: 3,017)."
  ],
  "history": [
   {
-   "date": "2026-10-28",
-   "views": 140
-  },
-  {
    "date": "2026-10-29",
-   "views": 165
+   "views": 820
   },
   {
    "date": "2026-10-30",
-   "views": 172
+   "views": 855
   },
   {
    "date": "2026-10-31",
-   "views": 170
+   "views": 911
   },
   {
    "date": "2026-11-01",
-   "views": 225
+   "views": 856
   },
   {
    "date": "2026-11-02",
-   "views": 197
+   "views": 694
   },
   {
    "date": "2026-11-03",
-   "views": 214
+   "views": 706
   },
   {
    "date": "2026-11-04",
-   "views": 242
+   "views": 551
   },
   {
    "date": "2026-11-05",
-   "views": 233
+   "views": 511
   },
   {
    "date": "2026-11-06",
-   "views": 182
+   "views": 561
   },
   {
    "date": "2026-11-07",
-   "views": 283
+   "views": 4908
   },
   {
    "date": "2026-11-08",
-   "views": 263
+   "views": 4490
   },
   {
    "date": "2026-11-09",
-   "views": 258
+   "views": 1422
   },
   {
    "date": "2026-11-10",
-   "views": 635
+   "views": 959
   },
   {
    "date": "2026-11-11",
-   "views": 1525
+   "views": 834
   },
   {
    "date": "2026-11-12",
-   "views": 2743
+   "views": 772
   },
   {
    "date": "2026-11-13",
-   "views": 876
+   "views": 774
   },
   {
    "date": "2026-11-14",
-   "views": 1797
+   "views": 1595
   },
   {
    "date": "2026-11-15",
-   "views": 2390
+   "views": 1327
   },
   {
    "date": "2026-11-16",
-   "views": 2017
+   "views": 884
   },
   {
    "date": "2026-11-17",
-   "views": 1067
+   "views": 842
   },
   {
    "date": "2026-11-18",
-   "views": 589
+   "views": 783
   },
   {
    "date": "2026-11-19",
-   "views": 453
+   "views": 646
   },
   {
    "date": "2026-11-20",
-   "views": 570
+   "views": 966
   },
   {
    "date": "2026-11-21",
-   "views": 332
+   "views": 980
   },
   {
    "date": "2026-11-22",
-   "views": 821
+   "views": 1184
   },
   {
    "date": "2026-11-23",
-   "views": 712
+   "views": 775
   },
   {
    "date": "2026-11-24",
-   "views": 1259
+   "views": 755
   },
   {
    "date": "2026-11-25",
-   "views": 1057
+   "views": 741
   },
   {
    "date": "2026-11-26",
-   "views": 1758
+   "views": 682
   },
   {
    "date": "2026-11-27",
-   "views": 1093
+   "views": 672
   },
   {
    "date": "2026-11-28",
-   "views": 1123
+   "views": 1207
   },
   {
    "date": "2026-11-29",
-   "views": 1054
+   "views": 28861
   },
   {
    "date": "2026-11-30",
-   "views": 8624
+   "views": 8502
   },
   {
    "date": "2026-12-01",
-   "views": 24133
+   "views": 5400
   },
   {
    "date": "2026-12-02",
-   "views": 17814
+   "views": 7080
   },
   {
    "date": "2026-12-03",
-   "views": 33736
+   "views": 6567
   },
   {
    "date": "2026-12-04",
-   "views": 75569
+   "views": 4840
   },
   {
    "date": "2026-12-05",
-   "views": 89935
+   "views": 9045
   },
   {
    "date": "2026-12-06",
-   "views": 45740
+   "views": 38969
+  },
+  {
+   "date": "2026-12-07",
+   "views": 62584
   }
  ],
- "wikipedia_title": "Priya_Saroj",
+ "wikipedia_title": "Kalen_DeBoer",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Alan Ritchson",
- "slug": "alan-ritchson",
- "score": 53,
- "status": "Building",
- "change_percent": 329,
- "growth_ratio": 4.29,
- "recent_avg": 57605,
- "baseline_avg": 13414,
- "explanation": "Attention is 4.3\u00d7 its 30-day baseline.",
+ "title": "Terracotta Army",
+ "slug": "terracotta-army",
+ "score": 29,
+ "status": "Breaking out",
+ "change_percent": 821,
+ "growth_ratio": 9.21,
+ "recent_avg": 18967,
+ "baseline_avg": 2059,
+ "explanation": "Attention is 9.2\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 44191,
- "latest": 57437,
+ "abs_change": 16908,
+ "latest": 53366,
  "components": {
-  "acceleration": 0.373,
-  "anomaly": 0.715,
-  "persistence": 0.92,
-  "momentum": 0.784,
-  "volume": 0.88,
-  "spike_quality": 0.94
+  "acceleration": 0.568,
+  "anomaly": 1.0,
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 0.639,
+  "spike_quality": 0.609
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 57,605 views/day over the last 3 days (30-day baseline: 13,414)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 18,967 views/day over the last 3 days (30-day baseline: 2,059)."
  ],
  "history": [
   {
-   "date": "2026-10-28",
-   "views": 10727
-  },
-  {
    "date": "2026-10-29",
-   "views": 10408
+   "views": 2562
   },
   {
    "date": "2026-10-30",
-   "views": 10414
+   "views": 2114
   },
   {
    "date": "2026-10-31",
-   "views": 10961
+   "views": 2395
   },
   {
    "date": "2026-11-01",
-   "views": 11996
+   "views": 2749
   },
   {
    "date": "2026-11-02",
-   "views": 11771
+   "views": 2477
   },
   {
    "date": "2026-11-03",
-   "views": 10751
+   "views": 2197
   },
   {
    "date": "2026-11-04",
-   "views": 8989
+   "views": 2049
   },
   {
    "date": "2026-11-05",
-   "views": 9066
+   "views": 2006
   },
   {
    "date": "2026-11-06",
-   "views": 11770
+   "views": 2908
   },
   {
    "date": "2026-11-07",
-   "views": 12776
+   "views": 2087
   },
   {
    "date": "2026-11-08",
-   "views": 14170
+   "views": 2157
   },
   {
    "date": "2026-11-09",
-   "views": 11436
+   "views": 2376
   },
   {
    "date": "2026-11-10",
-   "views": 11806
+   "views": 2360
   },
   {
    "date": "2026-11-11",
-   "views": 10055
+   "views": 2226
   },
   {
    "date": "2026-11-12",
-   "views": 9702
+   "views": 2363
   },
   {
    "date": "2026-11-13",
-   "views": 10003
+   "views": 2067
   },
   {
    "date": "2026-11-14",
-   "views": 12573
+   "views": 1932
   },
   {
    "date": "2026-11-15",
-   "views": 12516
+   "views": 2049
   },
   {
    "date": "2026-11-16",
-   "views": 11985
+   "views": 2405
   },
   {
    "date": "2026-11-17",
-   "views": 12114
+   "views": 2169
   },
   {
    "date": "2026-11-18",
-   "views": 10737
+   "views": 2005
   },
   {
    "date": "2026-11-19",
-   "views": 10293
+   "views": 1948
   },
   {
    "date": "2026-11-20",
-   "views": 10151
+   "views": 1762
   },
   {
    "date": "2026-11-21",
-   "views": 12755
+   "views": 1583
   },
   {
    "date": "2026-11-22",
-   "views": 14633
+   "views": 1877
   },
   {
    "date": "2026-11-23",
-   "views": 11177
+   "views": 1982
   },
   {
    "date": "2026-11-24",
-   "views": 10665
+   "views": 1933
   },
   {
    "date": "2026-11-25",
-   "views": 10174
+   "views": 1602
   },
   {
    "date": "2026-11-26",
-   "views": 11195
+   "views": 1732
   },
   {
    "date": "2026-11-27",
-   "views": 12459
+   "views": 1976
   },
   {
    "date": "2026-11-28",
-   "views": 17058
+   "views": 1897
   },
   {
    "date": "2026-11-29",
-   "views": 19729
+   "views": 1733
   },
   {
    "date": "2026-11-30",
-   "views": 13800
+   "views": 1942
   },
   {
    "date": "2026-12-01",
-   "views": 11842
+   "views": 2125
   },
   {
    "date": "2026-12-02",
-   "views": 24960
+   "views": 2538
   },
   {
    "date": "2026-12-03",
-   "views": 41837
+   "views": 2039
   },
   {
    "date": "2026-12-04",
-   "views": 56369
+   "views": 1980
   },
   {
    "date": "2026-12-05",
-   "views": 59008
+   "views": 1679
   },
   {
    "date": "2026-12-06",
-   "views": 57437
+   "views": 1856
+  },
+  {
+   "date": "2026-12-07",
+   "views": 53366
   }
  ],
- "wikipedia_title": "Alan_Ritchson",
+ "wikipedia_title": "Terracotta_Army",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

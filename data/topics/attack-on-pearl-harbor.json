@@ -1,197 +1,198 @@
 {
- "title": "Jo Bachay Hain Sang Samait Lo",
- "slug": "jo-bachay-hain-sang-samait-lo",
- "score": 38,
- "status": "Building",
- "change_percent": 955,
- "growth_ratio": 10.55,
- "recent_avg": 47006,
- "baseline_avg": 4457,
- "explanation": "Attention is 11\u00d7 its 30-day baseline.",
+ "title": "Attack on Pearl Harbor",
+ "slug": "attack-on-pearl-harbor",
+ "score": 36,
+ "status": "Breaking out",
+ "change_percent": 366,
+ "growth_ratio": 4.66,
+ "recent_avg": 22167,
+ "baseline_avg": 4754,
+ "explanation": "Attention is 4.7\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 42549,
- "latest": 49405,
+ "abs_change": 17413,
+ "latest": 49684,
  "components": {
-  "acceleration": 0.602,
-  "anomaly": 0.671,
-  "persistence": 0.52,
-  "momentum": 0.715,
-  "volume": 0.836,
-  "spike_quality": 0.81
+  "acceleration": 0.394,
+  "anomaly": 1.0,
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.673,
+  "spike_quality": 0.768
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 47,006 views/day over the last 3 days (30-day baseline: 4,457)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 22,167 views/day over the last 3 days (30-day baseline: 4,754)."
  ],
  "history": [
   {
-   "date": "2026-10-28",
-   "views": 180
-  },
-  {
    "date": "2026-10-29",
-   "views": 164
+   "views": 3677
   },
   {
    "date": "2026-10-30",
-   "views": 155
+   "views": 4414
   },
   {
    "date": "2026-10-31",
-   "views": 178
+   "views": 3263
   },
   {
    "date": "2026-11-01",
-   "views": 187
+   "views": 3279
   },
   {
    "date": "2026-11-02",
-   "views": 169
+   "views": 3936
   },
   {
    "date": "2026-11-03",
-   "views": 211
+   "views": 3550
   },
   {
    "date": "2026-11-04",
-   "views": 156
+   "views": 3535
   },
   {
    "date": "2026-11-05",
-   "views": 140
+   "views": 3688
   },
   {
    "date": "2026-11-06",
-   "views": 136
+   "views": 3741
   },
   {
    "date": "2026-11-07",
-   "views": 162
+   "views": 3754
   },
   {
    "date": "2026-11-08",
-   "views": 169
+   "views": 4887
   },
   {
    "date": "2026-11-09",
-   "views": 184
+   "views": 4554
   },
   {
    "date": "2026-11-10",
-   "views": 186
+   "views": 4344
   },
   {
    "date": "2026-11-11",
-   "views": 193
+   "views": 4657
   },
   {
    "date": "2026-11-12",
-   "views": 228
+   "views": 5105
   },
   {
    "date": "2026-11-13",
-   "views": 252
+   "views": 3970
   },
   {
    "date": "2026-11-14",
-   "views": 185
+   "views": 3575
   },
   {
    "date": "2026-11-15",
-   "views": 204
+   "views": 3990
   },
   {
    "date": "2026-11-16",
-   "views": 456
+   "views": 5856
   },
   {
    "date": "2026-11-17",
-   "views": 848
+   "views": 5576
   },
   {
    "date": "2026-11-18",
-   "views": 976
+   "views": 4699
   },
   {
    "date": "2026-11-19",
-   "views": 887
+   "views": 4223
   },
   {
    "date": "2026-11-20",
-   "views": 841
+   "views": 3740
   },
   {
    "date": "2026-11-21",
-   "views": 765
+   "views": 3946
   },
   {
    "date": "2026-11-22",
-   "views": 5363
+   "views": 3953
   },
   {
    "date": "2026-11-23",
-   "views": 7958
+   "views": 4022
   },
   {
    "date": "2026-11-24",
-   "views": 17836
+   "views": 3698
   },
   {
    "date": "2026-11-25",
-   "views": 24766
+   "views": 4049
   },
   {
    "date": "2026-11-26",
-   "views": 18886
+   "views": 4393
   },
   {
    "date": "2026-11-27",
-   "views": 12084
+   "views": 4852
   },
   {
    "date": "2026-11-28",
-   "views": 8193
+   "views": 5651
   },
   {
    "date": "2026-11-29",
-   "views": 7128
+   "views": 6366
   },
   {
    "date": "2026-11-30",
-   "views": 6933
+   "views": 6022
   },
   {
    "date": "2026-12-01",
-   "views": 6072
+   "views": 5988
   },
   {
    "date": "2026-12-02",
-   "views": 5209
+   "views": 6221
   },
   {
    "date": "2026-12-03",
-   "views": 6328
+   "views": 6500
   },
   {
    "date": "2026-12-04",
-   "views": 34096
+   "views": 6600
   },
   {
    "date": "2026-12-05",
-   "views": 57517
+   "views": 5916
   },
   {
    "date": "2026-12-06",
-   "views": 49405
+   "views": 10900
+  },
+  {
+   "date": "2026-12-07",
+   "views": 49684
   }
  ],
- "wikipedia_title": "Jo_Bachay_Hain_Sang_Samait_Lo",
+ "wikipedia_title": "Attack_on_Pearl_Harbor",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

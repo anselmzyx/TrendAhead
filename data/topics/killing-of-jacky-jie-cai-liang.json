@@ -1,36 +1,33 @@
 {
  "title": "Killing of Jacky Jie Cai Liang",
  "slug": "killing-of-jacky-jie-cai-liang",
- "score": 31,
+ "score": 54,
  "status": "Breaking out",
  "change_percent": null,
- "growth_ratio": 229.96,
- "recent_avg": 22996,
+ "growth_ratio": 779.05,
+ "recent_avg": 77905,
  "baseline_avg": 0,
- "explanation": "Attention is 230\u00d7 its 30-day baseline.",
+ "explanation": "Attention is 779\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 22996,
- "latest": 68987,
+ "abs_change": 77905,
+ "latest": 164728,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.681,
-  "spike_quality": 0.5
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.946,
+  "spike_quality": 0.672
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 22,996 views/day over the last 3 days (30-day baseline: 0)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 77,905 views/day over the last 3 days (30-day baseline: 0)."
  ],
  "history": [
-  {
-   "date": "2026-10-28",
-   "views": 0
-  },
   {
    "date": "2026-10-29",
    "views": 0
@@ -186,11 +183,15 @@
   {
    "date": "2026-12-06",
    "views": 68987
+  },
+  {
+   "date": "2026-12-07",
+   "views": 164728
   }
  ],
  "wikipedia_title": "Killing_of_Jacky_Jie_Cai_Liang",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-06",
- "generated_at_utc": "2026-12-07T17:29:08+00:00"
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
 }

@@ -1,0 +1,197 @@
+{
+ "title": "Macaulay Culkin",
+ "slug": "macaulay-culkin",
+ "score": 30,
+ "status": "Elevated",
+ "change_percent": 154,
+ "growth_ratio": 2.54,
+ "recent_avg": 51971,
+ "baseline_avg": 20450,
+ "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
+ "discovery": [
+  "improver"
+ ],
+ "abs_change": 31521,
+ "latest": 44382,
+ "components": {
+  "acceleration": 0.238,
+  "anomaly": 0.367,
+  "persistence": 0.72,
+  "momentum": 0.668,
+  "volume": 0.858,
+  "spike_quality": 0.847
+ },
+ "why": [
+  "Recent attention is close to this topic's usual level.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 51,971 views/day over the last 3 days (30-day baseline: 20,450)."
+ ],
+ "history": [
+  {
+   "date": "2026-10-29",
+   "views": 5741
+  },
+  {
+   "date": "2026-10-30",
+   "views": 12854
+  },
+  {
+   "date": "2026-10-31",
+   "views": 14149
+  },
+  {
+   "date": "2026-11-01",
+   "views": 14564
+  },
+  {
+   "date": "2026-11-02",
+   "views": 12123
+  },
+  {
+   "date": "2026-11-03",
+   "views": 9865
+  },
+  {
+   "date": "2026-11-04",
+   "views": 8525
+  },
+  {
+   "date": "2026-11-05",
+   "views": 8707
+  },
+  {
+   "date": "2026-11-06",
+   "views": 10523
+  },
+  {
+   "date": "2026-11-07",
+   "views": 12096
+  },
+  {
+   "date": "2026-11-08",
+   "views": 12698
+  },
+  {
+   "date": "2026-11-09",
+   "views": 11473
+  },
+  {
+   "date": "2026-11-10",
+   "views": 9260
+  },
+  {
+   "date": "2026-11-11",
+   "views": 10073
+  },
+  {
+   "date": "2026-11-12",
+   "views": 10258
+  },
+  {
+   "date": "2026-11-13",
+   "views": 12852
+  },
+  {
+   "date": "2026-11-14",
+   "views": 17312
+  },
+  {
+   "date": "2026-11-15",
+   "views": 15728
+  },
+  {
+   "date": "2026-11-16",
+   "views": 11640
+  },
+  {
+   "date": "2026-11-17",
+   "views": 14809
+  },
+  {
+   "date": "2026-11-18",
+   "views": 18313
+  },
+  {
+   "date": "2026-11-19",
+   "views": 16839
+  },
+  {
+   "date": "2026-11-20",
+   "views": 21438
+  },
+  {
+   "date": "2026-11-21",
+   "views": 35844
+  },
+  {
+   "date": "2026-11-22",
+   "views": 32629
+  },
+  {
+   "date": "2026-11-23",
+   "views": 25940
+  },
+  {
+   "date": "2026-11-24",
+   "views": 22211
+  },
+  {
+   "date": "2026-11-25",
+   "views": 25360
+  },
+  {
+   "date": "2026-11-26",
+   "views": 27011
+  },
+  {
+   "date": "2026-11-27",
+   "views": 31265
+  },
+  {
+   "date": "2026-11-28",
+   "views": 31172
+  },
+  {
+   "date": "2026-11-29",
+   "views": 36021
+  },
+  {
+   "date": "2026-11-30",
+   "views": 23943
+  },
+  {
+   "date": "2026-12-01",
+   "views": 22448
+  },
+  {
+   "date": "2026-12-02",
+   "views": 25986
+  },
+  {
+   "date": "2026-12-03",
+   "views": 25813
+  },
+  {
+   "date": "2026-12-04",
+   "views": 33824
+  },
+  {
+   "date": "2026-12-05",
+   "views": 54590
+  },
+  {
+   "date": "2026-12-06",
+   "views": 56942
+  },
+  {
+   "date": "2026-12-07",
+   "views": 44382
+  }
+ ],
+ "wikipedia_title": "Macaulay_Culkin",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-07",
+ "generated_at_utc": "2026-12-08T17:06:06+00:00"
+}
