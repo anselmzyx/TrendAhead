@@ -1,197 +1,198 @@
 {
- "title": "Emma Corrin",
- "slug": "emma-corrin",
- "score": 38,
- "status": "Elevated",
- "change_percent": 721,
- "growth_ratio": 8.21,
- "recent_avg": 76840,
- "baseline_avg": 9354,
- "explanation": "Attention is 8.2\u00d7 its 30-day baseline.",
+ "title": "World Chess Championship 2026",
+ "slug": "world-chess-championship-2026",
+ "score": 37,
+ "status": "Building",
+ "change_percent": 154,
+ "growth_ratio": 2.54,
+ "recent_avg": 27297,
+ "baseline_avg": 10741,
+ "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 67486,
- "latest": 63289,
+ "abs_change": 16556,
+ "latest": 35443,
  "components": {
-  "acceleration": 0.538,
-  "anomaly": 0.433,
-  "persistence": 0.84,
-  "momentum": 0.516,
-  "volume": 0.943,
-  "spike_quality": 0.83
+  "acceleration": 0.238,
+  "anomaly": 0.177,
+  "persistence": 0.8,
+  "momentum": 1.0,
+  "volume": 0.718,
+  "spike_quality": 0.953
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is close to this topic's usual level.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 76,840 views/day over the last 3 days (30-day baseline: 9,354)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 27,297 views/day over the last 3 days (30-day baseline: 10,741)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 7992
-  },
-  {
    "date": "2026-10-30",
-   "views": 5582
+   "views": 1895
   },
   {
    "date": "2026-10-31",
-   "views": 5022
+   "views": 1495
   },
   {
    "date": "2026-11-01",
-   "views": 4437
+   "views": 1545
   },
   {
    "date": "2026-11-02",
-   "views": 3483
+   "views": 2043
   },
   {
    "date": "2026-11-03",
-   "views": 2924
+   "views": 1851
   },
   {
    "date": "2026-11-04",
-   "views": 2642
+   "views": 1624
   },
   {
    "date": "2026-11-05",
-   "views": 2927
+   "views": 1653
   },
   {
    "date": "2026-11-06",
-   "views": 2972
+   "views": 1738
   },
   {
    "date": "2026-11-07",
-   "views": 3913
+   "views": 1763
   },
   {
    "date": "2026-11-08",
-   "views": 3888
+   "views": 1544
   },
   {
    "date": "2026-11-09",
-   "views": 3297
+   "views": 1920
   },
   {
    "date": "2026-11-10",
-   "views": 2618
+   "views": 2170
   },
   {
    "date": "2026-11-11",
-   "views": 2532
+   "views": 2467
   },
   {
    "date": "2026-11-12",
-   "views": 2360
+   "views": 2612
   },
   {
    "date": "2026-11-13",
-   "views": 2444
+   "views": 2403
   },
   {
    "date": "2026-11-14",
-   "views": 5061
+   "views": 2547
   },
   {
    "date": "2026-11-15",
-   "views": 3325
+   "views": 2633
   },
   {
    "date": "2026-11-16",
-   "views": 3222
+   "views": 2675
   },
   {
    "date": "2026-11-17",
-   "views": 5176
+   "views": 3029
   },
   {
    "date": "2026-11-18",
-   "views": 5171
+   "views": 2953
   },
   {
    "date": "2026-11-19",
-   "views": 4185
+   "views": 2948
   },
   {
    "date": "2026-11-20",
-   "views": 3948
+   "views": 3446
   },
   {
    "date": "2026-11-21",
-   "views": 4133
+   "views": 5219
   },
   {
    "date": "2026-11-22",
-   "views": 5520
+   "views": 8935
   },
   {
    "date": "2026-11-23",
-   "views": 3728
+   "views": 11999
   },
   {
    "date": "2026-11-24",
-   "views": 3560
+   "views": 22815
   },
   {
    "date": "2026-11-25",
-   "views": 3338
+   "views": 23265
   },
   {
    "date": "2026-11-26",
-   "views": 12054
+   "views": 23728
   },
   {
    "date": "2026-11-27",
-   "views": 10218
+   "views": 18928
   },
   {
    "date": "2026-11-28",
-   "views": 7643
+   "views": 17879
   },
   {
    "date": "2026-11-29",
-   "views": 7998
+   "views": 22956
   },
   {
    "date": "2026-11-30",
-   "views": 7387
+   "views": 30188
   },
   {
    "date": "2026-12-01",
-   "views": 18021
+   "views": 22581
   },
   {
    "date": "2026-12-02",
-   "views": 11805
+   "views": 21406
   },
   {
    "date": "2026-12-03",
-   "views": 47980
+   "views": 19595
   },
   {
    "date": "2026-12-04",
-   "views": 80193
+   "views": 20362
   },
   {
    "date": "2026-12-05",
-   "views": 84578
+   "views": 15538
   },
   {
    "date": "2026-12-06",
-   "views": 82654
+   "views": 19739
   },
   {
    "date": "2026-12-07",
-   "views": 63289
+   "views": 26709
+  },
+  {
+   "date": "2026-12-08",
+   "views": 35443
   }
  ],
- "wikipedia_title": "Emma_Corrin",
+ "wikipedia_title": "World_Chess_Championship_2026",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

@@ -1,198 +1,197 @@
 {
- "title": "Ryan Cornelius",
- "slug": "ryan-cornelius",
- "score": 24,
- "status": "Peaked / fading",
- "change_percent": 10799,
- "growth_ratio": 109.2,
- "recent_avg": 21144,
- "baseline_avg": 194,
- "explanation": "Attention surged to 109\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Presley Gerber",
+ "slug": "presley-gerber",
+ "score": 44,
+ "status": "Breaking out",
+ "change_percent": 1820,
+ "growth_ratio": 19.2,
+ "recent_avg": 36665,
+ "baseline_avg": 1910,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 20950,
- "latest": 18689,
+ "abs_change": 34755,
+ "latest": 83732,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.755,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.457,
-  "volume": 0.663,
-  "spike_quality": 0.401
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.782,
+  "spike_quality": 0.66
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 21,144 views/day over the last 3 days (30-day baseline: 194)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 36,665 views/day over the last 3 days (30-day baseline: 1,910)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 84
-  },
-  {
    "date": "2026-10-30",
-   "views": 94
+   "views": 2325
   },
   {
    "date": "2026-10-31",
-   "views": 320
+   "views": 2623
   },
   {
    "date": "2026-11-01",
-   "views": 73
+   "views": 3178
   },
   {
    "date": "2026-11-02",
-   "views": 38
+   "views": 2248
   },
   {
    "date": "2026-11-03",
-   "views": 30
+   "views": 2522
   },
   {
    "date": "2026-11-04",
-   "views": 49
+   "views": 2213
   },
   {
    "date": "2026-11-05",
-   "views": 34
+   "views": 2339
   },
   {
    "date": "2026-11-06",
-   "views": 68
+   "views": 2056
   },
   {
    "date": "2026-11-07",
-   "views": 40
+   "views": 2401
   },
   {
    "date": "2026-11-08",
-   "views": 22
+   "views": 2524
   },
   {
    "date": "2026-11-09",
-   "views": 37
+   "views": 3694
   },
   {
    "date": "2026-11-10",
-   "views": 26
+   "views": 2251
   },
   {
    "date": "2026-11-11",
-   "views": 28
+   "views": 1969
   },
   {
    "date": "2026-11-12",
-   "views": 44
+   "views": 1792
   },
   {
    "date": "2026-11-13",
-   "views": 32
+   "views": 1842
   },
   {
    "date": "2026-11-14",
-   "views": 15
+   "views": 3007
   },
   {
    "date": "2026-11-15",
-   "views": 14
+   "views": 3496
   },
   {
    "date": "2026-11-16",
-   "views": 19
+   "views": 2033
   },
   {
    "date": "2026-11-17",
-   "views": 32
+   "views": 1691
   },
   {
    "date": "2026-11-18",
-   "views": 14
+   "views": 1411
   },
   {
    "date": "2026-11-19",
-   "views": 27
+   "views": 1473
   },
   {
    "date": "2026-11-20",
-   "views": 45
+   "views": 1290
   },
   {
    "date": "2026-11-21",
-   "views": 27
+   "views": 1383
   },
   {
    "date": "2026-11-22",
-   "views": 21
+   "views": 1602
   },
   {
    "date": "2026-11-23",
-   "views": 181
+   "views": 1356
   },
   {
    "date": "2026-11-24",
-   "views": 1410
+   "views": 1493
   },
   {
    "date": "2026-11-25",
-   "views": 500
+   "views": 1309
   },
   {
    "date": "2026-11-26",
-   "views": 279
+   "views": 1240
   },
   {
    "date": "2026-11-27",
-   "views": 365
+   "views": 2750
   },
   {
    "date": "2026-11-28",
-   "views": 1141
+   "views": 2242
   },
   {
    "date": "2026-11-29",
-   "views": 447
+   "views": 2174
   },
   {
    "date": "2026-11-30",
-   "views": 194
+   "views": 1706
   },
   {
    "date": "2026-12-01",
-   "views": 252
+   "views": 1660
   },
   {
    "date": "2026-12-02",
-   "views": 193
+   "views": 1483
   },
   {
    "date": "2026-12-03",
-   "views": 141
+   "views": 1382
   },
   {
    "date": "2026-12-04",
-   "views": 161
+   "views": 1266
   },
   {
    "date": "2026-12-05",
-   "views": 1113
+   "views": 1327
   },
   {
    "date": "2026-12-06",
-   "views": 43631
+   "views": 1683
   },
   {
    "date": "2026-12-07",
-   "views": 18689
+   "views": 24579
+  },
+  {
+   "date": "2026-12-08",
+   "views": 83732
   }
  ],
- "wikipedia_title": "Ryan_Cornelius",
+ "wikipedia_title": "Presley_Gerber",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

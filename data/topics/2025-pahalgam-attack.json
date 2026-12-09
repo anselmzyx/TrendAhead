@@ -1,197 +1,198 @@
 {
- "title": "Jack Lowden",
- "slug": "jack-lowden",
- "score": 39,
- "status": "Elevated",
- "change_percent": 254,
- "growth_ratio": 3.54,
- "recent_avg": 54836,
- "baseline_avg": 15471,
- "explanation": "Attention is 3.5\u00d7 its 30-day baseline.",
+ "title": "2025 Pahalgam attack",
+ "slug": "2025-pahalgam-attack",
+ "score": 64,
+ "status": "Breaking out",
+ "change_percent": 4439,
+ "growth_ratio": 45.42,
+ "recent_avg": 27551,
+ "baseline_avg": 607,
+ "explanation": "Attention is 45\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 39365,
- "latest": 49025,
+ "abs_change": 26944,
+ "latest": 46752,
  "components": {
-  "acceleration": 0.323,
-  "anomaly": 0.357,
-  "persistence": 0.92,
-  "momentum": 0.687,
-  "volume": 0.87,
-  "spike_quality": 0.861
+  "acceleration": 0.975,
+  "anomaly": 1.0,
+  "persistence": 0.8,
+  "momentum": 1.0,
+  "volume": 0.72,
+  "spike_quality": 0.765
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 54,836 views/day over the last 3 days (30-day baseline: 15,471)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 27,551 views/day over the last 3 days (30-day baseline: 607)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 21952
-  },
-  {
    "date": "2026-10-30",
-   "views": 21321
+   "views": 451
   },
   {
    "date": "2026-10-31",
-   "views": 16444
+   "views": 488
   },
   {
    "date": "2026-11-01",
-   "views": 16547
+   "views": 527
   },
   {
    "date": "2026-11-02",
-   "views": 18629
+   "views": 548
   },
   {
    "date": "2026-11-03",
-   "views": 18768
+   "views": 477
   },
   {
    "date": "2026-11-04",
-   "views": 12406
+   "views": 433
   },
   {
    "date": "2026-11-05",
-   "views": 9524
+   "views": 447
   },
   {
    "date": "2026-11-06",
-   "views": 9339
+   "views": 414
   },
   {
    "date": "2026-11-07",
-   "views": 17035
+   "views": 445
   },
   {
    "date": "2026-11-08",
-   "views": 15102
+   "views": 507
   },
   {
    "date": "2026-11-09",
-   "views": 15133
+   "views": 455
   },
   {
    "date": "2026-11-10",
-   "views": 12282
+   "views": 502
   },
   {
    "date": "2026-11-11",
-   "views": 9714
+   "views": 676
   },
   {
    "date": "2026-11-12",
-   "views": 8313
+   "views": 620
   },
   {
    "date": "2026-11-13",
-   "views": 10524
+   "views": 551
   },
   {
    "date": "2026-11-14",
-   "views": 10391
+   "views": 578
   },
   {
    "date": "2026-11-15",
-   "views": 9809
+   "views": 538
   },
   {
    "date": "2026-11-16",
-   "views": 46723
+   "views": 631
   },
   {
    "date": "2026-11-17",
-   "views": 31795
+   "views": 487
   },
   {
    "date": "2026-11-18",
-   "views": 15175
+   "views": 671
   },
   {
    "date": "2026-11-19",
-   "views": 10099
+   "views": 522
   },
   {
    "date": "2026-11-20",
-   "views": 9501
+   "views": 470
   },
   {
    "date": "2026-11-21",
-   "views": 9424
+   "views": 519
   },
   {
    "date": "2026-11-22",
-   "views": 9751
+   "views": 479
   },
   {
    "date": "2026-11-23",
-   "views": 7461
+   "views": 521
   },
   {
    "date": "2026-11-24",
-   "views": 5928
+   "views": 502
   },
   {
    "date": "2026-11-25",
-   "views": 5522
+   "views": 557
   },
   {
    "date": "2026-11-26",
-   "views": 6870
+   "views": 1009
   },
   {
    "date": "2026-11-27",
-   "views": 23400
+   "views": 881
   },
   {
    "date": "2026-11-28",
-   "views": 19668
+   "views": 758
   },
   {
    "date": "2026-11-29",
-   "views": 13434
+   "views": 762
   },
   {
    "date": "2026-11-30",
-   "views": 11905
+   "views": 625
   },
   {
    "date": "2026-12-01",
-   "views": 13244
+   "views": 601
   },
   {
    "date": "2026-12-02",
-   "views": 12132
+   "views": 501
   },
   {
    "date": "2026-12-03",
-   "views": 34961
+   "views": 466
   },
   {
    "date": "2026-12-04",
-   "views": 49958
+   "views": 491
   },
   {
    "date": "2026-12-05",
-   "views": 55050
+   "views": 1459
   },
   {
    "date": "2026-12-06",
-   "views": 60433
+   "views": 14892
   },
   {
    "date": "2026-12-07",
-   "views": 49025
+   "views": 21008
+  },
+  {
+   "date": "2026-12-08",
+   "views": 46752
   }
  ],
- "wikipedia_title": "Jack_Lowden",
+ "wikipedia_title": "2025_Pahalgam_attack",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

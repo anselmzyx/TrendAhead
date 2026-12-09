@@ -1,197 +1,197 @@
 {
- "title": "Nidal Hasan",
- "slug": "nidal-hasan",
- "score": 28,
- "status": "Peaked / fading",
- "change_percent": 3029,
- "growth_ratio": 31.29,
- "recent_avg": 372096,
- "baseline_avg": 11893,
- "explanation": "Attention surged to 31\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Jun Maeda",
+ "slug": "jun-maeda",
+ "score": 33,
+ "status": "Breaking out",
+ "change_percent": 10499,
+ "growth_ratio": 106.07,
+ "recent_avg": 22787,
+ "baseline_avg": 215,
+ "explanation": "Attention is 106\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 360203,
- "latest": 136427,
+ "abs_change": 22572,
+ "latest": 67962,
  "components": {
-  "acceleration": 0.88,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.76,
-  "momentum": 0.222,
-  "volume": 1.0,
-  "spike_quality": 0.485
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.679,
+  "spike_quality": 0.51
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 372,096 views/day over the last 3 days (30-day baseline: 11,893)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 22,787 views/day over the last 3 days (30-day baseline: 215)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 4312
-  },
-  {
    "date": "2026-10-30",
-   "views": 3938
+   "views": 428
   },
   {
    "date": "2026-10-31",
-   "views": 3201
+   "views": 400
   },
   {
    "date": "2026-11-01",
-   "views": 3090
+   "views": 334
   },
   {
    "date": "2026-11-02",
-   "views": 3464
+   "views": 399
   },
   {
    "date": "2026-11-03",
-   "views": 3516
+   "views": 371
   },
   {
    "date": "2026-11-04",
-   "views": 4276
+   "views": 307
   },
   {
    "date": "2026-11-05",
-   "views": 6592
+   "views": 299
   },
   {
    "date": "2026-11-06",
-   "views": 5444
+   "views": 262
   },
   {
    "date": "2026-11-07",
-   "views": 3945
+   "views": 276
   },
   {
    "date": "2026-11-08",
-   "views": 3455
+   "views": 260
   },
   {
    "date": "2026-11-09",
-   "views": 3752
+   "views": 283
   },
   {
    "date": "2026-11-10",
-   "views": 3763
+   "views": 228
   },
   {
    "date": "2026-11-11",
-   "views": 3171
+   "views": 310
   },
   {
    "date": "2026-11-12",
-   "views": 6157
+   "views": 249
   },
   {
    "date": "2026-11-13",
-   "views": 8255
+   "views": 198
   },
   {
    "date": "2026-11-14",
-   "views": 4012
+   "views": 225
   },
   {
    "date": "2026-11-15",
-   "views": 3416
+   "views": 249
   },
   {
    "date": "2026-11-16",
-   "views": 3605
+   "views": 226
   },
   {
    "date": "2026-11-17",
-   "views": 3287
+   "views": 248
   },
   {
    "date": "2026-11-18",
-   "views": 3113
+   "views": 208
   },
   {
    "date": "2026-11-19",
-   "views": 2848
+   "views": 211
   },
   {
    "date": "2026-11-20",
-   "views": 3200
+   "views": 189
   },
   {
    "date": "2026-11-21",
-   "views": 2968
+   "views": 187
   },
   {
    "date": "2026-11-22",
-   "views": 2424
+   "views": 198
   },
   {
    "date": "2026-11-23",
-   "views": 2530
+   "views": 186
   },
   {
    "date": "2026-11-24",
-   "views": 2832
+   "views": 184
   },
   {
    "date": "2026-11-25",
-   "views": 9364
+   "views": 184
   },
   {
    "date": "2026-11-26",
-   "views": 4762
+   "views": 159
   },
   {
    "date": "2026-11-27",
-   "views": 4040
+   "views": 222
   },
   {
    "date": "2026-11-28",
-   "views": 3514
+   "views": 188
   },
   {
    "date": "2026-11-29",
-   "views": 6155
+   "views": 210
   },
   {
    "date": "2026-11-30",
-   "views": 20457
+   "views": 195
   },
   {
    "date": "2026-12-01",
-   "views": 38018
+   "views": 168
   },
   {
    "date": "2026-12-02",
-   "views": 14433
+   "views": 215
   },
   {
    "date": "2026-12-03",
-   "views": 94171
+   "views": 168
   },
   {
    "date": "2026-12-04",
-   "views": 83110
+   "views": 197
   },
   {
    "date": "2026-12-05",
-   "views": 525694
+   "views": 162
   },
   {
    "date": "2026-12-06",
-   "views": 454166
+   "views": 201
   },
   {
    "date": "2026-12-07",
-   "views": 136427
+   "views": 197
+  },
+  {
+   "date": "2026-12-08",
+   "views": 67962
   }
  ],
- "wikipedia_title": "Nidal_Hasan",
+ "wikipedia_title": "Jun_Maeda",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

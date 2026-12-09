@@ -1,197 +1,197 @@
 {
- "title": "Missionary position",
- "slug": "missionary-position",
- "score": 31,
+ "title": "Saxony-Anhalt",
+ "slug": "saxony-anhalt",
+ "score": 37,
  "status": "Breaking out",
- "change_percent": 550,
- "growth_ratio": 6.5,
- "recent_avg": 30058,
- "baseline_avg": 4622,
- "explanation": "Attention is 6.5\u00d7 its 30-day baseline.",
+ "change_percent": 3071,
+ "growth_ratio": 31.7,
+ "recent_avg": 18423,
+ "baseline_avg": 581,
+ "explanation": "Attention is 32\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 25436,
- "latest": 81041,
+ "abs_change": 17842,
+ "latest": 52784,
  "components": {
-  "acceleration": 0.479,
+  "acceleration": 0.884,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 1.0,
-  "volume": 0.739,
-  "spike_quality": 0.64
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.633,
+  "spike_quality": 0.554
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 30,058 views/day over the last 3 days (30-day baseline: 4,622)."
+  "Averaging 18,423 views/day over the last 3 days (30-day baseline: 581)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 4487
-  },
-  {
    "date": "2026-10-30",
-   "views": 4245
+   "views": 646
   },
   {
    "date": "2026-10-31",
-   "views": 4495
+   "views": 599
   },
   {
    "date": "2026-11-01",
-   "views": 4918
+   "views": 587
   },
   {
    "date": "2026-11-02",
-   "views": 4412
+   "views": 675
   },
   {
    "date": "2026-11-03",
-   "views": 4526
+   "views": 557
   },
   {
    "date": "2026-11-04",
-   "views": 4398
+   "views": 575
   },
   {
    "date": "2026-11-05",
-   "views": 4405
+   "views": 587
   },
   {
    "date": "2026-11-06",
-   "views": 4591
+   "views": 617
   },
   {
    "date": "2026-11-07",
-   "views": 4903
+   "views": 499
   },
   {
    "date": "2026-11-08",
-   "views": 4949
+   "views": 580
   },
   {
    "date": "2026-11-09",
-   "views": 4941
+   "views": 546
   },
   {
    "date": "2026-11-10",
-   "views": 4561
+   "views": 653
   },
   {
    "date": "2026-11-11",
-   "views": 4499
+   "views": 529
   },
   {
    "date": "2026-11-12",
-   "views": 4643
+   "views": 540
   },
   {
    "date": "2026-11-13",
-   "views": 4395
+   "views": 532
   },
   {
    "date": "2026-11-14",
-   "views": 4933
+   "views": 533
   },
   {
    "date": "2026-11-15",
-   "views": 4994
+   "views": 582
   },
   {
    "date": "2026-11-16",
-   "views": 5067
+   "views": 632
   },
   {
    "date": "2026-11-17",
-   "views": 4523
+   "views": 596
   },
   {
    "date": "2026-11-18",
-   "views": 4413
+   "views": 566
   },
   {
    "date": "2026-11-19",
-   "views": 4376
+   "views": 513
   },
   {
    "date": "2026-11-20",
-   "views": 4606
+   "views": 492
   },
   {
    "date": "2026-11-21",
-   "views": 4789
+   "views": 518
   },
   {
    "date": "2026-11-22",
-   "views": 4965
+   "views": 564
   },
   {
    "date": "2026-11-23",
-   "views": 4929
+   "views": 543
   },
   {
    "date": "2026-11-24",
-   "views": 4812
+   "views": 581
   },
   {
    "date": "2026-11-25",
-   "views": 4870
+   "views": 520
   },
   {
    "date": "2026-11-26",
-   "views": 4700
+   "views": 486
   },
   {
    "date": "2026-11-27",
-   "views": 4393
+   "views": 512
   },
   {
    "date": "2026-11-28",
-   "views": 4738
+   "views": 577
   },
   {
    "date": "2026-11-29",
-   "views": 4929
+   "views": 551
   },
   {
    "date": "2026-11-30",
-   "views": 4375
+   "views": 624
   },
   {
    "date": "2026-12-01",
-   "views": 4292
+   "views": 662
   },
   {
    "date": "2026-12-02",
-   "views": 4031
+   "views": 689
   },
   {
    "date": "2026-12-03",
-   "views": 3998
+   "views": 620
   },
   {
    "date": "2026-12-04",
-   "views": 4043
+   "views": 808
   },
   {
    "date": "2026-12-05",
-   "views": 4396
+   "views": 769
   },
   {
    "date": "2026-12-06",
-   "views": 4738
+   "views": 766
   },
   {
    "date": "2026-12-07",
-   "views": 81041
+   "views": 1719
+  },
+  {
+   "date": "2026-12-08",
+   "views": 52784
   }
  ],
- "wikipedia_title": "Missionary_position",
+ "wikipedia_title": "Saxony-Anhalt",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Terracotta Army",
- "slug": "terracotta-army",
- "score": 29,
+ "title": "Alexandria Ocasio-Cortez",
+ "slug": "alexandria-ocasio-cortez",
+ "score": 49,
  "status": "Breaking out",
- "change_percent": 821,
- "growth_ratio": 9.21,
- "recent_avg": 18967,
- "baseline_avg": 2059,
- "explanation": "Attention is 9.2\u00d7 its 30-day baseline.",
+ "change_percent": 592,
+ "growth_ratio": 6.92,
+ "recent_avg": 77963,
+ "baseline_avg": 11262,
+ "explanation": "Attention is 6.9\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 16908,
- "latest": 53366,
+ "abs_change": 66701,
+ "latest": 182299,
  "components": {
-  "acceleration": 0.568,
+  "acceleration": 0.495,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.639,
-  "spike_quality": 0.609
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.946,
+  "spike_quality": 0.674
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 18,967 views/day over the last 3 days (30-day baseline: 2,059)."
+  "Averaging 77,963 views/day over the last 3 days (30-day baseline: 11,262)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 2562
-  },
-  {
    "date": "2026-10-30",
-   "views": 2114
+   "views": 7505
   },
   {
    "date": "2026-10-31",
-   "views": 2395
+   "views": 7333
   },
   {
    "date": "2026-11-01",
-   "views": 2749
+   "views": 10691
   },
   {
    "date": "2026-11-02",
-   "views": 2477
+   "views": 11918
   },
   {
    "date": "2026-11-03",
-   "views": 2197
+   "views": 14792
   },
   {
    "date": "2026-11-04",
-   "views": 2049
+   "views": 74930
   },
   {
    "date": "2026-11-05",
-   "views": 2006
+   "views": 45851
   },
   {
    "date": "2026-11-06",
-   "views": 2908
+   "views": 30287
   },
   {
    "date": "2026-11-07",
-   "views": 2087
+   "views": 20805
   },
   {
    "date": "2026-11-08",
-   "views": 2157
+   "views": 17687
   },
   {
    "date": "2026-11-09",
-   "views": 2376
+   "views": 19534
   },
   {
    "date": "2026-11-10",
-   "views": 2360
+   "views": 22808
   },
   {
    "date": "2026-11-11",
-   "views": 2226
+   "views": 20924
   },
   {
    "date": "2026-11-12",
-   "views": 2363
+   "views": 14203
   },
   {
    "date": "2026-11-13",
-   "views": 2067
+   "views": 11640
   },
   {
    "date": "2026-11-14",
-   "views": 1932
+   "views": 9949
   },
   {
    "date": "2026-11-15",
-   "views": 2049
+   "views": 16734
   },
   {
    "date": "2026-11-16",
-   "views": 2405
+   "views": 11204
   },
   {
    "date": "2026-11-17",
-   "views": 2169
+   "views": 11730
   },
   {
    "date": "2026-11-18",
-   "views": 2005
+   "views": 16298
   },
   {
    "date": "2026-11-19",
-   "views": 1948
+   "views": 11065
   },
   {
    "date": "2026-11-20",
-   "views": 1762
+   "views": 8116
   },
   {
    "date": "2026-11-21",
-   "views": 1583
+   "views": 8314
   },
   {
    "date": "2026-11-22",
-   "views": 1877
+   "views": 6781
   },
   {
    "date": "2026-11-23",
-   "views": 1982
+   "views": 6653
   },
   {
    "date": "2026-11-24",
-   "views": 1933
+   "views": 6181
   },
   {
    "date": "2026-11-25",
-   "views": 1602
+   "views": 5176
   },
   {
    "date": "2026-11-26",
-   "views": 1732
+   "views": 5294
   },
   {
    "date": "2026-11-27",
-   "views": 1976
+   "views": 6607
   },
   {
    "date": "2026-11-28",
-   "views": 1897
+   "views": 5355
   },
   {
    "date": "2026-11-29",
-   "views": 1733
+   "views": 7047
   },
   {
    "date": "2026-11-30",
-   "views": 1942
+   "views": 5673
   },
   {
    "date": "2026-12-01",
-   "views": 2125
+   "views": 6188
   },
   {
    "date": "2026-12-02",
-   "views": 2538
+   "views": 7917
   },
   {
    "date": "2026-12-03",
-   "views": 2039
+   "views": 6157
   },
   {
    "date": "2026-12-04",
-   "views": 1980
+   "views": 5839
   },
   {
    "date": "2026-12-05",
-   "views": 1679
+   "views": 5681
   },
   {
    "date": "2026-12-06",
-   "views": 1856
+   "views": 18507
   },
   {
    "date": "2026-12-07",
-   "views": 53366
+   "views": 33082
+  },
+  {
+   "date": "2026-12-08",
+   "views": 182299
   }
  ],
- "wikipedia_title": "Terracotta_Army",
+ "wikipedia_title": "Alexandria_Ocasio-Cortez",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

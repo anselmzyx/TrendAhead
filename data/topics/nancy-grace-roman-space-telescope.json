@@ -1,197 +1,197 @@
 {
- "title": "2009 Fort Hood shooting",
- "slug": "2009-fort-hood-shooting",
- "score": 29,
- "status": "Peaked / fading",
- "change_percent": 2285,
- "growth_ratio": 23.85,
- "recent_avg": 92932,
- "baseline_avg": 3897,
- "explanation": "Attention surged to 24\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Nancy Grace Roman Space Telescope",
+ "slug": "nancy-grace-roman-space-telescope",
+ "score": 45,
+ "status": "Breaking out",
+ "change_percent": 3509,
+ "growth_ratio": 36.08,
+ "recent_avg": 21941,
+ "baseline_avg": 608,
+ "explanation": "Attention is 36\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 89035,
- "latest": 33558,
+ "abs_change": 21333,
+ "latest": 49950,
  "components": {
-  "acceleration": 0.811,
+  "acceleration": 0.917,
   "anomaly": 1.0,
-  "persistence": 0.76,
-  "momentum": 0.231,
-  "volume": 0.984,
-  "spike_quality": 0.516
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.671,
+  "spike_quality": 0.659
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 92,932 views/day over the last 3 days (30-day baseline: 3,897)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 21,941 views/day over the last 3 days (30-day baseline: 608)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 1699
-  },
-  {
    "date": "2026-10-30",
-   "views": 1255
+   "views": 697
   },
   {
    "date": "2026-10-31",
-   "views": 1039
+   "views": 610
   },
   {
    "date": "2026-11-01",
-   "views": 1022
+   "views": 671
   },
   {
    "date": "2026-11-02",
-   "views": 1196
+   "views": 668
   },
   {
    "date": "2026-11-03",
-   "views": 1014
+   "views": 652
   },
   {
    "date": "2026-11-04",
-   "views": 1371
+   "views": 705
   },
   {
    "date": "2026-11-05",
-   "views": 2994
+   "views": 815
   },
   {
    "date": "2026-11-06",
-   "views": 2318
+   "views": 651
   },
   {
    "date": "2026-11-07",
-   "views": 1689
+   "views": 588
   },
   {
    "date": "2026-11-08",
-   "views": 1381
+   "views": 584
   },
   {
    "date": "2026-11-09",
-   "views": 1422
+   "views": 602
   },
   {
    "date": "2026-11-10",
-   "views": 1379
+   "views": 577
   },
   {
    "date": "2026-11-11",
-   "views": 1042
+   "views": 547
   },
   {
    "date": "2026-11-12",
-   "views": 1451
+   "views": 626
   },
   {
    "date": "2026-11-13",
-   "views": 1855
+   "views": 660
   },
   {
    "date": "2026-11-14",
-   "views": 1109
+   "views": 586
   },
   {
    "date": "2026-11-15",
-   "views": 1132
+   "views": 595
   },
   {
    "date": "2026-11-16",
-   "views": 1326
+   "views": 694
   },
   {
    "date": "2026-11-17",
-   "views": 1321
+   "views": 724
   },
   {
    "date": "2026-11-18",
-   "views": 1083
+   "views": 683
   },
   {
    "date": "2026-11-19",
-   "views": 873
+   "views": 651
   },
   {
    "date": "2026-11-20",
-   "views": 915
+   "views": 587
   },
   {
    "date": "2026-11-21",
-   "views": 887
+   "views": 551
   },
   {
    "date": "2026-11-22",
-   "views": 755
+   "views": 552
   },
   {
    "date": "2026-11-23",
-   "views": 793
+   "views": 609
   },
   {
    "date": "2026-11-24",
-   "views": 895
+   "views": 624
   },
   {
    "date": "2026-11-25",
-   "views": 3289
+   "views": 563
   },
   {
    "date": "2026-11-26",
-   "views": 1489
+   "views": 500
   },
   {
    "date": "2026-11-27",
-   "views": 1245
+   "views": 487
   },
   {
    "date": "2026-11-28",
-   "views": 1088
+   "views": 474
   },
   {
    "date": "2026-11-29",
-   "views": 1737
+   "views": 535
   },
   {
    "date": "2026-11-30",
-   "views": 8272
+   "views": 593
   },
   {
    "date": "2026-12-01",
-   "views": 13364
+   "views": 618
   },
   {
    "date": "2026-12-02",
-   "views": 4831
+   "views": 616
   },
   {
    "date": "2026-12-03",
-   "views": 28735
+   "views": 755
   },
   {
    "date": "2026-12-04",
-   "views": 26245
+   "views": 673
   },
   {
    "date": "2026-12-05",
-   "views": 122878
+   "views": 737
   },
   {
    "date": "2026-12-06",
-   "views": 122359
+   "views": 872
   },
   {
    "date": "2026-12-07",
-   "views": 33558
+   "views": 15002
+  },
+  {
+   "date": "2026-12-08",
+   "views": 49950
   }
  ],
- "wikipedia_title": "2009_Fort_Hood_shooting",
+ "wikipedia_title": "Nancy_Grace_Roman_Space_Telescope",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

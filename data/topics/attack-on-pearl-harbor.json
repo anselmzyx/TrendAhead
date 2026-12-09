@@ -1,38 +1,32 @@
 {
  "title": "Attack on Pearl Harbor",
  "slug": "attack-on-pearl-harbor",
- "score": 36,
- "status": "Breaking out",
- "change_percent": 366,
- "growth_ratio": 4.66,
- "recent_avg": 22167,
- "baseline_avg": 4754,
- "explanation": "Attention is 4.7\u00d7 its 30-day baseline.",
+ "score": 28,
+ "status": "Elevated",
+ "change_percent": 519,
+ "growth_ratio": 6.19,
+ "recent_avg": 29905,
+ "baseline_avg": 4828,
+ "explanation": "Attention is 6.2\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17413,
- "latest": 49684,
+ "abs_change": 25077,
+ "latest": 29132,
  "components": {
-  "acceleration": 0.394,
+  "acceleration": 0.466,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.673,
-  "spike_quality": 0.768
+  "persistence": 0.52,
+  "momentum": 0.552,
+  "volume": 0.738,
+  "spike_quality": 0.624
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 22,167 views/day over the last 3 days (30-day baseline: 4,754)."
+  "Interest has stayed elevated for more than one day.",
+  "Averaging 29,905 views/day over the last 3 days (30-day baseline: 4,828)."
  ],
  "history": [
-  {
-   "date": "2026-10-29",
-   "views": 3677
-  },
   {
    "date": "2026-10-30",
    "views": 4414
@@ -188,11 +182,15 @@
   {
    "date": "2026-12-07",
    "views": 49684
+  },
+  {
+   "date": "2026-12-08",
+   "views": 29132
   }
  ],
  "wikipedia_title": "Attack_on_Pearl_Harbor",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

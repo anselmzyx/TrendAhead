@@ -1,197 +1,197 @@
 {
- "title": "Ramayana (2026 film)",
- "slug": "ramayana-2026-film",
- "score": 58,
- "status": "Building",
- "change_percent": 1401,
- "growth_ratio": 15.01,
- "recent_avg": 149026,
- "baseline_avg": 9926,
- "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+ "title": "Chloe Burrows",
+ "slug": "chloe-burrows",
+ "score": 25,
+ "status": "Peaked / fading",
+ "change_percent": 291,
+ "growth_ratio": 3.91,
+ "recent_avg": 39622,
+ "baseline_avg": 10136,
+ "explanation": "Attention surged to 3.9\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 139100,
- "latest": 146048,
+ "abs_change": 29486,
+ "latest": 27460,
  "components": {
-  "acceleration": 0.692,
-  "anomaly": 0.56,
-  "persistence": 0.84,
-  "momentum": 0.762,
-  "volume": 1.0,
-  "spike_quality": 0.927
+  "acceleration": 0.348,
+  "anomaly": 0.321,
+  "persistence": 0.92,
+  "momentum": 0.478,
+  "volume": 0.799,
+  "spike_quality": 0.623
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 149,026 views/day over the last 3 days (30-day baseline: 9,926)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 39,622 views/day over the last 3 days (30-day baseline: 10,136)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 76
-  },
-  {
    "date": "2026-10-30",
-   "views": 66
+   "views": 167
   },
   {
    "date": "2026-10-31",
-   "views": 82
+   "views": 130
   },
   {
    "date": "2026-11-01",
-   "views": 87
+   "views": 142
   },
   {
    "date": "2026-11-02",
-   "views": 72
+   "views": 2155
   },
   {
    "date": "2026-11-03",
-   "views": 102
+   "views": 1178
   },
   {
    "date": "2026-11-04",
-   "views": 120
+   "views": 430
   },
   {
    "date": "2026-11-05",
-   "views": 418
+   "views": 540
   },
   {
    "date": "2026-11-06",
-   "views": 422
+   "views": 285
   },
   {
    "date": "2026-11-07",
-   "views": 333
+   "views": 310
   },
   {
    "date": "2026-11-08",
-   "views": 378
+   "views": 437
   },
   {
    "date": "2026-11-09",
-   "views": 446
+   "views": 572
   },
   {
    "date": "2026-11-10",
-   "views": 414
+   "views": 1693
   },
   {
    "date": "2026-11-11",
-   "views": 381
+   "views": 5646
   },
   {
    "date": "2026-11-12",
-   "views": 335
+   "views": 2512
   },
   {
    "date": "2026-11-13",
-   "views": 300
+   "views": 1929
   },
   {
    "date": "2026-11-14",
-   "views": 340
+   "views": 1329
   },
   {
    "date": "2026-11-15",
-   "views": 328
+   "views": 1900
   },
   {
    "date": "2026-11-16",
-   "views": 273
+   "views": 19259
   },
   {
    "date": "2026-11-17",
-   "views": 200
+   "views": 39582
   },
   {
    "date": "2026-11-18",
-   "views": 201
+   "views": 20801
   },
   {
    "date": "2026-11-19",
-   "views": 187
+   "views": 26782
   },
   {
    "date": "2026-11-20",
-   "views": 153
+   "views": 17973
   },
   {
    "date": "2026-11-21",
-   "views": 158
+   "views": 9141
   },
   {
    "date": "2026-11-22",
-   "views": 372
+   "views": 8188
   },
   {
    "date": "2026-11-23",
-   "views": 549
+   "views": 10109
   },
   {
    "date": "2026-11-24",
-   "views": 461
+   "views": 9041
   },
   {
    "date": "2026-11-25",
-   "views": 407
+   "views": 6769
   },
   {
    "date": "2026-11-26",
-   "views": 375
+   "views": 15110
   },
   {
    "date": "2026-11-27",
-   "views": 365
+   "views": 14275
   },
   {
    "date": "2026-11-28",
-   "views": 332
+   "views": 10545
   },
   {
    "date": "2026-11-29",
-   "views": 373
+   "views": 6872
   },
   {
    "date": "2026-11-30",
-   "views": 10277
+   "views": 7550
   },
   {
    "date": "2026-12-01",
-   "views": 58365
+   "views": 4971
   },
   {
    "date": "2026-12-02",
-   "views": 58018
+   "views": 4827
   },
   {
    "date": "2026-12-03",
-   "views": 55317
+   "views": 15759
   },
   {
    "date": "2026-12-04",
-   "views": 107289
+   "views": 15866
   },
   {
    "date": "2026-12-05",
-   "views": 145213
+   "views": 24051
   },
   {
    "date": "2026-12-06",
-   "views": 155816
+   "views": 32191
   },
   {
    "date": "2026-12-07",
-   "views": 146048
+   "views": 59215
+  },
+  {
+   "date": "2026-12-08",
+   "views": 27460
   }
  ],
- "wikipedia_title": "Ramayana_(2026_film)",
+ "wikipedia_title": "Chloe_Burrows",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

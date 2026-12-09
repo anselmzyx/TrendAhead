@@ -1,197 +1,198 @@
 {
- "title": "Macaulay Culkin",
- "slug": "macaulay-culkin",
- "score": 30,
- "status": "Elevated",
- "change_percent": 154,
- "growth_ratio": 2.54,
- "recent_avg": 51971,
- "baseline_avg": 20450,
- "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
+ "title": "Wayne Rooney",
+ "slug": "wayne-rooney",
+ "score": 37,
+ "status": "Building",
+ "change_percent": 143,
+ "growth_ratio": 2.43,
+ "recent_avg": 27611,
+ "baseline_avg": 11359,
+ "explanation": "Attention is 2.4\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 31521,
- "latest": 44382,
+ "abs_change": 16252,
+ "latest": 30178,
  "components": {
-  "acceleration": 0.238,
-  "anomaly": 0.367,
-  "persistence": 0.72,
-  "momentum": 0.668,
-  "volume": 0.858,
-  "spike_quality": 0.847
+  "acceleration": 0.227,
+  "anomaly": 0.228,
+  "persistence": 0.8,
+  "momentum": 1.0,
+  "volume": 0.721,
+  "spike_quality": 0.946
  },
  "why": [
   "Recent attention is close to this topic's usual level.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 51,971 views/day over the last 3 days (30-day baseline: 20,450)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 27,611 views/day over the last 3 days (30-day baseline: 11,359)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 5741
-  },
-  {
    "date": "2026-10-30",
-   "views": 12854
+   "views": 4386
   },
   {
    "date": "2026-10-31",
-   "views": 14149
+   "views": 4006
   },
   {
    "date": "2026-11-01",
-   "views": 14564
+   "views": 4154
   },
   {
    "date": "2026-11-02",
-   "views": 12123
+   "views": 4130
   },
   {
    "date": "2026-11-03",
-   "views": 9865
+   "views": 6138
   },
   {
    "date": "2026-11-04",
-   "views": 8525
+   "views": 4480
   },
   {
    "date": "2026-11-05",
-   "views": 8707
+   "views": 3849
   },
   {
    "date": "2026-11-06",
-   "views": 10523
+   "views": 4940
   },
   {
    "date": "2026-11-07",
-   "views": 12096
+   "views": 4081
   },
   {
    "date": "2026-11-08",
-   "views": 12698
+   "views": 4053
   },
   {
    "date": "2026-11-09",
-   "views": 11473
+   "views": 4146
   },
   {
    "date": "2026-11-10",
-   "views": 9260
+   "views": 6419
   },
   {
    "date": "2026-11-11",
-   "views": 10073
+   "views": 9902
   },
   {
    "date": "2026-11-12",
-   "views": 10258
+   "views": 6756
   },
   {
    "date": "2026-11-13",
-   "views": 12852
+   "views": 5368
   },
   {
    "date": "2026-11-14",
-   "views": 17312
+   "views": 4436
   },
   {
    "date": "2026-11-15",
-   "views": 15728
+   "views": 5026
   },
   {
    "date": "2026-11-16",
-   "views": 11640
+   "views": 16290
   },
   {
    "date": "2026-11-17",
-   "views": 14809
+   "views": 38225
   },
   {
    "date": "2026-11-18",
-   "views": 18313
+   "views": 26811
   },
   {
    "date": "2026-11-19",
-   "views": 16839
+   "views": 16196
   },
   {
    "date": "2026-11-20",
-   "views": 21438
+   "views": 17748
   },
   {
    "date": "2026-11-21",
-   "views": 35844
+   "views": 13405
   },
   {
    "date": "2026-11-22",
-   "views": 32629
+   "views": 13938
   },
   {
    "date": "2026-11-23",
-   "views": 25940
+   "views": 13937
   },
   {
    "date": "2026-11-24",
-   "views": 22211
+   "views": 11023
   },
   {
    "date": "2026-11-25",
-   "views": 25360
+   "views": 11399
   },
   {
    "date": "2026-11-26",
-   "views": 27011
+   "views": 11389
   },
   {
    "date": "2026-11-27",
-   "views": 31265
+   "views": 10917
   },
   {
    "date": "2026-11-28",
-   "views": 31172
+   "views": 12019
   },
   {
    "date": "2026-11-29",
-   "views": 36021
+   "views": 10408
   },
   {
    "date": "2026-11-30",
-   "views": 23943
+   "views": 8361
   },
   {
    "date": "2026-12-01",
-   "views": 22448
+   "views": 7998
   },
   {
    "date": "2026-12-02",
-   "views": 25986
+   "views": 8199
   },
   {
    "date": "2026-12-03",
-   "views": 25813
+   "views": 7340
   },
   {
    "date": "2026-12-04",
-   "views": 33824
+   "views": 12071
   },
   {
    "date": "2026-12-05",
-   "views": 54590
+   "views": 17959
   },
   {
    "date": "2026-12-06",
-   "views": 56942
+   "views": 23458
   },
   {
    "date": "2026-12-07",
-   "views": 44382
+   "views": 29196
+  },
+  {
+   "date": "2026-12-08",
+   "views": 30178
   }
  ],
- "wikipedia_title": "Macaulay_Culkin",
+ "wikipedia_title": "Wayne_Rooney",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

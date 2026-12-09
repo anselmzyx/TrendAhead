@@ -1,198 +1,197 @@
 {
- "title": "M110 Semi-Automatic Sniper System",
- "slug": "m110-semi-automatic-sniper-system",
- "score": 25,
- "status": "Peaked / fading",
- "change_percent": 9190,
- "growth_ratio": 92.96,
- "recent_avg": 40039,
- "baseline_avg": 431,
- "explanation": "Attention surged to 93\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Ulrich Siegmund",
+ "slug": "ulrich-siegmund",
+ "score": 52,
+ "status": "Breaking out",
+ "change_percent": 15640,
+ "growth_ratio": 157.21,
+ "recent_avg": 25342,
+ "baseline_avg": 161,
+ "explanation": "Attention is 157\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 39608,
- "latest": 15047,
+ "abs_change": 25181,
+ "latest": 74056,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.353,
-  "volume": 0.801,
-  "spike_quality": 0.429
+  "persistence": 0.92,
+  "momentum": 1.0,
+  "volume": 0.702,
+  "spike_quality": 0.525
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 40,039 views/day over the last 3 days (30-day baseline: 431)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 25,342 views/day over the last 3 days (30-day baseline: 161)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 432
-  },
-  {
    "date": "2026-10-30",
-   "views": 442
+   "views": 168
   },
   {
    "date": "2026-10-31",
-   "views": 503
+   "views": 126
   },
   {
    "date": "2026-11-01",
-   "views": 546
+   "views": 157
   },
   {
    "date": "2026-11-02",
-   "views": 473
+   "views": 127
   },
   {
    "date": "2026-11-03",
-   "views": 445
+   "views": 118
   },
   {
    "date": "2026-11-04",
-   "views": 438
+   "views": 121
   },
   {
    "date": "2026-11-05",
-   "views": 459
+   "views": 112
   },
   {
    "date": "2026-11-06",
-   "views": 495
+   "views": 92
   },
   {
    "date": "2026-11-07",
-   "views": 467
+   "views": 121
   },
   {
    "date": "2026-11-08",
-   "views": 491
+   "views": 106
   },
   {
    "date": "2026-11-09",
-   "views": 426
+   "views": 132
   },
   {
    "date": "2026-11-10",
-   "views": 451
+   "views": 133
   },
   {
    "date": "2026-11-11",
-   "views": 427
+   "views": 131
   },
   {
    "date": "2026-11-12",
-   "views": 429
+   "views": 95
   },
   {
    "date": "2026-11-13",
-   "views": 427
+   "views": 74
   },
   {
    "date": "2026-11-14",
-   "views": 426
+   "views": 118
   },
   {
    "date": "2026-11-15",
-   "views": 514
+   "views": 122
   },
   {
    "date": "2026-11-16",
-   "views": 426
+   "views": 133
   },
   {
    "date": "2026-11-17",
-   "views": 405
+   "views": 138
   },
   {
    "date": "2026-11-18",
-   "views": 459
+   "views": 115
   },
   {
    "date": "2026-11-19",
-   "views": 417
+   "views": 137
   },
   {
    "date": "2026-11-20",
-   "views": 427
+   "views": 148
   },
   {
    "date": "2026-11-21",
-   "views": 416
+   "views": 159
   },
   {
    "date": "2026-11-22",
-   "views": 467
+   "views": 195
   },
   {
    "date": "2026-11-23",
-   "views": 443
+   "views": 165
   },
   {
    "date": "2026-11-24",
-   "views": 453
+   "views": 146
   },
   {
    "date": "2026-11-25",
-   "views": 420
+   "views": 120
   },
   {
    "date": "2026-11-26",
-   "views": 408
+   "views": 104
   },
   {
    "date": "2026-11-27",
-   "views": 436
+   "views": 127
   },
   {
    "date": "2026-11-28",
-   "views": 400
+   "views": 151
   },
   {
    "date": "2026-11-29",
-   "views": 412
+   "views": 150
   },
   {
    "date": "2026-11-30",
-   "views": 400
+   "views": 191
   },
   {
    "date": "2026-12-01",
-   "views": 419
+   "views": 188
   },
   {
    "date": "2026-12-02",
-   "views": 381
+   "views": 293
   },
   {
    "date": "2026-12-03",
-   "views": 364
+   "views": 329
   },
   {
    "date": "2026-12-04",
-   "views": 356
+   "views": 370
   },
   {
    "date": "2026-12-05",
-   "views": 46252
+   "views": 353
   },
   {
    "date": "2026-12-06",
-   "views": 58817
+   "views": 451
   },
   {
    "date": "2026-12-07",
-   "views": 15047
+   "views": 1519
+  },
+  {
+   "date": "2026-12-08",
+   "views": 74056
   }
  ],
- "wikipedia_title": "M110_Semi-Automatic_Sniper_System",
+ "wikipedia_title": "Ulrich_Siegmund",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

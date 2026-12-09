@@ -1,198 +1,197 @@
 {
- "title": "Tommy DeVito (American football)",
- "slug": "tommy-devito-american-football",
- "score": 41,
+ "title": "Ruby Franke",
+ "slug": "ruby-franke",
+ "score": 29,
  "status": "Breaking out",
- "change_percent": 1316,
- "growth_ratio": 14.15,
- "recent_avg": 65907,
- "baseline_avg": 4656,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "change_percent": 691,
+ "growth_ratio": 7.91,
+ "recent_avg": 28490,
+ "baseline_avg": 3600,
+ "explanation": "Attention is 7.9\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 61251,
- "latest": 134079,
+ "abs_change": 24890,
+ "latest": 67611,
  "components": {
-  "acceleration": 0.677,
-  "anomaly": 0.694,
+  "acceleration": 0.529,
+  "anomaly": 0.45,
   "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.909,
-  "spike_quality": 0.707
+  "momentum": 1.0,
+  "volume": 0.727,
+  "spike_quality": 0.648
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 65,907 views/day over the last 3 days (30-day baseline: 4,656)."
+  "Averaging 28,490 views/day over the last 3 days (30-day baseline: 3,600)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 1268
-  },
-  {
    "date": "2026-10-30",
-   "views": 1893
+   "views": 1534
   },
   {
    "date": "2026-10-31",
-   "views": 442
+   "views": 1508
   },
   {
    "date": "2026-11-01",
-   "views": 629
+   "views": 2092
   },
   {
    "date": "2026-11-02",
-   "views": 739
+   "views": 2445
   },
   {
    "date": "2026-11-03",
-   "views": 430
+   "views": 1806
   },
   {
    "date": "2026-11-04",
-   "views": 403
+   "views": 1688
   },
   {
    "date": "2026-11-05",
-   "views": 403
+   "views": 1963
   },
   {
    "date": "2026-11-06",
-   "views": 785
+   "views": 2006
   },
   {
    "date": "2026-11-07",
-   "views": 333
+   "views": 1855
   },
   {
    "date": "2026-11-08",
-   "views": 819
+   "views": 1790
   },
   {
    "date": "2026-11-09",
-   "views": 2627
+   "views": 1949
   },
   {
    "date": "2026-11-10",
-   "views": 630
+   "views": 2032
   },
   {
    "date": "2026-11-11",
-   "views": 352
+   "views": 2196
   },
   {
    "date": "2026-11-12",
-   "views": 324
+   "views": 1632
   },
   {
    "date": "2026-11-13",
-   "views": 679
+   "views": 1605
   },
   {
    "date": "2026-11-14",
-   "views": 292
+   "views": 1591
   },
   {
    "date": "2026-11-15",
-   "views": 42376
+   "views": 1767
   },
   {
    "date": "2026-11-16",
-   "views": 7929
+   "views": 1636
   },
   {
    "date": "2026-11-17",
-   "views": 4015
+   "views": 8121
   },
   {
    "date": "2026-11-18",
-   "views": 2055
+   "views": 29272
   },
   {
    "date": "2026-11-19",
-   "views": 1304
+   "views": 15392
   },
   {
    "date": "2026-11-20",
-   "views": 2023
+   "views": 7090
   },
   {
    "date": "2026-11-21",
-   "views": 1721
+   "views": 3409
   },
   {
    "date": "2026-11-22",
-   "views": 1812
+   "views": 2512
   },
   {
    "date": "2026-11-23",
-   "views": 2398
+   "views": 2116
   },
   {
    "date": "2026-11-24",
-   "views": 2688
+   "views": 2340
   },
   {
    "date": "2026-11-25",
-   "views": 2976
+   "views": 2092
   },
   {
    "date": "2026-11-26",
-   "views": 2539
+   "views": 1373
   },
   {
    "date": "2026-11-27",
-   "views": 2259
+   "views": 1336
   },
   {
    "date": "2026-11-28",
-   "views": 1781
+   "views": 1429
   },
   {
    "date": "2026-11-29",
-   "views": 26107
+   "views": 3065
   },
   {
    "date": "2026-11-30",
-   "views": 18510
+   "views": 1855
   },
   {
    "date": "2026-12-01",
-   "views": 4010
+   "views": 1434
   },
   {
    "date": "2026-12-02",
-   "views": 2298
+   "views": 1299
   },
   {
    "date": "2026-12-03",
-   "views": 1826
+   "views": 1325
   },
   {
    "date": "2026-12-04",
-   "views": 1820
+   "views": 1205
   },
   {
    "date": "2026-12-05",
-   "views": 1300
+   "views": 1282
   },
   {
    "date": "2026-12-06",
-   "views": 62342
+   "views": 2728
   },
   {
    "date": "2026-12-07",
-   "views": 134079
+   "views": 15130
+  },
+  {
+   "date": "2026-12-08",
+   "views": 67611
   }
  ],
- "wikipedia_title": "Tommy_DeVito_(American_football)",
+ "wikipedia_title": "Ruby_Franke",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

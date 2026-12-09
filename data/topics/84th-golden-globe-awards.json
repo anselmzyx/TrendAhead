@@ -1,37 +1,34 @@
 {
  "title": "84th Golden Globe Awards",
  "slug": "84th-golden-globe-awards",
- "score": 53,
- "status": "Breaking out",
- "change_percent": 16171,
- "growth_ratio": 163.18,
- "recent_avg": 20664,
- "baseline_avg": 127,
- "explanation": "Attention is 163\u00d7 its 30-day baseline.",
+ "score": 32,
+ "status": "Peaked / fading",
+ "change_percent": 18017,
+ "growth_ratio": 181.65,
+ "recent_avg": 29168,
+ "baseline_avg": 161,
+ "explanation": "Attention surged to 182\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 20537,
- "latest": 59888,
+ "abs_change": 29007,
+ "latest": 26528,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.658,
-  "spike_quality": 0.54
+  "persistence": 0.92,
+  "momentum": 0.466,
+  "volume": 0.732,
+  "spike_quality": 0.418
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 20,664 views/day over the last 3 days (30-day baseline: 127)."
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 29,168 views/day over the last 3 days (30-day baseline: 161)."
  ],
  "history": [
-  {
-   "date": "2026-10-29",
-   "views": 0
-  },
   {
    "date": "2026-10-30",
    "views": 0
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-07",
    "views": 59888
+  },
+  {
+   "date": "2026-12-08",
+   "views": 26528
   }
  ],
  "wikipedia_title": "84th_Golden_Globe_Awards",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

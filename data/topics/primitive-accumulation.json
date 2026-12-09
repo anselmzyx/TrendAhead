@@ -1,197 +1,197 @@
 {
- "title": "Maatrubhumi: May War Rest in Peace",
- "slug": "maatrubhumi-may-war-rest-in-peace",
- "score": 38,
- "status": "Elevated",
- "change_percent": 1084,
- "growth_ratio": 11.84,
- "recent_avg": 178222,
- "baseline_avg": 15054,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "title": "Primitive accumulation",
+ "slug": "primitive-accumulation",
+ "score": 43,
+ "status": "Breaking out",
+ "change_percent": 127657,
+ "growth_ratio": 1098.71,
+ "recent_avg": 109871,
+ "baseline_avg": 86,
+ "explanation": "Attention is 1099\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 163168,
- "latest": 141419,
+ "abs_change": 109785,
+ "latest": 329428,
  "components": {
-  "acceleration": 0.632,
-  "anomaly": 0.583,
-  "persistence": 0.84,
-  "momentum": 0.455,
+  "acceleration": 1.0,
+  "anomaly": 1.0,
+  "persistence": 0.2,
+  "momentum": 1.0,
   "volume": 1.0,
-  "spike_quality": 0.738
+  "spike_quality": 0.501
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 178,222 views/day over the last 3 days (30-day baseline: 15,054)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 109,871 views/day over the last 3 days (30-day baseline: 86)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 1059
-  },
-  {
    "date": "2026-10-30",
-   "views": 1085
+   "views": 67
   },
   {
    "date": "2026-10-31",
-   "views": 1371
+   "views": 51
   },
   {
    "date": "2026-11-01",
-   "views": 1361
+   "views": 62
   },
   {
    "date": "2026-11-02",
-   "views": 1565
+   "views": 106
   },
   {
    "date": "2026-11-03",
-   "views": 1390
+   "views": 101
   },
   {
    "date": "2026-11-04",
-   "views": 3729
+   "views": 83
   },
   {
    "date": "2026-11-05",
-   "views": 3461
+   "views": 88
   },
   {
    "date": "2026-11-06",
-   "views": 15207
+   "views": 80
   },
   {
    "date": "2026-11-07",
-   "views": 14437
+   "views": 71
   },
   {
    "date": "2026-11-08",
-   "views": 7783
+   "views": 68
   },
   {
    "date": "2026-11-09",
-   "views": 6776
+   "views": 96
   },
   {
    "date": "2026-11-10",
-   "views": 15878
+   "views": 96
   },
   {
    "date": "2026-11-11",
-   "views": 23214
+   "views": 99
   },
   {
    "date": "2026-11-12",
-   "views": 11891
+   "views": 130
   },
   {
    "date": "2026-11-13",
-   "views": 7754
+   "views": 91
   },
   {
    "date": "2026-11-14",
-   "views": 5809
+   "views": 60
   },
   {
    "date": "2026-11-15",
-   "views": 5188
+   "views": 87
   },
   {
    "date": "2026-11-16",
-   "views": 4507
+   "views": 133
   },
   {
    "date": "2026-11-17",
-   "views": 4011
+   "views": 93
   },
   {
    "date": "2026-11-18",
-   "views": 4773
+   "views": 126
   },
   {
    "date": "2026-11-19",
-   "views": 6258
+   "views": 108
   },
   {
    "date": "2026-11-20",
-   "views": 7170
+   "views": 83
   },
   {
    "date": "2026-11-21",
-   "views": 9532
+   "views": 68
   },
   {
    "date": "2026-11-22",
-   "views": 7790
+   "views": 105
   },
   {
    "date": "2026-11-23",
-   "views": 6207
+   "views": 82
   },
   {
    "date": "2026-11-24",
-   "views": 5589
+   "views": 64
   },
   {
    "date": "2026-11-25",
-   "views": 5910
+   "views": 92
   },
   {
    "date": "2026-11-26",
-   "views": 5924
+   "views": 69
   },
   {
    "date": "2026-11-27",
-   "views": 6126
+   "views": 71
   },
   {
    "date": "2026-11-28",
-   "views": 8259
+   "views": 68
   },
   {
    "date": "2026-11-29",
-   "views": 19981
+   "views": 90
   },
   {
    "date": "2026-11-30",
-   "views": 15114
+   "views": 68
   },
   {
    "date": "2026-12-01",
-   "views": 12717
+   "views": 87
   },
   {
    "date": "2026-12-02",
-   "views": 15881
+   "views": 75
   },
   {
    "date": "2026-12-03",
-   "views": 25880
+   "views": 76
   },
   {
    "date": "2026-12-04",
-   "views": 162602
+   "views": 68
   },
   {
    "date": "2026-12-05",
-   "views": 218221
+   "views": 65
   },
   {
    "date": "2026-12-06",
-   "views": 175025
+   "views": 86
   },
   {
    "date": "2026-12-07",
-   "views": 141419
+   "views": 100
+  },
+  {
+   "date": "2026-12-08",
+   "views": 329428
   }
  ],
- "wikipedia_title": "Maatrubhumi:_May_War_Rest_in_Peace",
+ "wikipedia_title": "Primitive_accumulation",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

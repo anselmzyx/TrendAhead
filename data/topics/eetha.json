@@ -1,37 +1,33 @@
 {
  "title": "Eetha",
  "slug": "eetha",
- "score": 69,
- "status": "Building",
- "change_percent": 1514,
- "growth_ratio": 16.15,
- "recent_avg": 161124,
- "baseline_avg": 9980,
- "explanation": "Attention is 16\u00d7 its 30-day baseline.",
+ "score": 39,
+ "status": "Elevated",
+ "change_percent": 887,
+ "growth_ratio": 9.87,
+ "recent_avg": 148893,
+ "baseline_avg": 15080,
+ "explanation": "Attention is 9.9\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 151144,
- "latest": 160269,
+ "abs_change": 133813,
+ "latest": 119595,
  "components": {
-  "acceleration": 0.711,
-  "anomaly": 0.975,
-  "persistence": 0.92,
-  "momentum": 0.776,
+  "acceleration": 0.585,
+  "anomaly": 0.44,
+  "persistence": 0.84,
+  "momentum": 0.497,
   "volume": 1.0,
-  "spike_quality": 0.908
+  "spike_quality": 0.808
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 161,124 views/day over the last 3 days (30-day baseline: 9,980)."
+  "Averaging 148,893 views/day over the last 3 days (30-day baseline: 15,080)."
  ],
  "history": [
-  {
-   "date": "2026-10-29",
-   "views": 5594
-  },
   {
    "date": "2026-10-30",
    "views": 16231
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-07",
    "views": 160269
+  },
+  {
+   "date": "2026-12-08",
+   "views": 119595
   }
  ],
  "wikipedia_title": "Eetha",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }

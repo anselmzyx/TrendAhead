@@ -1,198 +1,197 @@
 {
- "title": "Kalen DeBoer",
- "slug": "kalen-deboer",
- "score": 55,
- "status": "Building",
- "change_percent": 1122,
- "growth_ratio": 12.22,
- "recent_avg": 36866,
- "baseline_avg": 3017,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "title": "Alternative for Germany",
+ "slug": "alternative-for-germany",
+ "score": 30,
+ "status": "Breaking out",
+ "change_percent": 733,
+ "growth_ratio": 8.34,
+ "recent_avg": 17627,
+ "baseline_avg": 2115,
+ "explanation": "Attention is 8.3\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 33849,
- "latest": 62584,
+ "abs_change": 15512,
+ "latest": 47760,
  "components": {
-  "acceleration": 0.64,
-  "anomaly": 0.639,
-  "persistence": 0.84,
+  "acceleration": 0.542,
+  "anomaly": 1.0,
+  "persistence": 0.2,
   "momentum": 1.0,
-  "volume": 0.783,
-  "spike_quality": 0.812
+  "volume": 0.623,
+  "spike_quality": 0.645
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 36,866 views/day over the last 3 days (30-day baseline: 3,017)."
+  "Averaging 17,627 views/day over the last 3 days (30-day baseline: 2,115)."
  ],
  "history": [
   {
-   "date": "2026-10-29",
-   "views": 820
-  },
-  {
    "date": "2026-10-30",
-   "views": 855
+   "views": 2226
   },
   {
    "date": "2026-10-31",
-   "views": 911
+   "views": 2158
   },
   {
    "date": "2026-11-01",
-   "views": 856
+   "views": 2375
   },
   {
    "date": "2026-11-02",
-   "views": 694
+   "views": 2277
   },
   {
    "date": "2026-11-03",
-   "views": 706
+   "views": 2315
   },
   {
    "date": "2026-11-04",
-   "views": 551
+   "views": 2647
   },
   {
    "date": "2026-11-05",
-   "views": 511
+   "views": 2474
   },
   {
    "date": "2026-11-06",
-   "views": 561
+   "views": 2130
   },
   {
    "date": "2026-11-07",
-   "views": 4908
+   "views": 2047
   },
   {
    "date": "2026-11-08",
-   "views": 4490
+   "views": 2130
   },
   {
    "date": "2026-11-09",
-   "views": 1422
+   "views": 2178
   },
   {
    "date": "2026-11-10",
-   "views": 959
+   "views": 2169
   },
   {
    "date": "2026-11-11",
-   "views": 834
+   "views": 2117
   },
   {
    "date": "2026-11-12",
-   "views": 772
+   "views": 2076
   },
   {
    "date": "2026-11-13",
-   "views": 774
+   "views": 1858
   },
   {
    "date": "2026-11-14",
-   "views": 1595
+   "views": 1822
   },
   {
    "date": "2026-11-15",
-   "views": 1327
+   "views": 1924
   },
   {
    "date": "2026-11-16",
-   "views": 884
+   "views": 1902
   },
   {
    "date": "2026-11-17",
-   "views": 842
+   "views": 1770
   },
   {
    "date": "2026-11-18",
-   "views": 783
+   "views": 1807
   },
   {
    "date": "2026-11-19",
-   "views": 646
+   "views": 1707
   },
   {
    "date": "2026-11-20",
-   "views": 966
+   "views": 1585
   },
   {
    "date": "2026-11-21",
-   "views": 980
+   "views": 1571
   },
   {
    "date": "2026-11-22",
-   "views": 1184
+   "views": 1938
   },
   {
    "date": "2026-11-23",
-   "views": 775
+   "views": 1786
   },
   {
    "date": "2026-11-24",
-   "views": 755
+   "views": 1720
   },
   {
    "date": "2026-11-25",
-   "views": 741
+   "views": 1698
   },
   {
    "date": "2026-11-26",
-   "views": 682
+   "views": 1748
   },
   {
    "date": "2026-11-27",
-   "views": 672
+   "views": 1957
   },
   {
    "date": "2026-11-28",
-   "views": 1207
+   "views": 2096
   },
   {
    "date": "2026-11-29",
-   "views": 28861
+   "views": 2297
   },
   {
    "date": "2026-11-30",
-   "views": 8502
+   "views": 3659
   },
   {
    "date": "2026-12-01",
-   "views": 5400
+   "views": 3062
   },
   {
    "date": "2026-12-02",
-   "views": 7080
+   "views": 2948
   },
   {
    "date": "2026-12-03",
-   "views": 6567
+   "views": 2589
   },
   {
    "date": "2026-12-04",
-   "views": 4840
+   "views": 2907
   },
   {
    "date": "2026-12-05",
-   "views": 9045
+   "views": 2242
   },
   {
    "date": "2026-12-06",
-   "views": 38969
+   "views": 2246
   },
   {
    "date": "2026-12-07",
-   "views": 62584
+   "views": 2874
+  },
+  {
+   "date": "2026-12-08",
+   "views": 47760
   }
  ],
- "wikipedia_title": "Kalen_DeBoer",
+ "wikipedia_title": "Alternative_for_Germany",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-07",
- "generated_at_utc": "2026-12-08T17:06:06+00:00"
+ "data_through": "2026-12-08",
+ "generated_at_utc": "2026-12-09T19:21:20+00:00"
 }
