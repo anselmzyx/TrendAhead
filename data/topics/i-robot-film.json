@@ -1,198 +1,198 @@
 {
- "title": "Wayne Rooney",
- "slug": "wayne-rooney",
- "score": 37,
+ "title": "I, Robot (film)",
+ "slug": "i-robot-film",
+ "score": 36,
  "status": "Building",
- "change_percent": 143,
- "growth_ratio": 2.43,
- "recent_avg": 27611,
- "baseline_avg": 11359,
- "explanation": "Attention is 2.4\u00d7 its 30-day baseline.",
+ "change_percent": 149,
+ "growth_ratio": 2.49,
+ "recent_avg": 34106,
+ "baseline_avg": 13719,
+ "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 16252,
- "latest": 30178,
+ "abs_change": 20387,
+ "latest": 44672,
  "components": {
-  "acceleration": 0.227,
-  "anomaly": 0.228,
+  "acceleration": 0.233,
+  "anomaly": 0.124,
   "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.721,
-  "spike_quality": 0.946
+  "volume": 0.766,
+  "spike_quality": 0.922
  },
  "why": [
   "Recent attention is close to this topic's usual level.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 27,611 views/day over the last 3 days (30-day baseline: 11,359)."
+  "Averaging 34,106 views/day over the last 3 days (30-day baseline: 13,719)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 4386
-  },
-  {
    "date": "2026-10-31",
-   "views": 4006
+   "views": 28166
   },
   {
    "date": "2026-11-01",
-   "views": 4154
+   "views": 23170
   },
   {
    "date": "2026-11-02",
-   "views": 4130
+   "views": 18342
   },
   {
    "date": "2026-11-03",
-   "views": 6138
+   "views": 16963
   },
   {
    "date": "2026-11-04",
-   "views": 4480
+   "views": 37443
   },
   {
    "date": "2026-11-05",
-   "views": 3849
+   "views": 18762
   },
   {
    "date": "2026-11-06",
-   "views": 4940
+   "views": 44700
   },
   {
    "date": "2026-11-07",
-   "views": 4081
+   "views": 61048
   },
   {
    "date": "2026-11-08",
-   "views": 4053
+   "views": 78275
   },
   {
    "date": "2026-11-09",
-   "views": 4146
+   "views": 36665
   },
   {
    "date": "2026-11-10",
-   "views": 6419
+   "views": 8282
   },
   {
    "date": "2026-11-11",
-   "views": 9902
+   "views": 10485
   },
   {
    "date": "2026-11-12",
-   "views": 6756
+   "views": 6882
   },
   {
    "date": "2026-11-13",
-   "views": 5368
+   "views": 12175
   },
   {
    "date": "2026-11-14",
-   "views": 4436
+   "views": 5667
   },
   {
    "date": "2026-11-15",
-   "views": 5026
+   "views": 7575
   },
   {
    "date": "2026-11-16",
-   "views": 16290
+   "views": 8129
   },
   {
    "date": "2026-11-17",
-   "views": 38225
+   "views": 7482
   },
   {
    "date": "2026-11-18",
-   "views": 26811
+   "views": 4888
   },
   {
    "date": "2026-11-19",
-   "views": 16196
+   "views": 6195
   },
   {
    "date": "2026-11-20",
-   "views": 17748
+   "views": 17955
   },
   {
    "date": "2026-11-21",
-   "views": 13405
+   "views": 4504
   },
   {
    "date": "2026-11-22",
-   "views": 13938
+   "views": 13734
   },
   {
    "date": "2026-11-23",
-   "views": 13937
+   "views": 9867
   },
   {
    "date": "2026-11-24",
-   "views": 11023
+   "views": 7221
   },
   {
    "date": "2026-11-25",
-   "views": 11399
+   "views": 9555
   },
   {
    "date": "2026-11-26",
-   "views": 11389
+   "views": 2530
   },
   {
    "date": "2026-11-27",
-   "views": 10917
+   "views": 6531
   },
   {
    "date": "2026-11-28",
-   "views": 12019
+   "views": 5057
   },
   {
    "date": "2026-11-29",
-   "views": 10408
+   "views": 5103
   },
   {
    "date": "2026-11-30",
-   "views": 8361
+   "views": 5290
   },
   {
    "date": "2026-12-01",
-   "views": 7998
+   "views": 5746
   },
   {
    "date": "2026-12-02",
-   "views": 8199
+   "views": 5671
   },
   {
    "date": "2026-12-03",
-   "views": 7340
+   "views": 13357
   },
   {
    "date": "2026-12-04",
-   "views": 12071
+   "views": 9484
   },
   {
    "date": "2026-12-05",
-   "views": 17959
+   "views": 22329
   },
   {
    "date": "2026-12-06",
-   "views": 23458
+   "views": 13902
   },
   {
    "date": "2026-12-07",
-   "views": 29196
+   "views": 28005
   },
   {
    "date": "2026-12-08",
-   "views": 30178
+   "views": 29641
+  },
+  {
+   "date": "2026-12-09",
+   "views": 44672
   }
  ],
- "wikipedia_title": "Wayne_Rooney",
+ "wikipedia_title": "I,_Robot_(film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

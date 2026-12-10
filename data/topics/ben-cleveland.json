@@ -1,196 +1,197 @@
 {
- "title": "Attack on Pearl Harbor",
- "slug": "attack-on-pearl-harbor",
- "score": 28,
- "status": "Elevated",
- "change_percent": 519,
- "growth_ratio": 6.19,
- "recent_avg": 29905,
- "baseline_avg": 4828,
- "explanation": "Attention is 6.2\u00d7 its 30-day baseline.",
+ "title": "Ben Cleveland",
+ "slug": "ben-cleveland",
+ "score": 39,
+ "status": "Breaking out",
+ "change_percent": 52716,
+ "growth_ratio": 264.08,
+ "recent_avg": 26408,
+ "baseline_avg": 50,
+ "explanation": "Attention is 264\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 25077,
- "latest": 29132,
+ "abs_change": 26358,
+ "latest": 78533,
  "components": {
-  "acceleration": 0.466,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.552,
-  "volume": 0.738,
-  "spike_quality": 0.624
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.711,
+  "spike_quality": 0.506
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 29,905 views/day over the last 3 days (30-day baseline: 4,828)."
+  "Recent attention is far above this topic's own 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 26,408 views/day over the last 3 days (30-day baseline: 50)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 4414
-  },
-  {
    "date": "2026-10-31",
-   "views": 3263
+   "views": 21
   },
   {
    "date": "2026-11-01",
-   "views": 3279
+   "views": 36
   },
   {
    "date": "2026-11-02",
-   "views": 3936
+   "views": 46
   },
   {
    "date": "2026-11-03",
-   "views": 3550
+   "views": 35
   },
   {
    "date": "2026-11-04",
-   "views": 3535
+   "views": 26
   },
   {
    "date": "2026-11-05",
-   "views": 3688
+   "views": 29
   },
   {
    "date": "2026-11-06",
-   "views": 3741
+   "views": 589
   },
   {
    "date": "2026-11-07",
-   "views": 3754
+   "views": 51
   },
   {
    "date": "2026-11-08",
-   "views": 4887
+   "views": 56
   },
   {
    "date": "2026-11-09",
-   "views": 4554
+   "views": 43
   },
   {
    "date": "2026-11-10",
-   "views": 4344
+   "views": 55
   },
   {
    "date": "2026-11-11",
-   "views": 4657
+   "views": 38
   },
   {
    "date": "2026-11-12",
-   "views": 5105
+   "views": 36
   },
   {
    "date": "2026-11-13",
-   "views": 3970
+   "views": 28
   },
   {
    "date": "2026-11-14",
-   "views": 3575
+   "views": 27
   },
   {
    "date": "2026-11-15",
-   "views": 3990
+   "views": 65
   },
   {
    "date": "2026-11-16",
-   "views": 5856
+   "views": 52
   },
   {
    "date": "2026-11-17",
-   "views": 5576
+   "views": 87
   },
   {
    "date": "2026-11-18",
-   "views": 4699
+   "views": 43
   },
   {
    "date": "2026-11-19",
-   "views": 4223
+   "views": 34
   },
   {
    "date": "2026-11-20",
-   "views": 3740
+   "views": 27
   },
   {
    "date": "2026-11-21",
-   "views": 3946
+   "views": 28
   },
   {
    "date": "2026-11-22",
-   "views": 3953
+   "views": 184
   },
   {
    "date": "2026-11-23",
-   "views": 4022
+   "views": 119
   },
   {
    "date": "2026-11-24",
-   "views": 3698
+   "views": 39
   },
   {
    "date": "2026-11-25",
-   "views": 4049
+   "views": 30
   },
   {
    "date": "2026-11-26",
-   "views": 4393
+   "views": 43
   },
   {
    "date": "2026-11-27",
-   "views": 4852
+   "views": 28
   },
   {
    "date": "2026-11-28",
-   "views": 5651
+   "views": 23
   },
   {
    "date": "2026-11-29",
-   "views": 6366
+   "views": 77
   },
   {
    "date": "2026-11-30",
-   "views": 6022
+   "views": 49
   },
   {
    "date": "2026-12-01",
-   "views": 5988
+   "views": 43
   },
   {
    "date": "2026-12-02",
-   "views": 6221
+   "views": 28
   },
   {
    "date": "2026-12-03",
-   "views": 6500
+   "views": 27
   },
   {
    "date": "2026-12-04",
-   "views": 6600
+   "views": 28
   },
   {
    "date": "2026-12-05",
-   "views": 5916
+   "views": 33
   },
   {
    "date": "2026-12-06",
-   "views": 10900
+   "views": 83
   },
   {
    "date": "2026-12-07",
-   "views": 49684
+   "views": 19
   },
   {
    "date": "2026-12-08",
-   "views": 29132
+   "views": 671
+  },
+  {
+   "date": "2026-12-09",
+   "views": 78533
   }
  ],
- "wikipedia_title": "Attack_on_Pearl_Harbor",
+ "wikipedia_title": "Ben_Cleveland",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Chloe Burrows",
- "slug": "chloe-burrows",
- "score": 25,
- "status": "Peaked / fading",
- "change_percent": 291,
- "growth_ratio": 3.91,
- "recent_avg": 39622,
- "baseline_avg": 10136,
- "explanation": "Attention surged to 3.9\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Jack Clayton (cricketer)",
+ "slug": "jack-clayton-cricketer",
+ "score": 55,
+ "status": "Breaking out",
+ "change_percent": 6468,
+ "growth_ratio": 65.64,
+ "recent_avg": 29817,
+ "baseline_avg": 454,
+ "explanation": "Attention is 66\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 29486,
- "latest": 27460,
+ "abs_change": 29363,
+ "latest": 84157,
  "components": {
-  "acceleration": 0.348,
-  "anomaly": 0.321,
+  "acceleration": 1.0,
+  "anomaly": 1.0,
   "persistence": 0.92,
-  "momentum": 0.478,
-  "volume": 0.799,
-  "spike_quality": 0.623
+  "momentum": 1.0,
+  "volume": 0.737,
+  "spike_quality": 0.549
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 39,622 views/day over the last 3 days (30-day baseline: 10,136)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 29,817 views/day over the last 3 days (30-day baseline: 454)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 167
-  },
-  {
    "date": "2026-10-31",
-   "views": 130
+   "views": 43
   },
   {
    "date": "2026-11-01",
-   "views": 142
+   "views": 489
   },
   {
    "date": "2026-11-02",
-   "views": 2155
-  },
-  {
-   "date": "2026-11-03",
-   "views": 1178
-  },
-  {
-   "date": "2026-11-04",
-   "views": 430
-  },
-  {
-   "date": "2026-11-05",
-   "views": 540
-  },
-  {
-   "date": "2026-11-06",
-   "views": 285
-  },
-  {
-   "date": "2026-11-07",
-   "views": 310
-  },
-  {
-   "date": "2026-11-08",
-   "views": 437
-  },
-  {
-   "date": "2026-11-09",
    "views": 572
   },
   {
+   "date": "2026-11-03",
+   "views": 286
+  },
+  {
+   "date": "2026-11-04",
+   "views": 284
+  },
+  {
+   "date": "2026-11-05",
+   "views": 298
+  },
+  {
+   "date": "2026-11-06",
+   "views": 288
+  },
+  {
+   "date": "2026-11-07",
+   "views": 67
+  },
+  {
+   "date": "2026-11-08",
+   "views": 88
+  },
+  {
+   "date": "2026-11-09",
+   "views": 89
+  },
+  {
    "date": "2026-11-10",
-   "views": 1693
+   "views": 147
   },
   {
    "date": "2026-11-11",
-   "views": 5646
+   "views": 216
   },
   {
    "date": "2026-11-12",
-   "views": 2512
+   "views": 120
   },
   {
    "date": "2026-11-13",
-   "views": 1929
+   "views": 65
   },
   {
    "date": "2026-11-14",
-   "views": 1329
+   "views": 69
   },
   {
    "date": "2026-11-15",
-   "views": 1900
+   "views": 54
   },
   {
    "date": "2026-11-16",
-   "views": 19259
+   "views": 41
   },
   {
    "date": "2026-11-17",
-   "views": 39582
+   "views": 30
   },
   {
    "date": "2026-11-18",
-   "views": 20801
+   "views": 114
   },
   {
    "date": "2026-11-19",
-   "views": 26782
+   "views": 39
   },
   {
    "date": "2026-11-20",
-   "views": 17973
+   "views": 26
   },
   {
    "date": "2026-11-21",
-   "views": 9141
+   "views": 16
   },
   {
    "date": "2026-11-22",
-   "views": 8188
+   "views": 122
   },
   {
    "date": "2026-11-23",
-   "views": 10109
+   "views": 61
   },
   {
    "date": "2026-11-24",
-   "views": 9041
+   "views": 100
   },
   {
    "date": "2026-11-25",
-   "views": 6769
+   "views": 325
   },
   {
    "date": "2026-11-26",
-   "views": 15110
+   "views": 183
   },
   {
    "date": "2026-11-27",
-   "views": 14275
+   "views": 2329
   },
   {
    "date": "2026-11-28",
-   "views": 10545
+   "views": 4432
   },
   {
    "date": "2026-11-29",
-   "views": 6872
+   "views": 1001
   },
   {
    "date": "2026-11-30",
-   "views": 7550
+   "views": 605
   },
   {
    "date": "2026-12-01",
-   "views": 4971
+   "views": 495
   },
   {
    "date": "2026-12-02",
-   "views": 4827
+   "views": 403
   },
   {
    "date": "2026-12-03",
-   "views": 15759
+   "views": 337
   },
   {
    "date": "2026-12-04",
-   "views": 15866
+   "views": 352
   },
   {
    "date": "2026-12-05",
-   "views": 24051
+   "views": 927
   },
   {
    "date": "2026-12-06",
-   "views": 32191
+   "views": 774
   },
   {
    "date": "2026-12-07",
-   "views": 59215
+   "views": 913
   },
   {
    "date": "2026-12-08",
-   "views": 27460
+   "views": 4382
+  },
+  {
+   "date": "2026-12-09",
+   "views": 84157
   }
  ],
- "wikipedia_title": "Chloe_Burrows",
+ "wikipedia_title": "Jack_Clayton_(cricketer)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

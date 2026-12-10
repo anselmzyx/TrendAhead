@@ -1,37 +1,32 @@
 {
  "title": "Frank Miller",
  "slug": "frank-miller",
- "score": 42,
- "status": "Breaking out",
- "change_percent": 10534,
- "growth_ratio": 106.37,
- "recent_avg": 78371,
+ "score": 35,
+ "status": "Elevated",
+ "change_percent": 17024,
+ "growth_ratio": 171.15,
+ "recent_avg": 126203,
  "baseline_avg": 737,
- "explanation": "Attention is 106\u00d7 its 30-day baseline.",
+ "explanation": "Attention is 171\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 77634,
- "latest": 233380,
+ "abs_change": 125466,
+ "latest": 144351,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 1.0,
-  "volume": 0.947,
-  "spike_quality": 0.512
+  "persistence": 0.32,
+  "momentum": 0.571,
+  "volume": 1.0,
+  "spike_quality": 0.536
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 78,371 views/day over the last 3 days (30-day baseline: 737)."
+  "Averaging 126,203 views/day over the last 3 days (30-day baseline: 737)."
  ],
  "history": [
-  {
-   "date": "2026-10-30",
-   "views": 924
-  },
   {
    "date": "2026-10-31",
    "views": 3416
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-08",
    "views": 233380
+  },
+  {
+   "date": "2026-12-09",
+   "views": 144351
   }
  ],
  "wikipedia_title": "Frank_Miller",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

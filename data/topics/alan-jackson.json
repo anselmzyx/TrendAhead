@@ -1,198 +1,197 @@
 {
- "title": "Kevin Godley",
- "slug": "kevin-godley",
- "score": 27,
- "status": "Peaked / fading",
- "change_percent": 25309,
- "growth_ratio": 254.32,
- "recent_avg": 66571,
- "baseline_avg": 262,
- "explanation": "Attention surged to 254\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Alan Jackson",
+ "slug": "alan-jackson",
+ "score": 52,
+ "status": "Breaking out",
+ "change_percent": 4663,
+ "growth_ratio": 47.62,
+ "recent_avg": 91167,
+ "baseline_avg": 1914,
+ "explanation": "Attention is 48\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 66309,
- "latest": 28685,
+ "abs_change": 89253,
+ "latest": 262426,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.988,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.345,
-  "volume": 0.912,
-  "spike_quality": 0.361
+  "persistence": 0.6,
+  "momentum": 0.933,
+  "volume": 0.98,
+  "spike_quality": 0.547
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 66,571 views/day over the last 3 days (30-day baseline: 262)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 91,167 views/day over the last 3 days (30-day baseline: 1,914)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 254
-  },
-  {
    "date": "2026-10-31",
-   "views": 191
+   "views": 1811
   },
   {
    "date": "2026-11-01",
-   "views": 233
+   "views": 1448
   },
   {
    "date": "2026-11-02",
-   "views": 169
+   "views": 1262
   },
   {
    "date": "2026-11-03",
-   "views": 161
+   "views": 1135
   },
   {
    "date": "2026-11-04",
-   "views": 167
+   "views": 1026
   },
   {
    "date": "2026-11-05",
-   "views": 172
+   "views": 1246
   },
   {
    "date": "2026-11-06",
-   "views": 252
+   "views": 1321
   },
   {
    "date": "2026-11-07",
-   "views": 271
+   "views": 1523
   },
   {
    "date": "2026-11-08",
-   "views": 192
+   "views": 1494
   },
   {
    "date": "2026-11-09",
-   "views": 184
+   "views": 1226
   },
   {
    "date": "2026-11-10",
-   "views": 188
+   "views": 1388
   },
   {
    "date": "2026-11-11",
-   "views": 188
+   "views": 1317
   },
   {
    "date": "2026-11-12",
-   "views": 209
+   "views": 1311
   },
   {
    "date": "2026-11-13",
-   "views": 170
+   "views": 1312
   },
   {
    "date": "2026-11-14",
-   "views": 1189
+   "views": 1426
   },
   {
    "date": "2026-11-15",
-   "views": 401
+   "views": 1429
   },
   {
    "date": "2026-11-16",
-   "views": 187
+   "views": 1302
   },
   {
    "date": "2026-11-17",
-   "views": 234
+   "views": 1219
   },
   {
    "date": "2026-11-18",
-   "views": 201
+   "views": 1341
   },
   {
    "date": "2026-11-19",
-   "views": 212
+   "views": 3157
   },
   {
    "date": "2026-11-20",
-   "views": 210
+   "views": 1907
   },
   {
    "date": "2026-11-21",
-   "views": 216
+   "views": 2176
   },
   {
    "date": "2026-11-22",
-   "views": 225
+   "views": 2141
   },
   {
    "date": "2026-11-23",
-   "views": 210
+   "views": 1547
   },
   {
    "date": "2026-11-24",
-   "views": 214
+   "views": 1341
   },
   {
    "date": "2026-11-25",
-   "views": 209
+   "views": 1498
   },
   {
    "date": "2026-11-26",
-   "views": 286
+   "views": 1756
   },
   {
    "date": "2026-11-27",
-   "views": 263
+   "views": 2729
   },
   {
    "date": "2026-11-28",
-   "views": 270
+   "views": 3095
   },
   {
    "date": "2026-11-29",
-   "views": 176
+   "views": 2988
   },
   {
    "date": "2026-11-30",
-   "views": 205
+   "views": 1835
   },
   {
    "date": "2026-12-01",
-   "views": 215
+   "views": 1716
   },
   {
    "date": "2026-12-02",
-   "views": 194
+   "views": 1557
   },
   {
    "date": "2026-12-03",
-   "views": 212
+   "views": 2842
   },
   {
    "date": "2026-12-04",
-   "views": 186
+   "views": 2191
   },
   {
    "date": "2026-12-05",
-   "views": 484
+   "views": 4200
   },
   {
    "date": "2026-12-06",
-   "views": 52640
+   "views": 2465
   },
   {
    "date": "2026-12-07",
-   "views": 118389
+   "views": 2421
   },
   {
    "date": "2026-12-08",
-   "views": 28685
+   "views": 8655
+  },
+  {
+   "date": "2026-12-09",
+   "views": 262426
   }
  ],
- "wikipedia_title": "Kevin_Godley",
+ "wikipedia_title": "Alan_Jackson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

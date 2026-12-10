@@ -1,197 +1,198 @@
 {
- "title": "Alexandria Ocasio-Cortez",
- "slug": "alexandria-ocasio-cortez",
- "score": 49,
+ "title": "Sonic the Hedgehog 4 (film)",
+ "slug": "sonic-the-hedgehog-4-film",
+ "score": 41,
  "status": "Breaking out",
- "change_percent": 592,
- "growth_ratio": 6.92,
- "recent_avg": 77963,
- "baseline_avg": 11262,
- "explanation": "Attention is 6.9\u00d7 its 30-day baseline.",
+ "change_percent": 811,
+ "growth_ratio": 9.11,
+ "recent_avg": 38391,
+ "baseline_avg": 4213,
+ "explanation": "Attention is 9.1\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 66701,
- "latest": 182299,
+ "abs_change": 34178,
+ "latest": 80896,
  "components": {
-  "acceleration": 0.495,
+  "acceleration": 0.565,
   "anomaly": 1.0,
-  "persistence": 0.6,
-  "momentum": 1.0,
-  "volume": 0.946,
-  "spike_quality": 0.674
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.792,
+  "spike_quality": 0.73
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 77,963 views/day over the last 3 days (30-day baseline: 11,262)."
+  "Averaging 38,391 views/day over the last 3 days (30-day baseline: 4,213)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 7505
-  },
-  {
    "date": "2026-10-31",
-   "views": 7333
+   "views": 3289
   },
   {
    "date": "2026-11-01",
-   "views": 10691
+   "views": 3856
   },
   {
    "date": "2026-11-02",
-   "views": 11918
+   "views": 3630
   },
   {
    "date": "2026-11-03",
-   "views": 14792
+   "views": 3677
   },
   {
    "date": "2026-11-04",
-   "views": 74930
+   "views": 4231
   },
   {
    "date": "2026-11-05",
-   "views": 45851
+   "views": 4166
   },
   {
    "date": "2026-11-06",
-   "views": 30287
+   "views": 3836
   },
   {
    "date": "2026-11-07",
-   "views": 20805
+   "views": 3885
   },
   {
    "date": "2026-11-08",
-   "views": 17687
+   "views": 3993
   },
   {
    "date": "2026-11-09",
-   "views": 19534
+   "views": 4725
   },
   {
    "date": "2026-11-10",
-   "views": 22808
+   "views": 3955
   },
   {
    "date": "2026-11-11",
-   "views": 20924
+   "views": 3738
   },
   {
    "date": "2026-11-12",
-   "views": 14203
+   "views": 3834
   },
   {
    "date": "2026-11-13",
-   "views": 11640
+   "views": 3604
   },
   {
    "date": "2026-11-14",
-   "views": 9949
+   "views": 3781
   },
   {
    "date": "2026-11-15",
-   "views": 16734
+   "views": 3895
   },
   {
    "date": "2026-11-16",
-   "views": 11204
+   "views": 3550
   },
   {
    "date": "2026-11-17",
-   "views": 11730
+   "views": 3817
   },
   {
    "date": "2026-11-18",
-   "views": 16298
+   "views": 3418
   },
   {
    "date": "2026-11-19",
-   "views": 11065
+   "views": 3734
   },
   {
    "date": "2026-11-20",
-   "views": 8116
+   "views": 3721
   },
   {
    "date": "2026-11-21",
-   "views": 8314
+   "views": 3719
   },
   {
    "date": "2026-11-22",
-   "views": 6781
+   "views": 3818
   },
   {
    "date": "2026-11-23",
-   "views": 6653
+   "views": 4007
   },
   {
    "date": "2026-11-24",
-   "views": 6181
+   "views": 6743
   },
   {
    "date": "2026-11-25",
-   "views": 5176
+   "views": 5525
   },
   {
    "date": "2026-11-26",
-   "views": 5294
+   "views": 5040
   },
   {
    "date": "2026-11-27",
-   "views": 6607
+   "views": 4270
   },
   {
    "date": "2026-11-28",
-   "views": 5355
+   "views": 4427
   },
   {
    "date": "2026-11-29",
-   "views": 7047
+   "views": 4374
   },
   {
    "date": "2026-11-30",
-   "views": 5673
+   "views": 4032
   },
   {
    "date": "2026-12-01",
-   "views": 6188
+   "views": 4306
   },
   {
    "date": "2026-12-02",
-   "views": 7917
+   "views": 4164
   },
   {
    "date": "2026-12-03",
-   "views": 6157
+   "views": 4168
   },
   {
    "date": "2026-12-04",
-   "views": 5839
+   "views": 4504
   },
   {
    "date": "2026-12-05",
-   "views": 5681
+   "views": 4679
   },
   {
    "date": "2026-12-06",
-   "views": 18507
+   "views": 4951
   },
   {
    "date": "2026-12-07",
-   "views": 33082
+   "views": 4846
   },
   {
    "date": "2026-12-08",
-   "views": 182299
+   "views": 29430
+  },
+  {
+   "date": "2026-12-09",
+   "views": 80896
   }
  ],
- "wikipedia_title": "Alexandria_Ocasio-Cortez",
+ "wikipedia_title": "Sonic_the_Hedgehog_4_(film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

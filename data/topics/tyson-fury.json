@@ -1,198 +1,198 @@
 {
- "title": "Killing of Jacky Jie Cai Liang",
- "slug": "killing-of-jacky-jie-cai-liang",
- "score": 73,
+ "title": "Tyson Fury",
+ "slug": "tyson-fury",
+ "score": 44,
  "status": "Building",
- "change_percent": null,
- "growth_ratio": 1398.39,
- "recent_avg": 139839,
- "baseline_avg": 0,
- "explanation": "Attention is 1398\u00d7 its 30-day baseline.",
+ "change_percent": 190,
+ "growth_ratio": 2.9,
+ "recent_avg": 27061,
+ "baseline_avg": 9324,
+ "explanation": "Attention is 2.9\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 139839,
- "latest": 185803,
+ "abs_change": 17737,
+ "latest": 40950,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.6,
+  "acceleration": 0.272,
+  "anomaly": 0.254,
+  "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.825
+  "volume": 0.716,
+  "spike_quality": 0.912
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 139,839 views/day over the last 3 days (30-day baseline: 0)."
+  "Averaging 27,061 views/day over the last 3 days (30-day baseline: 9,324)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 0
-  },
-  {
    "date": "2026-10-31",
-   "views": 0
+   "views": 3017
   },
   {
    "date": "2026-11-01",
-   "views": 0
+   "views": 3057
   },
   {
    "date": "2026-11-02",
-   "views": 0
+   "views": 2910
   },
   {
    "date": "2026-11-03",
-   "views": 0
+   "views": 2947
   },
   {
    "date": "2026-11-04",
-   "views": 0
+   "views": 2877
   },
   {
    "date": "2026-11-05",
-   "views": 0
+   "views": 2792
   },
   {
    "date": "2026-11-06",
-   "views": 0
+   "views": 3057
   },
   {
    "date": "2026-11-07",
-   "views": 0
+   "views": 3240
   },
   {
    "date": "2026-11-08",
-   "views": 0
+   "views": 3024
   },
   {
    "date": "2026-11-09",
-   "views": 0
+   "views": 2350
   },
   {
    "date": "2026-11-10",
-   "views": 0
+   "views": 3712
   },
   {
    "date": "2026-11-11",
-   "views": 0
+   "views": 3324
   },
   {
    "date": "2026-11-12",
-   "views": 0
+   "views": 3131
   },
   {
    "date": "2026-11-13",
-   "views": 0
+   "views": 2934
   },
   {
    "date": "2026-11-14",
-   "views": 0
+   "views": 3602
   },
   {
    "date": "2026-11-15",
-   "views": 0
+   "views": 3409
   },
   {
    "date": "2026-11-16",
-   "views": 0
+   "views": 2707
   },
   {
    "date": "2026-11-17",
-   "views": 0
+   "views": 3980
   },
   {
    "date": "2026-11-18",
-   "views": 0
+   "views": 3193
   },
   {
    "date": "2026-11-19",
-   "views": 0
+   "views": 2721
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 3025
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 3353
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 3472
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 17235
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 10914
   },
   {
    "date": "2026-11-25",
-   "views": 0
+   "views": 10252
   },
   {
    "date": "2026-11-26",
-   "views": 0
+   "views": 12687
   },
   {
    "date": "2026-11-27",
-   "views": 0
+   "views": 20530
   },
   {
    "date": "2026-11-28",
-   "views": 0
+   "views": 21533
   },
   {
    "date": "2026-11-29",
-   "views": 0
+   "views": 20872
   },
   {
    "date": "2026-11-30",
-   "views": 0
+   "views": 18963
   },
   {
    "date": "2026-12-01",
-   "views": 0
+   "views": 20002
   },
   {
    "date": "2026-12-02",
-   "views": 0
+   "views": 16902
   },
   {
    "date": "2026-12-03",
-   "views": 0
+   "views": 14643
   },
   {
    "date": "2026-12-04",
-   "views": 0
+   "views": 14484
   },
   {
    "date": "2026-12-05",
-   "views": 0
+   "views": 14586
   },
   {
    "date": "2026-12-06",
-   "views": 68987
+   "views": 14929
   },
   {
    "date": "2026-12-07",
-   "views": 164728
+   "views": 16411
   },
   {
    "date": "2026-12-08",
-   "views": 185803
+   "views": 23821
+  },
+  {
+   "date": "2026-12-09",
+   "views": 40950
   }
  ],
- "wikipedia_title": "Killing_of_Jacky_Jie_Cai_Liang",
+ "wikipedia_title": "Tyson_Fury",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

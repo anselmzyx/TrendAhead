@@ -1,198 +1,198 @@
 {
- "title": "10cc",
- "slug": "10cc",
- "score": 20,
- "status": "Peaked / fading",
- "change_percent": 2239,
- "growth_ratio": 23.39,
- "recent_avg": 24891,
- "baseline_avg": 1064,
- "explanation": "Attention surged to 23\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Nicky Hilton",
+ "slug": "nicky-hilton",
+ "score": 55,
+ "status": "Breaking out",
+ "change_percent": 3403,
+ "growth_ratio": 35.02,
+ "recent_avg": 35448,
+ "baseline_avg": 1012,
+ "explanation": "Attention is 35\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 23827,
- "latest": 13613,
+ "abs_change": 34436,
+ "latest": 73659,
  "components": {
-  "acceleration": 0.806,
+  "acceleration": 0.909,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.37,
-  "volume": 0.698,
-  "spike_quality": 0.366
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.775,
+  "spike_quality": 0.701
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 24,891 views/day over the last 3 days (30-day baseline: 1,064)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 35,448 views/day over the last 3 days (30-day baseline: 1,012)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 1032
-  },
-  {
    "date": "2026-10-31",
-   "views": 933
+   "views": 902
   },
   {
    "date": "2026-11-01",
-   "views": 966
+   "views": 1208
   },
   {
    "date": "2026-11-02",
-   "views": 925
+   "views": 998
   },
   {
    "date": "2026-11-03",
-   "views": 845
+   "views": 824
   },
   {
    "date": "2026-11-04",
-   "views": 816
+   "views": 729
   },
   {
    "date": "2026-11-05",
-   "views": 861
+   "views": 747
   },
   {
    "date": "2026-11-06",
-   "views": 1113
-  },
-  {
-   "date": "2026-11-07",
-   "views": 1133
-  },
-  {
-   "date": "2026-11-08",
-   "views": 895
-  },
-  {
-   "date": "2026-11-09",
    "views": 826
   },
   {
+   "date": "2026-11-07",
+   "views": 1039
+  },
+  {
+   "date": "2026-11-08",
+   "views": 1000
+  },
+  {
+   "date": "2026-11-09",
+   "views": 890
+  },
+  {
    "date": "2026-11-10",
-   "views": 871
+   "views": 746
   },
   {
    "date": "2026-11-11",
-   "views": 882
+   "views": 665
   },
   {
    "date": "2026-11-12",
-   "views": 968
+   "views": 720
   },
   {
    "date": "2026-11-13",
-   "views": 909
+   "views": 821
   },
   {
    "date": "2026-11-14",
-   "views": 3317
+   "views": 1108
   },
   {
    "date": "2026-11-15",
-   "views": 1454
+   "views": 1005
   },
   {
    "date": "2026-11-16",
-   "views": 875
+   "views": 790
   },
   {
    "date": "2026-11-17",
-   "views": 1010
+   "views": 930
   },
   {
    "date": "2026-11-18",
-   "views": 951
+   "views": 1160
   },
   {
    "date": "2026-11-19",
-   "views": 1042
+   "views": 1044
   },
   {
    "date": "2026-11-20",
-   "views": 1124
+   "views": 707
   },
   {
    "date": "2026-11-21",
-   "views": 1048
+   "views": 1005
   },
   {
    "date": "2026-11-22",
-   "views": 1029
+   "views": 861
   },
   {
    "date": "2026-11-23",
-   "views": 1082
+   "views": 773
   },
   {
    "date": "2026-11-24",
-   "views": 1045
+   "views": 671
   },
   {
    "date": "2026-11-25",
-   "views": 915
+   "views": 670
   },
   {
    "date": "2026-11-26",
-   "views": 992
+   "views": 991
   },
   {
    "date": "2026-11-27",
-   "views": 1113
+   "views": 768
   },
   {
    "date": "2026-11-28",
-   "views": 1068
+   "views": 874
   },
   {
    "date": "2026-11-29",
-   "views": 941
+   "views": 838
   },
   {
    "date": "2026-11-30",
-   "views": 831
+   "views": 916
   },
   {
    "date": "2026-12-01",
-   "views": 819
+   "views": 1464
   },
   {
    "date": "2026-12-02",
-   "views": 828
+   "views": 1994
   },
   {
    "date": "2026-12-03",
-   "views": 808
+   "views": 1497
   },
   {
    "date": "2026-12-04",
-   "views": 927
+   "views": 1917
   },
   {
    "date": "2026-12-05",
-   "views": 1106
+   "views": 1312
   },
   {
    "date": "2026-12-06",
-   "views": 12926
+   "views": 1188
   },
   {
    "date": "2026-12-07",
-   "views": 48134
+   "views": 5822
   },
   {
    "date": "2026-12-08",
-   "views": 13613
+   "views": 26864
+  },
+  {
+   "date": "2026-12-09",
+   "views": 73659
   }
  ],
- "wikipedia_title": "10cc",
+ "wikipedia_title": "Nicky_Hilton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

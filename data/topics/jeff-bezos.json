@@ -1,198 +1,198 @@
 {
- "title": "2025 Pahalgam attack",
- "slug": "2025-pahalgam-attack",
- "score": 64,
- "status": "Breaking out",
- "change_percent": 4439,
- "growth_ratio": 45.42,
- "recent_avg": 27551,
- "baseline_avg": 607,
- "explanation": "Attention is 45\u00d7 its 30-day baseline.",
+ "title": "Jeff Bezos",
+ "slug": "jeff-bezos",
+ "score": 31,
+ "status": "Building",
+ "change_percent": 66,
+ "growth_ratio": 1.66,
+ "recent_avg": 85396,
+ "baseline_avg": 51596,
+ "explanation": "Recent attention is +66% vs its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 26944,
- "latest": 46752,
+ "abs_change": 33800,
+ "latest": 91287,
  "components": {
-  "acceleration": 0.975,
-  "anomaly": 1.0,
-  "persistence": 0.8,
+  "acceleration": 0.129,
+  "anomaly": 0.14,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.72,
-  "spike_quality": 0.765
+  "volume": 0.966,
+  "spike_quality": 0.974
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is close to this topic's usual level.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 27,551 views/day over the last 3 days (30-day baseline: 607)."
+  "Averaging 85,396 views/day over the last 3 days (30-day baseline: 51,596)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 451
-  },
-  {
    "date": "2026-10-31",
-   "views": 488
+   "views": 35348
   },
   {
    "date": "2026-11-01",
-   "views": 527
+   "views": 27983
   },
   {
    "date": "2026-11-02",
-   "views": 548
+   "views": 58621
   },
   {
    "date": "2026-11-03",
-   "views": 477
+   "views": 53845
   },
   {
    "date": "2026-11-04",
-   "views": 433
+   "views": 48817
   },
   {
    "date": "2026-11-05",
-   "views": 447
+   "views": 64860
   },
   {
    "date": "2026-11-06",
-   "views": 414
+   "views": 52828
   },
   {
    "date": "2026-11-07",
-   "views": 445
+   "views": 44990
   },
   {
    "date": "2026-11-08",
-   "views": 507
+   "views": 17245
   },
   {
    "date": "2026-11-09",
-   "views": 455
+   "views": 45269
   },
   {
    "date": "2026-11-10",
-   "views": 502
+   "views": 50307
   },
   {
    "date": "2026-11-11",
-   "views": 676
+   "views": 65330
   },
   {
    "date": "2026-11-12",
-   "views": 620
+   "views": 74462
   },
   {
    "date": "2026-11-13",
-   "views": 551
+   "views": 59177
   },
   {
    "date": "2026-11-14",
-   "views": 578
+   "views": 32906
   },
   {
    "date": "2026-11-15",
-   "views": 538
+   "views": 40086
   },
   {
    "date": "2026-11-16",
-   "views": 631
+   "views": 92773
   },
   {
    "date": "2026-11-17",
-   "views": 487
+   "views": 61162
   },
   {
    "date": "2026-11-18",
-   "views": 671
+   "views": 91953
   },
   {
    "date": "2026-11-19",
-   "views": 522
+   "views": 93836
   },
   {
    "date": "2026-11-20",
-   "views": 470
+   "views": 63190
   },
   {
    "date": "2026-11-21",
-   "views": 519
+   "views": 86703
   },
   {
    "date": "2026-11-22",
-   "views": 479
+   "views": 27572
   },
   {
    "date": "2026-11-23",
-   "views": 521
+   "views": 31045
   },
   {
    "date": "2026-11-24",
-   "views": 502
+   "views": 45214
   },
   {
    "date": "2026-11-25",
-   "views": 557
+   "views": 33035
   },
   {
    "date": "2026-11-26",
-   "views": 1009
+   "views": 28470
   },
   {
    "date": "2026-11-27",
-   "views": 881
+   "views": 27459
   },
   {
    "date": "2026-11-28",
-   "views": 758
+   "views": 12666
   },
   {
    "date": "2026-11-29",
-   "views": 762
+   "views": 14165
   },
   {
    "date": "2026-11-30",
-   "views": 625
+   "views": 41264
   },
   {
    "date": "2026-12-01",
-   "views": 601
+   "views": 57226
   },
   {
    "date": "2026-12-02",
-   "views": 501
+   "views": 78204
   },
   {
    "date": "2026-12-03",
-   "views": 466
+   "views": 82476
   },
   {
    "date": "2026-12-04",
-   "views": 491
+   "views": 75208
   },
   {
    "date": "2026-12-05",
-   "views": 1459
+   "views": 45970
   },
   {
    "date": "2026-12-06",
-   "views": 14892
+   "views": 28527
   },
   {
    "date": "2026-12-07",
-   "views": 21008
+   "views": 78734
   },
   {
    "date": "2026-12-08",
-   "views": 46752
+   "views": 86166
+  },
+  {
+   "date": "2026-12-09",
+   "views": 91287
   }
  ],
- "wikipedia_title": "2025_Pahalgam_attack",
+ "wikipedia_title": "Jeff_Bezos",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

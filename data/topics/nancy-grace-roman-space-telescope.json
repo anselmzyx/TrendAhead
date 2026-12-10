@@ -1,37 +1,33 @@
 {
  "title": "Nancy Grace Roman Space Telescope",
  "slug": "nancy-grace-roman-space-telescope",
- "score": 45,
- "status": "Breaking out",
- "change_percent": 3509,
- "growth_ratio": 36.08,
- "recent_avg": 21941,
- "baseline_avg": 608,
- "explanation": "Attention is 36\u00d7 its 30-day baseline.",
+ "score": 29,
+ "status": "Peaked / fading",
+ "change_percent": 4672,
+ "growth_ratio": 47.69,
+ "recent_avg": 29350,
+ "baseline_avg": 615,
+ "explanation": "Attention surged to 48\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 21333,
- "latest": 49950,
+ "abs_change": 28735,
+ "latest": 23099,
  "components": {
-  "acceleration": 0.917,
+  "acceleration": 0.988,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.671,
-  "spike_quality": 0.659
+  "persistence": 0.52,
+  "momentum": 0.477,
+  "volume": 0.734,
+  "spike_quality": 0.495
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 21,941 views/day over the last 3 days (30-day baseline: 608)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 29,350 views/day over the last 3 days (30-day baseline: 615)."
  ],
  "history": [
-  {
-   "date": "2026-10-30",
-   "views": 697
-  },
   {
    "date": "2026-10-31",
    "views": 610
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-08",
    "views": 49950
+  },
+  {
+   "date": "2026-12-09",
+   "views": 23099
   }
  ],
  "wikipedia_title": "Nancy_Grace_Roman_Space_Telescope",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

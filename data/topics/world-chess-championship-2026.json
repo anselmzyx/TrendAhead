@@ -1,38 +1,33 @@
 {
  "title": "World Chess Championship 2026",
  "slug": "world-chess-championship-2026",
- "score": 37,
- "status": "Building",
- "change_percent": 154,
- "growth_ratio": 2.54,
- "recent_avg": 27297,
- "baseline_avg": 10741,
- "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
+ "score": 24,
+ "status": "Elevated",
+ "change_percent": 156,
+ "growth_ratio": 2.56,
+ "recent_avg": 28989,
+ "baseline_avg": 11341,
+ "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 16556,
- "latest": 35443,
+ "abs_change": 17648,
+ "latest": 24816,
  "components": {
-  "acceleration": 0.238,
-  "anomaly": 0.177,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.718,
-  "spike_quality": 0.953
+  "acceleration": 0.24,
+  "anomaly": 0.189,
+  "persistence": 0.72,
+  "momentum": 0.62,
+  "volume": 0.731,
+  "spike_quality": 0.806
  },
  "why": [
   "Recent attention is close to this topic's usual level.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 27,297 views/day over the last 3 days (30-day baseline: 10,741)."
+  "Averaging 28,989 views/day over the last 3 days (30-day baseline: 11,341)."
  ],
  "history": [
-  {
-   "date": "2026-10-30",
-   "views": 1895
-  },
   {
    "date": "2026-10-31",
    "views": 1495
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-08",
    "views": 35443
+  },
+  {
+   "date": "2026-12-09",
+   "views": 24816
   }
  ],
  "wikipedia_title": "World_Chess_Championship_2026",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

@@ -1,197 +1,196 @@
 {
- "title": "Eetha",
- "slug": "eetha",
- "score": 39,
- "status": "Elevated",
- "change_percent": 887,
- "growth_ratio": 9.87,
- "recent_avg": 148893,
- "baseline_avg": 15080,
- "explanation": "Attention is 9.9\u00d7 its 30-day baseline.",
+ "title": "Sade (singer)",
+ "slug": "sade-singer",
+ "score": 24,
+ "status": "Breaking out",
+ "change_percent": 335,
+ "growth_ratio": 4.35,
+ "recent_avg": 25271,
+ "baseline_avg": 5814,
+ "explanation": "Attention is 4.3\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 133813,
- "latest": 119595,
+ "abs_change": 19457,
+ "latest": 67313,
  "components": {
-  "acceleration": 0.585,
-  "anomaly": 0.44,
-  "persistence": 0.84,
-  "momentum": 0.497,
-  "volume": 1.0,
-  "spike_quality": 0.808
+  "acceleration": 0.376,
+  "anomaly": 0.915,
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.701,
+  "spike_quality": 0.669
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 148,893 views/day over the last 3 days (30-day baseline: 15,080)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "Averaging 25,271 views/day over the last 3 days (30-day baseline: 5,814)."
  ],
  "history": [
   {
-   "date": "2026-10-30",
-   "views": 16231
-  },
-  {
    "date": "2026-10-31",
-   "views": 14505
+   "views": 4367
   },
   {
    "date": "2026-11-01",
-   "views": 7905
+   "views": 4420
   },
   {
    "date": "2026-11-02",
-   "views": 5116
+   "views": 4344
   },
   {
    "date": "2026-11-03",
-   "views": 3545
+   "views": 4141
   },
   {
    "date": "2026-11-04",
-   "views": 3141
+   "views": 4056
   },
   {
    "date": "2026-11-05",
-   "views": 3280
+   "views": 4659
   },
   {
    "date": "2026-11-06",
-   "views": 3841
+   "views": 4375
   },
   {
    "date": "2026-11-07",
-   "views": 3603
+   "views": 5049
   },
   {
    "date": "2026-11-08",
-   "views": 3002
+   "views": 5239
   },
   {
    "date": "2026-11-09",
-   "views": 3532
+   "views": 4348
   },
   {
    "date": "2026-11-10",
-   "views": 3418
+   "views": 5381
   },
   {
    "date": "2026-11-11",
-   "views": 3334
+   "views": 8978
   },
   {
    "date": "2026-11-12",
-   "views": 3435
+   "views": 7308
   },
   {
    "date": "2026-11-13",
-   "views": 3716
+   "views": 7993
   },
   {
    "date": "2026-11-14",
-   "views": 3007
+   "views": 9066
   },
   {
    "date": "2026-11-15",
-   "views": 3033
+   "views": 12330
   },
   {
    "date": "2026-11-16",
-   "views": 3969
+   "views": 10821
   },
   {
    "date": "2026-11-17",
-   "views": 7078
+   "views": 6583
   },
   {
    "date": "2026-11-18",
-   "views": 7588
+   "views": 5333
   },
   {
    "date": "2026-11-19",
-   "views": 6325
+   "views": 5036
   },
   {
    "date": "2026-11-20",
-   "views": 6485
+   "views": 5609
   },
   {
    "date": "2026-11-21",
-   "views": 7449
+   "views": 5325
   },
   {
    "date": "2026-11-22",
-   "views": 7579
+   "views": 8242
   },
   {
    "date": "2026-11-23",
-   "views": 7250
+   "views": 4784
   },
   {
    "date": "2026-11-24",
-   "views": 7897
+   "views": 3903
   },
   {
    "date": "2026-11-25",
-   "views": 10843
+   "views": 3761
   },
   {
    "date": "2026-11-26",
-   "views": 10539
+   "views": 4088
   },
   {
    "date": "2026-11-27",
-   "views": 10146
+   "views": 4426
   },
   {
    "date": "2026-11-28",
-   "views": 9444
+   "views": 4469
   },
   {
    "date": "2026-11-29",
-   "views": 9029
+   "views": 4343
   },
   {
    "date": "2026-11-30",
-   "views": 9558
+   "views": 4347
   },
   {
    "date": "2026-12-01",
-   "views": 13980
+   "views": 3897
   },
   {
    "date": "2026-12-02",
-   "views": 15364
+   "views": 4887
   },
   {
    "date": "2026-12-03",
-   "views": 21352
+   "views": 4668
   },
   {
    "date": "2026-12-04",
-   "views": 90311
+   "views": 4359
   },
   {
    "date": "2026-12-05",
-   "views": 156287
+   "views": 4741
   },
   {
    "date": "2026-12-06",
-   "views": 166816
+   "views": 5113
   },
   {
    "date": "2026-12-07",
-   "views": 160269
+   "views": 4450
   },
   {
    "date": "2026-12-08",
-   "views": 119595
+   "views": 4051
+  },
+  {
+   "date": "2026-12-09",
+   "views": 67313
   }
  ],
- "wikipedia_title": "Eetha",
+ "wikipedia_title": "Sade_(singer)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

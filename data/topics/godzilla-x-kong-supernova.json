@@ -1,38 +1,33 @@
 {
  "title": "Godzilla x Kong: Supernova",
  "slug": "godzilla-x-kong-supernova",
- "score": 34,
- "status": "Breaking out",
- "change_percent": 337,
- "growth_ratio": 4.37,
- "recent_avg": 22796,
- "baseline_avg": 5211,
- "explanation": "Attention is 4.4\u00d7 its 30-day baseline.",
+ "score": 41,
+ "status": "Building",
+ "change_percent": 628,
+ "growth_ratio": 7.28,
+ "recent_avg": 37328,
+ "baseline_avg": 5129,
+ "explanation": "Attention is 7.3\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17585,
- "latest": 52668,
+ "abs_change": 32199,
+ "latest": 48342,
  "components": {
-  "acceleration": 0.377,
-  "anomaly": 0.926,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.679,
-  "spike_quality": 0.721
+  "acceleration": 0.507,
+  "anomaly": 1.0,
+  "persistence": 0.52,
+  "momentum": 0.751,
+  "volume": 0.786,
+  "spike_quality": 0.805
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 22,796 views/day over the last 3 days (30-day baseline: 5,211)."
+  "Averaging 37,328 views/day over the last 3 days (30-day baseline: 5,129)."
  ],
  "history": [
-  {
-   "date": "2026-10-30",
-   "views": 2688
-  },
   {
    "date": "2026-10-31",
    "views": 2800
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-08",
    "views": 52668
+  },
+  {
+   "date": "2026-12-09",
+   "views": 48342
   }
  ],
  "wikipedia_title": "Godzilla_x_Kong:_Supernova",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

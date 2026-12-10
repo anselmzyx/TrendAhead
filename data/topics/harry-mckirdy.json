@@ -1,37 +1,34 @@
 {
  "title": "Harry McKirdy",
  "slug": "harry-mckirdy",
- "score": 47,
- "status": "Breaking out",
- "change_percent": 71193,
- "growth_ratio": 192.49,
- "recent_avg": 19249,
- "baseline_avg": 27,
- "explanation": "Attention is 192\u00d7 its 30-day baseline.",
+ "score": 69,
+ "status": "Building",
+ "change_percent": 84152,
+ "growth_ratio": 370.71,
+ "recent_avg": 37071,
+ "baseline_avg": 44,
+ "explanation": "Attention is 371\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 19222,
- "latest": 48638,
+ "abs_change": 37027,
+ "latest": 54027,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.642,
-  "spike_quality": 0.593
+  "volume": 0.785,
+  "spike_quality": 0.802
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 19,249 views/day over the last 3 days (30-day baseline: 27)."
+  "Averaging 37,071 views/day over the last 3 days (30-day baseline: 44)."
  ],
  "history": [
-  {
-   "date": "2026-10-30",
-   "views": 42
-  },
   {
    "date": "2026-10-31",
    "views": 50
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-08",
    "views": 48638
+  },
+  {
+   "date": "2026-12-09",
+   "views": 54027
   }
  ],
  "wikipedia_title": "Harry_McKirdy",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }

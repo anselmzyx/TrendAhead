@@ -1,37 +1,32 @@
 {
  "title": "Ruby Franke",
  "slug": "ruby-franke",
- "score": 29,
- "status": "Breaking out",
- "change_percent": 691,
- "growth_ratio": 7.91,
- "recent_avg": 28490,
- "baseline_avg": 3600,
- "explanation": "Attention is 7.9\u00d7 its 30-day baseline.",
+ "score": 31,
+ "status": "Elevated",
+ "change_percent": 1097,
+ "growth_ratio": 11.97,
+ "recent_avg": 43393,
+ "baseline_avg": 3624,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 24890,
- "latest": 67611,
+ "abs_change": 39769,
+ "latest": 47437,
  "components": {
-  "acceleration": 0.529,
-  "anomaly": 0.45,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.727,
-  "spike_quality": 0.648
+  "acceleration": 0.635,
+  "anomaly": 0.72,
+  "persistence": 0.52,
+  "momentum": 0.621,
+  "volume": 0.819,
+  "spike_quality": 0.646
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 28,490 views/day over the last 3 days (30-day baseline: 3,600)."
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
+  "Averaging 43,393 views/day over the last 3 days (30-day baseline: 3,624)."
  ],
  "history": [
-  {
-   "date": "2026-10-30",
-   "views": 1534
-  },
   {
    "date": "2026-10-31",
    "views": 1508
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-08",
    "views": 67611
+  },
+  {
+   "date": "2026-12-09",
+   "views": 47437
   }
  ],
  "wikipedia_title": "Ruby_Franke",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-08",
- "generated_at_utc": "2026-12-09T19:21:20+00:00"
+ "data_through": "2026-12-09",
+ "generated_at_utc": "2026-12-10T21:16:40+00:00"
 }
