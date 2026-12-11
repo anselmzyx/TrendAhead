@@ -1,196 +1,197 @@
 {
- "title": "Alternative for Germany",
- "slug": "alternative-for-germany",
- "score": 28,
- "status": "Elevated",
+ "title": "Time Person of the Year",
+ "slug": "time-person-of-the-year",
+ "score": 44,
+ "status": "Breaking out",
  "change_percent": 1193,
- "growth_ratio": 12.94,
- "recent_avg": 27406,
- "baseline_avg": 2119,
+ "growth_ratio": 12.93,
+ "recent_avg": 31439,
+ "baseline_avg": 2431,
  "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 25287,
- "latest": 31583,
+ "abs_change": 29008,
+ "latest": 85064,
  "components": {
   "acceleration": 0.654,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.597,
-  "volume": 0.719,
-  "spike_quality": 0.612
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.749,
+  "spike_quality": 0.607
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 27,406 views/day over the last 3 days (30-day baseline: 2,119)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 31,439 views/day over the last 3 days (30-day baseline: 2,431)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 2158
-  },
-  {
    "date": "2026-11-01",
-   "views": 2375
+   "views": 702
   },
   {
    "date": "2026-11-02",
-   "views": 2277
+   "views": 859
   },
   {
    "date": "2026-11-03",
-   "views": 2315
+   "views": 805
   },
   {
    "date": "2026-11-04",
-   "views": 2647
+   "views": 1009
   },
   {
    "date": "2026-11-05",
-   "views": 2474
+   "views": 1129
   },
   {
    "date": "2026-11-06",
-   "views": 2130
+   "views": 1440
   },
   {
    "date": "2026-11-07",
-   "views": 2047
+   "views": 787
   },
   {
    "date": "2026-11-08",
-   "views": 2130
+   "views": 940
   },
   {
    "date": "2026-11-09",
-   "views": 2178
+   "views": 1795
   },
   {
    "date": "2026-11-10",
-   "views": 2169
+   "views": 1918
   },
   {
    "date": "2026-11-11",
-   "views": 2117
+   "views": 1521
   },
   {
    "date": "2026-11-12",
-   "views": 2076
+   "views": 3259
   },
   {
    "date": "2026-11-13",
-   "views": 1858
+   "views": 2236
   },
   {
    "date": "2026-11-14",
-   "views": 1822
+   "views": 1306
   },
   {
    "date": "2026-11-15",
-   "views": 1924
+   "views": 1196
   },
   {
    "date": "2026-11-16",
-   "views": 1902
+   "views": 1769
   },
   {
    "date": "2026-11-17",
-   "views": 1770
+   "views": 1652
   },
   {
    "date": "2026-11-18",
-   "views": 1807
+   "views": 1191
   },
   {
    "date": "2026-11-19",
-   "views": 1707
+   "views": 1159
   },
   {
    "date": "2026-11-20",
-   "views": 1585
+   "views": 956
   },
   {
    "date": "2026-11-21",
-   "views": 1571
+   "views": 851
   },
   {
    "date": "2026-11-22",
-   "views": 1938
+   "views": 1444
   },
   {
    "date": "2026-11-23",
-   "views": 1786
+   "views": 7477
   },
   {
    "date": "2026-11-24",
-   "views": 1720
+   "views": 5529
   },
   {
    "date": "2026-11-25",
-   "views": 1698
+   "views": 4118
   },
   {
    "date": "2026-11-26",
-   "views": 1748
+   "views": 3273
   },
   {
    "date": "2026-11-27",
-   "views": 1957
+   "views": 2373
   },
   {
    "date": "2026-11-28",
-   "views": 2096
+   "views": 2249
   },
   {
    "date": "2026-11-29",
-   "views": 2297
+   "views": 2469
   },
   {
    "date": "2026-11-30",
-   "views": 3659
+   "views": 2694
   },
   {
    "date": "2026-12-01",
-   "views": 3062
+   "views": 3040
   },
   {
    "date": "2026-12-02",
-   "views": 2948
+   "views": 3727
   },
   {
    "date": "2026-12-03",
-   "views": 2589
+   "views": 2923
   },
   {
    "date": "2026-12-04",
-   "views": 2907
+   "views": 2394
   },
   {
    "date": "2026-12-05",
-   "views": 2242
+   "views": 1878
   },
   {
    "date": "2026-12-06",
-   "views": 2246
+   "views": 2074
   },
   {
    "date": "2026-12-07",
-   "views": 2874
+   "views": 3529
   },
   {
    "date": "2026-12-08",
-   "views": 47760
+   "views": 3954
   },
   {
    "date": "2026-12-09",
-   "views": 31583
+   "views": 5299
+  },
+  {
+   "date": "2026-12-10",
+   "views": 85064
   }
  ],
- "wikipedia_title": "Alternative_for_Germany",
+ "wikipedia_title": "Time_Person_of_the_Year",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

@@ -1,198 +1,198 @@
 {
- "title": "I, Robot (film)",
- "slug": "i-robot-film",
- "score": 36,
+ "title": "James Rothschild",
+ "slug": "james-rothschild",
+ "score": 70,
  "status": "Building",
- "change_percent": 149,
- "growth_ratio": 2.49,
- "recent_avg": 34106,
- "baseline_avg": 13719,
- "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
+ "change_percent": 4663,
+ "growth_ratio": 47.65,
+ "recent_avg": 40387,
+ "baseline_avg": 848,
+ "explanation": "Attention is 48\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 20387,
- "latest": 44672,
+ "abs_change": 39539,
+ "latest": 61444,
  "components": {
-  "acceleration": 0.233,
-  "anomaly": 0.124,
+  "acceleration": 0.988,
+  "anomaly": 1.0,
   "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.766,
-  "spike_quality": 0.922
+  "volume": 0.803,
+  "spike_quality": 0.802
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 34,106 views/day over the last 3 days (30-day baseline: 13,719)."
+  "Averaging 40,387 views/day over the last 3 days (30-day baseline: 848)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 28166
-  },
-  {
    "date": "2026-11-01",
-   "views": 23170
+   "views": 832
   },
   {
    "date": "2026-11-02",
-   "views": 18342
+   "views": 700
   },
   {
    "date": "2026-11-03",
-   "views": 16963
+   "views": 544
   },
   {
    "date": "2026-11-04",
-   "views": 37443
+   "views": 517
   },
   {
    "date": "2026-11-05",
-   "views": 18762
+   "views": 469
   },
   {
    "date": "2026-11-06",
-   "views": 44700
+   "views": 567
   },
   {
    "date": "2026-11-07",
-   "views": 61048
+   "views": 746
   },
   {
    "date": "2026-11-08",
-   "views": 78275
+   "views": 680
   },
   {
    "date": "2026-11-09",
-   "views": 36665
+   "views": 673
   },
   {
    "date": "2026-11-10",
-   "views": 8282
+   "views": 547
   },
   {
    "date": "2026-11-11",
-   "views": 10485
+   "views": 436
   },
   {
    "date": "2026-11-12",
-   "views": 6882
+   "views": 492
   },
   {
    "date": "2026-11-13",
-   "views": 12175
+   "views": 560
   },
   {
    "date": "2026-11-14",
-   "views": 5667
+   "views": 801
   },
   {
    "date": "2026-11-15",
-   "views": 7575
+   "views": 734
   },
   {
    "date": "2026-11-16",
-   "views": 8129
+   "views": 545
   },
   {
    "date": "2026-11-17",
-   "views": 7482
+   "views": 584
   },
   {
    "date": "2026-11-18",
-   "views": 4888
+   "views": 755
   },
   {
    "date": "2026-11-19",
-   "views": 6195
+   "views": 599
   },
   {
    "date": "2026-11-20",
-   "views": 17955
+   "views": 442
   },
   {
    "date": "2026-11-21",
-   "views": 4504
+   "views": 631
   },
   {
    "date": "2026-11-22",
-   "views": 13734
+   "views": 528
   },
   {
    "date": "2026-11-23",
-   "views": 9867
+   "views": 427
   },
   {
    "date": "2026-11-24",
-   "views": 7221
+   "views": 416
   },
   {
    "date": "2026-11-25",
-   "views": 9555
+   "views": 417
   },
   {
    "date": "2026-11-26",
-   "views": 2530
+   "views": 556
   },
   {
    "date": "2026-11-27",
-   "views": 6531
+   "views": 468
   },
   {
    "date": "2026-11-28",
-   "views": 5057
+   "views": 533
   },
   {
    "date": "2026-11-29",
-   "views": 5103
+   "views": 531
   },
   {
    "date": "2026-11-30",
-   "views": 5290
+   "views": 597
   },
   {
    "date": "2026-12-01",
-   "views": 5746
+   "views": 1795
   },
   {
    "date": "2026-12-02",
-   "views": 5671
+   "views": 2814
   },
   {
    "date": "2026-12-03",
-   "views": 13357
+   "views": 1697
   },
   {
    "date": "2026-12-04",
-   "views": 9484
+   "views": 1364
   },
   {
    "date": "2026-12-05",
-   "views": 22329
+   "views": 1022
   },
   {
    "date": "2026-12-06",
-   "views": 13902
+   "views": 903
   },
   {
    "date": "2026-12-07",
-   "views": 28005
+   "views": 2879
   },
   {
    "date": "2026-12-08",
-   "views": 29641
+   "views": 14736
   },
   {
    "date": "2026-12-09",
-   "views": 44672
+   "views": 44982
+  },
+  {
+   "date": "2026-12-10",
+   "views": 61444
   }
  ],
- "wikipedia_title": "I,_Robot_(film)",
+ "wikipedia_title": "James_Rothschild",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

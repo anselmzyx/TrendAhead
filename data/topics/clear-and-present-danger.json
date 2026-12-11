@@ -1,197 +1,196 @@
 {
- "title": "Presley Gerber",
- "slug": "presley-gerber",
- "score": 28,
- "status": "Peaked / fading",
- "change_percent": 2432,
- "growth_ratio": 25.32,
- "recent_avg": 48052,
- "baseline_avg": 1898,
- "explanation": "Attention surged to 25\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Clear and Present Danger",
+ "slug": "clear-and-present-danger",
+ "score": 32,
+ "status": "Breaking out",
+ "change_percent": 24382,
+ "growth_ratio": 245.4,
+ "recent_avg": 27910,
+ "baseline_avg": 114,
+ "explanation": "Attention is 245\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 46154,
- "latest": 35845,
+ "abs_change": 27796,
+ "latest": 83503,
  "components": {
-  "acceleration": 0.826,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.457,
-  "volume": 0.841,
-  "spike_quality": 0.471
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.723,
+  "spike_quality": 0.505
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 48,052 views/day over the last 3 days (30-day baseline: 1,898)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "Averaging 27,910 views/day over the last 3 days (30-day baseline: 114)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 2623
-  },
-  {
    "date": "2026-11-01",
-   "views": 3178
+   "views": 95
   },
   {
    "date": "2026-11-02",
-   "views": 2248
+   "views": 100
   },
   {
    "date": "2026-11-03",
-   "views": 2522
+   "views": 85
   },
   {
    "date": "2026-11-04",
-   "views": 2213
+   "views": 82
   },
   {
    "date": "2026-11-05",
-   "views": 2339
+   "views": 111
   },
   {
    "date": "2026-11-06",
-   "views": 2056
+   "views": 113
   },
   {
    "date": "2026-11-07",
-   "views": 2401
+   "views": 89
   },
   {
    "date": "2026-11-08",
-   "views": 2524
+   "views": 89
   },
   {
    "date": "2026-11-09",
-   "views": 3694
+   "views": 115
   },
   {
    "date": "2026-11-10",
-   "views": 2251
+   "views": 107
   },
   {
    "date": "2026-11-11",
-   "views": 1969
+   "views": 81
   },
   {
    "date": "2026-11-12",
-   "views": 1792
+   "views": 130
   },
   {
    "date": "2026-11-13",
-   "views": 1842
+   "views": 98
   },
   {
    "date": "2026-11-14",
-   "views": 3007
+   "views": 101
   },
   {
    "date": "2026-11-15",
-   "views": 3496
+   "views": 129
   },
   {
    "date": "2026-11-16",
-   "views": 2033
+   "views": 122
   },
   {
    "date": "2026-11-17",
-   "views": 1691
+   "views": 148
   },
   {
    "date": "2026-11-18",
-   "views": 1411
+   "views": 102
   },
   {
    "date": "2026-11-19",
-   "views": 1473
+   "views": 121
   },
   {
    "date": "2026-11-20",
-   "views": 1290
+   "views": 81
   },
   {
    "date": "2026-11-21",
-   "views": 1383
+   "views": 135
   },
   {
    "date": "2026-11-22",
-   "views": 1602
+   "views": 118
   },
   {
    "date": "2026-11-23",
-   "views": 1356
+   "views": 123
   },
   {
    "date": "2026-11-24",
-   "views": 1493
+   "views": 98
   },
   {
    "date": "2026-11-25",
-   "views": 1309
+   "views": 129
   },
   {
    "date": "2026-11-26",
-   "views": 1240
+   "views": 95
   },
   {
    "date": "2026-11-27",
-   "views": 2750
+   "views": 103
   },
   {
    "date": "2026-11-28",
-   "views": 2242
+   "views": 116
   },
   {
    "date": "2026-11-29",
-   "views": 2174
+   "views": 110
   },
   {
    "date": "2026-11-30",
-   "views": 1706
+   "views": 155
   },
   {
    "date": "2026-12-01",
-   "views": 1660
+   "views": 126
   },
   {
    "date": "2026-12-02",
-   "views": 1483
+   "views": 103
   },
   {
    "date": "2026-12-03",
-   "views": 1382
+   "views": 95
   },
   {
    "date": "2026-12-04",
-   "views": 1266
+   "views": 130
   },
   {
    "date": "2026-12-05",
-   "views": 1327
+   "views": 100
   },
   {
    "date": "2026-12-06",
-   "views": 1683
+   "views": 116
   },
   {
    "date": "2026-12-07",
-   "views": 24579
+   "views": 136
   },
   {
    "date": "2026-12-08",
-   "views": 83732
+   "views": 121
   },
   {
    "date": "2026-12-09",
-   "views": 35845
+   "views": 106
+  },
+  {
+   "date": "2026-12-10",
+   "views": 83503
   }
  ],
- "wikipedia_title": "Presley_Gerber",
+ "wikipedia_title": "Clear_and_Present_Danger",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

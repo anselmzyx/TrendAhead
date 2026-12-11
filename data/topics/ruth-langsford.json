@@ -1,198 +1,197 @@
 {
- "title": "Primitive accumulation",
- "slug": "primitive-accumulation",
- "score": 22,
- "status": "Peaked / fading",
- "change_percent": 168398,
- "growth_ratio": 1449.08,
- "recent_avg": 144908,
- "baseline_avg": 86,
- "explanation": "Attention surged to 1449\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Ruth Langsford",
+ "slug": "ruth-langsford",
+ "score": 44,
+ "status": "Breaking out",
+ "change_percent": 10984,
+ "growth_ratio": 110.79,
+ "recent_avg": 32253,
+ "baseline_avg": 291,
+ "explanation": "Attention is 111\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 144822,
- "latest": 105195,
+ "abs_change": 31962,
+ "latest": 96010,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.392,
-  "volume": 1.0,
-  "spike_quality": 0.301
+  "persistence": 0.6,
+  "momentum": 0.933,
+  "volume": 0.754,
+  "spike_quality": 0.513
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 144,908 views/day over the last 3 days (30-day baseline: 86)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 32,253 views/day over the last 3 days (30-day baseline: 291)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 51
-  },
-  {
    "date": "2026-11-01",
-   "views": 62
+   "views": 181
   },
   {
    "date": "2026-11-02",
-   "views": 106
+   "views": 410
   },
   {
    "date": "2026-11-03",
-   "views": 101
+   "views": 209
   },
   {
    "date": "2026-11-04",
-   "views": 83
+   "views": 184
   },
   {
    "date": "2026-11-05",
-   "views": 88
+   "views": 242
   },
   {
    "date": "2026-11-06",
-   "views": 80
+   "views": 234
   },
   {
    "date": "2026-11-07",
-   "views": 71
+   "views": 198
   },
   {
    "date": "2026-11-08",
-   "views": 68
+   "views": 178
   },
   {
    "date": "2026-11-09",
-   "views": 96
+   "views": 220
   },
   {
    "date": "2026-11-10",
-   "views": 96
+   "views": 482
   },
   {
    "date": "2026-11-11",
-   "views": 99
+   "views": 216
   },
   {
    "date": "2026-11-12",
-   "views": 130
+   "views": 219
   },
   {
    "date": "2026-11-13",
-   "views": 91
+   "views": 227
   },
   {
    "date": "2026-11-14",
-   "views": 60
+   "views": 198
   },
   {
    "date": "2026-11-15",
-   "views": 87
+   "views": 202
   },
   {
    "date": "2026-11-16",
-   "views": 133
+   "views": 688
   },
   {
    "date": "2026-11-17",
-   "views": 93
+   "views": 225
   },
   {
    "date": "2026-11-18",
-   "views": 126
+   "views": 203
   },
   {
    "date": "2026-11-19",
-   "views": 108
+   "views": 226
   },
   {
    "date": "2026-11-20",
-   "views": 83
+   "views": 209
   },
   {
    "date": "2026-11-21",
-   "views": 68
+   "views": 184
   },
   {
    "date": "2026-11-22",
-   "views": 105
+   "views": 166
   },
   {
    "date": "2026-11-23",
-   "views": 82
+   "views": 488
   },
   {
    "date": "2026-11-24",
-   "views": 64
+   "views": 226
   },
   {
    "date": "2026-11-25",
-   "views": 92
+   "views": 227
   },
   {
    "date": "2026-11-26",
-   "views": 69
+   "views": 241
   },
   {
    "date": "2026-11-27",
-   "views": 71
+   "views": 186
   },
   {
    "date": "2026-11-28",
-   "views": 68
+   "views": 225
   },
   {
    "date": "2026-11-29",
-   "views": 90
+   "views": 323
   },
   {
    "date": "2026-11-30",
-   "views": 68
+   "views": 593
   },
   {
    "date": "2026-12-01",
-   "views": 87
+   "views": 293
   },
   {
    "date": "2026-12-02",
-   "views": 75
+   "views": 197
   },
   {
    "date": "2026-12-03",
-   "views": 76
+   "views": 526
   },
   {
    "date": "2026-12-04",
-   "views": 68
+   "views": 339
   },
   {
    "date": "2026-12-05",
-   "views": 65
+   "views": 246
   },
   {
    "date": "2026-12-06",
-   "views": 86
+   "views": 277
   },
   {
    "date": "2026-12-07",
-   "views": 100
+   "views": 504
   },
   {
    "date": "2026-12-08",
-   "views": 329428
+   "views": 277
   },
   {
    "date": "2026-12-09",
-   "views": 105195
+   "views": 473
+  },
+  {
+   "date": "2026-12-10",
+   "views": 96010
   }
  ],
- "wikipedia_title": "Primitive_accumulation",
+ "wikipedia_title": "Ruth_Langsford",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

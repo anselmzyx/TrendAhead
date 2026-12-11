@@ -1,38 +1,34 @@
 {
  "title": "Tyson Fury",
  "slug": "tyson-fury",
- "score": 44,
+ "score": 53,
  "status": "Building",
- "change_percent": 190,
- "growth_ratio": 2.9,
- "recent_avg": 27061,
- "baseline_avg": 9324,
- "explanation": "Attention is 2.9\u00d7 its 30-day baseline.",
+ "change_percent": 319,
+ "growth_ratio": 4.19,
+ "recent_avg": 40939,
+ "baseline_avg": 9763,
+ "explanation": "Attention is 4.2\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 17737,
- "latest": 40950,
+ "abs_change": 31176,
+ "latest": 58046,
  "components": {
-  "acceleration": 0.272,
-  "anomaly": 0.254,
+  "acceleration": 0.366,
+  "anomaly": 0.445,
   "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.716,
-  "spike_quality": 0.912
+  "volume": 0.806,
+  "spike_quality": 0.899
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 27,061 views/day over the last 3 days (30-day baseline: 9,324)."
+  "Averaging 40,939 views/day over the last 3 days (30-day baseline: 9,763)."
  ],
  "history": [
-  {
-   "date": "2026-10-31",
-   "views": 3017
-  },
   {
    "date": "2026-11-01",
    "views": 3057
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-09",
    "views": 40950
+  },
+  {
+   "date": "2026-12-10",
+   "views": 58046
   }
  ],
  "wikipedia_title": "Tyson_Fury",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

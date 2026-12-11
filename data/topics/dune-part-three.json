@@ -1,198 +1,198 @@
 {
- "title": "84th Golden Globe Awards",
- "slug": "84th-golden-globe-awards",
- "score": 20,
- "status": "Peaked / fading",
- "change_percent": 16243,
- "growth_ratio": 163.6,
- "recent_avg": 32196,
- "baseline_avg": 197,
- "explanation": "Attention surged to 164\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Dune: Part Three",
+ "slug": "dune-part-three",
+ "score": 43,
+ "status": "Building",
+ "change_percent": 170,
+ "growth_ratio": 2.7,
+ "recent_avg": 56168,
+ "baseline_avg": 20809,
+ "explanation": "Attention is 2.7\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 31999,
- "latest": 10173,
+ "abs_change": 35359,
+ "latest": 89322,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
+  "acceleration": 0.254,
+  "anomaly": 0.337,
   "persistence": 0.84,
-  "momentum": 0.169,
-  "volume": 0.754,
-  "spike_quality": 0.319
+  "momentum": 0.933,
+  "volume": 0.875,
+  "spike_quality": 0.922
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 32,196 views/day over the last 3 days (30-day baseline: 197)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 56,168 views/day over the last 3 days (30-day baseline: 20,809)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 0
-  },
-  {
    "date": "2026-11-01",
-   "views": 0
+   "views": 11091
   },
   {
    "date": "2026-11-02",
-   "views": 0
+   "views": 10424
   },
   {
    "date": "2026-11-03",
-   "views": 0
+   "views": 10220
   },
   {
    "date": "2026-11-04",
-   "views": 0
+   "views": 10340
   },
   {
    "date": "2026-11-05",
-   "views": 0
+   "views": 10703
   },
   {
    "date": "2026-11-06",
-   "views": 0
+   "views": 10258
   },
   {
    "date": "2026-11-07",
-   "views": 0
+   "views": 11639
   },
   {
    "date": "2026-11-08",
-   "views": 0
+   "views": 11164
   },
   {
    "date": "2026-11-09",
-   "views": 0
+   "views": 11287
   },
   {
    "date": "2026-11-10",
-   "views": 0
+   "views": 10149
   },
   {
    "date": "2026-11-11",
-   "views": 0
+   "views": 10198
   },
   {
    "date": "2026-11-12",
-   "views": 0
+   "views": 9585
   },
   {
    "date": "2026-11-13",
-   "views": 0
+   "views": 11274
   },
   {
    "date": "2026-11-14",
-   "views": 0
+   "views": 12198
   },
   {
    "date": "2026-11-15",
-   "views": 0
+   "views": 12862
   },
   {
    "date": "2026-11-16",
-   "views": 0
+   "views": 31826
   },
   {
    "date": "2026-11-17",
-   "views": 0
+   "views": 32116
   },
   {
    "date": "2026-11-18",
-   "views": 0
+   "views": 21425
   },
   {
    "date": "2026-11-19",
-   "views": 0
+   "views": 15653
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 13793
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 14880
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 16599
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 15835
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 15978
   },
   {
    "date": "2026-11-25",
-   "views": 0
+   "views": 17108
   },
   {
    "date": "2026-11-26",
-   "views": 168
+   "views": 16228
   },
   {
    "date": "2026-11-27",
-   "views": 311
+   "views": 17674
   },
   {
    "date": "2026-11-28",
-   "views": 290
+   "views": 20528
   },
   {
    "date": "2026-11-29",
-   "views": 342
+   "views": 20732
   },
   {
    "date": "2026-11-30",
-   "views": 386
+   "views": 19445
   },
   {
    "date": "2026-12-01",
-   "views": 443
+   "views": 22464
   },
   {
    "date": "2026-12-02",
-   "views": 504
+   "views": 20907
   },
   {
    "date": "2026-12-03",
-   "views": 543
+   "views": 47642
   },
   {
    "date": "2026-12-04",
-   "views": 812
+   "views": 45606
   },
   {
    "date": "2026-12-05",
-   "views": 1018
+   "views": 36628
   },
   {
    "date": "2026-12-06",
-   "views": 1087
+   "views": 35856
   },
   {
    "date": "2026-12-07",
-   "views": 59888
+   "views": 36631
   },
   {
    "date": "2026-12-08",
-   "views": 26528
+   "views": 34851
   },
   {
    "date": "2026-12-09",
-   "views": 10173
+   "views": 44331
+  },
+  {
+   "date": "2026-12-10",
+   "views": 89322
   }
  ],
- "wikipedia_title": "84th_Golden_Globe_Awards",
+ "wikipedia_title": "Dune:_Part_Three",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

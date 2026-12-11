@@ -1,198 +1,197 @@
 {
- "title": "Harry McKirdy",
- "slug": "harry-mckirdy",
- "score": 69,
- "status": "Building",
- "change_percent": 84152,
- "growth_ratio": 370.71,
- "recent_avg": 37071,
- "baseline_avg": 44,
- "explanation": "Attention is 371\u00d7 its 30-day baseline.",
+ "title": "Benjamin Netanyahu",
+ "slug": "benjamin-netanyahu",
+ "score": 33,
+ "status": "Breaking out",
+ "change_percent": 301,
+ "growth_ratio": 4.01,
+ "recent_avg": 66564,
+ "baseline_avg": 16582,
+ "explanation": "Attention is 4.0\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 37027,
- "latest": 54027,
+ "abs_change": 49982,
+ "latest": 158409,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.785,
-  "spike_quality": 0.802
+  "acceleration": 0.355,
+  "anomaly": 0.449,
+  "persistence": 0.6,
+  "momentum": 0.8,
+  "volume": 0.912,
+  "spike_quality": 0.76
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 37,071 views/day over the last 3 days (30-day baseline: 44)."
+  "Averaging 66,564 views/day over the last 3 days (30-day baseline: 16,582)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 50
-  },
-  {
    "date": "2026-11-01",
-   "views": 39
+   "views": 21477
   },
   {
    "date": "2026-11-02",
-   "views": 37
+   "views": 26306
   },
   {
    "date": "2026-11-03",
-   "views": 37
+   "views": 25739
   },
   {
    "date": "2026-11-04",
-   "views": 37
+   "views": 38168
   },
   {
    "date": "2026-11-05",
-   "views": 29
+   "views": 34298
   },
   {
    "date": "2026-11-06",
-   "views": 24
+   "views": 28524
   },
   {
    "date": "2026-11-07",
-   "views": 34
+   "views": 31437
   },
   {
    "date": "2026-11-08",
-   "views": 37
+   "views": 61195
   },
   {
    "date": "2026-11-09",
-   "views": 38
+   "views": 34756
   },
   {
    "date": "2026-11-10",
-   "views": 27
+   "views": 24533
   },
   {
    "date": "2026-11-11",
-   "views": 27
+   "views": 22362
   },
   {
    "date": "2026-11-12",
-   "views": 16
+   "views": 17993
   },
   {
    "date": "2026-11-13",
-   "views": 11
+   "views": 15317
   },
   {
    "date": "2026-11-14",
-   "views": 36
+   "views": 13040
   },
   {
    "date": "2026-11-15",
-   "views": 35
+   "views": 14471
   },
   {
    "date": "2026-11-16",
-   "views": 19
+   "views": 14260
   },
   {
    "date": "2026-11-17",
-   "views": 27
+   "views": 13201
   },
   {
    "date": "2026-11-18",
-   "views": 21
+   "views": 13972
   },
   {
    "date": "2026-11-19",
-   "views": 15
+   "views": 11549
   },
   {
    "date": "2026-11-20",
-   "views": 11
+   "views": 10112
   },
   {
    "date": "2026-11-21",
-   "views": 36
+   "views": 8994
   },
   {
    "date": "2026-11-22",
-   "views": 29
+   "views": 9351
   },
   {
    "date": "2026-11-23",
-   "views": 35
+   "views": 9950
   },
   {
    "date": "2026-11-24",
-   "views": 17
+   "views": 9441
   },
   {
    "date": "2026-11-25",
-   "views": 27
+   "views": 9460
   },
   {
    "date": "2026-11-26",
-   "views": 18
+   "views": 9894
   },
   {
    "date": "2026-11-27",
-   "views": 44
+   "views": 9291
   },
   {
    "date": "2026-11-28",
-   "views": 15
+   "views": 10760
   },
   {
    "date": "2026-11-29",
-   "views": 24
+   "views": 14077
   },
   {
    "date": "2026-11-30",
-   "views": 38
+   "views": 12392
   },
   {
    "date": "2026-12-01",
-   "views": 30
+   "views": 15295
   },
   {
    "date": "2026-12-02",
-   "views": 31
+   "views": 13702
   },
   {
    "date": "2026-12-03",
-   "views": 17
+   "views": 11749
   },
   {
    "date": "2026-12-04",
-   "views": 20
+   "views": 10916
   },
   {
    "date": "2026-12-05",
-   "views": 37
+   "views": 9430
   },
   {
    "date": "2026-12-06",
-   "views": 561
+   "views": 25066
   },
   {
    "date": "2026-12-07",
-   "views": 8548
+   "views": 40921
   },
   {
    "date": "2026-12-08",
-   "views": 48638
+   "views": 20710
   },
   {
    "date": "2026-12-09",
-   "views": 54027
+   "views": 20573
+  },
+  {
+   "date": "2026-12-10",
+   "views": 158409
   }
  ],
- "wikipedia_title": "Harry_McKirdy",
+ "wikipedia_title": "Benjamin_Netanyahu",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

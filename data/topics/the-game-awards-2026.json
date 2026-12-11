@@ -1,197 +1,198 @@
 {
- "title": "Jack Clayton (cricketer)",
- "slug": "jack-clayton-cricketer",
- "score": 55,
+ "title": "The Game Awards 2026",
+ "slug": "the-game-awards-2026",
+ "score": 44,
  "status": "Breaking out",
- "change_percent": 6468,
- "growth_ratio": 65.64,
- "recent_avg": 29817,
- "baseline_avg": 454,
- "explanation": "Attention is 66\u00d7 its 30-day baseline.",
+ "change_percent": 543,
+ "growth_ratio": 6.43,
+ "recent_avg": 28589,
+ "baseline_avg": 4443,
+ "explanation": "Attention is 6.4\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 29363,
- "latest": 84157,
+ "abs_change": 24146,
+ "latest": 66047,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.92,
+  "acceleration": 0.476,
+  "anomaly": 0.623,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.737,
-  "spike_quality": 0.549
+  "volume": 0.728,
+  "spike_quality": 0.73
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 29,817 views/day over the last 3 days (30-day baseline: 454)."
+  "Averaging 28,589 views/day over the last 3 days (30-day baseline: 4,443)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 43
-  },
-  {
    "date": "2026-11-01",
-   "views": 489
-  },
-  {
-   "date": "2026-11-02",
-   "views": 572
-  },
-  {
-   "date": "2026-11-03",
-   "views": 286
-  },
-  {
-   "date": "2026-11-04",
-   "views": 284
-  },
-  {
-   "date": "2026-11-05",
-   "views": 298
-  },
-  {
-   "date": "2026-11-06",
-   "views": 288
-  },
-  {
-   "date": "2026-11-07",
-   "views": 67
-  },
-  {
-   "date": "2026-11-08",
-   "views": 88
-  },
-  {
-   "date": "2026-11-09",
-   "views": 89
-  },
-  {
-   "date": "2026-11-10",
-   "views": 147
-  },
-  {
-   "date": "2026-11-11",
-   "views": 216
-  },
-  {
-   "date": "2026-11-12",
-   "views": 120
-  },
-  {
-   "date": "2026-11-13",
-   "views": 65
-  },
-  {
-   "date": "2026-11-14",
-   "views": 69
-  },
-  {
-   "date": "2026-11-15",
-   "views": 54
-  },
-  {
-   "date": "2026-11-16",
-   "views": 41
-  },
-  {
-   "date": "2026-11-17",
-   "views": 30
-  },
-  {
-   "date": "2026-11-18",
-   "views": 114
-  },
-  {
-   "date": "2026-11-19",
-   "views": 39
-  },
-  {
-   "date": "2026-11-20",
-   "views": 26
-  },
-  {
-   "date": "2026-11-21",
-   "views": 16
-  },
-  {
-   "date": "2026-11-22",
-   "views": 122
-  },
-  {
-   "date": "2026-11-23",
-   "views": 61
-  },
-  {
-   "date": "2026-11-24",
-   "views": 100
-  },
-  {
-   "date": "2026-11-25",
-   "views": 325
-  },
-  {
-   "date": "2026-11-26",
    "views": 183
   },
   {
+   "date": "2026-11-02",
+   "views": 212
+  },
+  {
+   "date": "2026-11-03",
+   "views": 190
+  },
+  {
+   "date": "2026-11-04",
+   "views": 191
+  },
+  {
+   "date": "2026-11-05",
+   "views": 196
+  },
+  {
+   "date": "2026-11-06",
+   "views": 214
+  },
+  {
+   "date": "2026-11-07",
+   "views": 201
+  },
+  {
+   "date": "2026-11-08",
+   "views": 239
+  },
+  {
+   "date": "2026-11-09",
+   "views": 263
+  },
+  {
+   "date": "2026-11-10",
+   "views": 316
+  },
+  {
+   "date": "2026-11-11",
+   "views": 383
+  },
+  {
+   "date": "2026-11-12",
+   "views": 563
+  },
+  {
+   "date": "2026-11-13",
+   "views": 476
+  },
+  {
+   "date": "2026-11-14",
+   "views": 491
+  },
+  {
+   "date": "2026-11-15",
+   "views": 498
+  },
+  {
+   "date": "2026-11-16",
+   "views": 599
+  },
+  {
+   "date": "2026-11-17",
+   "views": 15240
+  },
+  {
+   "date": "2026-11-18",
+   "views": 16017
+  },
+  {
+   "date": "2026-11-19",
+   "views": 9888
+  },
+  {
+   "date": "2026-11-20",
+   "views": 6830
+  },
+  {
+   "date": "2026-11-21",
+   "views": 5515
+  },
+  {
+   "date": "2026-11-22",
+   "views": 5154
+  },
+  {
+   "date": "2026-11-23",
+   "views": 5712
+  },
+  {
+   "date": "2026-11-24",
+   "views": 4466
+  },
+  {
+   "date": "2026-11-25",
+   "views": 3833
+  },
+  {
+   "date": "2026-11-26",
+   "views": 3489
+  },
+  {
    "date": "2026-11-27",
-   "views": 2329
+   "views": 3522
   },
   {
    "date": "2026-11-28",
-   "views": 4432
+   "views": 3347
   },
   {
    "date": "2026-11-29",
-   "views": 1001
+   "views": 3811
   },
   {
    "date": "2026-11-30",
-   "views": 605
+   "views": 4565
   },
   {
    "date": "2026-12-01",
-   "views": 495
+   "views": 4757
   },
   {
    "date": "2026-12-02",
-   "views": 403
+   "views": 4433
   },
   {
    "date": "2026-12-03",
-   "views": 337
+   "views": 5601
   },
   {
    "date": "2026-12-04",
-   "views": 352
+   "views": 5189
   },
   {
    "date": "2026-12-05",
-   "views": 927
+   "views": 5070
   },
   {
    "date": "2026-12-06",
-   "views": 774
+   "views": 5619
   },
   {
    "date": "2026-12-07",
-   "views": 913
+   "views": 7409
   },
   {
    "date": "2026-12-08",
-   "views": 4382
+   "views": 8259
   },
   {
    "date": "2026-12-09",
-   "views": 84157
+   "views": 11461
+  },
+  {
+   "date": "2026-12-10",
+   "views": 66047
   }
  ],
- "wikipedia_title": "Jack_Clayton_(cricketer)",
+ "wikipedia_title": "The_Game_Awards_2026",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

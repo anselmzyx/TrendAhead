@@ -1,0 +1,198 @@
+{
+ "title": "Mel Brooks",
+ "slug": "mel-brooks",
+ "score": 41,
+ "status": "Breaking out",
+ "change_percent": 557,
+ "growth_ratio": 6.57,
+ "recent_avg": 32866,
+ "baseline_avg": 5001,
+ "explanation": "Attention is 6.6\u00d7 its 30-day baseline.",
+ "discovery": [
+  "new entrant"
+ ],
+ "abs_change": 27865,
+ "latest": 59429,
+ "components": {
+  "acceleration": 0.481,
+  "anomaly": 1.0,
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.758,
+  "spike_quality": 0.794
+ },
+ "why": [
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 32,866 views/day over the last 3 days (30-day baseline: 5,001)."
+ ],
+ "history": [
+  {
+   "date": "2026-11-01",
+   "views": 8228
+  },
+  {
+   "date": "2026-11-02",
+   "views": 5723
+  },
+  {
+   "date": "2026-11-03",
+   "views": 6047
+  },
+  {
+   "date": "2026-11-04",
+   "views": 4571
+  },
+  {
+   "date": "2026-11-05",
+   "views": 4354
+  },
+  {
+   "date": "2026-11-06",
+   "views": 5051
+  },
+  {
+   "date": "2026-11-07",
+   "views": 6331
+  },
+  {
+   "date": "2026-11-08",
+   "views": 8759
+  },
+  {
+   "date": "2026-11-09",
+   "views": 5086
+  },
+  {
+   "date": "2026-11-10",
+   "views": 4150
+  },
+  {
+   "date": "2026-11-11",
+   "views": 4576
+  },
+  {
+   "date": "2026-11-12",
+   "views": 4729
+  },
+  {
+   "date": "2026-11-13",
+   "views": 4281
+  },
+  {
+   "date": "2026-11-14",
+   "views": 4776
+  },
+  {
+   "date": "2026-11-15",
+   "views": 5492
+  },
+  {
+   "date": "2026-11-16",
+   "views": 4203
+  },
+  {
+   "date": "2026-11-17",
+   "views": 4149
+  },
+  {
+   "date": "2026-11-18",
+   "views": 4045
+  },
+  {
+   "date": "2026-11-19",
+   "views": 3684
+  },
+  {
+   "date": "2026-11-20",
+   "views": 3689
+  },
+  {
+   "date": "2026-11-21",
+   "views": 4495
+  },
+  {
+   "date": "2026-11-22",
+   "views": 5178
+  },
+  {
+   "date": "2026-11-23",
+   "views": 3972
+  },
+  {
+   "date": "2026-11-24",
+   "views": 4038
+  },
+  {
+   "date": "2026-11-25",
+   "views": 3960
+  },
+  {
+   "date": "2026-11-26",
+   "views": 4756
+  },
+  {
+   "date": "2026-11-27",
+   "views": 5198
+  },
+  {
+   "date": "2026-11-28",
+   "views": 5343
+  },
+  {
+   "date": "2026-11-29",
+   "views": 5812
+  },
+  {
+   "date": "2026-11-30",
+   "views": 5156
+  },
+  {
+   "date": "2026-12-01",
+   "views": 5991
+  },
+  {
+   "date": "2026-12-02",
+   "views": 6454
+  },
+  {
+   "date": "2026-12-03",
+   "views": 6738
+  },
+  {
+   "date": "2026-12-04",
+   "views": 5596
+  },
+  {
+   "date": "2026-12-05",
+   "views": 5328
+  },
+  {
+   "date": "2026-12-06",
+   "views": 5246
+  },
+  {
+   "date": "2026-12-07",
+   "views": 5162
+  },
+  {
+   "date": "2026-12-08",
+   "views": 4654
+  },
+  {
+   "date": "2026-12-09",
+   "views": 34516
+  },
+  {
+   "date": "2026-12-10",
+   "views": 59429
+  }
+ ],
+ "wikipedia_title": "Mel_Brooks",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
+}

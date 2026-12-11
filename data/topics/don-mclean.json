@@ -1,196 +1,197 @@
 {
- "title": "Ruby Franke",
- "slug": "ruby-franke",
- "score": 31,
- "status": "Elevated",
- "change_percent": 1097,
- "growth_ratio": 11.97,
- "recent_avg": 43393,
- "baseline_avg": 3624,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "title": "Don McLean",
+ "slug": "don-mclean",
+ "score": 40,
+ "status": "Breaking out",
+ "change_percent": 5312,
+ "growth_ratio": 54.14,
+ "recent_avg": 64619,
+ "baseline_avg": 1194,
+ "explanation": "Attention is 54\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 39769,
- "latest": 47437,
+ "abs_change": 63425,
+ "latest": 192046,
  "components": {
-  "acceleration": 0.635,
-  "anomaly": 0.72,
-  "persistence": 0.52,
-  "momentum": 0.621,
-  "volume": 0.819,
-  "spike_quality": 0.646
+  "acceleration": 1.0,
+  "anomaly": 1.0,
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 0.905,
+  "spike_quality": 0.517
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 43,393 views/day over the last 3 days (30-day baseline: 3,624)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 64,619 views/day over the last 3 days (30-day baseline: 1,194)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 1508
-  },
-  {
    "date": "2026-11-01",
-   "views": 2092
+   "views": 1108
   },
   {
    "date": "2026-11-02",
-   "views": 2445
+   "views": 1090
   },
   {
    "date": "2026-11-03",
-   "views": 1806
+   "views": 928
   },
   {
    "date": "2026-11-04",
-   "views": 1688
+   "views": 943
   },
   {
    "date": "2026-11-05",
-   "views": 1963
+   "views": 1076
   },
   {
    "date": "2026-11-06",
-   "views": 2006
+   "views": 1169
   },
   {
    "date": "2026-11-07",
-   "views": 1855
+   "views": 1841
   },
   {
    "date": "2026-11-08",
-   "views": 1790
+   "views": 1227
   },
   {
    "date": "2026-11-09",
-   "views": 1949
+   "views": 1149
   },
   {
    "date": "2026-11-10",
-   "views": 2032
+   "views": 1013
   },
   {
    "date": "2026-11-11",
-   "views": 2196
+   "views": 1020
   },
   {
    "date": "2026-11-12",
-   "views": 1632
+   "views": 1155
   },
   {
    "date": "2026-11-13",
-   "views": 1605
+   "views": 974
   },
   {
    "date": "2026-11-14",
-   "views": 1591
+   "views": 1185
   },
   {
    "date": "2026-11-15",
-   "views": 1767
-  },
-  {
-   "date": "2026-11-16",
-   "views": 1636
-  },
-  {
-   "date": "2026-11-17",
-   "views": 8121
-  },
-  {
-   "date": "2026-11-18",
-   "views": 29272
-  },
-  {
-   "date": "2026-11-19",
-   "views": 15392
-  },
-  {
-   "date": "2026-11-20",
-   "views": 7090
-  },
-  {
-   "date": "2026-11-21",
-   "views": 3409
-  },
-  {
-   "date": "2026-11-22",
-   "views": 2512
-  },
-  {
-   "date": "2026-11-23",
-   "views": 2116
-  },
-  {
-   "date": "2026-11-24",
-   "views": 2340
-  },
-  {
-   "date": "2026-11-25",
-   "views": 2092
-  },
-  {
-   "date": "2026-11-26",
-   "views": 1373
-  },
-  {
-   "date": "2026-11-27",
-   "views": 1336
-  },
-  {
-   "date": "2026-11-28",
-   "views": 1429
-  },
-  {
-   "date": "2026-11-29",
-   "views": 3065
-  },
-  {
-   "date": "2026-11-30",
-   "views": 1855
-  },
-  {
-   "date": "2026-12-01",
-   "views": 1434
-  },
-  {
-   "date": "2026-12-02",
-   "views": 1299
-  },
-  {
-   "date": "2026-12-03",
-   "views": 1325
-  },
-  {
-   "date": "2026-12-04",
    "views": 1205
   },
   {
+   "date": "2026-11-16",
+   "views": 970
+  },
+  {
+   "date": "2026-11-17",
+   "views": 1004
+  },
+  {
+   "date": "2026-11-18",
+   "views": 994
+  },
+  {
+   "date": "2026-11-19",
+   "views": 971
+  },
+  {
+   "date": "2026-11-20",
+   "views": 1007
+  },
+  {
+   "date": "2026-11-21",
+   "views": 5032
+  },
+  {
+   "date": "2026-11-22",
+   "views": 1419
+  },
+  {
+   "date": "2026-11-23",
+   "views": 1007
+  },
+  {
+   "date": "2026-11-24",
+   "views": 935
+  },
+  {
+   "date": "2026-11-25",
+   "views": 966
+  },
+  {
+   "date": "2026-11-26",
+   "views": 1105
+  },
+  {
+   "date": "2026-11-27",
+   "views": 1174
+  },
+  {
+   "date": "2026-11-28",
+   "views": 1182
+  },
+  {
+   "date": "2026-11-29",
+   "views": 1088
+  },
+  {
+   "date": "2026-11-30",
+   "views": 1013
+  },
+  {
+   "date": "2026-12-01",
+   "views": 961
+  },
+  {
+   "date": "2026-12-02",
+   "views": 1022
+  },
+  {
+   "date": "2026-12-03",
+   "views": 1001
+  },
+  {
+   "date": "2026-12-04",
+   "views": 1041
+  },
+  {
    "date": "2026-12-05",
-   "views": 1282
+   "views": 1063
   },
   {
    "date": "2026-12-06",
-   "views": 2728
+   "views": 1046
   },
   {
    "date": "2026-12-07",
-   "views": 15130
+   "views": 876
   },
   {
    "date": "2026-12-08",
-   "views": 67611
+   "views": 862
   },
   {
    "date": "2026-12-09",
-   "views": 47437
+   "views": 948
+  },
+  {
+   "date": "2026-12-10",
+   "views": 192046
   }
  ],
- "wikipedia_title": "Ruby_Franke",
+ "wikipedia_title": "Don_McLean",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

@@ -1,197 +1,198 @@
 {
- "title": "Godzilla x Kong: Supernova",
- "slug": "godzilla-x-kong-supernova",
- "score": 41,
+ "title": "Anthony Joshua",
+ "slug": "anthony-joshua",
+ "score": 67,
  "status": "Building",
- "change_percent": 628,
- "growth_ratio": 7.28,
- "recent_avg": 37328,
- "baseline_avg": 5129,
- "explanation": "Attention is 7.3\u00d7 its 30-day baseline.",
+ "change_percent": 677,
+ "growth_ratio": 7.77,
+ "recent_avg": 42624,
+ "baseline_avg": 5483,
+ "explanation": "Attention is 7.8\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 32199,
- "latest": 48342,
+ "abs_change": 37141,
+ "latest": 61975,
  "components": {
-  "acceleration": 0.507,
+  "acceleration": 0.524,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.751,
-  "volume": 0.786,
-  "spike_quality": 0.805
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.815,
+  "spike_quality": 0.862
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 37,328 views/day over the last 3 days (30-day baseline: 5,129)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 42,624 views/day over the last 3 days (30-day baseline: 5,483)."
  ],
  "history": [
   {
-   "date": "2026-10-31",
-   "views": 2800
-  },
-  {
    "date": "2026-11-01",
-   "views": 3036
+   "views": 3318
   },
   {
    "date": "2026-11-02",
-   "views": 3420
+   "views": 3199
   },
   {
    "date": "2026-11-03",
-   "views": 4393
+   "views": 2749
   },
   {
    "date": "2026-11-04",
-   "views": 4850
+   "views": 3006
   },
   {
    "date": "2026-11-05",
-   "views": 5366
+   "views": 2626
   },
   {
    "date": "2026-11-06",
-   "views": 7199
+   "views": 2674
   },
   {
    "date": "2026-11-07",
-   "views": 8418
+   "views": 3087
   },
   {
    "date": "2026-11-08",
-   "views": 9604
+   "views": 2864
   },
   {
    "date": "2026-11-09",
-   "views": 9399
+   "views": 2753
   },
   {
    "date": "2026-11-10",
-   "views": 7620
+   "views": 4107
   },
   {
    "date": "2026-11-11",
-   "views": 7305
+   "views": 3821
   },
   {
    "date": "2026-11-12",
-   "views": 7719
+   "views": 3314
   },
   {
    "date": "2026-11-13",
-   "views": 6382
+   "views": 3697
   },
   {
    "date": "2026-11-14",
-   "views": 6202
+   "views": 3993
   },
   {
    "date": "2026-11-15",
-   "views": 6606
+   "views": 4095
   },
   {
    "date": "2026-11-16",
-   "views": 5906
+   "views": 3321
   },
   {
    "date": "2026-11-17",
-   "views": 4761
+   "views": 3910
   },
   {
    "date": "2026-11-18",
-   "views": 4041
+   "views": 5002
   },
   {
    "date": "2026-11-19",
-   "views": 3645
+   "views": 8699
   },
   {
    "date": "2026-11-20",
-   "views": 3599
+   "views": 4999
   },
   {
    "date": "2026-11-21",
-   "views": 3912
+   "views": 4225
   },
   {
    "date": "2026-11-22",
-   "views": 4252
+   "views": 3689
   },
   {
    "date": "2026-11-23",
-   "views": 3954
+   "views": 5329
   },
   {
    "date": "2026-11-24",
-   "views": 3433
+   "views": 4174
   },
   {
    "date": "2026-11-25",
-   "views": 3315
+   "views": 4328
   },
   {
    "date": "2026-11-26",
-   "views": 3351
+   "views": 6859
   },
   {
    "date": "2026-11-27",
-   "views": 3618
+   "views": 6398
   },
   {
    "date": "2026-11-28",
-   "views": 3791
+   "views": 6552
   },
   {
    "date": "2026-11-29",
-   "views": 4068
+   "views": 6654
   },
   {
    "date": "2026-11-30",
-   "views": 4069
+   "views": 5984
   },
   {
    "date": "2026-12-01",
-   "views": 3674
+   "views": 7497
   },
   {
    "date": "2026-12-02",
-   "views": 3579
+   "views": 6507
   },
   {
    "date": "2026-12-03",
-   "views": 3982
+   "views": 6190
   },
   {
    "date": "2026-12-04",
-   "views": 4672
+   "views": 6996
   },
   {
    "date": "2026-12-05",
-   "views": 4261
+   "views": 7728
   },
   {
    "date": "2026-12-06",
-   "views": 4746
+   "views": 8958
   },
   {
    "date": "2026-12-07",
-   "views": 10974
+   "views": 11852
   },
   {
    "date": "2026-12-08",
-   "views": 52668
+   "views": 22833
   },
   {
    "date": "2026-12-09",
-   "views": 48342
+   "views": 43064
+  },
+  {
+   "date": "2026-12-10",
+   "views": 61975
   }
  ],
- "wikipedia_title": "Godzilla_x_Kong:_Supernova",
+ "wikipedia_title": "Anthony_Joshua",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }

@@ -1,37 +1,32 @@
 {
  "title": "2026 Tumbler Ridge shooting",
  "slug": "2026-tumbler-ridge-shooting",
- "score": 40,
- "status": "Breaking out",
- "change_percent": 2634,
- "growth_ratio": 27.35,
- "recent_avg": 26489,
- "baseline_avg": 969,
- "explanation": "Attention is 27\u00d7 its 30-day baseline.",
+ "score": 35,
+ "status": "Elevated",
+ "change_percent": 4063,
+ "growth_ratio": 41.64,
+ "recent_avg": 39925,
+ "baseline_avg": 959,
+ "explanation": "Attention is 42\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 25520,
- "latest": 68216,
+ "abs_change": 38966,
+ "latest": 41324,
  "components": {
-  "acceleration": 0.846,
+  "acceleration": 0.953,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.712,
-  "spike_quality": 0.605
+  "persistence": 0.52,
+  "momentum": 0.563,
+  "volume": 0.801,
+  "spike_quality": 0.564
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 26,489 views/day over the last 3 days (30-day baseline: 969)."
+  "Interest has stayed elevated for more than one day.",
+  "Averaging 39,925 views/day over the last 3 days (30-day baseline: 959)."
  ],
  "history": [
-  {
-   "date": "2026-10-31",
-   "views": 2557
-  },
   {
    "date": "2026-11-01",
    "views": 1743
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-09",
    "views": 68216
+  },
+  {
+   "date": "2026-12-10",
+   "views": 41324
   }
  ],
  "wikipedia_title": "2026_Tumbler_Ridge_shooting",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-09",
- "generated_at_utc": "2026-12-10T21:16:40+00:00"
+ "data_through": "2026-12-10",
+ "generated_at_utc": "2026-12-11T22:19:47+00:00"
 }
