@@ -1,38 +1,34 @@
 {
  "title": "Anthony Joshua",
  "slug": "anthony-joshua",
- "score": 67,
+ "score": 74,
  "status": "Building",
- "change_percent": 677,
- "growth_ratio": 7.77,
- "recent_avg": 42624,
- "baseline_avg": 5483,
- "explanation": "Attention is 7.8\u00d7 its 30-day baseline.",
+ "change_percent": 1064,
+ "growth_ratio": 11.64,
+ "recent_avg": 71599,
+ "baseline_avg": 6149,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 37141,
- "latest": 61975,
+ "abs_change": 65450,
+ "latest": 109759,
  "components": {
-  "acceleration": 0.524,
+  "acceleration": 0.628,
   "anomaly": 1.0,
   "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.815,
-  "spike_quality": 0.862
+  "volume": 0.927,
+  "spike_quality": 0.843
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 42,624 views/day over the last 3 days (30-day baseline: 5,483)."
+  "Averaging 71,599 views/day over the last 3 days (30-day baseline: 6,149)."
  ],
  "history": [
-  {
-   "date": "2026-11-01",
-   "views": 3318
-  },
   {
    "date": "2026-11-02",
    "views": 3199
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-10",
    "views": 61975
+  },
+  {
+   "date": "2026-12-11",
+   "views": 109759
   }
  ],
  "wikipedia_title": "Anthony_Joshua",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

@@ -3,36 +3,31 @@
  "slug": "jake-dickert",
  "score": 56,
  "status": "Building",
- "change_percent": 858,
- "growth_ratio": 9.58,
- "recent_avg": 71073,
- "baseline_avg": 7419,
- "explanation": "Attention is 9.6\u00d7 its 30-day baseline.",
+ "change_percent": 1152,
+ "growth_ratio": 12.52,
+ "recent_avg": 104132,
+ "baseline_avg": 8316,
+ "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 63654,
- "latest": 140057,
+ "abs_change": 95816,
+ "latest": 129110,
  "components": {
-  "acceleration": 0.578,
-  "anomaly": 0.475,
+  "acceleration": 0.646,
+  "anomaly": 0.687,
   "persistence": 0.84,
-  "momentum": 1.0,
-  "volume": 0.926,
-  "spike_quality": 0.841
+  "momentum": 0.753,
+  "volume": 1.0,
+  "spike_quality": 0.868
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 71,073 views/day over the last 3 days (30-day baseline: 7,419)."
+  "Averaging 104,132 views/day over the last 3 days (30-day baseline: 8,316)."
  ],
  "history": [
-  {
-   "date": "2026-11-01",
-   "views": 5128
-  },
   {
    "date": "2026-11-02",
    "views": 6814
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-10",
    "views": 140057
+  },
+  {
+   "date": "2026-12-11",
+   "views": 129110
   }
  ],
  "wikipedia_title": "Jake_Dickert",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

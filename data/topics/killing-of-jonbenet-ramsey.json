@@ -1,197 +1,198 @@
 {
- "title": "Louis Slotin",
- "slug": "louis-slotin",
- "score": 32,
+ "title": "Killing of JonBen\u00e9t Ramsey",
+ "slug": "killing-of-jonbenet-ramsey",
+ "score": 48,
  "status": "Breaking out",
- "change_percent": 2184,
- "growth_ratio": 22.84,
- "recent_avg": 25781,
- "baseline_avg": 1129,
- "explanation": "Attention is 23\u00d7 its 30-day baseline.",
+ "change_percent": 733,
+ "growth_ratio": 8.33,
+ "recent_avg": 128603,
+ "baseline_avg": 15438,
+ "explanation": "Attention is 8.3\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 24652,
- "latest": 75680,
+ "abs_change": 113165,
+ "latest": 226294,
  "components": {
-  "acceleration": 0.8,
-  "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.706,
-  "spike_quality": 0.531
+  "acceleration": 0.542,
+  "anomaly": 0.897,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 1.0,
+  "spike_quality": 0.777
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 25,781 views/day over the last 3 days (30-day baseline: 1,129)."
+  "Averaging 128,603 views/day over the last 3 days (30-day baseline: 15,438)."
  ],
  "history": [
   {
-   "date": "2026-11-01",
-   "views": 1745
-  },
-  {
    "date": "2026-11-02",
-   "views": 2707
+   "views": 3209
   },
   {
    "date": "2026-11-03",
-   "views": 966
+   "views": 11589
   },
   {
    "date": "2026-11-04",
-   "views": 665
+   "views": 8023
   },
   {
    "date": "2026-11-05",
-   "views": 795
+   "views": 8447
   },
   {
    "date": "2026-11-06",
-   "views": 855
+   "views": 22691
   },
   {
    "date": "2026-11-07",
-   "views": 762
+   "views": 46363
   },
   {
    "date": "2026-11-08",
-   "views": 738
+   "views": 22686
   },
   {
    "date": "2026-11-09",
-   "views": 723
+   "views": 18723
   },
   {
    "date": "2026-11-10",
-   "views": 749
+   "views": 14213
   },
   {
    "date": "2026-11-11",
-   "views": 888
+   "views": 34695
   },
   {
    "date": "2026-11-12",
-   "views": 784
+   "views": 20140
   },
   {
    "date": "2026-11-13",
-   "views": 1776
+   "views": 14416
   },
   {
    "date": "2026-11-14",
-   "views": 1759
+   "views": 11318
   },
   {
    "date": "2026-11-15",
-   "views": 3251
+   "views": 12817
   },
   {
    "date": "2026-11-16",
-   "views": 3927
+   "views": 11779
   },
   {
    "date": "2026-11-17",
-   "views": 4942
+   "views": 9933
   },
   {
    "date": "2026-11-18",
-   "views": 1826
+   "views": 8368
   },
   {
    "date": "2026-11-19",
-   "views": 910
+   "views": 6233
   },
   {
    "date": "2026-11-20",
-   "views": 722
+   "views": 7518
   },
   {
    "date": "2026-11-21",
-   "views": 681
+   "views": 8352
   },
   {
    "date": "2026-11-22",
-   "views": 725
+   "views": 9220
   },
   {
    "date": "2026-11-23",
-   "views": 1014
+   "views": 9468
   },
   {
    "date": "2026-11-24",
-   "views": 801
+   "views": 64731
   },
   {
    "date": "2026-11-25",
-   "views": 671
+   "views": 50556
   },
   {
    "date": "2026-11-26",
-   "views": 569
+   "views": 19978
   },
   {
    "date": "2026-11-27",
-   "views": 528
+   "views": 13998
   },
   {
    "date": "2026-11-28",
-   "views": 475
+   "views": 11182
   },
   {
    "date": "2026-11-29",
-   "views": 485
+   "views": 11013
   },
   {
    "date": "2026-11-30",
-   "views": 583
+   "views": 10817
   },
   {
    "date": "2026-12-01",
-   "views": 649
+   "views": 10162
   },
   {
    "date": "2026-12-02",
-   "views": 571
+   "views": 9676
   },
   {
    "date": "2026-12-03",
-   "views": 528
+   "views": 9372
   },
   {
    "date": "2026-12-04",
-   "views": 862
+   "views": 8782
   },
   {
    "date": "2026-12-05",
-   "views": 594
+   "views": 9287
   },
   {
    "date": "2026-12-06",
-   "views": 584
+   "views": 9187
   },
   {
    "date": "2026-12-07",
-   "views": 548
+   "views": 11219
   },
   {
    "date": "2026-12-08",
-   "views": 501
+   "views": 16001
   },
   {
    "date": "2026-12-09",
-   "views": 1163
+   "views": 19543
   },
   {
    "date": "2026-12-10",
-   "views": 75680
+   "views": 139972
+  },
+  {
+   "date": "2026-12-11",
+   "views": 226294
   }
  ],
- "wikipedia_title": "Louis_Slotin",
+ "wikipedia_title": "Killing_of_JonBen\u00e9t_Ramsey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

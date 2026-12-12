@@ -1,198 +1,197 @@
 {
- "title": "Spaceballs: The New One",
- "slug": "spaceballs-the-new-one",
- "score": 45,
+ "title": "BioShock",
+ "slug": "bioshock",
+ "score": 34,
  "status": "Breaking out",
- "change_percent": 1598,
- "growth_ratio": 16.98,
- "recent_avg": 31586,
- "baseline_avg": 1860,
- "explanation": "Attention is 17\u00d7 its 30-day baseline.",
+ "change_percent": 1653,
+ "growth_ratio": 17.53,
+ "recent_avg": 17601,
+ "baseline_avg": 1004,
+ "explanation": "Attention is 18\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 29726,
- "latest": 56698,
+ "abs_change": 16597,
+ "latest": 49979,
  "components": {
-  "acceleration": 0.724,
+  "acceleration": 0.732,
   "anomaly": 1.0,
   "persistence": 0.4,
   "momentum": 0.933,
-  "volume": 0.75,
-  "spike_quality": 0.76
+  "volume": 0.623,
+  "spike_quality": 0.571
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 31,586 views/day over the last 3 days (30-day baseline: 1,860)."
+  "Averaging 17,601 views/day over the last 3 days (30-day baseline: 1,004)."
  ],
  "history": [
   {
-   "date": "2026-11-01",
-   "views": 2369
-  },
-  {
    "date": "2026-11-02",
-   "views": 1934
+   "views": 1055
   },
   {
    "date": "2026-11-03",
-   "views": 1867
+   "views": 1075
   },
   {
    "date": "2026-11-04",
-   "views": 1680
+   "views": 905
   },
   {
    "date": "2026-11-05",
-   "views": 1920
+   "views": 1034
   },
   {
    "date": "2026-11-06",
-   "views": 1965
+   "views": 979
   },
   {
    "date": "2026-11-07",
-   "views": 1816
+   "views": 956
   },
   {
    "date": "2026-11-08",
-   "views": 2022
+   "views": 924
   },
   {
    "date": "2026-11-09",
-   "views": 1765
+   "views": 959
   },
   {
    "date": "2026-11-10",
-   "views": 1580
+   "views": 990
   },
   {
    "date": "2026-11-11",
-   "views": 1682
+   "views": 975
   },
   {
    "date": "2026-11-12",
-   "views": 2726
+   "views": 991
   },
   {
    "date": "2026-11-13",
-   "views": 1781
+   "views": 939
   },
   {
    "date": "2026-11-14",
-   "views": 1804
+   "views": 913
   },
   {
    "date": "2026-11-15",
-   "views": 2007
+   "views": 990
   },
   {
    "date": "2026-11-16",
-   "views": 1788
+   "views": 981
   },
   {
    "date": "2026-11-17",
-   "views": 1755
+   "views": 1063
   },
   {
    "date": "2026-11-18",
-   "views": 1640
+   "views": 1204
   },
   {
    "date": "2026-11-19",
-   "views": 1579
+   "views": 1130
   },
   {
    "date": "2026-11-20",
-   "views": 1610
+   "views": 1092
   },
   {
    "date": "2026-11-21",
-   "views": 1838
+   "views": 991
   },
   {
    "date": "2026-11-22",
-   "views": 1955
+   "views": 1101
   },
   {
    "date": "2026-11-23",
-   "views": 1604
+   "views": 946
   },
   {
    "date": "2026-11-24",
-   "views": 1553
+   "views": 939
   },
   {
    "date": "2026-11-25",
-   "views": 1838
+   "views": 946
   },
   {
    "date": "2026-11-26",
-   "views": 2061
+   "views": 914
   },
   {
    "date": "2026-11-27",
-   "views": 2063
+   "views": 884
   },
   {
    "date": "2026-11-28",
-   "views": 1997
+   "views": 1006
   },
   {
    "date": "2026-11-29",
-   "views": 1990
+   "views": 1073
   },
   {
    "date": "2026-11-30",
-   "views": 1887
+   "views": 1021
   },
   {
    "date": "2026-12-01",
-   "views": 2279
+   "views": 912
   },
   {
    "date": "2026-12-02",
-   "views": 1945
+   "views": 991
   },
   {
    "date": "2026-12-03",
-   "views": 1626
+   "views": 1001
   },
   {
    "date": "2026-12-04",
-   "views": 1660
+   "views": 1045
   },
   {
    "date": "2026-12-05",
-   "views": 1957
+   "views": 1029
   },
   {
    "date": "2026-12-06",
-   "views": 1894
+   "views": 1095
   },
   {
    "date": "2026-12-07",
-   "views": 1906
+   "views": 1056
   },
   {
    "date": "2026-12-08",
-   "views": 1833
+   "views": 943
   },
   {
    "date": "2026-12-09",
-   "views": 36228
+   "views": 906
   },
   {
    "date": "2026-12-10",
-   "views": 56698
+   "views": 1919
+  },
+  {
+   "date": "2026-12-11",
+   "views": 49979
   }
  ],
- "wikipedia_title": "Spaceballs:_The_New_One",
+ "wikipedia_title": "BioShock",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

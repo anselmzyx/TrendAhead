@@ -1,198 +1,198 @@
 {
- "title": "The Game Awards 2026",
- "slug": "the-game-awards-2026",
- "score": 44,
+ "title": "Patsy Ramsey",
+ "slug": "patsy-ramsey",
+ "score": 52,
  "status": "Breaking out",
- "change_percent": 543,
- "growth_ratio": 6.43,
- "recent_avg": 28589,
- "baseline_avg": 4443,
- "explanation": "Attention is 6.4\u00d7 its 30-day baseline.",
+ "change_percent": 1377,
+ "growth_ratio": 14.77,
+ "recent_avg": 38015,
+ "baseline_avg": 2574,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 24146,
- "latest": 66047,
+ "abs_change": 35441,
+ "latest": 72214,
  "components": {
-  "acceleration": 0.476,
-  "anomaly": 0.623,
-  "persistence": 0.8,
+  "acceleration": 0.688,
+  "anomaly": 1.0,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.728,
-  "spike_quality": 0.73
+  "volume": 0.79,
+  "spike_quality": 0.742
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 28,589 views/day over the last 3 days (30-day baseline: 4,443)."
+  "Averaging 38,015 views/day over the last 3 days (30-day baseline: 2,574)."
  ],
  "history": [
   {
-   "date": "2026-11-01",
-   "views": 183
-  },
-  {
    "date": "2026-11-02",
-   "views": 212
+   "views": 575
   },
   {
    "date": "2026-11-03",
-   "views": 190
+   "views": 1960
   },
   {
    "date": "2026-11-04",
-   "views": 191
+   "views": 1340
   },
   {
    "date": "2026-11-05",
-   "views": 196
+   "views": 1772
   },
   {
    "date": "2026-11-06",
-   "views": 214
+   "views": 5451
   },
   {
    "date": "2026-11-07",
-   "views": 201
+   "views": 17963
   },
   {
    "date": "2026-11-08",
-   "views": 239
+   "views": 6939
   },
   {
    "date": "2026-11-09",
-   "views": 263
+   "views": 4686
   },
   {
    "date": "2026-11-10",
-   "views": 316
+   "views": 2880
   },
   {
    "date": "2026-11-11",
-   "views": 383
+   "views": 3682
   },
   {
    "date": "2026-11-12",
-   "views": 563
+   "views": 2797
   },
   {
    "date": "2026-11-13",
-   "views": 476
+   "views": 2352
   },
   {
    "date": "2026-11-14",
-   "views": 491
+   "views": 1948
   },
   {
    "date": "2026-11-15",
-   "views": 498
+   "views": 2346
   },
   {
    "date": "2026-11-16",
-   "views": 599
+   "views": 2002
   },
   {
    "date": "2026-11-17",
-   "views": 15240
+   "views": 1605
   },
   {
    "date": "2026-11-18",
-   "views": 16017
+   "views": 1432
   },
   {
    "date": "2026-11-19",
-   "views": 9888
+   "views": 1061
   },
   {
    "date": "2026-11-20",
-   "views": 6830
+   "views": 973
   },
   {
    "date": "2026-11-21",
-   "views": 5515
+   "views": 1103
   },
   {
    "date": "2026-11-22",
-   "views": 5154
+   "views": 1275
   },
   {
    "date": "2026-11-23",
-   "views": 5712
+   "views": 1303
   },
   {
    "date": "2026-11-24",
-   "views": 4466
+   "views": 10005
   },
   {
    "date": "2026-11-25",
-   "views": 3833
+   "views": 7984
   },
   {
    "date": "2026-11-26",
-   "views": 3489
+   "views": 3093
   },
   {
    "date": "2026-11-27",
-   "views": 3522
+   "views": 2288
   },
   {
    "date": "2026-11-28",
-   "views": 3347
+   "views": 2012
   },
   {
    "date": "2026-11-29",
-   "views": 3811
+   "views": 1987
   },
   {
    "date": "2026-11-30",
-   "views": 4565
+   "views": 2228
   },
   {
    "date": "2026-12-01",
-   "views": 4757
+   "views": 1851
   },
   {
    "date": "2026-12-02",
-   "views": 4433
+   "views": 1675
   },
   {
    "date": "2026-12-03",
-   "views": 5601
+   "views": 1670
   },
   {
    "date": "2026-12-04",
-   "views": 5189
+   "views": 1549
   },
   {
    "date": "2026-12-05",
-   "views": 5070
+   "views": 1886
   },
   {
    "date": "2026-12-06",
-   "views": 5619
+   "views": 1934
   },
   {
    "date": "2026-12-07",
-   "views": 7409
+   "views": 2216
   },
   {
    "date": "2026-12-08",
-   "views": 8259
+   "views": 3384
   },
   {
    "date": "2026-12-09",
-   "views": 11461
+   "views": 4328
   },
   {
    "date": "2026-12-10",
-   "views": 66047
+   "views": 37502
+  },
+  {
+   "date": "2026-12-11",
+   "views": 72214
   }
  ],
- "wikipedia_title": "The_Game_Awards_2026",
+ "wikipedia_title": "Patsy_Ramsey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

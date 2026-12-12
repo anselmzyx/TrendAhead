@@ -1,197 +1,197 @@
 {
- "title": "Ruth Langsford",
- "slug": "ruth-langsford",
- "score": 44,
+ "title": "Zaire Wade",
+ "slug": "zaire-wade",
+ "score": 40,
  "status": "Breaking out",
- "change_percent": 10984,
- "growth_ratio": 110.79,
- "recent_avg": 32253,
- "baseline_avg": 291,
- "explanation": "Attention is 111\u00d7 its 30-day baseline.",
+ "change_percent": 9504,
+ "growth_ratio": 95.99,
+ "recent_avg": 26891,
+ "baseline_avg": 280,
+ "explanation": "Attention is 96\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 31962,
- "latest": 96010,
+ "abs_change": 26611,
+ "latest": 76133,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.4,
   "momentum": 0.933,
-  "volume": 0.754,
-  "spike_quality": 0.513
+  "volume": 0.715,
+  "spike_quality": 0.539
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 32,253 views/day over the last 3 days (30-day baseline: 291)."
+  "Averaging 26,891 views/day over the last 3 days (30-day baseline: 280)."
  ],
  "history": [
   {
-   "date": "2026-11-01",
-   "views": 181
-  },
-  {
    "date": "2026-11-02",
-   "views": 410
+   "views": 355
   },
   {
    "date": "2026-11-03",
-   "views": 209
+   "views": 344
   },
   {
    "date": "2026-11-04",
-   "views": 184
+   "views": 322
   },
   {
    "date": "2026-11-05",
-   "views": 242
+   "views": 289
   },
   {
    "date": "2026-11-06",
-   "views": 234
+   "views": 307
   },
   {
    "date": "2026-11-07",
-   "views": 198
+   "views": 401
   },
   {
    "date": "2026-11-08",
-   "views": 178
+   "views": 313
   },
   {
    "date": "2026-11-09",
-   "views": 220
+   "views": 335
   },
   {
    "date": "2026-11-10",
-   "views": 482
+   "views": 364
   },
   {
    "date": "2026-11-11",
-   "views": 216
+   "views": 444
   },
   {
    "date": "2026-11-12",
-   "views": 219
+   "views": 602
   },
   {
    "date": "2026-11-13",
-   "views": 227
+   "views": 328
   },
   {
    "date": "2026-11-14",
-   "views": 198
+   "views": 352
   },
   {
    "date": "2026-11-15",
-   "views": 202
+   "views": 356
   },
   {
    "date": "2026-11-16",
-   "views": 688
+   "views": 333
   },
   {
    "date": "2026-11-17",
-   "views": 225
+   "views": 266
   },
   {
    "date": "2026-11-18",
-   "views": 203
+   "views": 266
   },
   {
    "date": "2026-11-19",
-   "views": 226
+   "views": 266
   },
   {
    "date": "2026-11-20",
-   "views": 209
+   "views": 243
   },
   {
    "date": "2026-11-21",
-   "views": 184
+   "views": 290
   },
   {
    "date": "2026-11-22",
-   "views": 166
+   "views": 276
   },
   {
    "date": "2026-11-23",
-   "views": 488
+   "views": 204
   },
   {
    "date": "2026-11-24",
-   "views": 226
+   "views": 248
   },
   {
    "date": "2026-11-25",
-   "views": 227
-  },
-  {
-   "date": "2026-11-26",
    "views": 241
   },
   {
+   "date": "2026-11-26",
+   "views": 227
+  },
+  {
    "date": "2026-11-27",
-   "views": 186
+   "views": 279
   },
   {
    "date": "2026-11-28",
-   "views": 225
+   "views": 324
   },
   {
    "date": "2026-11-29",
-   "views": 323
+   "views": 218
   },
   {
    "date": "2026-11-30",
-   "views": 593
-  },
-  {
-   "date": "2026-12-01",
-   "views": 293
-  },
-  {
-   "date": "2026-12-02",
    "views": 197
   },
   {
+   "date": "2026-12-01",
+   "views": 230
+  },
+  {
+   "date": "2026-12-02",
+   "views": 175
+  },
+  {
    "date": "2026-12-03",
-   "views": 526
+   "views": 224
   },
   {
    "date": "2026-12-04",
-   "views": 339
+   "views": 215
   },
   {
    "date": "2026-12-05",
-   "views": 246
+   "views": 230
   },
   {
    "date": "2026-12-06",
-   "views": 277
+   "views": 224
   },
   {
    "date": "2026-12-07",
-   "views": 504
+   "views": 235
   },
   {
    "date": "2026-12-08",
-   "views": 277
+   "views": 212
   },
   {
    "date": "2026-12-09",
-   "views": 473
+   "views": 150
   },
   {
    "date": "2026-12-10",
-   "views": 96010
+   "views": 4389
+  },
+  {
+   "date": "2026-12-11",
+   "views": 76133
   }
  ],
- "wikipedia_title": "Ruth_Langsford",
+ "wikipedia_title": "Zaire_Wade",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

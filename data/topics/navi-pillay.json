@@ -1,198 +1,198 @@
 {
- "title": "World Chess Championship 2026",
- "slug": "world-chess-championship-2026",
- "score": 39,
+ "title": "Navi Pillay",
+ "slug": "navi-pillay",
+ "score": 70,
  "status": "Building",
- "change_percent": 163,
- "growth_ratio": 2.63,
- "recent_avg": 32031,
- "baseline_avg": 12173,
- "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
+ "change_percent": 2625,
+ "growth_ratio": 27.24,
+ "recent_avg": 32945,
+ "baseline_avg": 1209,
+ "explanation": "Attention is 27\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 19858,
- "latest": 35835,
+ "abs_change": 31736,
+ "latest": 51897,
  "components": {
-  "acceleration": 0.247,
-  "anomaly": 0.208,
-  "persistence": 0.92,
-  "momentum": 0.867,
-  "volume": 0.753,
-  "spike_quality": 0.966
+  "acceleration": 0.845,
+  "anomaly": 1.0,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.759,
+  "spike_quality": 0.807
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 32,031 views/day over the last 3 days (30-day baseline: 12,173)."
+  "Averaging 32,945 views/day over the last 3 days (30-day baseline: 1,209)."
  ],
  "history": [
   {
-   "date": "2026-11-01",
-   "views": 1545
-  },
-  {
    "date": "2026-11-02",
-   "views": 2043
+   "views": 1177
   },
   {
    "date": "2026-11-03",
-   "views": 1851
+   "views": 1148
   },
   {
    "date": "2026-11-04",
-   "views": 1624
+   "views": 922
   },
   {
    "date": "2026-11-05",
-   "views": 1653
+   "views": 1017
   },
   {
    "date": "2026-11-06",
-   "views": 1738
+   "views": 836
   },
   {
    "date": "2026-11-07",
-   "views": 1763
+   "views": 686
   },
   {
    "date": "2026-11-08",
-   "views": 1544
+   "views": 1000
   },
   {
    "date": "2026-11-09",
-   "views": 1920
+   "views": 912
   },
   {
    "date": "2026-11-10",
-   "views": 2170
+   "views": 882
   },
   {
    "date": "2026-11-11",
-   "views": 2467
+   "views": 997
   },
   {
    "date": "2026-11-12",
-   "views": 2612
+   "views": 792
   },
   {
    "date": "2026-11-13",
-   "views": 2403
+   "views": 812
   },
   {
    "date": "2026-11-14",
-   "views": 2547
+   "views": 730
   },
   {
    "date": "2026-11-15",
-   "views": 2633
+   "views": 696
   },
   {
    "date": "2026-11-16",
-   "views": 2675
+   "views": 703
   },
   {
    "date": "2026-11-17",
-   "views": 3029
+   "views": 623
   },
   {
    "date": "2026-11-18",
-   "views": 2953
+   "views": 656
   },
   {
    "date": "2026-11-19",
-   "views": 2948
+   "views": 1108
   },
   {
    "date": "2026-11-20",
-   "views": 3446
+   "views": 873
   },
   {
    "date": "2026-11-21",
-   "views": 5219
+   "views": 737
   },
   {
    "date": "2026-11-22",
-   "views": 8935
+   "views": 666
   },
   {
    "date": "2026-11-23",
-   "views": 11999
+   "views": 725
   },
   {
    "date": "2026-11-24",
-   "views": 22815
+   "views": 663
   },
   {
    "date": "2026-11-25",
-   "views": 23265
+   "views": 581
   },
   {
    "date": "2026-11-26",
-   "views": 23728
+   "views": 555
   },
   {
    "date": "2026-11-27",
-   "views": 18928
+   "views": 514
   },
   {
    "date": "2026-11-28",
-   "views": 17879
+   "views": 574
   },
   {
    "date": "2026-11-29",
-   "views": 22956
+   "views": 644
   },
   {
    "date": "2026-11-30",
-   "views": 30188
+   "views": 578
   },
   {
    "date": "2026-12-01",
-   "views": 22581
+   "views": 780
   },
   {
    "date": "2026-12-02",
-   "views": 21406
+   "views": 1196
   },
   {
    "date": "2026-12-03",
-   "views": 19595
+   "views": 4349
   },
   {
    "date": "2026-12-04",
-   "views": 20362
+   "views": 3119
   },
   {
    "date": "2026-12-05",
-   "views": 15538
+   "views": 1702
   },
   {
    "date": "2026-12-06",
-   "views": 19739
+   "views": 1211
   },
   {
    "date": "2026-12-07",
-   "views": 26709
+   "views": 2902
   },
   {
    "date": "2026-12-08",
-   "views": 35443
+   "views": 5002
   },
   {
    "date": "2026-12-09",
-   "views": 24816
+   "views": 5509
   },
   {
    "date": "2026-12-10",
-   "views": 35835
+   "views": 41429
+  },
+  {
+   "date": "2026-12-11",
+   "views": 51897
   }
  ],
- "wikipedia_title": "World_Chess_Championship_2026",
+ "wikipedia_title": "Navi_Pillay",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

@@ -1,37 +1,33 @@
 {
  "title": "Don McLean",
  "slug": "don-mclean",
- "score": 40,
+ "score": 59,
  "status": "Breaking out",
- "change_percent": 5312,
- "growth_ratio": 54.14,
- "recent_avg": 64619,
- "baseline_avg": 1194,
- "explanation": "Attention is 54\u00d7 its 30-day baseline.",
+ "change_percent": 16453,
+ "growth_ratio": 165.48,
+ "recent_avg": 195490,
+ "baseline_avg": 1181,
+ "explanation": "Attention is 165\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 63425,
- "latest": 192046,
+ "abs_change": 194309,
+ "latest": 393476,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.905,
-  "spike_quality": 0.517
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 1.0,
+  "spike_quality": 0.695
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 64,619 views/day over the last 3 days (30-day baseline: 1,194)."
+  "Averaging 195,490 views/day over the last 3 days (30-day baseline: 1,181)."
  ],
  "history": [
-  {
-   "date": "2026-11-01",
-   "views": 1108
-  },
   {
    "date": "2026-11-02",
    "views": 1090
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-10",
    "views": 192046
+  },
+  {
+   "date": "2026-12-11",
+   "views": 393476
   }
  ],
  "wikipedia_title": "Don_McLean",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

@@ -1,37 +1,32 @@
 {
  "title": "Time Person of the Year",
  "slug": "time-person-of-the-year",
- "score": 44,
- "status": "Breaking out",
- "change_percent": 1193,
- "growth_ratio": 12.93,
- "recent_avg": 31439,
- "baseline_avg": 2431,
- "explanation": "Attention is 13\u00d7 its 30-day baseline.",
+ "score": 39,
+ "status": "Elevated",
+ "change_percent": 1833,
+ "growth_ratio": 19.33,
+ "recent_avg": 48941,
+ "baseline_avg": 2532,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 29008,
- "latest": 85064,
+ "abs_change": 46409,
+ "latest": 56461,
  "components": {
-  "acceleration": 0.654,
+  "acceleration": 0.757,
   "anomaly": 1.0,
-  "persistence": 0.6,
-  "momentum": 1.0,
-  "volume": 0.749,
-  "spike_quality": 0.607
+  "persistence": 0.72,
+  "momentum": 0.598,
+  "volume": 0.845,
+  "spike_quality": 0.602
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 31,439 views/day over the last 3 days (30-day baseline: 2,431)."
+  "Averaging 48,941 views/day over the last 3 days (30-day baseline: 2,532)."
  ],
  "history": [
-  {
-   "date": "2026-11-01",
-   "views": 702
-  },
   {
    "date": "2026-11-02",
    "views": 859
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-10",
    "views": 85064
+  },
+  {
+   "date": "2026-12-11",
+   "views": 56461
   }
  ],
  "wikipedia_title": "Time_Person_of_the_Year",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

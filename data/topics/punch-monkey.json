@@ -1,196 +1,197 @@
 {
- "title": "Clear and Present Danger",
- "slug": "clear-and-present-danger",
- "score": 32,
+ "title": "Punch (monkey)",
+ "slug": "punch-monkey",
+ "score": 40,
  "status": "Breaking out",
- "change_percent": 24382,
- "growth_ratio": 245.4,
- "recent_avg": 27910,
- "baseline_avg": 114,
- "explanation": "Attention is 245\u00d7 its 30-day baseline.",
+ "change_percent": 7305,
+ "growth_ratio": 74.09,
+ "recent_avg": 55167,
+ "baseline_avg": 745,
+ "explanation": "Attention is 74\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 27796,
- "latest": 83503,
+ "abs_change": 54422,
+ "latest": 164041,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
   "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.723,
-  "spike_quality": 0.505
+  "momentum": 1.0,
+  "volume": 0.871,
+  "spike_quality": 0.512
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 27,910 views/day over the last 3 days (30-day baseline: 114)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 55,167 views/day over the last 3 days (30-day baseline: 745)."
  ],
  "history": [
   {
-   "date": "2026-11-01",
-   "views": 95
-  },
-  {
    "date": "2026-11-02",
-   "views": 100
+   "views": 532
   },
   {
    "date": "2026-11-03",
-   "views": 85
+   "views": 449
   },
   {
    "date": "2026-11-04",
-   "views": 82
+   "views": 512
   },
   {
    "date": "2026-11-05",
-   "views": 111
+   "views": 450
   },
   {
    "date": "2026-11-06",
-   "views": 113
+   "views": 1405
   },
   {
    "date": "2026-11-07",
-   "views": 89
+   "views": 635
   },
   {
    "date": "2026-11-08",
-   "views": 89
+   "views": 535
   },
   {
    "date": "2026-11-09",
-   "views": 115
+   "views": 558
   },
   {
    "date": "2026-11-10",
-   "views": 107
+   "views": 1305
   },
   {
    "date": "2026-11-11",
-   "views": 81
+   "views": 1246
   },
   {
    "date": "2026-11-12",
-   "views": 130
+   "views": 1361
   },
   {
    "date": "2026-11-13",
-   "views": 98
+   "views": 1267
   },
   {
    "date": "2026-11-14",
-   "views": 101
+   "views": 804
   },
   {
    "date": "2026-11-15",
-   "views": 129
+   "views": 662
   },
   {
    "date": "2026-11-16",
-   "views": 122
+   "views": 705
   },
   {
    "date": "2026-11-17",
-   "views": 148
+   "views": 561
   },
   {
    "date": "2026-11-18",
-   "views": 102
+   "views": 569
   },
   {
    "date": "2026-11-19",
-   "views": 121
+   "views": 787
   },
   {
    "date": "2026-11-20",
-   "views": 81
+   "views": 1246
   },
   {
    "date": "2026-11-21",
-   "views": 135
+   "views": 709
   },
   {
    "date": "2026-11-22",
-   "views": 118
+   "views": 545
   },
   {
    "date": "2026-11-23",
-   "views": 123
+   "views": 530
   },
   {
    "date": "2026-11-24",
-   "views": 98
+   "views": 509
   },
   {
    "date": "2026-11-25",
-   "views": 129
+   "views": 502
   },
   {
    "date": "2026-11-26",
-   "views": 95
+   "views": 498
   },
   {
    "date": "2026-11-27",
-   "views": 103
+   "views": 424
   },
   {
    "date": "2026-11-28",
-   "views": 116
+   "views": 396
   },
   {
    "date": "2026-11-29",
-   "views": 110
+   "views": 427
   },
   {
    "date": "2026-11-30",
-   "views": 155
+   "views": 1306
   },
   {
    "date": "2026-12-01",
-   "views": 126
+   "views": 1520
   },
   {
    "date": "2026-12-02",
-   "views": 103
+   "views": 724
   },
   {
    "date": "2026-12-03",
-   "views": 95
+   "views": 654
   },
   {
    "date": "2026-12-04",
-   "views": 130
+   "views": 593
   },
   {
    "date": "2026-12-05",
-   "views": 100
+   "views": 457
   },
   {
    "date": "2026-12-06",
-   "views": 116
+   "views": 520
   },
   {
    "date": "2026-12-07",
-   "views": 136
+   "views": 483
   },
   {
    "date": "2026-12-08",
-   "views": 121
+   "views": 471
   },
   {
    "date": "2026-12-09",
-   "views": 106
+   "views": 548
   },
   {
    "date": "2026-12-10",
-   "views": 83503
+   "views": 913
+  },
+  {
+   "date": "2026-12-11",
+   "views": 164041
   }
  ],
- "wikipedia_title": "Clear_and_Present_Danger",
+ "wikipedia_title": "Punch_(monkey)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }

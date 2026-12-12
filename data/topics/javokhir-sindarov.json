@@ -1,198 +1,198 @@
 {
- "title": "Nicky Hilton",
- "slug": "nicky-hilton",
- "score": 76,
+ "title": "Javokhir Sindarov",
+ "slug": "javokhir-sindarov",
+ "score": 52,
  "status": "Building",
- "change_percent": 5267,
- "growth_ratio": 53.69,
- "recent_avg": 62896,
- "baseline_avg": 1172,
- "explanation": "Attention is 54\u00d7 its 30-day baseline.",
+ "change_percent": 505,
+ "growth_ratio": 6.05,
+ "recent_avg": 39338,
+ "baseline_avg": 6498,
+ "explanation": "Attention is 6.0\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 61724,
- "latest": 88165,
+ "abs_change": 32840,
+ "latest": 63969,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.899,
-  "spike_quality": 0.825
+  "acceleration": 0.46,
+  "anomaly": 0.575,
+  "persistence": 0.92,
+  "momentum": 0.933,
+  "volume": 0.797,
+  "spike_quality": 0.858
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 62,896 views/day over the last 3 days (30-day baseline: 1,172)."
+  "Averaging 39,338 views/day over the last 3 days (30-day baseline: 6,498)."
  ],
  "history": [
   {
-   "date": "2026-11-01",
-   "views": 1208
-  },
-  {
    "date": "2026-11-02",
-   "views": 998
+   "views": 1363
   },
   {
    "date": "2026-11-03",
-   "views": 824
+   "views": 1363
   },
   {
    "date": "2026-11-04",
-   "views": 729
+   "views": 919
   },
   {
    "date": "2026-11-05",
-   "views": 747
+   "views": 819
   },
   {
    "date": "2026-11-06",
-   "views": 826
+   "views": 843
   },
   {
    "date": "2026-11-07",
-   "views": 1039
+   "views": 868
   },
   {
    "date": "2026-11-08",
-   "views": 1000
+   "views": 760
   },
   {
    "date": "2026-11-09",
-   "views": 890
+   "views": 823
   },
   {
    "date": "2026-11-10",
-   "views": 746
+   "views": 887
   },
   {
    "date": "2026-11-11",
-   "views": 665
+   "views": 960
   },
   {
    "date": "2026-11-12",
-   "views": 720
+   "views": 924
   },
   {
    "date": "2026-11-13",
-   "views": 821
+   "views": 1000
   },
   {
    "date": "2026-11-14",
-   "views": 1108
-  },
-  {
-   "date": "2026-11-15",
-   "views": 1005
-  },
-  {
-   "date": "2026-11-16",
-   "views": 790
-  },
-  {
-   "date": "2026-11-17",
-   "views": 930
-  },
-  {
-   "date": "2026-11-18",
-   "views": 1160
-  },
-  {
-   "date": "2026-11-19",
-   "views": 1044
-  },
-  {
-   "date": "2026-11-20",
-   "views": 707
-  },
-  {
-   "date": "2026-11-21",
-   "views": 1005
-  },
-  {
-   "date": "2026-11-22",
-   "views": 861
-  },
-  {
-   "date": "2026-11-23",
-   "views": 773
-  },
-  {
-   "date": "2026-11-24",
-   "views": 671
-  },
-  {
-   "date": "2026-11-25",
-   "views": 670
-  },
-  {
-   "date": "2026-11-26",
-   "views": 991
-  },
-  {
-   "date": "2026-11-27",
-   "views": 768
-  },
-  {
-   "date": "2026-11-28",
-   "views": 874
-  },
-  {
-   "date": "2026-11-29",
-   "views": 838
-  },
-  {
-   "date": "2026-11-30",
-   "views": 916
-  },
-  {
-   "date": "2026-12-01",
-   "views": 1464
-  },
-  {
-   "date": "2026-12-02",
-   "views": 1994
-  },
-  {
-   "date": "2026-12-03",
-   "views": 1497
-  },
-  {
-   "date": "2026-12-04",
-   "views": 1917
-  },
-  {
-   "date": "2026-12-05",
-   "views": 1312
-  },
-  {
-   "date": "2026-12-06",
    "views": 1188
   },
   {
+   "date": "2026-11-15",
+   "views": 1175
+  },
+  {
+   "date": "2026-11-16",
+   "views": 1090
+  },
+  {
+   "date": "2026-11-17",
+   "views": 1923
+  },
+  {
+   "date": "2026-11-18",
+   "views": 2224
+  },
+  {
+   "date": "2026-11-19",
+   "views": 1533
+  },
+  {
+   "date": "2026-11-20",
+   "views": 1525
+  },
+  {
+   "date": "2026-11-21",
+   "views": 2203
+  },
+  {
+   "date": "2026-11-22",
+   "views": 3736
+  },
+  {
+   "date": "2026-11-23",
+   "views": 5224
+  },
+  {
+   "date": "2026-11-24",
+   "views": 10303
+  },
+  {
+   "date": "2026-11-25",
+   "views": 9298
+  },
+  {
+   "date": "2026-11-26",
+   "views": 8673
+  },
+  {
+   "date": "2026-11-27",
+   "views": 6287
+  },
+  {
+   "date": "2026-11-28",
+   "views": 6397
+  },
+  {
+   "date": "2026-11-29",
+   "views": 10290
+  },
+  {
+   "date": "2026-11-30",
+   "views": 19551
+  },
+  {
+   "date": "2026-12-01",
+   "views": 16853
+  },
+  {
+   "date": "2026-12-02",
+   "views": 13149
+  },
+  {
+   "date": "2026-12-03",
+   "views": 10537
+  },
+  {
+   "date": "2026-12-04",
+   "views": 9623
+  },
+  {
+   "date": "2026-12-05",
+   "views": 6858
+  },
+  {
+   "date": "2026-12-06",
+   "views": 8021
+  },
+  {
    "date": "2026-12-07",
-   "views": 5822
+   "views": 12105
   },
   {
    "date": "2026-12-08",
-   "views": 26864
+   "views": 20568
   },
   {
    "date": "2026-12-09",
-   "views": 73659
+   "views": 17340
   },
   {
    "date": "2026-12-10",
-   "views": 88165
+   "views": 36706
+  },
+  {
+   "date": "2026-12-11",
+   "views": 63969
   }
  ],
- "wikipedia_title": "Nicky_Hilton",
+ "wikipedia_title": "Javokhir_Sindarov",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-10",
- "generated_at_utc": "2026-12-11T22:19:47+00:00"
+ "data_through": "2026-12-11",
+ "generated_at_utc": "2026-12-12T20:59:53+00:00"
 }
