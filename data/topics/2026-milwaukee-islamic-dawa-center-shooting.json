@@ -1,197 +1,197 @@
 {
- "title": "The Game Awards",
- "slug": "the-game-awards",
- "score": 41,
+ "title": "2026 Milwaukee Islamic Dawa Center shooting",
+ "slug": "2026-milwaukee-islamic-dawa-center-shooting",
+ "score": 40,
  "status": "Breaking out",
- "change_percent": 1074,
- "growth_ratio": 11.74,
- "recent_avg": 36643,
- "baseline_avg": 3122,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "change_percent": null,
+ "growth_ratio": 275.24,
+ "recent_avg": 27524,
+ "baseline_avg": 0,
+ "explanation": "Attention is 275\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 33521,
- "latest": 89739,
+ "abs_change": 27524,
+ "latest": 79982,
  "components": {
-  "acceleration": 0.63,
+  "acceleration": 1.0,
   "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.782,
-  "spike_quality": 0.651
+  "momentum": 0.933,
+  "volume": 0.72,
+  "spike_quality": 0.518
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 36,643 views/day over the last 3 days (30-day baseline: 3,122)."
+  "Averaging 27,524 views/day over the last 3 days (30-day baseline: 0)."
  ],
  "history": [
   {
-   "date": "2026-11-02",
-   "views": 866
-  },
-  {
    "date": "2026-11-03",
-   "views": 920
+   "views": 0
   },
   {
    "date": "2026-11-04",
-   "views": 937
+   "views": 0
   },
   {
    "date": "2026-11-05",
-   "views": 832
+   "views": 0
   },
   {
    "date": "2026-11-06",
-   "views": 874
+   "views": 0
   },
   {
    "date": "2026-11-07",
-   "views": 858
+   "views": 0
   },
   {
    "date": "2026-11-08",
-   "views": 950
+   "views": 0
   },
   {
    "date": "2026-11-09",
-   "views": 1146
+   "views": 0
   },
   {
    "date": "2026-11-10",
-   "views": 1199
+   "views": 0
   },
   {
    "date": "2026-11-11",
-   "views": 1534
+   "views": 0
   },
   {
    "date": "2026-11-12",
-   "views": 2391
+   "views": 0
   },
   {
    "date": "2026-11-13",
-   "views": 2300
+   "views": 0
   },
   {
    "date": "2026-11-14",
-   "views": 1923
+   "views": 0
   },
   {
    "date": "2026-11-15",
-   "views": 1872
+   "views": 0
   },
   {
    "date": "2026-11-16",
-   "views": 2732
+   "views": 0
   },
   {
    "date": "2026-11-17",
-   "views": 17718
+   "views": 0
   },
   {
    "date": "2026-11-18",
-   "views": 12368
+   "views": 0
   },
   {
    "date": "2026-11-19",
-   "views": 5050
+   "views": 0
   },
   {
    "date": "2026-11-20",
-   "views": 3251
+   "views": 0
   },
   {
    "date": "2026-11-21",
-   "views": 2713
+   "views": 0
   },
   {
    "date": "2026-11-22",
-   "views": 2483
+   "views": 0
   },
   {
    "date": "2026-11-23",
-   "views": 2523
+   "views": 0
   },
   {
    "date": "2026-11-24",
-   "views": 2175
+   "views": 0
   },
   {
    "date": "2026-11-25",
-   "views": 1937
+   "views": 0
   },
   {
    "date": "2026-11-26",
-   "views": 1710
+   "views": 0
   },
   {
    "date": "2026-11-27",
-   "views": 1708
+   "views": 0
   },
   {
    "date": "2026-11-28",
-   "views": 1573
+   "views": 0
   },
   {
    "date": "2026-11-29",
-   "views": 1549
+   "views": 0
   },
   {
    "date": "2026-11-30",
-   "views": 1995
+   "views": 0
   },
   {
    "date": "2026-12-01",
-   "views": 2012
+   "views": 0
   },
   {
    "date": "2026-12-02",
-   "views": 1965
+   "views": 0
   },
   {
    "date": "2026-12-03",
-   "views": 2280
+   "views": 0
   },
   {
    "date": "2026-12-04",
-   "views": 2485
+   "views": 0
   },
   {
    "date": "2026-12-05",
-   "views": 2208
+   "views": 0
   },
   {
    "date": "2026-12-06",
-   "views": 2230
+   "views": 0
   },
   {
    "date": "2026-12-07",
-   "views": 3184
+   "views": 0
   },
   {
    "date": "2026-12-08",
-   "views": 3444
+   "views": 0
   },
   {
    "date": "2026-12-09",
-   "views": 4495
+   "views": 0
   },
   {
    "date": "2026-12-10",
-   "views": 15696
+   "views": 0
   },
   {
    "date": "2026-12-11",
-   "views": 89739
+   "views": 2589
+  },
+  {
+   "date": "2026-12-12",
+   "views": 79982
   }
  ],
- "wikipedia_title": "The_Game_Awards",
+ "wikipedia_title": "2026_Milwaukee_Islamic_Dawa_Center_shooting",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

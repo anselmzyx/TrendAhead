@@ -1,197 +1,198 @@
 {
- "title": "Zaire Wade",
- "slug": "zaire-wade",
- "score": 40,
+ "title": "Wrestlepalooza (2026)",
+ "slug": "wrestlepalooza-2026",
+ "score": 56,
  "status": "Breaking out",
- "change_percent": 9504,
- "growth_ratio": 95.99,
- "recent_avg": 26891,
- "baseline_avg": 280,
- "explanation": "Attention is 96\u00d7 its 30-day baseline.",
+ "change_percent": 765,
+ "growth_ratio": 8.65,
+ "recent_avg": 92000,
+ "baseline_avg": 10635,
+ "explanation": "Attention is 8.7\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 26611,
- "latest": 76133,
+ "abs_change": 81365,
+ "latest": 206907,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.4,
+  "acceleration": 0.552,
+  "anomaly": 0.755,
+  "persistence": 0.84,
   "momentum": 0.933,
-  "volume": 0.715,
-  "spike_quality": 0.539
+  "volume": 0.982,
+  "spike_quality": 0.761
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 26,891 views/day over the last 3 days (30-day baseline: 280)."
+  "Averaging 92,000 views/day over the last 3 days (30-day baseline: 10,635)."
  ],
  "history": [
   {
-   "date": "2026-11-02",
-   "views": 355
-  },
-  {
    "date": "2026-11-03",
-   "views": 344
+   "views": 5567
   },
   {
    "date": "2026-11-04",
-   "views": 322
+   "views": 2271
   },
   {
    "date": "2026-11-05",
-   "views": 289
+   "views": 2461
   },
   {
    "date": "2026-11-06",
-   "views": 307
+   "views": 2909
   },
   {
    "date": "2026-11-07",
-   "views": 401
+   "views": 7854
   },
   {
    "date": "2026-11-08",
-   "views": 313
+   "views": 5139
   },
   {
    "date": "2026-11-09",
-   "views": 335
+   "views": 3261
   },
   {
    "date": "2026-11-10",
-   "views": 364
+   "views": 8879
   },
   {
    "date": "2026-11-11",
-   "views": 444
+   "views": 3723
   },
   {
    "date": "2026-11-12",
-   "views": 602
+   "views": 2390
   },
   {
    "date": "2026-11-13",
-   "views": 328
+   "views": 2181
   },
   {
    "date": "2026-11-14",
-   "views": 352
+   "views": 6041
   },
   {
    "date": "2026-11-15",
-   "views": 356
+   "views": 3007
   },
   {
    "date": "2026-11-16",
-   "views": 333
+   "views": 2448
   },
   {
    "date": "2026-11-17",
-   "views": 266
+   "views": 5653
   },
   {
    "date": "2026-11-18",
-   "views": 266
+   "views": 3690
   },
   {
    "date": "2026-11-19",
-   "views": 266
+   "views": 2911
   },
   {
    "date": "2026-11-20",
-   "views": 243
+   "views": 2615
   },
   {
    "date": "2026-11-21",
-   "views": 290
+   "views": 6215
   },
   {
    "date": "2026-11-22",
-   "views": 276
+   "views": 3515
   },
   {
    "date": "2026-11-23",
-   "views": 204
+   "views": 3185
   },
   {
    "date": "2026-11-24",
-   "views": 248
+   "views": 6299
   },
   {
    "date": "2026-11-25",
-   "views": 241
+   "views": 5167
   },
   {
    "date": "2026-11-26",
-   "views": 227
+   "views": 3462
   },
   {
    "date": "2026-11-27",
-   "views": 279
+   "views": 4106
   },
   {
    "date": "2026-11-28",
-   "views": 324
+   "views": 9902
   },
   {
    "date": "2026-11-29",
-   "views": 218
+   "views": 25412
   },
   {
    "date": "2026-11-30",
-   "views": 197
+   "views": 10985
   },
   {
    "date": "2026-12-01",
-   "views": 230
+   "views": 24830
   },
   {
    "date": "2026-12-02",
-   "views": 175
+   "views": 13460
   },
   {
    "date": "2026-12-03",
-   "views": 224
+   "views": 9932
   },
   {
    "date": "2026-12-04",
-   "views": 215
+   "views": 9651
   },
   {
    "date": "2026-12-05",
-   "views": 230
+   "views": 40795
   },
   {
    "date": "2026-12-06",
-   "views": 224
+   "views": 15843
   },
   {
    "date": "2026-12-07",
-   "views": 235
+   "views": 14214
   },
   {
    "date": "2026-12-08",
-   "views": 212
+   "views": 43836
   },
   {
    "date": "2026-12-09",
-   "views": 150
+   "views": 24689
   },
   {
    "date": "2026-12-10",
-   "views": 4389
+   "views": 21061
   },
   {
    "date": "2026-12-11",
-   "views": 76133
+   "views": 48033
+  },
+  {
+   "date": "2026-12-12",
+   "views": 206907
   }
  ],
- "wikipedia_title": "Zaire_Wade",
+ "wikipedia_title": "Wrestlepalooza_(2026)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

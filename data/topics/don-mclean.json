@@ -1,37 +1,34 @@
 {
  "title": "Don McLean",
  "slug": "don-mclean",
- "score": 59,
- "status": "Breaking out",
- "change_percent": 16453,
- "growth_ratio": 165.48,
- "recent_avg": 195490,
- "baseline_avg": 1181,
- "explanation": "Attention is 165\u00d7 its 30-day baseline.",
+ "score": 26,
+ "status": "Peaked / fading",
+ "change_percent": 19383,
+ "growth_ratio": 194.89,
+ "recent_avg": 228927,
+ "baseline_avg": 1175,
+ "explanation": "Attention surged to 195\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 194309,
- "latest": 393476,
+ "abs_change": 227752,
+ "latest": 101258,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
+  "persistence": 0.52,
+  "momentum": 0.354,
   "volume": 1.0,
-  "spike_quality": 0.695
+  "spike_quality": 0.38
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 195,490 views/day over the last 3 days (30-day baseline: 1,181)."
+  "Interest has stayed elevated for more than one day.",
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 228,927 views/day over the last 3 days (30-day baseline: 1,175)."
  ],
  "history": [
-  {
-   "date": "2026-11-02",
-   "views": 1090
-  },
   {
    "date": "2026-11-03",
    "views": 928
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-11",
    "views": 393476
+  },
+  {
+   "date": "2026-12-12",
+   "views": 101258
   }
  ],
  "wikipedia_title": "Don_McLean",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

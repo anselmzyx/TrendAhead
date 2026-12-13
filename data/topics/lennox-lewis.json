@@ -1,197 +1,198 @@
 {
- "title": "American Pie (song)",
- "slug": "american-pie-song",
- "score": 47,
+ "title": "Lennox Lewis",
+ "slug": "lennox-lewis",
+ "score": 46,
  "status": "Breaking out",
- "change_percent": 3030,
- "growth_ratio": 31.3,
- "recent_avg": 37753,
- "baseline_avg": 1206,
- "explanation": "Attention is 31\u00d7 its 30-day baseline.",
+ "change_percent": 762,
+ "growth_ratio": 8.62,
+ "recent_avg": 24442,
+ "baseline_avg": 2834,
+ "explanation": "Attention is 8.6\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 36547,
- "latest": 79558,
+ "abs_change": 21608,
+ "latest": 50987,
  "components": {
-  "acceleration": 0.88,
+  "acceleration": 0.551,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.788,
-  "spike_quality": 0.689
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.694,
+  "spike_quality": 0.747
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 37,753 views/day over the last 3 days (30-day baseline: 1,206)."
+  "Averaging 24,442 views/day over the last 3 days (30-day baseline: 2,834)."
  ],
  "history": [
   {
-   "date": "2026-11-02",
-   "views": 1202
-  },
-  {
    "date": "2026-11-03",
-   "views": 1116
+   "views": 3675
   },
   {
    "date": "2026-11-04",
-   "views": 1018
+   "views": 3628
   },
   {
    "date": "2026-11-05",
-   "views": 1144
+   "views": 3772
   },
   {
    "date": "2026-11-06",
-   "views": 1266
+   "views": 3692
   },
   {
    "date": "2026-11-07",
-   "views": 1538
+   "views": 4119
   },
   {
    "date": "2026-11-08",
-   "views": 1264
+   "views": 3719
   },
   {
    "date": "2026-11-09",
-   "views": 1644
+   "views": 3374
   },
   {
    "date": "2026-11-10",
-   "views": 1235
+   "views": 3239
   },
   {
    "date": "2026-11-11",
-   "views": 1134
+   "views": 3434
   },
   {
    "date": "2026-11-12",
-   "views": 1184
+   "views": 2989
   },
   {
    "date": "2026-11-13",
-   "views": 1177
+   "views": 2937
   },
   {
    "date": "2026-11-14",
-   "views": 1307
+   "views": 3461
   },
   {
    "date": "2026-11-15",
-   "views": 1221
+   "views": 3379
   },
   {
    "date": "2026-11-16",
-   "views": 1141
+   "views": 2859
   },
   {
    "date": "2026-11-17",
-   "views": 1287
+   "views": 2955
   },
   {
    "date": "2026-11-18",
-   "views": 1123
+   "views": 2688
   },
   {
    "date": "2026-11-19",
-   "views": 1062
+   "views": 2421
   },
   {
    "date": "2026-11-20",
-   "views": 1100
+   "views": 2418
   },
   {
    "date": "2026-11-21",
-   "views": 2398
+   "views": 2725
   },
   {
    "date": "2026-11-22",
-   "views": 1404
+   "views": 2638
   },
   {
    "date": "2026-11-23",
-   "views": 1036
+   "views": 2527
   },
   {
    "date": "2026-11-24",
-   "views": 1110
+   "views": 2270
   },
   {
    "date": "2026-11-25",
-   "views": 1056
+   "views": 2457
   },
   {
    "date": "2026-11-26",
-   "views": 1122
+   "views": 2499
   },
   {
    "date": "2026-11-27",
-   "views": 1297
+   "views": 2595
   },
   {
    "date": "2026-11-28",
-   "views": 1233
+   "views": 3015
   },
   {
    "date": "2026-11-29",
-   "views": 1141
+   "views": 2828
   },
   {
    "date": "2026-11-30",
-   "views": 1065
+   "views": 2372
   },
   {
    "date": "2026-12-01",
-   "views": 937
+   "views": 2329
   },
   {
    "date": "2026-12-02",
-   "views": 1026
+   "views": 2258
   },
   {
    "date": "2026-12-03",
-   "views": 1059
+   "views": 2220
   },
   {
    "date": "2026-12-04",
-   "views": 1204
+   "views": 2164
   },
   {
    "date": "2026-12-05",
-   "views": 1262
+   "views": 2378
   },
   {
    "date": "2026-12-06",
-   "views": 1225
+   "views": 2580
   },
   {
    "date": "2026-12-07",
-   "views": 987
+   "views": 5076
   },
   {
    "date": "2026-12-08",
-   "views": 1009
+   "views": 3182
   },
   {
    "date": "2026-12-09",
-   "views": 975
+   "views": 4139
   },
   {
    "date": "2026-12-10",
-   "views": 32725
+   "views": 5176
   },
   {
    "date": "2026-12-11",
-   "views": 79558
+   "views": 17163
+  },
+  {
+   "date": "2026-12-12",
+   "views": 50987
   }
  ],
- "wikipedia_title": "American_Pie_(song)",
+ "wikipedia_title": "Lennox_Lewis",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

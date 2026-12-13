@@ -1,198 +1,198 @@
 {
- "title": "Yashar (political party)",
- "slug": "yashar-political-party",
- "score": 59,
- "status": "Building",
- "change_percent": 899,
- "growth_ratio": 9.99,
- "recent_avg": 42005,
- "baseline_avg": 4205,
- "explanation": "Attention is 10.0\u00d7 its 30-day baseline.",
+ "title": "Ethel Caterham",
+ "slug": "ethel-caterham",
+ "score": 46,
+ "status": "Breaking out",
+ "change_percent": 1281,
+ "growth_ratio": 13.81,
+ "recent_avg": 34910,
+ "baseline_avg": 2527,
+ "explanation": "Attention is 14\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 37800,
- "latest": 69597,
+ "abs_change": 32383,
+ "latest": 65633,
  "components": {
-  "acceleration": 0.588,
-  "anomaly": 0.906,
-  "persistence": 0.84,
-  "momentum": 0.933,
-  "volume": 0.812,
-  "spike_quality": 0.846
+  "acceleration": 0.671,
+  "anomaly": 1.0,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.771,
+  "spike_quality": 0.747
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 42,005 views/day over the last 3 days (30-day baseline: 4,205)."
+  "Averaging 34,910 views/day over the last 3 days (30-day baseline: 2,527)."
  ],
  "history": [
   {
-   "date": "2026-11-02",
-   "views": 7825
-  },
-  {
    "date": "2026-11-03",
-   "views": 6780
+   "views": 9562
   },
   {
    "date": "2026-11-04",
-   "views": 8287
+   "views": 4307
   },
   {
    "date": "2026-11-05",
-   "views": 8211
+   "views": 5569
   },
   {
    "date": "2026-11-06",
-   "views": 8454
+   "views": 3776
   },
   {
    "date": "2026-11-07",
-   "views": 12068
+   "views": 3273
   },
   {
    "date": "2026-11-08",
-   "views": 23290
+   "views": 2787
   },
   {
    "date": "2026-11-09",
-   "views": 8933
+   "views": 2955
   },
   {
    "date": "2026-11-10",
-   "views": 6146
+   "views": 3488
   },
   {
    "date": "2026-11-11",
-   "views": 5137
+   "views": 3781
   },
   {
    "date": "2026-11-12",
-   "views": 3299
+   "views": 2915
   },
   {
    "date": "2026-11-13",
-   "views": 2490
+   "views": 2501
   },
   {
    "date": "2026-11-14",
-   "views": 2323
+   "views": 2624
   },
   {
    "date": "2026-11-15",
-   "views": 2225
+   "views": 3008
   },
   {
    "date": "2026-11-16",
-   "views": 2263
+   "views": 2532
   },
   {
    "date": "2026-11-17",
-   "views": 3293
+   "views": 2258
   },
   {
    "date": "2026-11-18",
-   "views": 5502
+   "views": 2213
   },
   {
    "date": "2026-11-19",
-   "views": 2065
+   "views": 2668
   },
   {
    "date": "2026-11-20",
-   "views": 1435
+   "views": 2476
   },
   {
    "date": "2026-11-21",
-   "views": 1267
+   "views": 2166
   },
   {
    "date": "2026-11-22",
-   "views": 1715
+   "views": 2273
   },
   {
    "date": "2026-11-23",
-   "views": 1812
+   "views": 2666
   },
   {
    "date": "2026-11-24",
-   "views": 1261
+   "views": 2570
   },
   {
    "date": "2026-11-25",
-   "views": 1554
+   "views": 2483
   },
   {
    "date": "2026-11-26",
-   "views": 1646
+   "views": 2843
   },
   {
    "date": "2026-11-27",
-   "views": 1562
+   "views": 2328
   },
   {
    "date": "2026-11-28",
-   "views": 2327
+   "views": 2219
   },
   {
    "date": "2026-11-29",
-   "views": 3804
+   "views": 2240
   },
   {
    "date": "2026-11-30",
-   "views": 2484
+   "views": 2236
   },
   {
    "date": "2026-12-01",
-   "views": 6268
+   "views": 2532
   },
   {
    "date": "2026-12-02",
-   "views": 4135
+   "views": 2933
   },
   {
    "date": "2026-12-03",
-   "views": 3368
+   "views": 2340
   },
   {
    "date": "2026-12-04",
-   "views": 2579
+   "views": 2172
   },
   {
    "date": "2026-12-05",
-   "views": 2277
+   "views": 2281
   },
   {
    "date": "2026-12-06",
-   "views": 15857
+   "views": 2219
   },
   {
    "date": "2026-12-07",
-   "views": 20161
+   "views": 2341
   },
   {
    "date": "2026-12-08",
-   "views": 6961
+   "views": 2261
   },
   {
    "date": "2026-12-09",
-   "views": 6778
+   "views": 2247
   },
   {
    "date": "2026-12-10",
-   "views": 49641
+   "views": 2443
   },
   {
    "date": "2026-12-11",
-   "views": 69597
+   "views": 36655
+  },
+  {
+   "date": "2026-12-12",
+   "views": 65633
   }
  ],
- "wikipedia_title": "Yashar_(political_party)",
+ "wikipedia_title": "Ethel_Caterham",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

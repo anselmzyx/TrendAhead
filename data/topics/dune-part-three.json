@@ -1,197 +1,197 @@
 {
- "title": "XXXX",
- "slug": "xxxx",
- "score": 43,
+ "title": "Dune: Part Three",
+ "slug": "dune-part-three",
+ "score": 26,
  "status": "Elevated",
- "change_percent": 587,
- "growth_ratio": 6.87,
- "recent_avg": 41644,
- "baseline_avg": 6063,
- "explanation": "Attention is 6.9\u00d7 its 30-day baseline.",
+ "change_percent": 200,
+ "growth_ratio": 3.0,
+ "recent_avg": 68011,
+ "baseline_avg": 22700,
+ "explanation": "Attention is 3.0\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 35581,
- "latest": 37461,
+ "abs_change": 45311,
+ "latest": 54146,
  "components": {
-  "acceleration": 0.493,
-  "anomaly": 0.739,
-  "persistence": 0.92,
-  "momentum": 0.64,
-  "volume": 0.81,
-  "spike_quality": 0.788
+  "acceleration": 0.28,
+  "anomaly": 0.405,
+  "persistence": 0.76,
+  "momentum": 0.43,
+  "volume": 0.916,
+  "spike_quality": 0.74
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 41,644 views/day over the last 3 days (30-day baseline: 6,063)."
+  "Averaging 68,011 views/day over the last 3 days (30-day baseline: 22,700)."
  ],
  "history": [
   {
-   "date": "2026-11-02",
-   "views": 3389
-  },
-  {
    "date": "2026-11-03",
-   "views": 4548
+   "views": 10220
   },
   {
    "date": "2026-11-04",
-   "views": 6695
+   "views": 10340
   },
   {
    "date": "2026-11-05",
-   "views": 5203
+   "views": 10703
   },
   {
    "date": "2026-11-06",
-   "views": 5019
+   "views": 10258
   },
   {
    "date": "2026-11-07",
-   "views": 5306
+   "views": 11639
   },
   {
    "date": "2026-11-08",
-   "views": 5109
+   "views": 11164
   },
   {
    "date": "2026-11-09",
-   "views": 3928
+   "views": 11287
   },
   {
    "date": "2026-11-10",
-   "views": 3716
+   "views": 10149
   },
   {
    "date": "2026-11-11",
-   "views": 4096
+   "views": 10198
   },
   {
    "date": "2026-11-12",
-   "views": 5377
+   "views": 9585
   },
   {
    "date": "2026-11-13",
-   "views": 5139
+   "views": 11274
   },
   {
    "date": "2026-11-14",
-   "views": 7873
+   "views": 12198
   },
   {
    "date": "2026-11-15",
-   "views": 5992
+   "views": 12862
   },
   {
    "date": "2026-11-16",
-   "views": 4823
+   "views": 31826
   },
   {
    "date": "2026-11-17",
-   "views": 6158
+   "views": 32116
   },
   {
    "date": "2026-11-18",
-   "views": 5188
+   "views": 21425
   },
   {
    "date": "2026-11-19",
-   "views": 5492
+   "views": 15653
   },
   {
    "date": "2026-11-20",
-   "views": 3861
+   "views": 13793
   },
   {
    "date": "2026-11-21",
-   "views": 3327
+   "views": 14880
   },
   {
    "date": "2026-11-22",
-   "views": 3001
+   "views": 16599
   },
   {
    "date": "2026-11-23",
-   "views": 2559
+   "views": 15835
   },
   {
    "date": "2026-11-24",
-   "views": 3269
+   "views": 15978
   },
   {
    "date": "2026-11-25",
-   "views": 2769
+   "views": 17108
   },
   {
    "date": "2026-11-26",
-   "views": 3814
+   "views": 16228
   },
   {
    "date": "2026-11-27",
-   "views": 2885
+   "views": 17674
   },
   {
    "date": "2026-11-28",
-   "views": 6355
+   "views": 20528
   },
   {
    "date": "2026-11-29",
-   "views": 5036
+   "views": 20732
   },
   {
    "date": "2026-11-30",
-   "views": 5462
+   "views": 19445
   },
   {
    "date": "2026-12-01",
-   "views": 4116
+   "views": 22464
   },
   {
    "date": "2026-12-02",
-   "views": 6701
+   "views": 20907
   },
   {
    "date": "2026-12-03",
-   "views": 6447
+   "views": 47642
   },
   {
    "date": "2026-12-04",
-   "views": 5970
+   "views": 45606
   },
   {
    "date": "2026-12-05",
-   "views": 7026
+   "views": 36628
   },
   {
    "date": "2026-12-06",
-   "views": 7354
+   "views": 35856
   },
   {
    "date": "2026-12-07",
-   "views": 15519
+   "views": 36631
   },
   {
    "date": "2026-12-08",
-   "views": 28632
+   "views": 34851
   },
   {
    "date": "2026-12-09",
-   "views": 36406
+   "views": 44331
   },
   {
    "date": "2026-12-10",
-   "views": 51065
+   "views": 89322
   },
   {
    "date": "2026-12-11",
-   "views": 37461
+   "views": 60564
+  },
+  {
+   "date": "2026-12-12",
+   "views": 54146
   }
  ],
- "wikipedia_title": "XXXX",
+ "wikipedia_title": "Dune:_Part_Three",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

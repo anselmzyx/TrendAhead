@@ -1,197 +1,198 @@
 {
- "title": "BioShock",
- "slug": "bioshock",
- "score": 34,
+ "title": "Ujjwal Nikam",
+ "slug": "ujjwal-nikam",
+ "score": 57,
  "status": "Breaking out",
- "change_percent": 1653,
- "growth_ratio": 17.53,
- "recent_avg": 17601,
- "baseline_avg": 1004,
- "explanation": "Attention is 18\u00d7 its 30-day baseline.",
+ "change_percent": 4055,
+ "growth_ratio": 41.57,
+ "recent_avg": 28792,
+ "baseline_avg": 693,
+ "explanation": "Attention is 42\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 16597,
- "latest": 49979,
+ "abs_change": 28099,
+ "latest": 51265,
  "components": {
-  "acceleration": 0.732,
+  "acceleration": 0.953,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.623,
-  "spike_quality": 0.571
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.73,
+  "spike_quality": 0.743
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 17,601 views/day over the last 3 days (30-day baseline: 1,004)."
+  "Averaging 28,792 views/day over the last 3 days (30-day baseline: 693)."
  ],
  "history": [
   {
-   "date": "2026-11-02",
-   "views": 1055
-  },
-  {
    "date": "2026-11-03",
-   "views": 1075
+   "views": 1349
   },
   {
    "date": "2026-11-04",
-   "views": 905
+   "views": 1223
   },
   {
    "date": "2026-11-05",
-   "views": 1034
+   "views": 878
   },
   {
    "date": "2026-11-06",
-   "views": 979
+   "views": 718
   },
   {
    "date": "2026-11-07",
-   "views": 956
+   "views": 669
   },
   {
    "date": "2026-11-08",
-   "views": 924
+   "views": 520
   },
   {
    "date": "2026-11-09",
-   "views": 959
+   "views": 673
   },
   {
    "date": "2026-11-10",
-   "views": 990
+   "views": 654
   },
   {
    "date": "2026-11-11",
-   "views": 975
+   "views": 659
   },
   {
    "date": "2026-11-12",
-   "views": 991
+   "views": 1965
   },
   {
    "date": "2026-11-13",
-   "views": 939
+   "views": 958
   },
   {
    "date": "2026-11-14",
-   "views": 913
+   "views": 895
   },
   {
    "date": "2026-11-15",
-   "views": 990
+   "views": 716
   },
   {
    "date": "2026-11-16",
-   "views": 981
+   "views": 614
   },
   {
    "date": "2026-11-17",
-   "views": 1063
+   "views": 572
   },
   {
    "date": "2026-11-18",
-   "views": 1204
+   "views": 504
   },
   {
    "date": "2026-11-19",
-   "views": 1130
+   "views": 442
   },
   {
    "date": "2026-11-20",
-   "views": 1092
+   "views": 446
   },
   {
    "date": "2026-11-21",
-   "views": 991
+   "views": 532
   },
   {
    "date": "2026-11-22",
-   "views": 1101
+   "views": 461
   },
   {
    "date": "2026-11-23",
-   "views": 946
+   "views": 411
   },
   {
    "date": "2026-11-24",
-   "views": 939
+   "views": 383
   },
   {
    "date": "2026-11-25",
-   "views": 946
+   "views": 410
   },
   {
    "date": "2026-11-26",
-   "views": 914
+   "views": 1807
   },
   {
    "date": "2026-11-27",
-   "views": 884
+   "views": 1461
   },
   {
    "date": "2026-11-28",
-   "views": 1006
+   "views": 1224
   },
   {
    "date": "2026-11-29",
-   "views": 1073
+   "views": 932
   },
   {
    "date": "2026-11-30",
-   "views": 1021
+   "views": 620
   },
   {
    "date": "2026-12-01",
-   "views": 912
+   "views": 544
   },
   {
    "date": "2026-12-02",
-   "views": 991
+   "views": 644
   },
   {
    "date": "2026-12-03",
-   "views": 1001
+   "views": 582
   },
   {
    "date": "2026-12-04",
-   "views": 1045
+   "views": 442
   },
   {
    "date": "2026-12-05",
-   "views": 1029
+   "views": 408
   },
   {
    "date": "2026-12-06",
-   "views": 1095
+   "views": 391
   },
   {
    "date": "2026-12-07",
-   "views": 1056
+   "views": 320
   },
   {
    "date": "2026-12-08",
-   "views": 943
+   "views": 384
   },
   {
    "date": "2026-12-09",
-   "views": 906
+   "views": 399
   },
   {
    "date": "2026-12-10",
-   "views": 1919
+   "views": 3048
   },
   {
    "date": "2026-12-11",
-   "views": 49979
+   "views": 32063
+  },
+  {
+   "date": "2026-12-12",
+   "views": 51265
   }
  ],
- "wikipedia_title": "BioShock",
+ "wikipedia_title": "Ujjwal_Nikam",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

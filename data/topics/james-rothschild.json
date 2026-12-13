@@ -1,196 +1,197 @@
 {
- "title": "Time Person of the Year",
- "slug": "time-person-of-the-year",
- "score": 39,
- "status": "Elevated",
- "change_percent": 1833,
- "growth_ratio": 19.33,
- "recent_avg": 48941,
- "baseline_avg": 2532,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "title": "James Rothschild",
+ "slug": "james-rothschild",
+ "score": 29,
+ "status": "Peaked / fading",
+ "change_percent": 1551,
+ "growth_ratio": 16.51,
+ "recent_avg": 46100,
+ "baseline_avg": 2793,
+ "explanation": "Attention surged to 17\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 46409,
- "latest": 56461,
+ "abs_change": 43307,
+ "latest": 29000,
  "components": {
-  "acceleration": 0.757,
-  "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.598,
-  "volume": 0.845,
-  "spike_quality": 0.602
+  "acceleration": 0.717,
+  "anomaly": 0.525,
+  "persistence": 0.84,
+  "momentum": 0.35,
+  "volume": 0.832,
+  "spike_quality": 0.642
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 48,941 views/day over the last 3 days (30-day baseline: 2,532)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 46,100 views/day over the last 3 days (30-day baseline: 2,793)."
  ],
  "history": [
   {
-   "date": "2026-11-02",
-   "views": 859
-  },
-  {
    "date": "2026-11-03",
-   "views": 805
+   "views": 544
   },
   {
    "date": "2026-11-04",
-   "views": 1009
+   "views": 517
   },
   {
    "date": "2026-11-05",
-   "views": 1129
+   "views": 469
   },
   {
    "date": "2026-11-06",
-   "views": 1440
+   "views": 567
   },
   {
    "date": "2026-11-07",
-   "views": 787
+   "views": 746
   },
   {
    "date": "2026-11-08",
-   "views": 940
+   "views": 680
   },
   {
    "date": "2026-11-09",
-   "views": 1795
+   "views": 673
   },
   {
    "date": "2026-11-10",
-   "views": 1918
+   "views": 547
   },
   {
    "date": "2026-11-11",
-   "views": 1521
+   "views": 436
   },
   {
    "date": "2026-11-12",
-   "views": 3259
+   "views": 492
   },
   {
    "date": "2026-11-13",
-   "views": 2236
+   "views": 560
   },
   {
    "date": "2026-11-14",
-   "views": 1306
+   "views": 801
   },
   {
    "date": "2026-11-15",
-   "views": 1196
+   "views": 734
   },
   {
    "date": "2026-11-16",
-   "views": 1769
+   "views": 545
   },
   {
    "date": "2026-11-17",
-   "views": 1652
+   "views": 584
   },
   {
    "date": "2026-11-18",
-   "views": 1191
+   "views": 755
   },
   {
    "date": "2026-11-19",
-   "views": 1159
+   "views": 599
   },
   {
    "date": "2026-11-20",
-   "views": 956
+   "views": 442
   },
   {
    "date": "2026-11-21",
-   "views": 851
+   "views": 631
   },
   {
    "date": "2026-11-22",
-   "views": 1444
+   "views": 528
   },
   {
    "date": "2026-11-23",
-   "views": 7477
+   "views": 427
   },
   {
    "date": "2026-11-24",
-   "views": 5529
+   "views": 416
   },
   {
    "date": "2026-11-25",
-   "views": 4118
+   "views": 417
   },
   {
    "date": "2026-11-26",
-   "views": 3273
+   "views": 556
   },
   {
    "date": "2026-11-27",
-   "views": 2373
+   "views": 468
   },
   {
    "date": "2026-11-28",
-   "views": 2249
+   "views": 533
   },
   {
    "date": "2026-11-29",
-   "views": 2469
+   "views": 531
   },
   {
    "date": "2026-11-30",
-   "views": 2694
+   "views": 597
   },
   {
    "date": "2026-12-01",
-   "views": 3040
+   "views": 1795
   },
   {
    "date": "2026-12-02",
-   "views": 3727
+   "views": 2814
   },
   {
    "date": "2026-12-03",
-   "views": 2923
+   "views": 1697
   },
   {
    "date": "2026-12-04",
-   "views": 2394
+   "views": 1364
   },
   {
    "date": "2026-12-05",
-   "views": 1878
+   "views": 1022
   },
   {
    "date": "2026-12-06",
-   "views": 2074
+   "views": 903
   },
   {
    "date": "2026-12-07",
-   "views": 3529
+   "views": 2879
   },
   {
    "date": "2026-12-08",
-   "views": 3954
+   "views": 14736
   },
   {
    "date": "2026-12-09",
-   "views": 5299
+   "views": 44982
   },
   {
    "date": "2026-12-10",
-   "views": 85064
+   "views": 61444
   },
   {
    "date": "2026-12-11",
-   "views": 56461
+   "views": 47856
+  },
+  {
+   "date": "2026-12-12",
+   "views": 29000
   }
  ],
- "wikipedia_title": "Time_Person_of_the_Year",
+ "wikipedia_title": "James_Rothschild",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

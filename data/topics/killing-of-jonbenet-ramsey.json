@@ -1,38 +1,34 @@
 {
  "title": "Killing of JonBen\u00e9t Ramsey",
  "slug": "killing-of-jonbenet-ramsey",
- "score": 48,
- "status": "Breaking out",
- "change_percent": 733,
- "growth_ratio": 8.33,
- "recent_avg": 128603,
- "baseline_avg": 15438,
- "explanation": "Attention is 8.3\u00d7 its 30-day baseline.",
+ "score": 65,
+ "status": "Building",
+ "change_percent": 1254,
+ "growth_ratio": 13.54,
+ "recent_avg": 209433,
+ "baseline_avg": 15466,
+ "explanation": "Attention is 14\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 113165,
- "latest": 226294,
+ "abs_change": 193967,
+ "latest": 262032,
  "components": {
-  "acceleration": 0.542,
-  "anomaly": 0.897,
-  "persistence": 0.4,
+  "acceleration": 0.666,
+  "anomaly": 1.0,
+  "persistence": 0.6,
   "momentum": 1.0,
   "volume": 1.0,
-  "spike_quality": 0.777
+  "spike_quality": 0.86
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 128,603 views/day over the last 3 days (30-day baseline: 15,438)."
+  "Averaging 209,433 views/day over the last 3 days (30-day baseline: 15,466)."
  ],
  "history": [
-  {
-   "date": "2026-11-02",
-   "views": 3209
-  },
   {
    "date": "2026-11-03",
    "views": 11589
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-11",
    "views": 226294
+  },
+  {
+   "date": "2026-12-12",
+   "views": 262032
   }
  ],
  "wikipedia_title": "Killing_of_JonBen\u00e9t_Ramsey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }

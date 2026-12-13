@@ -1,38 +1,34 @@
 {
  "title": "Patsy Ramsey",
  "slug": "patsy-ramsey",
- "score": 52,
- "status": "Breaking out",
- "change_percent": 1377,
- "growth_ratio": 14.77,
- "recent_avg": 38015,
- "baseline_avg": 2574,
- "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+ "score": 72,
+ "status": "Building",
+ "change_percent": 2453,
+ "growth_ratio": 25.53,
+ "recent_avg": 65410,
+ "baseline_avg": 2562,
+ "explanation": "Attention is 26\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 35441,
- "latest": 72214,
+ "abs_change": 62848,
+ "latest": 86513,
  "components": {
-  "acceleration": 0.688,
+  "acceleration": 0.828,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.79,
-  "spike_quality": 0.742
+  "volume": 0.908,
+  "spike_quality": 0.841
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 38,015 views/day over the last 3 days (30-day baseline: 2,574)."
+  "Averaging 65,410 views/day over the last 3 days (30-day baseline: 2,562)."
  ],
  "history": [
-  {
-   "date": "2026-11-02",
-   "views": 575
-  },
   {
    "date": "2026-11-03",
    "views": 1960
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-11",
    "views": 72214
+  },
+  {
+   "date": "2026-12-12",
+   "views": 86513
   }
  ],
  "wikipedia_title": "Patsy_Ramsey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-11",
- "generated_at_utc": "2026-12-12T20:59:53+00:00"
+ "data_through": "2026-12-12",
+ "generated_at_utc": "2026-12-13T20:16:28+00:00"
 }
