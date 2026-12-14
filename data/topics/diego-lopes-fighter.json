@@ -1,197 +1,197 @@
 {
- "title": "Rosie Huntington-Whiteley",
- "slug": "rosie-huntington-whiteley",
- "score": 27,
+ "title": "Diego Lopes (fighter)",
+ "slug": "diego-lopes-fighter",
+ "score": 62,
  "status": "Breaking out",
- "change_percent": 577,
- "growth_ratio": 6.77,
- "recent_avg": 19679,
- "baseline_avg": 2907,
- "explanation": "Attention is 6.8\u00d7 its 30-day baseline.",
+ "change_percent": 3303,
+ "growth_ratio": 34.04,
+ "recent_avg": 49005,
+ "baseline_avg": 1440,
+ "explanation": "Attention is 34\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 16772,
- "latest": 52825,
+ "abs_change": 47565,
+ "latest": 131677,
  "components": {
-  "acceleration": 0.489,
+  "acceleration": 0.902,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.647,
-  "spike_quality": 0.653
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.845,
+  "spike_quality": 0.604
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 19,679 views/day over the last 3 days (30-day baseline: 2,907)."
+  "Averaging 49,005 views/day over the last 3 days (30-day baseline: 1,440)."
  ],
  "history": [
   {
-   "date": "2026-11-03",
-   "views": 2564
-  },
-  {
    "date": "2026-11-04",
-   "views": 2289
+   "views": 490
   },
   {
    "date": "2026-11-05",
-   "views": 2383
+   "views": 545
   },
   {
    "date": "2026-11-06",
-   "views": 3349
+   "views": 526
   },
   {
    "date": "2026-11-07",
-   "views": 4029
+   "views": 556
   },
   {
    "date": "2026-11-08",
-   "views": 6438
+   "views": 658
   },
   {
    "date": "2026-11-09",
-   "views": 5683
+   "views": 529
   },
   {
    "date": "2026-11-10",
-   "views": 3727
+   "views": 570
   },
   {
    "date": "2026-11-11",
-   "views": 3220
+   "views": 541
   },
   {
    "date": "2026-11-12",
-   "views": 2958
+   "views": 603
   },
   {
    "date": "2026-11-13",
-   "views": 2838
+   "views": 808
   },
   {
    "date": "2026-11-14",
-   "views": 3545
+   "views": 1404
   },
   {
    "date": "2026-11-15",
-   "views": 3465
+   "views": 5951
   },
   {
    "date": "2026-11-16",
-   "views": 2672
+   "views": 1226
   },
   {
    "date": "2026-11-17",
-   "views": 2676
+   "views": 1015
   },
   {
    "date": "2026-11-18",
-   "views": 2652
+   "views": 815
   },
   {
    "date": "2026-11-19",
-   "views": 2323
+   "views": 732
   },
   {
    "date": "2026-11-20",
-   "views": 2393
+   "views": 691
   },
   {
    "date": "2026-11-21",
-   "views": 3107
+   "views": 1694
   },
   {
    "date": "2026-11-22",
-   "views": 3322
+   "views": 1408
   },
   {
    "date": "2026-11-23",
-   "views": 2891
+   "views": 920
   },
   {
    "date": "2026-11-24",
-   "views": 2502
+   "views": 853
   },
   {
    "date": "2026-11-25",
-   "views": 2337
+   "views": 718
   },
   {
    "date": "2026-11-26",
-   "views": 2250
+   "views": 751
   },
   {
    "date": "2026-11-27",
-   "views": 2825
+   "views": 695
   },
   {
    "date": "2026-11-28",
-   "views": 3126
+   "views": 998
   },
   {
    "date": "2026-11-29",
-   "views": 2980
+   "views": 999
   },
   {
    "date": "2026-11-30",
-   "views": 3939
+   "views": 805
   },
   {
    "date": "2026-12-01",
-   "views": 2654
+   "views": 752
   },
   {
    "date": "2026-12-02",
-   "views": 2373
+   "views": 666
   },
   {
    "date": "2026-12-03",
-   "views": 2223
+   "views": 761
   },
   {
    "date": "2026-12-04",
-   "views": 2366
+   "views": 697
   },
   {
    "date": "2026-12-05",
-   "views": 3231
+   "views": 1615
   },
   {
    "date": "2026-12-06",
-   "views": 3494
+   "views": 1703
   },
   {
    "date": "2026-12-07",
-   "views": 2707
+   "views": 2502
   },
   {
    "date": "2026-12-08",
-   "views": 3341
+   "views": 2921
   },
   {
    "date": "2026-12-09",
-   "views": 3071
+   "views": 3717
   },
   {
    "date": "2026-12-10",
-   "views": 3270
+   "views": 4224
   },
   {
    "date": "2026-12-11",
-   "views": 2943
+   "views": 4980
   },
   {
    "date": "2026-12-12",
-   "views": 52825
+   "views": 10358
+  },
+  {
+   "date": "2026-12-13",
+   "views": 131677
   }
  ],
- "wikipedia_title": "Rosie_Huntington-Whiteley",
+ "wikipedia_title": "Diego_Lopes_(fighter)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

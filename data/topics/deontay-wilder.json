@@ -1,198 +1,198 @@
 {
- "title": "John Bennett Ramsey",
- "slug": "john-bennett-ramsey",
- "score": 70,
- "status": "Building",
- "change_percent": 2089,
- "growth_ratio": 21.89,
- "recent_avg": 59807,
- "baseline_avg": 2732,
- "explanation": "Attention is 22\u00d7 its 30-day baseline.",
+ "title": "Deontay Wilder",
+ "slug": "deontay-wilder",
+ "score": 22,
+ "status": "Peaked / fading",
+ "change_percent": 2390,
+ "growth_ratio": 24.89,
+ "recent_avg": 91765,
+ "baseline_avg": 3686,
+ "explanation": "Attention surged to 25\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 57075,
- "latest": 81746,
+ "abs_change": 88079,
+ "latest": 28237,
  "components": {
-  "acceleration": 0.789,
+  "acceleration": 0.822,
   "anomaly": 1.0,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.888,
-  "spike_quality": 0.834
+  "persistence": 0.92,
+  "momentum": 0.279,
+  "volume": 0.981,
+  "spike_quality": 0.241
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 59,807 views/day over the last 3 days (30-day baseline: 2,732)."
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 91,765 views/day over the last 3 days (30-day baseline: 3,686)."
  ],
  "history": [
   {
-   "date": "2026-11-03",
-   "views": 2122
-  },
-  {
    "date": "2026-11-04",
-   "views": 1554
+   "views": 3684
   },
   {
    "date": "2026-11-05",
-   "views": 2212
+   "views": 3723
   },
   {
    "date": "2026-11-06",
-   "views": 7237
+   "views": 2875
   },
   {
    "date": "2026-11-07",
-   "views": 26554
+   "views": 2625
   },
   {
    "date": "2026-11-08",
-   "views": 10068
+   "views": 2145
   },
   {
    "date": "2026-11-09",
-   "views": 6373
+   "views": 1688
   },
   {
    "date": "2026-11-10",
-   "views": 3939
+   "views": 1581
   },
   {
    "date": "2026-11-11",
-   "views": 5345
+   "views": 1615
   },
   {
    "date": "2026-11-12",
-   "views": 4026
+   "views": 1663
   },
   {
    "date": "2026-11-13",
-   "views": 3012
+   "views": 1417
   },
   {
    "date": "2026-11-14",
-   "views": 2416
+   "views": 1526
   },
   {
    "date": "2026-11-15",
-   "views": 2739
+   "views": 1657
   },
   {
    "date": "2026-11-16",
-   "views": 2176
+   "views": 1608
   },
   {
    "date": "2026-11-17",
-   "views": 1691
+   "views": 2157
   },
   {
    "date": "2026-11-18",
-   "views": 1465
+   "views": 2471
   },
   {
    "date": "2026-11-19",
-   "views": 1166
+   "views": 1945
   },
   {
    "date": "2026-11-20",
-   "views": 1219
+   "views": 1882
   },
   {
    "date": "2026-11-21",
-   "views": 1385
+   "views": 1563
   },
   {
    "date": "2026-11-22",
-   "views": 1606
+   "views": 2636
   },
   {
    "date": "2026-11-23",
-   "views": 1601
+   "views": 4145
   },
   {
    "date": "2026-11-24",
-   "views": 8965
+   "views": 3117
   },
   {
    "date": "2026-11-25",
-   "views": 7328
+   "views": 2319
   },
   {
    "date": "2026-11-26",
-   "views": 2984
+   "views": 2593
   },
   {
    "date": "2026-11-27",
-   "views": 2396
+   "views": 3471
   },
   {
    "date": "2026-11-28",
-   "views": 1990
+   "views": 4814
   },
   {
    "date": "2026-11-29",
-   "views": 1999
+   "views": 5152
   },
   {
    "date": "2026-11-30",
-   "views": 2221
+   "views": 4560
   },
   {
    "date": "2026-12-01",
-   "views": 1776
+   "views": 4616
   },
   {
    "date": "2026-12-02",
-   "views": 1802
+   "views": 4368
   },
   {
    "date": "2026-12-03",
-   "views": 1675
+   "views": 3890
   },
   {
    "date": "2026-12-04",
-   "views": 1486
+   "views": 3876
   },
   {
    "date": "2026-12-05",
-   "views": 1977
+   "views": 3756
   },
   {
    "date": "2026-12-06",
-   "views": 1901
+   "views": 4891
   },
   {
    "date": "2026-12-07",
-   "views": 2196
+   "views": 4401
   },
   {
    "date": "2026-12-08",
-   "views": 3287
+   "views": 5682
   },
   {
    "date": "2026-12-09",
-   "views": 4190
+   "views": 8908
   },
   {
    "date": "2026-12-10",
-   "views": 32618
+   "views": 13885
   },
   {
    "date": "2026-12-11",
-   "views": 65056
+   "views": 31604
   },
   {
    "date": "2026-12-12",
-   "views": 81746
+   "views": 215453
+  },
+  {
+   "date": "2026-12-13",
+   "views": 28237
   }
  ],
- "wikipedia_title": "John_Bennett_Ramsey",
+ "wikipedia_title": "Deontay_Wilder",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

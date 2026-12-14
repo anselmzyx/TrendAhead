@@ -1,37 +1,32 @@
 {
  "title": "Beau Greaves",
  "slug": "beau-greaves",
- "score": 25,
- "status": "Breaking out",
- "change_percent": 1153,
- "growth_ratio": 12.53,
- "recent_avg": 18759,
- "baseline_avg": 1497,
- "explanation": "Attention is 13\u00d7 its 30-day baseline.",
+ "score": 28,
+ "status": "Elevated",
+ "change_percent": 1894,
+ "growth_ratio": 19.94,
+ "recent_avg": 30095,
+ "baseline_avg": 1509,
+ "explanation": "Attention is 20\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17262,
- "latest": 53459,
+ "abs_change": 28586,
+ "latest": 34687,
  "components": {
-  "acceleration": 0.646,
-  "anomaly": 0.677,
-  "persistence": 0.2,
-  "momentum": 1.0,
-  "volume": 0.637,
-  "spike_quality": 0.547
+  "acceleration": 0.765,
+  "anomaly": 1.0,
+  "persistence": 0.32,
+  "momentum": 0.589,
+  "volume": 0.739,
+  "spike_quality": 0.57
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 18,759 views/day over the last 3 days (30-day baseline: 1,497)."
+  "Averaging 30,095 views/day over the last 3 days (30-day baseline: 1,509)."
  ],
  "history": [
-  {
-   "date": "2026-11-03",
-   "views": 275
-  },
   {
    "date": "2026-11-04",
    "views": 300
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-12",
    "views": 53459
+  },
+  {
+   "date": "2026-12-13",
+   "views": 34687
   }
  ],
  "wikipedia_title": "Beau_Greaves",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

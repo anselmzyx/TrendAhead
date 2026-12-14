@@ -1,36 +1,33 @@
 {
  "title": "Kelsey Grammer",
  "slug": "kelsey-grammer",
- "score": 33,
+ "score": 41,
  "status": "Elevated",
- "change_percent": 841,
- "growth_ratio": 9.41,
- "recent_avg": 62506,
- "baseline_avg": 6645,
- "explanation": "Attention is 9.4\u00d7 its 30-day baseline.",
+ "change_percent": 665,
+ "growth_ratio": 7.65,
+ "recent_avg": 64333,
+ "baseline_avg": 8408,
+ "explanation": "Attention is 7.7\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 55861,
- "latest": 46980,
+ "abs_change": 55925,
+ "latest": 62461,
  "components": {
-  "acceleration": 0.573,
-  "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.537,
-  "volume": 0.898,
-  "spike_quality": 0.647
+  "acceleration": 0.52,
+  "anomaly": 0.609,
+  "persistence": 0.72,
+  "momentum": 0.715,
+  "volume": 0.904,
+  "spike_quality": 0.782
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Averaging 62,506 views/day over the last 3 days (30-day baseline: 6,645)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 64,333 views/day over the last 3 days (30-day baseline: 8,408)."
  ],
  "history": [
-  {
-   "date": "2026-11-03",
-   "views": 4500
-  },
   {
    "date": "2026-11-04",
    "views": 3704
@@ -186,11 +183,15 @@
   {
    "date": "2026-12-12",
    "views": 46980
+  },
+  {
+   "date": "2026-12-13",
+   "views": 62461
   }
  ],
  "wikipedia_title": "Kelsey_Grammer",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

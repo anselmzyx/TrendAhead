@@ -1,198 +1,196 @@
 {
- "title": "Don McLean",
- "slug": "don-mclean",
- "score": 26,
- "status": "Peaked / fading",
- "change_percent": 19383,
- "growth_ratio": 194.89,
- "recent_avg": 228927,
- "baseline_avg": 1175,
- "explanation": "Attention surged to 195\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Deen Castronovo",
+ "slug": "deen-castronovo",
+ "score": 47,
+ "status": "Breaking out",
+ "change_percent": 6118,
+ "growth_ratio": 62.15,
+ "recent_avg": 50989,
+ "baseline_avg": 820,
+ "explanation": "Attention is 62\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 227752,
- "latest": 101258,
+ "abs_change": 50169,
+ "latest": 150053,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.354,
-  "volume": 1.0,
-  "spike_quality": 0.38
+  "persistence": 0.72,
+  "momentum": 0.8,
+  "volume": 0.854,
+  "spike_quality": 0.529
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 228,927 views/day over the last 3 days (30-day baseline: 1,175)."
+  "Averaging 50,989 views/day over the last 3 days (30-day baseline: 820)."
  ],
  "history": [
   {
-   "date": "2026-11-03",
-   "views": 928
-  },
-  {
    "date": "2026-11-04",
-   "views": 943
+   "views": 463
   },
   {
    "date": "2026-11-05",
-   "views": 1076
+   "views": 1135
   },
   {
    "date": "2026-11-06",
-   "views": 1169
+   "views": 444
   },
   {
    "date": "2026-11-07",
-   "views": 1841
-  },
-  {
-   "date": "2026-11-08",
-   "views": 1227
-  },
-  {
-   "date": "2026-11-09",
-   "views": 1149
-  },
-  {
-   "date": "2026-11-10",
-   "views": 1013
-  },
-  {
-   "date": "2026-11-11",
-   "views": 1020
-  },
-  {
-   "date": "2026-11-12",
-   "views": 1155
-  },
-  {
-   "date": "2026-11-13",
-   "views": 974
-  },
-  {
-   "date": "2026-11-14",
-   "views": 1185
-  },
-  {
-   "date": "2026-11-15",
-   "views": 1205
-  },
-  {
-   "date": "2026-11-16",
-   "views": 970
-  },
-  {
-   "date": "2026-11-17",
-   "views": 1004
-  },
-  {
-   "date": "2026-11-18",
-   "views": 994
-  },
-  {
-   "date": "2026-11-19",
-   "views": 971
-  },
-  {
-   "date": "2026-11-20",
-   "views": 1007
-  },
-  {
-   "date": "2026-11-21",
-   "views": 5032
-  },
-  {
-   "date": "2026-11-22",
-   "views": 1419
-  },
-  {
-   "date": "2026-11-23",
-   "views": 1007
-  },
-  {
-   "date": "2026-11-24",
-   "views": 935
-  },
-  {
-   "date": "2026-11-25",
-   "views": 966
-  },
-  {
-   "date": "2026-11-26",
-   "views": 1105
-  },
-  {
-   "date": "2026-11-27",
-   "views": 1174
-  },
-  {
-   "date": "2026-11-28",
-   "views": 1182
-  },
-  {
-   "date": "2026-11-29",
-   "views": 1088
-  },
-  {
-   "date": "2026-11-30",
-   "views": 1013
-  },
-  {
-   "date": "2026-12-01",
-   "views": 961
-  },
-  {
-   "date": "2026-12-02",
-   "views": 1022
-  },
-  {
-   "date": "2026-12-03",
-   "views": 1001
-  },
-  {
-   "date": "2026-12-04",
-   "views": 1041
-  },
-  {
-   "date": "2026-12-05",
-   "views": 1063
-  },
-  {
-   "date": "2026-12-06",
-   "views": 1046
-  },
-  {
-   "date": "2026-12-07",
-   "views": 876
-  },
-  {
-   "date": "2026-12-08",
-   "views": 862
-  },
-  {
-   "date": "2026-12-09",
    "views": 948
   },
   {
+   "date": "2026-11-08",
+   "views": 1153
+  },
+  {
+   "date": "2026-11-09",
+   "views": 465
+  },
+  {
+   "date": "2026-11-10",
+   "views": 399
+  },
+  {
+   "date": "2026-11-11",
+   "views": 943
+  },
+  {
+   "date": "2026-11-12",
+   "views": 484
+  },
+  {
+   "date": "2026-11-13",
+   "views": 1177
+  },
+  {
+   "date": "2026-11-14",
+   "views": 3245
+  },
+  {
+   "date": "2026-11-15",
+   "views": 1857
+  },
+  {
+   "date": "2026-11-16",
+   "views": 1068
+  },
+  {
+   "date": "2026-11-17",
+   "views": 1229
+  },
+  {
+   "date": "2026-11-18",
+   "views": 965
+  },
+  {
+   "date": "2026-11-19",
+   "views": 852
+  },
+  {
+   "date": "2026-11-20",
+   "views": 458
+  },
+  {
+   "date": "2026-11-21",
+   "views": 691
+  },
+  {
+   "date": "2026-11-22",
+   "views": 462
+  },
+  {
+   "date": "2026-11-23",
+   "views": 612
+  },
+  {
+   "date": "2026-11-24",
+   "views": 359
+  },
+  {
+   "date": "2026-11-25",
+   "views": 554
+  },
+  {
+   "date": "2026-11-26",
+   "views": 445
+  },
+  {
+   "date": "2026-11-27",
+   "views": 372
+  },
+  {
+   "date": "2026-11-28",
+   "views": 512
+  },
+  {
+   "date": "2026-11-29",
+   "views": 697
+  },
+  {
+   "date": "2026-11-30",
+   "views": 417
+  },
+  {
+   "date": "2026-12-01",
+   "views": 428
+  },
+  {
+   "date": "2026-12-02",
+   "views": 330
+  },
+  {
+   "date": "2026-12-03",
+   "views": 343
+  },
+  {
+   "date": "2026-12-04",
+   "views": 336
+  },
+  {
+   "date": "2026-12-05",
+   "views": 405
+  },
+  {
+   "date": "2026-12-06",
+   "views": 323
+  },
+  {
+   "date": "2026-12-07",
+   "views": 325
+  },
+  {
+   "date": "2026-12-08",
+   "views": 426
+  },
+  {
+   "date": "2026-12-09",
+   "views": 1749
+  },
+  {
    "date": "2026-12-10",
-   "views": 192046
+   "views": 2548
   },
   {
    "date": "2026-12-11",
-   "views": 393476
+   "views": 1820
   },
   {
    "date": "2026-12-12",
-   "views": 101258
+   "views": 1093
+  },
+  {
+   "date": "2026-12-13",
+   "views": 150053
   }
  ],
- "wikipedia_title": "Don_McLean",
+ "wikipedia_title": "Deen_Castronovo",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

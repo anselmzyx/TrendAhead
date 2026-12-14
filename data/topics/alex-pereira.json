@@ -1,198 +1,197 @@
 {
- "title": "Lennox Lewis",
- "slug": "lennox-lewis",
- "score": 46,
+ "title": "Alex Pereira",
+ "slug": "alex-pereira",
+ "score": 40,
  "status": "Breaking out",
- "change_percent": 762,
- "growth_ratio": 8.62,
- "recent_avg": 24442,
- "baseline_avg": 2834,
- "explanation": "Attention is 8.6\u00d7 its 30-day baseline.",
+ "change_percent": 859,
+ "growth_ratio": 9.59,
+ "recent_avg": 32265,
+ "baseline_avg": 3364,
+ "explanation": "Attention is 9.6\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 21608,
- "latest": 50987,
+ "abs_change": 28901,
+ "latest": 82706,
  "components": {
-  "acceleration": 0.551,
+  "acceleration": 0.578,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.694,
-  "spike_quality": 0.747
+  "volume": 0.754,
+  "spike_quality": 0.658
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 24,442 views/day over the last 3 days (30-day baseline: 2,834)."
+  "Averaging 32,265 views/day over the last 3 days (30-day baseline: 3,364)."
  ],
  "history": [
   {
-   "date": "2026-11-03",
-   "views": 3675
-  },
-  {
    "date": "2026-11-04",
-   "views": 3628
+   "views": 1612
   },
   {
    "date": "2026-11-05",
-   "views": 3772
+   "views": 1670
   },
   {
    "date": "2026-11-06",
-   "views": 3692
+   "views": 1851
   },
   {
    "date": "2026-11-07",
-   "views": 4119
+   "views": 2068
   },
   {
    "date": "2026-11-08",
-   "views": 3719
+   "views": 2771
   },
   {
    "date": "2026-11-09",
-   "views": 3374
+   "views": 2803
   },
   {
    "date": "2026-11-10",
-   "views": 3239
+   "views": 2772
   },
   {
    "date": "2026-11-11",
-   "views": 3434
+   "views": 2858
   },
   {
    "date": "2026-11-12",
-   "views": 2989
+   "views": 2747
   },
   {
    "date": "2026-11-13",
-   "views": 2937
+   "views": 3683
   },
   {
    "date": "2026-11-14",
-   "views": 3461
+   "views": 4713
   },
   {
    "date": "2026-11-15",
-   "views": 3379
+   "views": 10614
   },
   {
    "date": "2026-11-16",
-   "views": 2859
+   "views": 3847
   },
   {
    "date": "2026-11-17",
-   "views": 2955
+   "views": 2783
   },
   {
    "date": "2026-11-18",
-   "views": 2688
+   "views": 2252
   },
   {
    "date": "2026-11-19",
-   "views": 2421
+   "views": 1846
   },
   {
    "date": "2026-11-20",
-   "views": 2418
+   "views": 1897
   },
   {
    "date": "2026-11-21",
-   "views": 2725
+   "views": 3442
   },
   {
    "date": "2026-11-22",
-   "views": 2638
+   "views": 3662
   },
   {
    "date": "2026-11-23",
-   "views": 2527
+   "views": 2314
   },
   {
    "date": "2026-11-24",
-   "views": 2270
+   "views": 2196
   },
   {
    "date": "2026-11-25",
-   "views": 2457
+   "views": 2153
   },
   {
    "date": "2026-11-26",
-   "views": 2499
+   "views": 2079
   },
   {
    "date": "2026-11-27",
-   "views": 2595
+   "views": 2170
   },
   {
    "date": "2026-11-28",
-   "views": 3015
+   "views": 2648
   },
   {
    "date": "2026-11-29",
-   "views": 2828
+   "views": 2905
   },
   {
    "date": "2026-11-30",
-   "views": 2372
+   "views": 2514
   },
   {
    "date": "2026-12-01",
-   "views": 2329
+   "views": 2579
   },
   {
    "date": "2026-12-02",
-   "views": 2258
+   "views": 2661
   },
   {
    "date": "2026-12-03",
-   "views": 2220
+   "views": 2340
   },
   {
    "date": "2026-12-04",
-   "views": 2164
+   "views": 2368
   },
   {
    "date": "2026-12-05",
-   "views": 2378
+   "views": 4601
   },
   {
    "date": "2026-12-06",
-   "views": 2580
+   "views": 6295
   },
   {
    "date": "2026-12-07",
-   "views": 5076
+   "views": 3817
   },
   {
    "date": "2026-12-08",
-   "views": 3182
+   "views": 4213
   },
   {
    "date": "2026-12-09",
-   "views": 4139
+   "views": 4037
   },
   {
    "date": "2026-12-10",
-   "views": 5176
+   "views": 4678
   },
   {
    "date": "2026-12-11",
-   "views": 17163
+   "views": 4890
   },
   {
    "date": "2026-12-12",
-   "views": 50987
+   "views": 9199
+  },
+  {
+   "date": "2026-12-13",
+   "views": 82706
   }
  ],
- "wikipedia_title": "Lennox_Lewis",
+ "wikipedia_title": "Alex_Pereira",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

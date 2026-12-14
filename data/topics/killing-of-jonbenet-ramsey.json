@@ -1,38 +1,34 @@
 {
  "title": "Killing of JonBen\u00e9t Ramsey",
  "slug": "killing-of-jonbenet-ramsey",
- "score": 65,
+ "score": 73,
  "status": "Building",
- "change_percent": 1254,
- "growth_ratio": 13.54,
- "recent_avg": 209433,
- "baseline_avg": 15466,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "change_percent": 1247,
+ "growth_ratio": 13.47,
+ "recent_avg": 264747,
+ "baseline_avg": 19658,
+ "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 193967,
- "latest": 262032,
+ "abs_change": 245089,
+ "latest": 305916,
  "components": {
-  "acceleration": 0.666,
-  "anomaly": 1.0,
-  "persistence": 0.6,
+  "acceleration": 0.665,
+  "anomaly": 0.955,
+  "persistence": 0.8,
   "momentum": 1.0,
   "volume": 1.0,
-  "spike_quality": 0.86
+  "spike_quality": 0.901
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 209,433 views/day over the last 3 days (30-day baseline: 15,466)."
+  "Averaging 264,747 views/day over the last 3 days (30-day baseline: 19,658)."
  ],
  "history": [
-  {
-   "date": "2026-11-03",
-   "views": 11589
-  },
   {
    "date": "2026-11-04",
    "views": 8023
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-12",
    "views": 262032
+  },
+  {
+   "date": "2026-12-13",
+   "views": 305916
   }
  ],
  "wikipedia_title": "Killing_of_JonBen\u00e9t_Ramsey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

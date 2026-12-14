@@ -1,38 +1,34 @@
 {
  "title": "Ujjwal Nikam",
  "slug": "ujjwal-nikam",
- "score": 57,
- "status": "Breaking out",
- "change_percent": 4055,
- "growth_ratio": 41.57,
- "recent_avg": 28792,
- "baseline_avg": 693,
- "explanation": "Attention is 42\u00d7 its 30-day baseline.",
+ "score": 75,
+ "status": "Building",
+ "change_percent": 5920,
+ "growth_ratio": 60.16,
+ "recent_avg": 46471,
+ "baseline_avg": 772,
+ "explanation": "Attention is 60\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 28099,
- "latest": 51265,
+ "abs_change": 45699,
+ "latest": 56085,
  "components": {
-  "acceleration": 0.953,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.73,
-  "spike_quality": 0.743
+  "volume": 0.834,
+  "spike_quality": 0.855
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 28,792 views/day over the last 3 days (30-day baseline: 693)."
+  "Averaging 46,471 views/day over the last 3 days (30-day baseline: 772)."
  ],
  "history": [
-  {
-   "date": "2026-11-03",
-   "views": 1349
-  },
   {
    "date": "2026-11-04",
    "views": 1223
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-12",
    "views": 51265
+  },
+  {
+   "date": "2026-12-13",
+   "views": 56085
   }
  ],
  "wikipedia_title": "Ujjwal_Nikam",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

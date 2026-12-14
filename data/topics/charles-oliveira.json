@@ -1,198 +1,197 @@
 {
- "title": "Patsy Ramsey",
- "slug": "patsy-ramsey",
- "score": 72,
- "status": "Building",
- "change_percent": 2453,
- "growth_ratio": 25.53,
- "recent_avg": 65410,
- "baseline_avg": 2562,
- "explanation": "Attention is 26\u00d7 its 30-day baseline.",
+ "title": "Charles Oliveira",
+ "slug": "charles-oliveira",
+ "score": 56,
+ "status": "Breaking out",
+ "change_percent": 1298,
+ "growth_ratio": 13.98,
+ "recent_avg": 28860,
+ "baseline_avg": 2064,
+ "explanation": "Attention is 14\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 62848,
- "latest": 86513,
+ "abs_change": 26796,
+ "latest": 68881,
  "components": {
-  "acceleration": 0.828,
+  "acceleration": 0.674,
   "anomaly": 1.0,
-  "persistence": 0.8,
+  "persistence": 0.92,
   "momentum": 1.0,
-  "volume": 0.908,
-  "spike_quality": 0.841
+  "volume": 0.73,
+  "spike_quality": 0.691
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 65,410 views/day over the last 3 days (30-day baseline: 2,562)."
+  "Averaging 28,860 views/day over the last 3 days (30-day baseline: 2,064)."
  ],
  "history": [
   {
-   "date": "2026-11-03",
-   "views": 1960
-  },
-  {
    "date": "2026-11-04",
-   "views": 1340
+   "views": 1240
   },
   {
    "date": "2026-11-05",
-   "views": 1772
+   "views": 1219
   },
   {
    "date": "2026-11-06",
-   "views": 5451
+   "views": 1199
   },
   {
    "date": "2026-11-07",
-   "views": 17963
+   "views": 1195
   },
   {
    "date": "2026-11-08",
-   "views": 6939
+   "views": 1212
   },
   {
    "date": "2026-11-09",
-   "views": 4686
+   "views": 1066
   },
   {
    "date": "2026-11-10",
-   "views": 2880
+   "views": 1077
   },
   {
    "date": "2026-11-11",
-   "views": 3682
+   "views": 1345
   },
   {
    "date": "2026-11-12",
-   "views": 2797
+   "views": 1529
   },
   {
    "date": "2026-11-13",
-   "views": 2352
+   "views": 1581
   },
   {
    "date": "2026-11-14",
-   "views": 1948
+   "views": 2286
   },
   {
    "date": "2026-11-15",
-   "views": 2346
+   "views": 4314
   },
   {
    "date": "2026-11-16",
-   "views": 2002
+   "views": 1863
   },
   {
    "date": "2026-11-17",
-   "views": 1605
+   "views": 1700
   },
   {
    "date": "2026-11-18",
-   "views": 1432
+   "views": 1503
   },
   {
    "date": "2026-11-19",
-   "views": 1061
+   "views": 1270
   },
   {
    "date": "2026-11-20",
-   "views": 973
+   "views": 1104
   },
   {
    "date": "2026-11-21",
-   "views": 1103
+   "views": 1767
   },
   {
    "date": "2026-11-22",
-   "views": 1275
+   "views": 1693
   },
   {
    "date": "2026-11-23",
-   "views": 1303
+   "views": 1495
   },
   {
    "date": "2026-11-24",
-   "views": 10005
+   "views": 1316
   },
   {
    "date": "2026-11-25",
-   "views": 7984
+   "views": 1631
   },
   {
    "date": "2026-11-26",
-   "views": 3093
+   "views": 1569
   },
   {
    "date": "2026-11-27",
-   "views": 2288
+   "views": 1493
   },
   {
    "date": "2026-11-28",
-   "views": 2012
+   "views": 1612
   },
   {
    "date": "2026-11-29",
-   "views": 1987
+   "views": 2157
   },
   {
    "date": "2026-11-30",
-   "views": 2228
+   "views": 1857
   },
   {
    "date": "2026-12-01",
-   "views": 1851
+   "views": 1565
   },
   {
    "date": "2026-12-02",
-   "views": 1675
+   "views": 1478
   },
   {
    "date": "2026-12-03",
-   "views": 1670
+   "views": 1464
   },
   {
    "date": "2026-12-04",
-   "views": 1549
+   "views": 1490
   },
   {
    "date": "2026-12-05",
-   "views": 1886
+   "views": 2464
   },
   {
    "date": "2026-12-06",
-   "views": 1934
+   "views": 2605
   },
   {
    "date": "2026-12-07",
-   "views": 2216
+   "views": 3604
   },
   {
    "date": "2026-12-08",
-   "views": 3384
+   "views": 3674
   },
   {
    "date": "2026-12-09",
-   "views": 4328
+   "views": 4307
   },
   {
    "date": "2026-12-10",
-   "views": 37502
+   "views": 4187
   },
   {
    "date": "2026-12-11",
-   "views": 72214
+   "views": 6005
   },
   {
    "date": "2026-12-12",
-   "views": 86513
+   "views": 11695
+  },
+  {
+   "date": "2026-12-13",
+   "views": 68881
   }
  ],
- "wikipedia_title": "Patsy_Ramsey",
+ "wikipedia_title": "Charles_Oliveira",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }

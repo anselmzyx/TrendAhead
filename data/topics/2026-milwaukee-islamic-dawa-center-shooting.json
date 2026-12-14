@@ -1,37 +1,33 @@
 {
  "title": "2026 Milwaukee Islamic Dawa Center shooting",
  "slug": "2026-milwaukee-islamic-dawa-center-shooting",
- "score": 40,
+ "score": 51,
  "status": "Breaking out",
  "change_percent": null,
- "growth_ratio": 275.24,
- "recent_avg": 27524,
+ "growth_ratio": 516.71,
+ "recent_avg": 51671,
  "baseline_avg": 0,
- "explanation": "Attention is 275\u00d7 its 30-day baseline.",
+ "explanation": "Attention is 517\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 27524,
- "latest": 79982,
+ "abs_change": 51671,
+ "latest": 72442,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.72,
-  "spike_quality": 0.518
+  "persistence": 0.52,
+  "momentum": 0.743,
+  "volume": 0.857,
+  "spike_quality": 0.735
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 27,524 views/day over the last 3 days (30-day baseline: 0)."
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 51,671 views/day over the last 3 days (30-day baseline: 0)."
  ],
  "history": [
-  {
-   "date": "2026-11-03",
-   "views": 0
-  },
   {
    "date": "2026-11-04",
    "views": 0
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-12",
    "views": 79982
+  },
+  {
+   "date": "2026-12-13",
+   "views": 72442
   }
  ],
  "wikipedia_title": "2026_Milwaukee_Islamic_Dawa_Center_shooting",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-12",
- "generated_at_utc": "2026-12-13T20:16:28+00:00"
+ "data_through": "2026-12-13",
+ "generated_at_utc": "2026-12-14T23:16:22+00:00"
 }
