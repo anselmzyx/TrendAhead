@@ -1,198 +1,197 @@
 {
- "title": "Anthony Joshua",
- "slug": "anthony-joshua",
- "score": 25,
+ "title": "Dick Van Dyke",
+ "slug": "dick-van-dyke",
+ "score": 24,
  "status": "Peaked / fading",
- "change_percent": 2082,
- "growth_ratio": 21.82,
- "recent_avg": 205543,
- "baseline_avg": 9421,
- "explanation": "Attention surged to 22\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 783,
+ "growth_ratio": 8.83,
+ "recent_avg": 100440,
+ "baseline_avg": 11373,
+ "explanation": "Attention surged to 8.8\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 196122,
- "latest": 66513,
+ "abs_change": 89067,
+ "latest": 51029,
  "components": {
-  "acceleration": 0.788,
+  "acceleration": 0.557,
   "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 0.291,
+  "persistence": 0.44,
+  "momentum": 0.302,
   "volume": 1.0,
-  "spike_quality": 0.319
+  "spike_quality": 0.558
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 205,543 views/day over the last 3 days (30-day baseline: 9,421)."
+  "Averaging 100,440 views/day over the last 3 days (30-day baseline: 11,373)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 3006
-  },
-  {
-   "date": "2026-11-05",
-   "views": 2626
-  },
-  {
    "date": "2026-11-06",
-   "views": 2674
+   "views": 6763
   },
   {
    "date": "2026-11-07",
-   "views": 3087
+   "views": 7669
   },
   {
    "date": "2026-11-08",
-   "views": 2864
+   "views": 8003
   },
   {
    "date": "2026-11-09",
-   "views": 2753
+   "views": 7721
   },
   {
    "date": "2026-11-10",
-   "views": 4107
+   "views": 6637
   },
   {
    "date": "2026-11-11",
-   "views": 3821
+   "views": 6649
   },
   {
    "date": "2026-11-12",
-   "views": 3314
+   "views": 7561
   },
   {
    "date": "2026-11-13",
-   "views": 3697
+   "views": 6932
   },
   {
    "date": "2026-11-14",
-   "views": 3993
+   "views": 7952
   },
   {
    "date": "2026-11-15",
-   "views": 4095
+   "views": 8408
   },
   {
    "date": "2026-11-16",
-   "views": 3321
+   "views": 8051
   },
   {
    "date": "2026-11-17",
-   "views": 3910
+   "views": 6192
   },
   {
    "date": "2026-11-18",
-   "views": 5002
+   "views": 6394
   },
   {
    "date": "2026-11-19",
-   "views": 8699
+   "views": 7011
   },
   {
    "date": "2026-11-20",
-   "views": 4999
+   "views": 6208
   },
   {
    "date": "2026-11-21",
-   "views": 4225
+   "views": 7414
   },
   {
    "date": "2026-11-22",
-   "views": 3689
+   "views": 8920
   },
   {
    "date": "2026-11-23",
-   "views": 5329
+   "views": 6780
   },
   {
    "date": "2026-11-24",
-   "views": 4174
+   "views": 5917
   },
   {
    "date": "2026-11-25",
-   "views": 4328
+   "views": 5974
   },
   {
    "date": "2026-11-26",
-   "views": 6859
+   "views": 7296
   },
   {
    "date": "2026-11-27",
-   "views": 6398
+   "views": 36068
   },
   {
    "date": "2026-11-28",
-   "views": 6552
+   "views": 22987
   },
   {
    "date": "2026-11-29",
-   "views": 6654
+   "views": 22353
   },
   {
    "date": "2026-11-30",
-   "views": 5984
+   "views": 14268
   },
   {
    "date": "2026-12-01",
-   "views": 7497
+   "views": 21584
   },
   {
    "date": "2026-12-02",
-   "views": 6507
+   "views": 16949
   },
   {
    "date": "2026-12-03",
-   "views": 6190
+   "views": 13011
   },
   {
    "date": "2026-12-04",
-   "views": 6996
+   "views": 11457
   },
   {
    "date": "2026-12-05",
-   "views": 7728
+   "views": 12330
   },
   {
    "date": "2026-12-06",
-   "views": 8958
+   "views": 11624
   },
   {
    "date": "2026-12-07",
-   "views": 11852
+   "views": 8686
   },
   {
    "date": "2026-12-08",
-   "views": 22833
+   "views": 7756
   },
   {
    "date": "2026-12-09",
-   "views": 43064
+   "views": 8243
   },
   {
    "date": "2026-12-10",
-   "views": 61975
+   "views": 8645
   },
   {
    "date": "2026-12-11",
-   "views": 109759
+   "views": 9386
   },
   {
    "date": "2026-12-12",
-   "views": 440358
+   "views": 16392
   },
   {
    "date": "2026-12-13",
-   "views": 66513
+   "views": 130299
+  },
+  {
+   "date": "2026-12-14",
+   "views": 119991
+  },
+  {
+   "date": "2026-12-15",
+   "views": 51029
   }
  ],
- "wikipedia_title": "Anthony_Joshua",
+ "wikipedia_title": "Dick_Van_Dyke",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

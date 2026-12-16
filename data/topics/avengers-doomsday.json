@@ -1,197 +1,198 @@
 {
- "title": "Charles Oliveira",
- "slug": "charles-oliveira",
- "score": 56,
- "status": "Breaking out",
- "change_percent": 1298,
- "growth_ratio": 13.98,
- "recent_avg": 28860,
- "baseline_avg": 2064,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "title": "Avengers: Doomsday",
+ "slug": "avengers-doomsday",
+ "score": 63,
+ "status": "Building",
+ "change_percent": 328,
+ "growth_ratio": 4.28,
+ "recent_avg": 307579,
+ "baseline_avg": 71813,
+ "explanation": "Attention is 4.3\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 26796,
- "latest": 68881,
+ "abs_change": 235766,
+ "latest": 595017,
  "components": {
-  "acceleration": 0.674,
-  "anomaly": 1.0,
+  "acceleration": 0.372,
+  "anomaly": 0.908,
   "persistence": 0.92,
   "momentum": 1.0,
-  "volume": 0.73,
-  "spike_quality": 0.691
+  "volume": 1.0,
+  "spike_quality": 0.83
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 28,860 views/day over the last 3 days (30-day baseline: 2,064)."
+  "Averaging 307,579 views/day over the last 3 days (30-day baseline: 71,813)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 1240
-  },
-  {
-   "date": "2026-11-05",
-   "views": 1219
-  },
-  {
    "date": "2026-11-06",
-   "views": 1199
+   "views": 23622
   },
   {
    "date": "2026-11-07",
-   "views": 1195
+   "views": 23631
   },
   {
    "date": "2026-11-08",
-   "views": 1212
+   "views": 24482
   },
   {
    "date": "2026-11-09",
-   "views": 1066
+   "views": 24834
   },
   {
    "date": "2026-11-10",
-   "views": 1077
+   "views": 23643
   },
   {
    "date": "2026-11-11",
-   "views": 1345
+   "views": 57477
   },
   {
    "date": "2026-11-12",
-   "views": 1529
+   "views": 50281
   },
   {
    "date": "2026-11-13",
-   "views": 1581
+   "views": 49416
   },
   {
    "date": "2026-11-14",
-   "views": 2286
+   "views": 49288
   },
   {
    "date": "2026-11-15",
-   "views": 4314
+   "views": 48794
   },
   {
    "date": "2026-11-16",
-   "views": 1863
+   "views": 49525
   },
   {
    "date": "2026-11-17",
-   "views": 1700
+   "views": 49748
   },
   {
    "date": "2026-11-18",
-   "views": 1503
+   "views": 50378
   },
   {
    "date": "2026-11-19",
-   "views": 1270
+   "views": 44516
   },
   {
    "date": "2026-11-20",
-   "views": 1104
+   "views": 38820
   },
   {
    "date": "2026-11-21",
-   "views": 1767
+   "views": 36675
   },
   {
    "date": "2026-11-22",
-   "views": 1693
+   "views": 38467
   },
   {
    "date": "2026-11-23",
-   "views": 1495
+   "views": 116097
   },
   {
    "date": "2026-11-24",
-   "views": 1316
+   "views": 120242
   },
   {
    "date": "2026-11-25",
-   "views": 1631
+   "views": 81398
   },
   {
    "date": "2026-11-26",
-   "views": 1569
+   "views": 75914
   },
   {
    "date": "2026-11-27",
-   "views": 1493
+   "views": 69457
   },
   {
    "date": "2026-11-28",
-   "views": 1612
+   "views": 64358
   },
   {
    "date": "2026-11-29",
-   "views": 2157
+   "views": 60593
   },
   {
    "date": "2026-11-30",
-   "views": 1857
+   "views": 57371
   },
   {
    "date": "2026-12-01",
-   "views": 1565
+   "views": 56799
   },
   {
    "date": "2026-12-02",
-   "views": 1478
+   "views": 61164
   },
   {
    "date": "2026-12-03",
-   "views": 1464
+   "views": 66955
   },
   {
    "date": "2026-12-04",
-   "views": 1490
+   "views": 79604
   },
   {
    "date": "2026-12-05",
-   "views": 2464
+   "views": 74533
   },
   {
    "date": "2026-12-06",
-   "views": 2605
+   "views": 76872
   },
   {
    "date": "2026-12-07",
-   "views": 3604
+   "views": 85396
   },
   {
    "date": "2026-12-08",
-   "views": 3674
+   "views": 105352
   },
   {
    "date": "2026-12-09",
-   "views": 4307
+   "views": 102535
   },
   {
    "date": "2026-12-10",
-   "views": 4187
+   "views": 112083
   },
   {
    "date": "2026-12-11",
-   "views": 6005
+   "views": 116995
   },
   {
    "date": "2026-12-12",
-   "views": 11695
+   "views": 115046
   },
   {
    "date": "2026-12-13",
-   "views": 68881
+   "views": 134678
+  },
+  {
+   "date": "2026-12-14",
+   "views": 193043
+  },
+  {
+   "date": "2026-12-15",
+   "views": 595017
   }
  ],
- "wikipedia_title": "Charles_Oliveira",
+ "wikipedia_title": "Avengers:_Doomsday",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "2026 Milwaukee Islamic Dawa Center shooting",
- "slug": "2026-milwaukee-islamic-dawa-center-shooting",
- "score": 51,
+ "title": "Raoni Metuktire",
+ "slug": "raoni-metuktire",
+ "score": 44,
  "status": "Breaking out",
- "change_percent": null,
- "growth_ratio": 516.71,
- "recent_avg": 51671,
- "baseline_avg": 0,
- "explanation": "Attention is 517\u00d7 its 30-day baseline.",
+ "change_percent": 29567,
+ "growth_ratio": 296.2,
+ "recent_avg": 31447,
+ "baseline_avg": 106,
+ "explanation": "Attention is 296\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 51671,
- "latest": 72442,
+ "abs_change": 31341,
+ "latest": 85061,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.743,
-  "volume": 0.857,
-  "spike_quality": 0.735
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.749,
+  "spike_quality": 0.559
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 51,671 views/day over the last 3 days (30-day baseline: 0)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 31,447 views/day over the last 3 days (30-day baseline: 106)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 0
-  },
-  {
-   "date": "2026-11-05",
-   "views": 0
-  },
-  {
    "date": "2026-11-06",
-   "views": 0
+   "views": 37
   },
   {
    "date": "2026-11-07",
-   "views": 0
+   "views": 51
   },
   {
    "date": "2026-11-08",
-   "views": 0
+   "views": 58
   },
   {
    "date": "2026-11-09",
-   "views": 0
+   "views": 64
   },
   {
    "date": "2026-11-10",
-   "views": 0
+   "views": 45
   },
   {
    "date": "2026-11-11",
-   "views": 0
+   "views": 72
   },
   {
    "date": "2026-11-12",
-   "views": 0
+   "views": 80
   },
   {
    "date": "2026-11-13",
-   "views": 0
+   "views": 86
   },
   {
    "date": "2026-11-14",
-   "views": 0
+   "views": 66
   },
   {
    "date": "2026-11-15",
-   "views": 0
+   "views": 54
   },
   {
    "date": "2026-11-16",
-   "views": 0
+   "views": 61
   },
   {
    "date": "2026-11-17",
-   "views": 0
+   "views": 49
   },
   {
    "date": "2026-11-18",
-   "views": 0
+   "views": 98
   },
   {
    "date": "2026-11-19",
-   "views": 0
+   "views": 217
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 691
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 320
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 121
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 111
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 99
   },
   {
    "date": "2026-11-25",
-   "views": 0
+   "views": 78
   },
   {
    "date": "2026-11-26",
-   "views": 0
+   "views": 78
   },
   {
    "date": "2026-11-27",
-   "views": 0
+   "views": 57
   },
   {
    "date": "2026-11-28",
-   "views": 0
+   "views": 80
   },
   {
    "date": "2026-11-29",
-   "views": 0
+   "views": 77
   },
   {
    "date": "2026-11-30",
-   "views": 0
+   "views": 103
   },
   {
    "date": "2026-12-01",
-   "views": 0
+   "views": 87
   },
   {
    "date": "2026-12-02",
-   "views": 0
+   "views": 65
   },
   {
    "date": "2026-12-03",
-   "views": 0
+   "views": 71
   },
   {
    "date": "2026-12-04",
-   "views": 0
+   "views": 82
   },
   {
    "date": "2026-12-05",
-   "views": 0
+   "views": 50
   },
   {
    "date": "2026-12-06",
-   "views": 0
+   "views": 66
   },
   {
    "date": "2026-12-07",
-   "views": 0
+   "views": 52
   },
   {
    "date": "2026-12-08",
-   "views": 0
+   "views": 50
   },
   {
    "date": "2026-12-09",
-   "views": 0
+   "views": 55
   },
   {
    "date": "2026-12-10",
-   "views": 0
+   "views": 61
   },
   {
    "date": "2026-12-11",
-   "views": 2589
+   "views": 54
   },
   {
    "date": "2026-12-12",
-   "views": 79982
+   "views": 46
   },
   {
    "date": "2026-12-13",
-   "views": 72442
+   "views": 47
+  },
+  {
+   "date": "2026-12-14",
+   "views": 9232
+  },
+  {
+   "date": "2026-12-15",
+   "views": 85061
   }
  ],
- "wikipedia_title": "2026_Milwaukee_Islamic_Dawa_Center_shooting",
+ "wikipedia_title": "Raoni_Metuktire",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

@@ -1,197 +1,198 @@
 {
- "title": "Alex Pereira",
- "slug": "alex-pereira",
- "score": 40,
+ "title": "Sandy Hook Elementary School shooting",
+ "slug": "sandy-hook-elementary-school-shooting",
+ "score": 37,
  "status": "Breaking out",
- "change_percent": 859,
- "growth_ratio": 9.59,
- "recent_avg": 32265,
- "baseline_avg": 3364,
- "explanation": "Attention is 9.6\u00d7 its 30-day baseline.",
+ "change_percent": 311,
+ "growth_ratio": 4.11,
+ "recent_avg": 22117,
+ "baseline_avg": 5384,
+ "explanation": "Attention is 4.1\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 28901,
- "latest": 82706,
+ "abs_change": 16733,
+ "latest": 38316,
  "components": {
-  "acceleration": 0.578,
+  "acceleration": 0.361,
   "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.754,
-  "spike_quality": 0.658
+  "momentum": 0.933,
+  "volume": 0.672,
+  "spike_quality": 0.836
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 32,265 views/day over the last 3 days (30-day baseline: 3,364)."
+  "Averaging 22,117 views/day over the last 3 days (30-day baseline: 5,384)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 1612
-  },
-  {
-   "date": "2026-11-05",
-   "views": 1670
-  },
-  {
    "date": "2026-11-06",
-   "views": 1851
+   "views": 4832
   },
   {
    "date": "2026-11-07",
-   "views": 2068
+   "views": 4739
   },
   {
    "date": "2026-11-08",
-   "views": 2771
+   "views": 4931
   },
   {
    "date": "2026-11-09",
-   "views": 2803
+   "views": 4430
   },
   {
    "date": "2026-11-10",
-   "views": 2772
+   "views": 4936
   },
   {
    "date": "2026-11-11",
-   "views": 2858
+   "views": 5090
   },
   {
    "date": "2026-11-12",
-   "views": 2747
+   "views": 4648
   },
   {
    "date": "2026-11-13",
-   "views": 3683
+   "views": 4629
   },
   {
    "date": "2026-11-14",
-   "views": 4713
+   "views": 3924
   },
   {
    "date": "2026-11-15",
-   "views": 10614
+   "views": 4125
   },
   {
    "date": "2026-11-16",
-   "views": 3847
+   "views": 4463
   },
   {
    "date": "2026-11-17",
-   "views": 2783
+   "views": 4781
   },
   {
    "date": "2026-11-18",
-   "views": 2252
+   "views": 4357
   },
   {
    "date": "2026-11-19",
-   "views": 1846
+   "views": 3805
   },
   {
    "date": "2026-11-20",
-   "views": 1897
+   "views": 3951
   },
   {
    "date": "2026-11-21",
-   "views": 3442
+   "views": 3887
   },
   {
    "date": "2026-11-22",
-   "views": 3662
+   "views": 3912
   },
   {
    "date": "2026-11-23",
-   "views": 2314
+   "views": 4224
   },
   {
    "date": "2026-11-24",
-   "views": 2196
+   "views": 4116
   },
   {
    "date": "2026-11-25",
-   "views": 2153
+   "views": 4656
   },
   {
    "date": "2026-11-26",
-   "views": 2079
+   "views": 3942
   },
   {
    "date": "2026-11-27",
-   "views": 2170
+   "views": 4829
   },
   {
    "date": "2026-11-28",
-   "views": 2648
+   "views": 5266
   },
   {
    "date": "2026-11-29",
-   "views": 2905
+   "views": 5707
   },
   {
    "date": "2026-11-30",
-   "views": 2514
+   "views": 5835
   },
   {
    "date": "2026-12-01",
-   "views": 2579
+   "views": 8622
   },
   {
    "date": "2026-12-02",
-   "views": 2661
+   "views": 10428
   },
   {
    "date": "2026-12-03",
-   "views": 2340
+   "views": 8210
   },
   {
    "date": "2026-12-04",
-   "views": 2368
+   "views": 6432
   },
   {
    "date": "2026-12-05",
-   "views": 4601
+   "views": 6404
   },
   {
    "date": "2026-12-06",
-   "views": 6295
+   "views": 6394
   },
   {
    "date": "2026-12-07",
-   "views": 3817
+   "views": 5383
   },
   {
    "date": "2026-12-08",
-   "views": 4213
+   "views": 5246
   },
   {
    "date": "2026-12-09",
-   "views": 4037
+   "views": 5589
   },
   {
    "date": "2026-12-10",
-   "views": 4678
+   "views": 5721
   },
   {
    "date": "2026-12-11",
-   "views": 4890
+   "views": 5780
   },
   {
    "date": "2026-12-12",
-   "views": 9199
+   "views": 6897
   },
   {
    "date": "2026-12-13",
-   "views": 82706
+   "views": 6264
+  },
+  {
+   "date": "2026-12-14",
+   "views": 21771
+  },
+  {
+   "date": "2026-12-15",
+   "views": 38316
   }
  ],
- "wikipedia_title": "Alex_Pereira",
+ "wikipedia_title": "Sandy_Hook_Elementary_School_shooting",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

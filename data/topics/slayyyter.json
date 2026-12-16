@@ -1,198 +1,198 @@
 {
- "title": "Deontay Wilder",
- "slug": "deontay-wilder",
+ "title": "Slayyyter",
+ "slug": "slayyyter",
  "score": 22,
  "status": "Peaked / fading",
- "change_percent": 2390,
- "growth_ratio": 24.89,
- "recent_avg": 91765,
- "baseline_avg": 3686,
- "explanation": "Attention surged to 25\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 788,
+ "growth_ratio": 8.88,
+ "recent_avg": 56670,
+ "baseline_avg": 6379,
+ "explanation": "Attention surged to 8.9\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 88079,
- "latest": 28237,
+ "abs_change": 50291,
+ "latest": 22937,
  "components": {
-  "acceleration": 0.822,
+  "acceleration": 0.558,
   "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 0.279,
-  "volume": 0.981,
-  "spike_quality": 0.241
+  "persistence": 0.76,
+  "momentum": 0.214,
+  "volume": 0.877,
+  "spike_quality": 0.448
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 91,765 views/day over the last 3 days (30-day baseline: 3,686)."
+  "Averaging 56,670 views/day over the last 3 days (30-day baseline: 6,379)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 3684
-  },
-  {
-   "date": "2026-11-05",
-   "views": 3723
-  },
-  {
    "date": "2026-11-06",
-   "views": 2875
+   "views": 3871
   },
   {
    "date": "2026-11-07",
-   "views": 2625
+   "views": 3014
   },
   {
    "date": "2026-11-08",
-   "views": 2145
+   "views": 2792
   },
   {
    "date": "2026-11-09",
-   "views": 1688
+   "views": 2466
   },
   {
    "date": "2026-11-10",
-   "views": 1581
+   "views": 2221
   },
   {
    "date": "2026-11-11",
-   "views": 1615
+   "views": 2231
   },
   {
    "date": "2026-11-12",
-   "views": 1663
+   "views": 2526
   },
   {
    "date": "2026-11-13",
-   "views": 1417
-  },
-  {
-   "date": "2026-11-14",
-   "views": 1526
-  },
-  {
-   "date": "2026-11-15",
-   "views": 1657
-  },
-  {
-   "date": "2026-11-16",
-   "views": 1608
-  },
-  {
-   "date": "2026-11-17",
-   "views": 2157
-  },
-  {
-   "date": "2026-11-18",
-   "views": 2471
-  },
-  {
-   "date": "2026-11-19",
-   "views": 1945
-  },
-  {
-   "date": "2026-11-20",
-   "views": 1882
-  },
-  {
-   "date": "2026-11-21",
-   "views": 1563
-  },
-  {
-   "date": "2026-11-22",
-   "views": 2636
-  },
-  {
-   "date": "2026-11-23",
-   "views": 4145
-  },
-  {
-   "date": "2026-11-24",
-   "views": 3117
-  },
-  {
-   "date": "2026-11-25",
    "views": 2319
   },
   {
+   "date": "2026-11-14",
+   "views": 2127
+  },
+  {
+   "date": "2026-11-15",
+   "views": 2156
+  },
+  {
+   "date": "2026-11-16",
+   "views": 8765
+  },
+  {
+   "date": "2026-11-17",
+   "views": 8747
+  },
+  {
+   "date": "2026-11-18",
+   "views": 4910
+  },
+  {
+   "date": "2026-11-19",
+   "views": 3998
+  },
+  {
+   "date": "2026-11-20",
+   "views": 3416
+  },
+  {
+   "date": "2026-11-21",
+   "views": 2943
+  },
+  {
+   "date": "2026-11-22",
+   "views": 2982
+  },
+  {
+   "date": "2026-11-23",
+   "views": 4059
+  },
+  {
+   "date": "2026-11-24",
+   "views": 4407
+  },
+  {
+   "date": "2026-11-25",
+   "views": 3319
+  },
+  {
    "date": "2026-11-26",
-   "views": 2593
+   "views": 3426
   },
   {
    "date": "2026-11-27",
-   "views": 3471
+   "views": 3075
   },
   {
    "date": "2026-11-28",
-   "views": 4814
+   "views": 2977
   },
   {
    "date": "2026-11-29",
-   "views": 5152
+   "views": 2954
   },
   {
    "date": "2026-11-30",
-   "views": 4560
+   "views": 3755
   },
   {
    "date": "2026-12-01",
-   "views": 4616
+   "views": 4881
   },
   {
    "date": "2026-12-02",
-   "views": 4368
+   "views": 12993
   },
   {
    "date": "2026-12-03",
-   "views": 3890
+   "views": 8323
   },
   {
    "date": "2026-12-04",
-   "views": 3876
+   "views": 14542
   },
   {
    "date": "2026-12-05",
-   "views": 3756
+   "views": 11690
   },
   {
    "date": "2026-12-06",
-   "views": 4891
+   "views": 10586
   },
   {
    "date": "2026-12-07",
-   "views": 4401
+   "views": 8822
   },
   {
    "date": "2026-12-08",
-   "views": 5682
+   "views": 7592
   },
   {
    "date": "2026-12-09",
-   "views": 8908
+   "views": 9246
   },
   {
    "date": "2026-12-10",
-   "views": 13885
+   "views": 9514
   },
   {
    "date": "2026-12-11",
-   "views": 31604
+   "views": 12937
   },
   {
    "date": "2026-12-12",
-   "views": 215453
+   "views": 9913
   },
   {
    "date": "2026-12-13",
-   "views": 28237
+   "views": 93621
+  },
+  {
+   "date": "2026-12-14",
+   "views": 53453
+  },
+  {
+   "date": "2026-12-15",
+   "views": 22937
   }
  ],
- "wikipedia_title": "Deontay_Wilder",
+ "wikipedia_title": "Slayyyter",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

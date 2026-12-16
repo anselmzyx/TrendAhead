@@ -1,198 +1,197 @@
 {
- "title": "Ujjwal Nikam",
- "slug": "ujjwal-nikam",
- "score": 75,
+ "title": "Justin Timberlake",
+ "slug": "justin-timberlake",
+ "score": 46,
  "status": "Building",
- "change_percent": 5920,
- "growth_ratio": 60.16,
- "recent_avg": 46471,
- "baseline_avg": 772,
- "explanation": "Attention is 60\u00d7 its 30-day baseline.",
+ "change_percent": 411,
+ "growth_ratio": 5.11,
+ "recent_avg": 49225,
+ "baseline_avg": 9629,
+ "explanation": "Attention is 5.1\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 45699,
- "latest": 56085,
+ "abs_change": 39596,
+ "latest": 47843,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.834,
-  "spike_quality": 0.855
+  "acceleration": 0.417,
+  "anomaly": 0.419,
+  "persistence": 0.92,
+  "momentum": 0.761,
+  "volume": 0.846,
+  "spike_quality": 0.929
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 46,471 views/day over the last 3 days (30-day baseline: 772)."
+  "Averaging 49,225 views/day over the last 3 days (30-day baseline: 9,629)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 1223
-  },
-  {
-   "date": "2026-11-05",
-   "views": 878
-  },
-  {
    "date": "2026-11-06",
-   "views": 718
+   "views": 5336
   },
   {
    "date": "2026-11-07",
-   "views": 669
+   "views": 5767
   },
   {
    "date": "2026-11-08",
-   "views": 520
+   "views": 6437
   },
   {
    "date": "2026-11-09",
-   "views": 673
+   "views": 19299
   },
   {
    "date": "2026-11-10",
-   "views": 654
+   "views": 9056
   },
   {
    "date": "2026-11-11",
-   "views": 659
+   "views": 5728
   },
   {
    "date": "2026-11-12",
-   "views": 1965
+   "views": 4788
   },
   {
    "date": "2026-11-13",
-   "views": 958
+   "views": 4282
   },
   {
    "date": "2026-11-14",
-   "views": 895
+   "views": 4820
   },
   {
    "date": "2026-11-15",
-   "views": 716
+   "views": 4837
   },
   {
    "date": "2026-11-16",
-   "views": 614
+   "views": 4025
   },
   {
    "date": "2026-11-17",
-   "views": 572
+   "views": 3811
   },
   {
    "date": "2026-11-18",
-   "views": 504
+   "views": 3858
   },
   {
    "date": "2026-11-19",
-   "views": 442
+   "views": 4051
   },
   {
    "date": "2026-11-20",
-   "views": 446
+   "views": 4274
   },
   {
    "date": "2026-11-21",
-   "views": 532
+   "views": 4388
   },
   {
    "date": "2026-11-22",
-   "views": 461
+   "views": 4485
   },
   {
    "date": "2026-11-23",
-   "views": 411
+   "views": 7219
   },
   {
    "date": "2026-11-24",
-   "views": 383
+   "views": 8836
   },
   {
    "date": "2026-11-25",
-   "views": 410
+   "views": 6358
   },
   {
    "date": "2026-11-26",
-   "views": 1807
+   "views": 4994
   },
   {
    "date": "2026-11-27",
-   "views": 1461
+   "views": 27551
   },
   {
    "date": "2026-11-28",
-   "views": 1224
+   "views": 16599
   },
   {
    "date": "2026-11-29",
-   "views": 932
+   "views": 10573
   },
   {
    "date": "2026-11-30",
-   "views": 620
+   "views": 8865
   },
   {
    "date": "2026-12-01",
-   "views": 544
+   "views": 6873
   },
   {
    "date": "2026-12-02",
-   "views": 644
+   "views": 6782
   },
   {
    "date": "2026-12-03",
-   "views": 582
+   "views": 6564
   },
   {
    "date": "2026-12-04",
-   "views": 442
+   "views": 11624
   },
   {
    "date": "2026-12-05",
-   "views": 408
+   "views": 7484
   },
   {
    "date": "2026-12-06",
-   "views": 391
+   "views": 7193
   },
   {
    "date": "2026-12-07",
-   "views": 320
+   "views": 6103
   },
   {
    "date": "2026-12-08",
-   "views": 384
+   "views": 5210
   },
   {
    "date": "2026-12-09",
-   "views": 399
+   "views": 7923
   },
   {
    "date": "2026-12-10",
-   "views": 3048
+   "views": 9123
   },
   {
    "date": "2026-12-11",
-   "views": 32063
+   "views": 35136
   },
   {
    "date": "2026-12-12",
-   "views": 51265
+   "views": 45036
   },
   {
    "date": "2026-12-13",
-   "views": 56085
+   "views": 48628
+  },
+  {
+   "date": "2026-12-14",
+   "views": 51205
+  },
+  {
+   "date": "2026-12-15",
+   "views": 47843
   }
  ],
- "wikipedia_title": "Ujjwal_Nikam",
+ "wikipedia_title": "Justin_Timberlake",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

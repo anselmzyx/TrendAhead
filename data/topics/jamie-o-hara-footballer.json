@@ -1,197 +1,198 @@
 {
- "title": "Sergei Pavlovich",
- "slug": "sergei-pavlovich",
- "score": 57,
+ "title": "Jamie O'Hara (footballer)",
+ "slug": "jamie-o-hara-footballer",
+ "score": 43,
  "status": "Breaking out",
- "change_percent": 1282,
- "growth_ratio": 13.82,
- "recent_avg": 25698,
- "baseline_avg": 1859,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "change_percent": 1921,
+ "growth_ratio": 20.22,
+ "recent_avg": 23444,
+ "baseline_avg": 1160,
+ "explanation": "Attention is 20\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 23839,
- "latest": 60607,
+ "abs_change": 22284,
+ "latest": 46044,
  "components": {
-  "acceleration": 0.671,
+  "acceleration": 0.769,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.705,
-  "spike_quality": 0.691
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.685,
+  "spike_quality": 0.726
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 25,698 views/day over the last 3 days (30-day baseline: 1,859)."
+  "Averaging 23,444 views/day over the last 3 days (30-day baseline: 1,160)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 666
-  },
-  {
-   "date": "2026-11-05",
-   "views": 694
-  },
-  {
    "date": "2026-11-06",
-   "views": 773
+   "views": 889
   },
   {
    "date": "2026-11-07",
-   "views": 828
+   "views": 1219
   },
   {
    "date": "2026-11-08",
-   "views": 1757
+   "views": 1069
   },
   {
    "date": "2026-11-09",
-   "views": 936
-  },
-  {
-   "date": "2026-11-10",
-   "views": 971
-  },
-  {
-   "date": "2026-11-11",
-   "views": 1037
-  },
-  {
-   "date": "2026-11-12",
    "views": 930
   },
   {
+   "date": "2026-11-10",
+   "views": 865
+  },
+  {
+   "date": "2026-11-11",
+   "views": 1052
+  },
+  {
+   "date": "2026-11-12",
+   "views": 1186
+  },
+  {
    "date": "2026-11-13",
-   "views": 1579
+   "views": 1592
   },
   {
    "date": "2026-11-14",
-   "views": 2897
+   "views": 1054
   },
   {
    "date": "2026-11-15",
-   "views": 4548
+   "views": 694
   },
   {
    "date": "2026-11-16",
-   "views": 3480
+   "views": 1143
   },
   {
    "date": "2026-11-17",
-   "views": 2734
+   "views": 810
   },
   {
    "date": "2026-11-18",
-   "views": 1527
+   "views": 892
   },
   {
    "date": "2026-11-19",
-   "views": 1091
+   "views": 526
   },
   {
    "date": "2026-11-20",
-   "views": 1008
+   "views": 730
   },
   {
    "date": "2026-11-21",
-   "views": 1639
+   "views": 741
   },
   {
    "date": "2026-11-22",
-   "views": 1331
+   "views": 697
   },
   {
    "date": "2026-11-23",
-   "views": 1121
+   "views": 606
   },
   {
    "date": "2026-11-24",
-   "views": 1056
+   "views": 699
   },
   {
    "date": "2026-11-25",
-   "views": 1266
+   "views": 1015
   },
   {
    "date": "2026-11-26",
-   "views": 1113
+   "views": 957
   },
   {
    "date": "2026-11-27",
-   "views": 1122
+   "views": 699
   },
   {
    "date": "2026-11-28",
-   "views": 1739
+   "views": 1089
   },
   {
    "date": "2026-11-29",
-   "views": 1630
+   "views": 1194
   },
   {
    "date": "2026-11-30",
-   "views": 1424
+   "views": 1328
   },
   {
    "date": "2026-12-01",
-   "views": 1374
+   "views": 2136
   },
   {
    "date": "2026-12-02",
-   "views": 1147
+   "views": 1372
   },
   {
    "date": "2026-12-03",
-   "views": 1161
+   "views": 2417
   },
   {
    "date": "2026-12-04",
-   "views": 1180
+   "views": 2594
   },
   {
    "date": "2026-12-05",
-   "views": 1629
+   "views": 1612
   },
   {
    "date": "2026-12-06",
-   "views": 1948
+   "views": 1169
   },
   {
    "date": "2026-12-07",
-   "views": 2474
+   "views": 1042
   },
   {
    "date": "2026-12-08",
-   "views": 2896
+   "views": 1122
   },
   {
    "date": "2026-12-09",
-   "views": 3426
+   "views": 1339
   },
   {
    "date": "2026-12-10",
-   "views": 4267
+   "views": 1358
   },
   {
    "date": "2026-12-11",
-   "views": 5645
+   "views": 1257
   },
   {
    "date": "2026-12-12",
-   "views": 10842
+   "views": 903
   },
   {
    "date": "2026-12-13",
-   "views": 60607
+   "views": 754
+  },
+  {
+   "date": "2026-12-14",
+   "views": 23533
+  },
+  {
+   "date": "2026-12-15",
+   "views": 46044
   }
  ],
- "wikipedia_title": "Sergei_Pavlovich",
+ "wikipedia_title": "Jamie_O'Hara_(footballer)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

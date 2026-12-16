@@ -1,197 +1,198 @@
 {
- "title": "Virat Kohli",
- "slug": "virat-kohli",
- "score": 29,
+ "title": "Ian McKellen",
+ "slug": "ian-mckellen",
+ "score": 32,
  "status": "Breaking out",
- "change_percent": 590,
- "growth_ratio": 6.9,
- "recent_avg": 27108,
- "baseline_avg": 3929,
- "explanation": "Attention is 6.9\u00d7 its 30-day baseline.",
+ "change_percent": 115,
+ "growth_ratio": 2.15,
+ "recent_avg": 29686,
+ "baseline_avg": 13833,
+ "explanation": "Attention is 2.1\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 23179,
- "latest": 72817,
+ "abs_change": 15853,
+ "latest": 42154,
  "components": {
-  "acceleration": 0.494,
-  "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.717,
-  "spike_quality": 0.639
+  "acceleration": 0.195,
+  "anomaly": 0.696,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.736,
+  "spike_quality": 0.908
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is close to this topic's usual level.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 27,108 views/day over the last 3 days (30-day baseline: 3,929)."
+  "Averaging 29,686 views/day over the last 3 days (30-day baseline: 13,833)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 36019
-  },
-  {
-   "date": "2026-11-05",
-   "views": 24375
-  },
-  {
    "date": "2026-11-06",
-   "views": 8091
+   "views": 11704
   },
   {
    "date": "2026-11-07",
-   "views": 9295
+   "views": 12590
   },
   {
    "date": "2026-11-08",
-   "views": 4046
+   "views": 12747
   },
   {
    "date": "2026-11-09",
-   "views": 5095
+   "views": 10540
   },
   {
    "date": "2026-11-10",
-   "views": 5875
+   "views": 10285
   },
   {
    "date": "2026-11-11",
-   "views": 4757
+   "views": 11543
   },
   {
    "date": "2026-11-12",
-   "views": 4125
+   "views": 13036
   },
   {
    "date": "2026-11-13",
-   "views": 5659
+   "views": 14060
   },
   {
    "date": "2026-11-14",
-   "views": 3666
+   "views": 14567
   },
   {
    "date": "2026-11-15",
-   "views": 7504
+   "views": 15800
   },
   {
    "date": "2026-11-16",
-   "views": 4246
+   "views": 12456
   },
   {
    "date": "2026-11-17",
-   "views": 4765
+   "views": 11293
   },
   {
    "date": "2026-11-18",
-   "views": 4616
+   "views": 11597
   },
   {
    "date": "2026-11-19",
-   "views": 3638
+   "views": 10622
   },
   {
    "date": "2026-11-20",
-   "views": 3676
+   "views": 11612
   },
   {
    "date": "2026-11-21",
-   "views": 4270
+   "views": 12508
   },
   {
    "date": "2026-11-22",
-   "views": 3822
+   "views": 12461
   },
   {
    "date": "2026-11-23",
-   "views": 3336
+   "views": 10870
   },
   {
    "date": "2026-11-24",
-   "views": 3552
+   "views": 12064
   },
   {
    "date": "2026-11-25",
-   "views": 3328
+   "views": 12213
   },
   {
    "date": "2026-11-26",
-   "views": 3229
+   "views": 17788
   },
   {
    "date": "2026-11-27",
-   "views": 3766
+   "views": 15901
   },
   {
    "date": "2026-11-28",
-   "views": 3413
+   "views": 15216
   },
   {
    "date": "2026-11-29",
-   "views": 3407
+   "views": 14131
   },
   {
    "date": "2026-11-30",
-   "views": 3267
+   "views": 11652
   },
   {
    "date": "2026-12-01",
-   "views": 3522
+   "views": 17756
   },
   {
    "date": "2026-12-02",
-   "views": 3598
+   "views": 19369
   },
   {
    "date": "2026-12-03",
-   "views": 3421
+   "views": 14567
   },
   {
    "date": "2026-12-04",
-   "views": 4355
+   "views": 14252
   },
   {
    "date": "2026-12-05",
-   "views": 3455
+   "views": 16057
   },
   {
    "date": "2026-12-06",
-   "views": 3198
+   "views": 17891
   },
   {
    "date": "2026-12-07",
-   "views": 3254
+   "views": 13696
   },
   {
    "date": "2026-12-08",
-   "views": 3170
+   "views": 13102
   },
   {
    "date": "2026-12-09",
-   "views": 3920
+   "views": 13477
   },
   {
    "date": "2026-12-10",
-   "views": 3933
+   "views": 11649
   },
   {
    "date": "2026-12-11",
-   "views": 4534
+   "views": 11906
   },
   {
    "date": "2026-12-12",
-   "views": 3973
+   "views": 14468
   },
   {
    "date": "2026-12-13",
-   "views": 72817
+   "views": 16256
+  },
+  {
+   "date": "2026-12-14",
+   "views": 30647
+  },
+  {
+   "date": "2026-12-15",
+   "views": 42154
   }
  ],
- "wikipedia_title": "Virat_Kohli",
+ "wikipedia_title": "Ian_McKellen",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

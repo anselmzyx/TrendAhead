@@ -1,198 +1,198 @@
 {
- "title": "Killing of JonBen\u00e9t Ramsey",
- "slug": "killing-of-jonbenet-ramsey",
- "score": 73,
+ "title": "Anya Taylor-Joy",
+ "slug": "anya-taylor-joy",
+ "score": 46,
  "status": "Building",
- "change_percent": 1247,
- "growth_ratio": 13.47,
- "recent_avg": 264747,
- "baseline_avg": 19658,
- "explanation": "Attention is 13\u00d7 its 30-day baseline.",
+ "change_percent": 234,
+ "growth_ratio": 3.34,
+ "recent_avg": 41425,
+ "baseline_avg": 12391,
+ "explanation": "Attention is 3.3\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 245089,
- "latest": 305916,
+ "abs_change": 29034,
+ "latest": 66902,
  "components": {
-  "acceleration": 0.665,
-  "anomaly": 0.955,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.901
+  "acceleration": 0.309,
+  "anomaly": 0.517,
+  "persistence": 0.84,
+  "momentum": 0.933,
+  "volume": 0.809,
+  "spike_quality": 0.905
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 264,747 views/day over the last 3 days (30-day baseline: 19,658)."
+  "Averaging 41,425 views/day over the last 3 days (30-day baseline: 12,391)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 8023
-  },
-  {
-   "date": "2026-11-05",
-   "views": 8447
-  },
-  {
    "date": "2026-11-06",
-   "views": 22691
+   "views": 7648
   },
   {
    "date": "2026-11-07",
-   "views": 46363
+   "views": 8548
   },
   {
    "date": "2026-11-08",
-   "views": 22686
+   "views": 10628
   },
   {
    "date": "2026-11-09",
-   "views": 18723
-  },
-  {
-   "date": "2026-11-10",
-   "views": 14213
-  },
-  {
-   "date": "2026-11-11",
-   "views": 34695
-  },
-  {
-   "date": "2026-11-12",
-   "views": 20140
-  },
-  {
-   "date": "2026-11-13",
-   "views": 14416
-  },
-  {
-   "date": "2026-11-14",
-   "views": 11318
-  },
-  {
-   "date": "2026-11-15",
-   "views": 12817
-  },
-  {
-   "date": "2026-11-16",
-   "views": 11779
-  },
-  {
-   "date": "2026-11-17",
-   "views": 9933
-  },
-  {
-   "date": "2026-11-18",
-   "views": 8368
-  },
-  {
-   "date": "2026-11-19",
-   "views": 6233
-  },
-  {
-   "date": "2026-11-20",
-   "views": 7518
-  },
-  {
-   "date": "2026-11-21",
-   "views": 8352
-  },
-  {
-   "date": "2026-11-22",
-   "views": 9220
-  },
-  {
-   "date": "2026-11-23",
-   "views": 9468
-  },
-  {
-   "date": "2026-11-24",
-   "views": 64731
-  },
-  {
-   "date": "2026-11-25",
-   "views": 50556
-  },
-  {
-   "date": "2026-11-26",
-   "views": 19978
-  },
-  {
-   "date": "2026-11-27",
-   "views": 13998
-  },
-  {
-   "date": "2026-11-28",
-   "views": 11182
-  },
-  {
-   "date": "2026-11-29",
-   "views": 11013
-  },
-  {
-   "date": "2026-11-30",
-   "views": 10817
-  },
-  {
-   "date": "2026-12-01",
-   "views": 10162
-  },
-  {
-   "date": "2026-12-02",
-   "views": 9676
-  },
-  {
-   "date": "2026-12-03",
-   "views": 9372
-  },
-  {
-   "date": "2026-12-04",
    "views": 8782
   },
   {
+   "date": "2026-11-10",
+   "views": 7165
+  },
+  {
+   "date": "2026-11-11",
+   "views": 7165
+  },
+  {
+   "date": "2026-11-12",
+   "views": 7454
+  },
+  {
+   "date": "2026-11-13",
+   "views": 10170
+  },
+  {
+   "date": "2026-11-14",
+   "views": 9342
+  },
+  {
+   "date": "2026-11-15",
+   "views": 9577
+  },
+  {
+   "date": "2026-11-16",
+   "views": 9004
+  },
+  {
+   "date": "2026-11-17",
+   "views": 9816
+  },
+  {
+   "date": "2026-11-18",
+   "views": 8784
+  },
+  {
+   "date": "2026-11-19",
+   "views": 8042
+  },
+  {
+   "date": "2026-11-20",
+   "views": 7951
+  },
+  {
+   "date": "2026-11-21",
+   "views": 10384
+  },
+  {
+   "date": "2026-11-22",
+   "views": 10406
+  },
+  {
+   "date": "2026-11-23",
+   "views": 8846
+  },
+  {
+   "date": "2026-11-24",
+   "views": 9055
+  },
+  {
+   "date": "2026-11-25",
+   "views": 9151
+  },
+  {
+   "date": "2026-11-26",
+   "views": 9265
+  },
+  {
+   "date": "2026-11-27",
+   "views": 9250
+  },
+  {
+   "date": "2026-11-28",
+   "views": 10127
+  },
+  {
+   "date": "2026-11-29",
+   "views": 10975
+  },
+  {
+   "date": "2026-11-30",
+   "views": 9595
+  },
+  {
+   "date": "2026-12-01",
+   "views": 9872
+  },
+  {
+   "date": "2026-12-02",
+   "views": 9436
+  },
+  {
+   "date": "2026-12-03",
+   "views": 13415
+  },
+  {
+   "date": "2026-12-04",
+   "views": 13050
+  },
+  {
    "date": "2026-12-05",
-   "views": 9287
+   "views": 13167
   },
   {
    "date": "2026-12-06",
-   "views": 9187
+   "views": 15058
   },
   {
    "date": "2026-12-07",
-   "views": 11219
+   "views": 14230
   },
   {
    "date": "2026-12-08",
-   "views": 16001
+   "views": 18858
   },
   {
    "date": "2026-12-09",
-   "views": 19543
+   "views": 16104
   },
   {
    "date": "2026-12-10",
-   "views": 139972
+   "views": 35078
   },
   {
    "date": "2026-12-11",
-   "views": 226294
+   "views": 21062
   },
   {
    "date": "2026-12-12",
-   "views": 262032
+   "views": 22652
   },
   {
    "date": "2026-12-13",
-   "views": 305916
+   "views": 19424
+  },
+  {
+   "date": "2026-12-14",
+   "views": 37949
+  },
+  {
+   "date": "2026-12-15",
+   "views": 66902
   }
  ],
- "wikipedia_title": "Killing_of_JonBen\u00e9t_Ramsey",
+ "wikipedia_title": "Anya_Taylor-Joy",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

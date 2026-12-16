@@ -1,196 +1,198 @@
 {
- "title": "Rick Sanchez",
- "slug": "rick-sanchez",
- "score": 30,
+ "title": "The Lord of the Rings: The Hunt for Gollum",
+ "slug": "the-lord-of-the-rings-the-hunt-for-gollum",
+ "score": 54,
  "status": "Breaking out",
- "change_percent": 6523,
- "growth_ratio": 66.14,
- "recent_avg": 18015,
- "baseline_avg": 272,
- "explanation": "Attention is 66\u00d7 its 30-day baseline.",
+ "change_percent": 1201,
+ "growth_ratio": 13.01,
+ "recent_avg": 91953,
+ "baseline_avg": 7070,
+ "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17743,
- "latest": 53627,
+ "abs_change": 84883,
+ "latest": 140450,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.656,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.628,
-  "spike_quality": 0.515
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.982,
+  "spike_quality": 0.806
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 18,015 views/day over the last 3 days (30-day baseline: 272)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 91,953 views/day over the last 3 days (30-day baseline: 7,070)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 435
-  },
-  {
-   "date": "2026-11-05",
-   "views": 472
-  },
-  {
    "date": "2026-11-06",
-   "views": 353
+   "views": 3376
   },
   {
    "date": "2026-11-07",
-   "views": 317
+   "views": 3772
   },
   {
    "date": "2026-11-08",
-   "views": 327
+   "views": 4360
   },
   {
    "date": "2026-11-09",
-   "views": 392
+   "views": 4534
   },
   {
    "date": "2026-11-10",
-   "views": 315
+   "views": 4495
   },
   {
    "date": "2026-11-11",
-   "views": 326
+   "views": 8818
   },
   {
    "date": "2026-11-12",
-   "views": 309
+   "views": 9064
   },
   {
    "date": "2026-11-13",
-   "views": 290
+   "views": 7181
   },
   {
    "date": "2026-11-14",
-   "views": 268
+   "views": 6919
   },
   {
    "date": "2026-11-15",
-   "views": 276
+   "views": 6587
   },
   {
    "date": "2026-11-16",
-   "views": 298
+   "views": 5877
   },
   {
    "date": "2026-11-17",
-   "views": 307
+   "views": 5686
   },
   {
    "date": "2026-11-18",
-   "views": 350
+   "views": 4890
   },
   {
    "date": "2026-11-19",
-   "views": 315
+   "views": 4601
   },
   {
    "date": "2026-11-20",
-   "views": 247
+   "views": 3873
   },
   {
    "date": "2026-11-21",
-   "views": 286
+   "views": 4310
   },
   {
    "date": "2026-11-22",
-   "views": 282
+   "views": 4730
   },
   {
    "date": "2026-11-23",
-   "views": 264
+   "views": 4177
   },
   {
    "date": "2026-11-24",
-   "views": 292
+   "views": 5616
   },
   {
    "date": "2026-11-25",
-   "views": 258
+   "views": 7460
   },
   {
    "date": "2026-11-26",
-   "views": 253
+   "views": 12822
   },
   {
    "date": "2026-11-27",
-   "views": 254
+   "views": 9977
   },
   {
    "date": "2026-11-28",
-   "views": 280
+   "views": 8909
   },
   {
    "date": "2026-11-29",
-   "views": 262
+   "views": 8853
   },
   {
    "date": "2026-11-30",
-   "views": 276
+   "views": 13632
   },
   {
    "date": "2026-12-01",
-   "views": 232
+   "views": 12067
   },
   {
    "date": "2026-12-02",
-   "views": 264
+   "views": 11419
   },
   {
    "date": "2026-12-03",
-   "views": 232
+   "views": 9477
   },
   {
    "date": "2026-12-04",
-   "views": 244
+   "views": 7475
   },
   {
    "date": "2026-12-05",
-   "views": 256
+   "views": 6660
   },
   {
    "date": "2026-12-06",
-   "views": 246
+   "views": 6762
   },
   {
    "date": "2026-12-07",
-   "views": 247
+   "views": 6726
   },
   {
    "date": "2026-12-08",
-   "views": 245
+   "views": 5846
   },
   {
    "date": "2026-12-09",
-   "views": 245
+   "views": 5064
   },
   {
    "date": "2026-12-10",
-   "views": 267
+   "views": 5017
   },
   {
    "date": "2026-12-11",
-   "views": 224
+   "views": 4527
   },
   {
    "date": "2026-12-12",
-   "views": 194
+   "views": 4954
   },
   {
    "date": "2026-12-13",
-   "views": 53627
+   "views": 5331
+  },
+  {
+   "date": "2026-12-14",
+   "views": 130078
+  },
+  {
+   "date": "2026-12-15",
+   "views": 140450
   }
  ],
- "wikipedia_title": "Rick_Sanchez",
+ "wikipedia_title": "The_Lord_of_the_Rings:_The_Hunt_for_Gollum",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

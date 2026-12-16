@@ -1,197 +1,196 @@
 {
- "title": "Ethel Caterham",
- "slug": "ethel-caterham",
- "score": 32,
- "status": "Peaked / fading",
- "change_percent": 1724,
- "growth_ratio": 18.24,
- "recent_avg": 45462,
- "baseline_avg": 2492,
- "explanation": "Attention surged to 18\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Killing of Alex Pretti",
+ "slug": "killing-of-alex-pretti",
+ "score": 26,
+ "status": "Breaking out",
+ "change_percent": 966,
+ "growth_ratio": 10.67,
+ "recent_avg": 17445,
+ "baseline_avg": 1636,
+ "explanation": "Attention is 11\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 42970,
- "latest": 34098,
+ "abs_change": 15809,
+ "latest": 49919,
  "components": {
-  "acceleration": 0.742,
+  "acceleration": 0.605,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.512,
-  "volume": 0.829,
-  "spike_quality": 0.58
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.621,
+  "spike_quality": 0.581
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 45,462 views/day over the last 3 days (30-day baseline: 2,492)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "Averaging 17,445 views/day over the last 3 days (30-day baseline: 1,636)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 4307
-  },
-  {
-   "date": "2026-11-05",
-   "views": 5569
-  },
-  {
    "date": "2026-11-06",
-   "views": 3776
+   "views": 8623
   },
   {
    "date": "2026-11-07",
-   "views": 3273
+   "views": 7261
   },
   {
    "date": "2026-11-08",
-   "views": 2787
+   "views": 5969
   },
   {
    "date": "2026-11-09",
-   "views": 2955
+   "views": 6030
   },
   {
    "date": "2026-11-10",
-   "views": 3488
+   "views": 6278
   },
   {
    "date": "2026-11-11",
-   "views": 3781
+   "views": 4046
   },
   {
    "date": "2026-11-12",
-   "views": 2915
+   "views": 2589
   },
   {
    "date": "2026-11-13",
-   "views": 2501
+   "views": 2355
   },
   {
    "date": "2026-11-14",
-   "views": 2624
+   "views": 1990
   },
   {
    "date": "2026-11-15",
-   "views": 3008
+   "views": 1763
   },
   {
    "date": "2026-11-16",
-   "views": 2532
+   "views": 2051
   },
   {
    "date": "2026-11-17",
-   "views": 2258
+   "views": 2300
   },
   {
    "date": "2026-11-18",
-   "views": 2213
+   "views": 1881
   },
   {
    "date": "2026-11-19",
-   "views": 2668
+   "views": 1877
   },
   {
    "date": "2026-11-20",
-   "views": 2476
+   "views": 1625
   },
   {
    "date": "2026-11-21",
-   "views": 2166
+   "views": 1374
   },
   {
    "date": "2026-11-22",
-   "views": 2273
+   "views": 1411
   },
   {
    "date": "2026-11-23",
-   "views": 2666
+   "views": 1366
   },
   {
    "date": "2026-11-24",
-   "views": 2570
+   "views": 2609
   },
   {
    "date": "2026-11-25",
-   "views": 2483
+   "views": 2637
   },
   {
    "date": "2026-11-26",
-   "views": 2843
+   "views": 2053
   },
   {
    "date": "2026-11-27",
-   "views": 2328
+   "views": 1579
   },
   {
    "date": "2026-11-28",
-   "views": 2219
+   "views": 1319
   },
   {
    "date": "2026-11-29",
-   "views": 2240
+   "views": 1143
   },
   {
    "date": "2026-11-30",
-   "views": 2236
+   "views": 1233
   },
   {
    "date": "2026-12-01",
-   "views": 2532
+   "views": 1285
   },
   {
    "date": "2026-12-02",
-   "views": 2933
+   "views": 1292
   },
   {
    "date": "2026-12-03",
-   "views": 2340
+   "views": 1217
   },
   {
    "date": "2026-12-04",
-   "views": 2172
+   "views": 1190
   },
   {
    "date": "2026-12-05",
-   "views": 2281
+   "views": 1225
   },
   {
    "date": "2026-12-06",
-   "views": 2219
+   "views": 1283
   },
   {
    "date": "2026-12-07",
-   "views": 2341
+   "views": 1509
   },
   {
    "date": "2026-12-08",
-   "views": 2261
+   "views": 1847
   },
   {
    "date": "2026-12-09",
-   "views": 2247
+   "views": 1588
   },
   {
    "date": "2026-12-10",
-   "views": 2443
+   "views": 1330
   },
   {
    "date": "2026-12-11",
-   "views": 36655
+   "views": 1408
   },
   {
    "date": "2026-12-12",
-   "views": 65633
+   "views": 1325
   },
   {
    "date": "2026-12-13",
-   "views": 34098
+   "views": 1227
+  },
+  {
+   "date": "2026-12-14",
+   "views": 1190
+  },
+  {
+   "date": "2026-12-15",
+   "views": 49919
   }
  ],
- "wikipedia_title": "Ethel_Caterham",
+ "wikipedia_title": "Killing_of_Alex_Pretti",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

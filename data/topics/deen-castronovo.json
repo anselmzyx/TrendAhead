@@ -1,40 +1,33 @@
 {
  "title": "Deen Castronovo",
  "slug": "deen-castronovo",
- "score": 47,
- "status": "Breaking out",
- "change_percent": 6118,
- "growth_ratio": 62.15,
- "recent_avg": 50989,
- "baseline_avg": 820,
- "explanation": "Attention is 62\u00d7 its 30-day baseline.",
+ "score": 33,
+ "status": "Peaked / fading",
+ "change_percent": 13778,
+ "growth_ratio": 138.79,
+ "recent_avg": 120738,
+ "baseline_avg": 870,
+ "explanation": "Attention surged to 139\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 50169,
- "latest": 150053,
+ "abs_change": 119868,
+ "latest": 49198,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.8,
-  "volume": 0.854,
-  "spike_quality": 0.529
+  "persistence": 0.64,
+  "momentum": 0.381,
+  "volume": 1.0,
+  "spike_quality": 0.477
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Averaging 50,989 views/day over the last 3 days (30-day baseline: 820)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 120,738 views/day over the last 3 days (30-day baseline: 870)."
  ],
  "history": [
-  {
-   "date": "2026-11-04",
-   "views": 463
-  },
-  {
-   "date": "2026-11-05",
-   "views": 1135
-  },
   {
    "date": "2026-11-06",
    "views": 444
@@ -186,11 +179,19 @@
   {
    "date": "2026-12-13",
    "views": 150053
+  },
+  {
+   "date": "2026-12-14",
+   "views": 162964
+  },
+  {
+   "date": "2026-12-15",
+   "views": 49198
   }
  ],
  "wikipedia_title": "Deen_Castronovo",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }

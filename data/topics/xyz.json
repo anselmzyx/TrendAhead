@@ -1,198 +1,198 @@
 {
- "title": "XXX",
- "slug": "xxx",
- "score": 40,
+ "title": ".xyz",
+ "slug": "xyz",
+ "score": 22,
  "status": "Building",
- "change_percent": 184,
- "growth_ratio": 2.84,
- "recent_avg": 70054,
- "baseline_avg": 24706,
- "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
+ "change_percent": 103,
+ "growth_ratio": 2.03,
+ "recent_avg": 52200,
+ "baseline_avg": 25720,
+ "explanation": "Attention is 2.0\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 45348,
- "latest": 90320,
+ "abs_change": 26480,
+ "latest": 82752,
  "components": {
-  "acceleration": 0.266,
-  "anomaly": 0.475,
-  "persistence": 0.6,
+  "acceleration": 0.181,
+  "anomaly": 0.134,
+  "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.923,
-  "spike_quality": 0.902
+  "volume": 0.859,
+  "spike_quality": 0.925
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is close to this topic's usual level.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 70,054 views/day over the last 3 days (30-day baseline: 24,706)."
+  "Averaging 52,200 views/day over the last 3 days (30-day baseline: 25,720)."
  ],
  "history": [
   {
-   "date": "2026-11-04",
-   "views": 17607
-  },
-  {
-   "date": "2026-11-05",
-   "views": 16177
-  },
-  {
    "date": "2026-11-06",
-   "views": 13525
+   "views": 209858
   },
   {
    "date": "2026-11-07",
-   "views": 16092
+   "views": 231978
   },
   {
    "date": "2026-11-08",
-   "views": 18337
+   "views": 232334
   },
   {
    "date": "2026-11-09",
-   "views": 18413
+   "views": 101534
   },
   {
    "date": "2026-11-10",
-   "views": 16995
+   "views": 13426
   },
   {
    "date": "2026-11-11",
-   "views": 21519
+   "views": 14411
   },
   {
    "date": "2026-11-12",
-   "views": 33419
+   "views": 13776
   },
   {
    "date": "2026-11-13",
-   "views": 26537
+   "views": 13362
   },
   {
    "date": "2026-11-14",
-   "views": 22352
+   "views": 17187
   },
   {
    "date": "2026-11-15",
-   "views": 20310
+   "views": 14734
   },
   {
    "date": "2026-11-16",
-   "views": 17453
+   "views": 14672
   },
   {
    "date": "2026-11-17",
-   "views": 19248
+   "views": 14506
   },
   {
    "date": "2026-11-18",
-   "views": 14649
+   "views": 12945
   },
   {
    "date": "2026-11-19",
-   "views": 31736
+   "views": 11574
   },
   {
    "date": "2026-11-20",
-   "views": 31026
+   "views": 12173
   },
   {
    "date": "2026-11-21",
-   "views": 32360
+   "views": 12866
   },
   {
    "date": "2026-11-22",
-   "views": 51855
+   "views": 14460
   },
   {
    "date": "2026-11-23",
-   "views": 41458
+   "views": 14893
   },
   {
    "date": "2026-11-24",
-   "views": 34030
+   "views": 11535
   },
   {
    "date": "2026-11-25",
-   "views": 34270
+   "views": 11948
   },
   {
    "date": "2026-11-26",
-   "views": 44643
+   "views": 12722
   },
   {
    "date": "2026-11-27",
-   "views": 23298
+   "views": 35900
   },
   {
    "date": "2026-11-28",
-   "views": 20558
+   "views": 24442
   },
   {
    "date": "2026-11-29",
-   "views": 26072
+   "views": 24372
   },
   {
    "date": "2026-11-30",
-   "views": 22916
+   "views": 21667
   },
   {
    "date": "2026-12-01",
-   "views": 20040
+   "views": 18409
   },
   {
    "date": "2026-12-02",
-   "views": 15541
+   "views": 13282
   },
   {
    "date": "2026-12-03",
-   "views": 14043
+   "views": 10622
   },
   {
    "date": "2026-12-04",
-   "views": 14158
+   "views": 15310
   },
   {
    "date": "2026-12-05",
-   "views": 13378
+   "views": 42013
   },
   {
    "date": "2026-12-06",
-   "views": 13951
+   "views": 79084
   },
   {
    "date": "2026-12-07",
-   "views": 17223
+   "views": 78162
   },
   {
    "date": "2026-12-08",
-   "views": 19836
+   "views": 70221
   },
   {
    "date": "2026-12-09",
-   "views": 20998
+   "views": 53351
   },
   {
    "date": "2026-12-10",
-   "views": 22294
+   "views": 37572
   },
   {
    "date": "2026-12-11",
-   "views": 55907
+   "views": 38013
   },
   {
    "date": "2026-12-12",
-   "views": 63935
+   "views": 19609
   },
   {
    "date": "2026-12-13",
-   "views": 90320
+   "views": 24290
+  },
+  {
+   "date": "2026-12-14",
+   "views": 49559
+  },
+  {
+   "date": "2026-12-15",
+   "views": 82752
   }
  ],
- "wikipedia_title": "XXX",
+ "wikipedia_title": ".xyz",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-13",
- "generated_at_utc": "2026-12-14T23:16:22+00:00"
+ "data_through": "2026-12-15",
+ "generated_at_utc": "2026-12-16T16:17:09+00:00"
 }
