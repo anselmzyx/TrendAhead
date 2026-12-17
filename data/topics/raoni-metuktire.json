@@ -1,37 +1,33 @@
 {
  "title": "Raoni Metuktire",
  "slug": "raoni-metuktire",
- "score": 44,
- "status": "Breaking out",
- "change_percent": 29567,
- "growth_ratio": 296.2,
- "recent_avg": 31447,
- "baseline_avg": 106,
- "explanation": "Attention is 296\u00d7 its 30-day baseline.",
+ "score": 32,
+ "status": "Peaked / fading",
+ "change_percent": 43651,
+ "growth_ratio": 438.07,
+ "recent_avg": 45939,
+ "baseline_avg": 105,
+ "explanation": "Attention surged to 438\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 31341,
- "latest": 85061,
+ "abs_change": 45834,
+ "latest": 43523,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.749,
-  "spike_quality": 0.559
+  "persistence": 0.52,
+  "momentum": 0.507,
+  "volume": 0.831,
+  "spike_quality": 0.48
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 31,447 views/day over the last 3 days (30-day baseline: 106)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 45,939 views/day over the last 3 days (30-day baseline: 105)."
  ],
  "history": [
-  {
-   "date": "2026-11-06",
-   "views": 37
-  },
   {
    "date": "2026-11-07",
    "views": 51
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-15",
    "views": 85061
+  },
+  {
+   "date": "2026-12-16",
+   "views": 43523
   }
  ],
  "wikipedia_title": "Raoni_Metuktire",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

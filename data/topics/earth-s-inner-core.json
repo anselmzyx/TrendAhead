@@ -1,37 +1,34 @@
 {
  "title": "Earth's inner core",
  "slug": "earth-s-inner-core",
- "score": 40,
- "status": "Breaking out",
- "change_percent": 3950,
- "growth_ratio": 40.46,
- "recent_avg": 16080,
- "baseline_avg": 397,
- "explanation": "Attention is 40\u00d7 its 30-day baseline.",
+ "score": 62,
+ "status": "Building",
+ "change_percent": 7646,
+ "growth_ratio": 77.4,
+ "recent_avg": 30288,
+ "baseline_avg": 391,
+ "explanation": "Attention is 77\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 15683,
- "latest": 41737,
+ "abs_change": 29897,
+ "latest": 42888,
  "components": {
-  "acceleration": 0.946,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.603,
-  "spike_quality": 0.593
+  "volume": 0.741,
+  "spike_quality": 0.812
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 16,080 views/day over the last 3 days (30-day baseline: 397)."
+  "Averaging 30,288 views/day over the last 3 days (30-day baseline: 391)."
  ],
  "history": [
-  {
-   "date": "2026-11-06",
-   "views": 427
-  },
   {
    "date": "2026-11-07",
    "views": 359
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-15",
    "views": 41737
+  },
+  {
+   "date": "2026-12-16",
+   "views": 42888
   }
  ],
  "wikipedia_title": "Earth's_inner_core",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

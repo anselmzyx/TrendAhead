@@ -1,197 +1,197 @@
 {
- "title": "Lip plate",
- "slug": "lip-plate",
- "score": 39,
+ "title": "Bill Gothard",
+ "slug": "bill-gothard",
+ "score": 45,
  "status": "Breaking out",
- "change_percent": 7802,
- "growth_ratio": 78.94,
- "recent_avg": 15883,
- "baseline_avg": 201,
- "explanation": "Attention is 79\u00d7 its 30-day baseline.",
+ "change_percent": 5562,
+ "growth_ratio": 56.63,
+ "recent_avg": 17947,
+ "baseline_avg": 317,
+ "explanation": "Attention is 57\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 15682,
- "latest": 40604,
+ "abs_change": 17630,
+ "latest": 39431,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.6,
-  "spike_quality": 0.594
+  "momentum": 1.0,
+  "volume": 0.627,
+  "spike_quality": 0.664
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 15,883 views/day over the last 3 days (30-day baseline: 201)."
+  "Averaging 17,947 views/day over the last 3 days (30-day baseline: 317)."
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "views": 227
-  },
-  {
    "date": "2026-11-07",
-   "views": 218
+   "views": 291
   },
   {
    "date": "2026-11-08",
-   "views": 177
+   "views": 311
   },
   {
    "date": "2026-11-09",
-   "views": 185
+   "views": 339
   },
   {
    "date": "2026-11-10",
-   "views": 158
+   "views": 356
   },
   {
    "date": "2026-11-11",
-   "views": 173
+   "views": 296
   },
   {
    "date": "2026-11-12",
-   "views": 197
+   "views": 281
   },
   {
    "date": "2026-11-13",
-   "views": 286
-  },
-  {
-   "date": "2026-11-14",
-   "views": 188
-  },
-  {
-   "date": "2026-11-15",
-   "views": 201
-  },
-  {
-   "date": "2026-11-16",
-   "views": 164
-  },
-  {
-   "date": "2026-11-17",
-   "views": 169
-  },
-  {
-   "date": "2026-11-18",
-   "views": 183
-  },
-  {
-   "date": "2026-11-19",
-   "views": 187
-  },
-  {
-   "date": "2026-11-20",
-   "views": 452
-  },
-  {
-   "date": "2026-11-21",
-   "views": 266
-  },
-  {
-   "date": "2026-11-22",
-   "views": 316
-  },
-  {
-   "date": "2026-11-23",
-   "views": 150
-  },
-  {
-   "date": "2026-11-24",
-   "views": 155
-  },
-  {
-   "date": "2026-11-25",
-   "views": 166
-  },
-  {
-   "date": "2026-11-26",
-   "views": 178
-  },
-  {
-   "date": "2026-11-27",
-   "views": 160
-  },
-  {
-   "date": "2026-11-28",
    "views": 250
   },
   {
+   "date": "2026-11-14",
+   "views": 324
+  },
+  {
+   "date": "2026-11-15",
+   "views": 319
+  },
+  {
+   "date": "2026-11-16",
+   "views": 318
+  },
+  {
+   "date": "2026-11-17",
+   "views": 302
+  },
+  {
+   "date": "2026-11-18",
+   "views": 251
+  },
+  {
+   "date": "2026-11-19",
+   "views": 263
+  },
+  {
+   "date": "2026-11-20",
+   "views": 212
+  },
+  {
+   "date": "2026-11-21",
+   "views": 233
+  },
+  {
+   "date": "2026-11-22",
+   "views": 272
+  },
+  {
+   "date": "2026-11-23",
+   "views": 227
+  },
+  {
+   "date": "2026-11-24",
+   "views": 276
+  },
+  {
+   "date": "2026-11-25",
+   "views": 220
+  },
+  {
+   "date": "2026-11-26",
+   "views": 235
+  },
+  {
+   "date": "2026-11-27",
+   "views": 309
+  },
+  {
+   "date": "2026-11-28",
+   "views": 455
+  },
+  {
    "date": "2026-11-29",
-   "views": 186
+   "views": 344
   },
   {
    "date": "2026-11-30",
-   "views": 184
+   "views": 360
   },
   {
    "date": "2026-12-01",
-   "views": 184
+   "views": 311
   },
   {
    "date": "2026-12-02",
-   "views": 173
+   "views": 321
   },
   {
    "date": "2026-12-03",
-   "views": 215
+   "views": 341
   },
   {
    "date": "2026-12-04",
-   "views": 175
+   "views": 355
   },
   {
    "date": "2026-12-05",
-   "views": 230
+   "views": 382
   },
   {
    "date": "2026-12-06",
-   "views": 173
+   "views": 348
   },
   {
    "date": "2026-12-07",
-   "views": 182
+   "views": 557
   },
   {
    "date": "2026-12-08",
-   "views": 152
+   "views": 586
   },
   {
    "date": "2026-12-09",
-   "views": 181
+   "views": 326
   },
   {
    "date": "2026-12-10",
-   "views": 214
+   "views": 301
   },
   {
    "date": "2026-12-11",
-   "views": 154
+   "views": 235
   },
   {
    "date": "2026-12-12",
-   "views": 162
+   "views": 258
   },
   {
    "date": "2026-12-13",
-   "views": 150
+   "views": 267
   },
   {
    "date": "2026-12-14",
-   "views": 6894
+   "views": 271
   },
   {
    "date": "2026-12-15",
-   "views": 40604
+   "views": 14140
+  },
+  {
+   "date": "2026-12-16",
+   "views": 39431
   }
  ],
- "wikipedia_title": "Lip_plate",
+ "wikipedia_title": "Bill_Gothard",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

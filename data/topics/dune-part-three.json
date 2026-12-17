@@ -1,198 +1,198 @@
 {
- "title": "Slayyyter",
- "slug": "slayyyter",
- "score": 22,
- "status": "Peaked / fading",
- "change_percent": 788,
- "growth_ratio": 8.88,
- "recent_avg": 56670,
- "baseline_avg": 6379,
- "explanation": "Attention surged to 8.9\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Dune: Part Three",
+ "slug": "dune-part-three",
+ "score": 58,
+ "status": "Building",
+ "change_percent": 302,
+ "growth_ratio": 4.02,
+ "recent_avg": 120702,
+ "baseline_avg": 30040,
+ "explanation": "Attention is 4.0\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 50291,
- "latest": 22937,
+ "abs_change": 90662,
+ "latest": 188172,
  "components": {
-  "acceleration": 0.558,
-  "anomaly": 1.0,
-  "persistence": 0.76,
-  "momentum": 0.214,
-  "volume": 0.877,
-  "spike_quality": 0.448
+  "acceleration": 0.356,
+  "anomaly": 0.507,
+  "persistence": 0.92,
+  "momentum": 1.0,
+  "volume": 1.0,
+  "spike_quality": 0.907
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 56,670 views/day over the last 3 days (30-day baseline: 6,379)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 120,702 views/day over the last 3 days (30-day baseline: 30,040)."
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "views": 3871
-  },
-  {
    "date": "2026-11-07",
-   "views": 3014
+   "views": 11639
   },
   {
    "date": "2026-11-08",
-   "views": 2792
+   "views": 11164
   },
   {
    "date": "2026-11-09",
-   "views": 2466
+   "views": 11287
   },
   {
    "date": "2026-11-10",
-   "views": 2221
+   "views": 10149
   },
   {
    "date": "2026-11-11",
-   "views": 2231
+   "views": 10198
   },
   {
    "date": "2026-11-12",
-   "views": 2526
+   "views": 9585
   },
   {
    "date": "2026-11-13",
-   "views": 2319
+   "views": 11274
   },
   {
    "date": "2026-11-14",
-   "views": 2127
+   "views": 12198
   },
   {
    "date": "2026-11-15",
-   "views": 2156
+   "views": 12862
   },
   {
    "date": "2026-11-16",
-   "views": 8765
+   "views": 31826
   },
   {
    "date": "2026-11-17",
-   "views": 8747
+   "views": 32116
   },
   {
    "date": "2026-11-18",
-   "views": 4910
+   "views": 21425
   },
   {
    "date": "2026-11-19",
-   "views": 3998
+   "views": 15653
   },
   {
    "date": "2026-11-20",
-   "views": 3416
+   "views": 13793
   },
   {
    "date": "2026-11-21",
-   "views": 2943
+   "views": 14880
   },
   {
    "date": "2026-11-22",
-   "views": 2982
+   "views": 16599
   },
   {
    "date": "2026-11-23",
-   "views": 4059
+   "views": 15835
   },
   {
    "date": "2026-11-24",
-   "views": 4407
+   "views": 15978
   },
   {
    "date": "2026-11-25",
-   "views": 3319
+   "views": 17108
   },
   {
    "date": "2026-11-26",
-   "views": 3426
+   "views": 16228
   },
   {
    "date": "2026-11-27",
-   "views": 3075
+   "views": 17674
   },
   {
    "date": "2026-11-28",
-   "views": 2977
+   "views": 20528
   },
   {
    "date": "2026-11-29",
-   "views": 2954
+   "views": 20732
   },
   {
    "date": "2026-11-30",
-   "views": 3755
+   "views": 19445
   },
   {
    "date": "2026-12-01",
-   "views": 4881
+   "views": 22464
   },
   {
    "date": "2026-12-02",
-   "views": 12993
+   "views": 20907
   },
   {
    "date": "2026-12-03",
-   "views": 8323
+   "views": 47642
   },
   {
    "date": "2026-12-04",
-   "views": 14542
+   "views": 45606
   },
   {
    "date": "2026-12-05",
-   "views": 11690
+   "views": 36628
   },
   {
    "date": "2026-12-06",
-   "views": 10586
+   "views": 35856
   },
   {
    "date": "2026-12-07",
-   "views": 8822
+   "views": 36631
   },
   {
    "date": "2026-12-08",
-   "views": 7592
+   "views": 34851
   },
   {
    "date": "2026-12-09",
-   "views": 9246
+   "views": 44331
   },
   {
    "date": "2026-12-10",
-   "views": 9514
+   "views": 89322
   },
   {
    "date": "2026-12-11",
-   "views": 12937
+   "views": 60564
   },
   {
    "date": "2026-12-12",
-   "views": 9913
+   "views": 54146
   },
   {
    "date": "2026-12-13",
-   "views": 93621
+   "views": 57366
   },
   {
    "date": "2026-12-14",
-   "views": 53453
+   "views": 67225
   },
   {
    "date": "2026-12-15",
-   "views": 22937
+   "views": 106709
+  },
+  {
+   "date": "2026-12-16",
+   "views": 188172
   }
  ],
- "wikipedia_title": "Slayyyter",
+ "wikipedia_title": "Dune:_Part_Three",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

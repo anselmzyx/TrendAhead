@@ -1,38 +1,33 @@
 {
  "title": "Anya Taylor-Joy",
  "slug": "anya-taylor-joy",
- "score": 46,
- "status": "Building",
- "change_percent": 234,
- "growth_ratio": 3.34,
- "recent_avg": 41425,
- "baseline_avg": 12391,
- "explanation": "Attention is 3.3\u00d7 its 30-day baseline.",
+ "score": 40,
+ "status": "Elevated",
+ "change_percent": 308,
+ "growth_ratio": 4.08,
+ "recent_avg": 51770,
+ "baseline_avg": 12699,
+ "explanation": "Attention is 4.1\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 29034,
- "latest": 66902,
+ "abs_change": 39071,
+ "latest": 50459,
  "components": {
-  "acceleration": 0.309,
-  "anomaly": 0.517,
+  "acceleration": 0.359,
+  "anomaly": 0.681,
   "persistence": 0.84,
-  "momentum": 0.933,
-  "volume": 0.809,
-  "spike_quality": 0.905
+  "momentum": 0.653,
+  "volume": 0.857,
+  "spike_quality": 0.807
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 41,425 views/day over the last 3 days (30-day baseline: 12,391)."
+  "Averaging 51,770 views/day over the last 3 days (30-day baseline: 12,699)."
  ],
  "history": [
-  {
-   "date": "2026-11-06",
-   "views": 7648
-  },
   {
    "date": "2026-11-07",
    "views": 8548
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-15",
    "views": 66902
+  },
+  {
+   "date": "2026-12-16",
+   "views": 50459
   }
  ],
  "wikipedia_title": "Anya_Taylor-Joy",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

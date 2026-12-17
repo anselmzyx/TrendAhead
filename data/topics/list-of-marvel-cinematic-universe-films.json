@@ -1,198 +1,198 @@
 {
- "title": "G20",
- "slug": "g20",
- "score": 82,
- "status": "Building",
- "change_percent": 3070,
- "growth_ratio": 31.7,
- "recent_avg": 82608,
- "baseline_avg": 2606,
- "explanation": "Attention is 32\u00d7 its 30-day baseline.",
+ "title": "List of Marvel Cinematic Universe films",
+ "slug": "list-of-marvel-cinematic-universe-films",
+ "score": 31,
+ "status": "Breaking out",
+ "change_percent": 88,
+ "growth_ratio": 1.88,
+ "recent_avg": 63460,
+ "baseline_avg": 33816,
+ "explanation": "Recent attention is +88% vs its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 80002,
- "latest": 114516,
+ "abs_change": 29644,
+ "latest": 85027,
  "components": {
-  "acceleration": 0.883,
-  "anomaly": 1.0,
-  "persistence": 1.0,
+  "acceleration": 0.161,
+  "anomaly": 0.516,
+  "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.959,
-  "spike_quality": 0.836
+  "volume": 0.901,
+  "spike_quality": 0.945
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is close to this topic's usual level.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 82,608 views/day over the last 3 days (30-day baseline: 2,606)."
+  "Averaging 63,460 views/day over the last 3 days (30-day baseline: 33,816)."
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "views": 1653
-  },
-  {
    "date": "2026-11-07",
-   "views": 1111
+   "views": 22518
   },
   {
    "date": "2026-11-08",
-   "views": 1057
+   "views": 22515
   },
   {
    "date": "2026-11-09",
-   "views": 1378
+   "views": 21611
   },
   {
    "date": "2026-11-10",
-   "views": 1541
+   "views": 21654
   },
   {
    "date": "2026-11-11",
-   "views": 1267
+   "views": 25638
   },
   {
    "date": "2026-11-12",
-   "views": 1367
+   "views": 25222
   },
   {
    "date": "2026-11-13",
-   "views": 1239
+   "views": 27785
   },
   {
    "date": "2026-11-14",
-   "views": 1349
+   "views": 31107
   },
   {
    "date": "2026-11-15",
-   "views": 1127
+   "views": 31675
   },
   {
    "date": "2026-11-16",
-   "views": 1705
+   "views": 27447
   },
   {
    "date": "2026-11-17",
-   "views": 1922
+   "views": 25472
   },
   {
    "date": "2026-11-18",
-   "views": 2231
+   "views": 24672
   },
   {
    "date": "2026-11-19",
-   "views": 2735
+   "views": 22870
   },
   {
    "date": "2026-11-20",
-   "views": 2299
+   "views": 23667
   },
   {
    "date": "2026-11-21",
-   "views": 1553
+   "views": 26726
   },
   {
    "date": "2026-11-22",
-   "views": 1338
+   "views": 27302
   },
   {
    "date": "2026-11-23",
-   "views": 1437
+   "views": 33557
   },
   {
    "date": "2026-11-24",
-   "views": 1469
+   "views": 38458
   },
   {
    "date": "2026-11-25",
-   "views": 1546
+   "views": 34392
   },
   {
    "date": "2026-11-26",
-   "views": 1373
+   "views": 35555
   },
   {
    "date": "2026-11-27",
-   "views": 1675
+   "views": 35563
   },
   {
    "date": "2026-11-28",
-   "views": 1130
+   "views": 38277
   },
   {
    "date": "2026-11-29",
-   "views": 1124
+   "views": 38445
   },
   {
    "date": "2026-11-30",
-   "views": 1903
+   "views": 34014
   },
   {
    "date": "2026-12-01",
-   "views": 2105
+   "views": 32281
   },
   {
    "date": "2026-12-02",
-   "views": 2645
+   "views": 32506
   },
   {
    "date": "2026-12-03",
-   "views": 2645
+   "views": 31426
   },
   {
    "date": "2026-12-04",
-   "views": 2712
+   "views": 34320
   },
   {
    "date": "2026-12-05",
-   "views": 2593
+   "views": 36473
   },
   {
    "date": "2026-12-06",
-   "views": 3893
+   "views": 39225
   },
   {
    "date": "2026-12-07",
-   "views": 5019
+   "views": 36022
   },
   {
    "date": "2026-12-08",
-   "views": 4882
+   "views": 37236
   },
   {
    "date": "2026-12-09",
-   "views": 4388
+   "views": 36908
   },
   {
    "date": "2026-12-10",
-   "views": 5124
+   "views": 39192
   },
   {
    "date": "2026-12-11",
-   "views": 5853
+   "views": 39218
   },
   {
    "date": "2026-12-12",
-   "views": 7170
+   "views": 43260
   },
   {
    "date": "2026-12-13",
-   "views": 26133
+   "views": 47204
   },
   {
    "date": "2026-12-14",
-   "views": 107176
+   "views": 47749
   },
   {
    "date": "2026-12-15",
-   "views": 114516
+   "views": 57605
+  },
+  {
+   "date": "2026-12-16",
+   "views": 85027
   }
  ],
- "wikipedia_title": "G20",
+ "wikipedia_title": "List_of_Marvel_Cinematic_Universe_films",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

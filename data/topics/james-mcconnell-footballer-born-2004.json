@@ -1,198 +1,197 @@
 {
- "title": "Paul Martin",
- "slug": "paul-martin",
- "score": 22,
- "status": "Peaked / fading",
- "change_percent": 14274,
- "growth_ratio": 143.6,
- "recent_avg": 57784,
- "baseline_avg": 402,
- "explanation": "Attention surged to 144\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "James McConnell (footballer, born 2004)",
+ "slug": "james-mcconnell-footballer-born-2004",
+ "score": 33,
+ "status": "Breaking out",
+ "change_percent": 8578,
+ "growth_ratio": 86.84,
+ "recent_avg": 18136,
+ "baseline_avg": 209,
+ "explanation": "Attention is 87\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 57382,
- "latest": 20374,
+ "abs_change": 17927,
+ "latest": 54212,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.316,
-  "volume": 0.881,
-  "spike_quality": 0.33
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 0.629,
+  "spike_quality": 0.508
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 57,784 views/day over the last 3 days (30-day baseline: 402)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 18,136 views/day over the last 3 days (30-day baseline: 209)."
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "views": 477
-  },
-  {
    "date": "2026-11-07",
-   "views": 339
+   "views": 113
   },
   {
    "date": "2026-11-08",
-   "views": 358
+   "views": 291
   },
   {
    "date": "2026-11-09",
-   "views": 378
+   "views": 192
   },
   {
    "date": "2026-11-10",
-   "views": 337
+   "views": 214
   },
   {
    "date": "2026-11-11",
-   "views": 395
+   "views": 207
   },
   {
    "date": "2026-11-12",
-   "views": 361
+   "views": 138
   },
   {
    "date": "2026-11-13",
-   "views": 351
+   "views": 114
   },
   {
    "date": "2026-11-14",
-   "views": 319
+   "views": 93
   },
   {
    "date": "2026-11-15",
-   "views": 330
+   "views": 78
   },
   {
    "date": "2026-11-16",
-   "views": 342
+   "views": 82
   },
   {
    "date": "2026-11-17",
-   "views": 370
+   "views": 98
   },
   {
    "date": "2026-11-18",
-   "views": 391
+   "views": 83
   },
   {
    "date": "2026-11-19",
-   "views": 398
+   "views": 91
   },
   {
    "date": "2026-11-20",
-   "views": 345
+   "views": 73
   },
   {
    "date": "2026-11-21",
-   "views": 339
+   "views": 85
   },
   {
    "date": "2026-11-22",
-   "views": 503
+   "views": 688
   },
   {
    "date": "2026-11-23",
-   "views": 398
+   "views": 305
   },
   {
    "date": "2026-11-24",
-   "views": 380
+   "views": 159
   },
   {
    "date": "2026-11-25",
-   "views": 345
+   "views": 261
   },
   {
    "date": "2026-11-26",
-   "views": 336
+   "views": 162
   },
   {
    "date": "2026-11-27",
-   "views": 349
+   "views": 131
   },
   {
    "date": "2026-11-28",
-   "views": 346
+   "views": 145
   },
   {
    "date": "2026-11-29",
-   "views": 346
+   "views": 455
   },
   {
    "date": "2026-11-30",
-   "views": 377
+   "views": 106
   },
   {
    "date": "2026-12-01",
-   "views": 1056
+   "views": 96
   },
   {
    "date": "2026-12-02",
-   "views": 504
+   "views": 268
   },
   {
    "date": "2026-12-03",
-   "views": 473
+   "views": 195
   },
   {
    "date": "2026-12-04",
-   "views": 359
+   "views": 178
   },
   {
    "date": "2026-12-05",
-   "views": 376
+   "views": 1146
   },
   {
    "date": "2026-12-06",
-   "views": 391
+   "views": 209
   },
   {
    "date": "2026-12-07",
-   "views": 338
+   "views": 134
   },
   {
    "date": "2026-12-08",
-   "views": 412
+   "views": 120
   },
   {
    "date": "2026-12-09",
-   "views": 368
+   "views": 221
   },
   {
    "date": "2026-12-10",
-   "views": 389
+   "views": 126
   },
   {
    "date": "2026-12-11",
-   "views": 357
+   "views": 112
   },
   {
    "date": "2026-12-12",
-   "views": 484
+   "views": 250
   },
   {
    "date": "2026-12-13",
-   "views": 47922
+   "views": 115
   },
   {
    "date": "2026-12-14",
-   "views": 105055
+   "views": 91
   },
   {
    "date": "2026-12-15",
-   "views": 20374
+   "views": 104
+  },
+  {
+   "date": "2026-12-16",
+   "views": 54212
   }
  ],
- "wikipedia_title": "Paul_Martin",
+ "wikipedia_title": "James_McConnell_(footballer,_born_2004)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

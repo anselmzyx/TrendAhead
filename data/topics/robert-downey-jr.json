@@ -1,197 +1,198 @@
 {
- "title": "Justin Timberlake",
- "slug": "justin-timberlake",
- "score": 46,
+ "title": "Robert Downey Jr.",
+ "slug": "robert-downey-jr",
+ "score": 53,
  "status": "Building",
- "change_percent": 411,
- "growth_ratio": 5.11,
- "recent_avg": 49225,
- "baseline_avg": 9629,
- "explanation": "Attention is 5.1\u00d7 its 30-day baseline.",
+ "change_percent": 276,
+ "growth_ratio": 3.76,
+ "recent_avg": 47023,
+ "baseline_avg": 12507,
+ "explanation": "Attention is 3.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 39596,
- "latest": 47843,
+ "abs_change": 34516,
+ "latest": 83047,
  "components": {
-  "acceleration": 0.417,
-  "anomaly": 0.419,
-  "persistence": 0.92,
-  "momentum": 0.761,
-  "volume": 0.846,
-  "spike_quality": 0.929
+  "acceleration": 0.339,
+  "anomaly": 0.84,
+  "persistence": 0.8,
+  "momentum": 1.0,
+  "volume": 0.836,
+  "spike_quality": 0.86
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 49,225 views/day over the last 3 days (30-day baseline: 9,629)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 47,023 views/day over the last 3 days (30-day baseline: 12,507)."
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "views": 5336
-  },
-  {
    "date": "2026-11-07",
-   "views": 5767
+   "views": 8045
   },
   {
    "date": "2026-11-08",
-   "views": 6437
+   "views": 7897
   },
   {
    "date": "2026-11-09",
-   "views": 19299
+   "views": 7262
   },
   {
    "date": "2026-11-10",
-   "views": 9056
+   "views": 6384
   },
   {
    "date": "2026-11-11",
-   "views": 5728
+   "views": 10950
   },
   {
    "date": "2026-11-12",
-   "views": 4788
+   "views": 8600
   },
   {
    "date": "2026-11-13",
-   "views": 4282
+   "views": 8585
   },
   {
    "date": "2026-11-14",
-   "views": 4820
+   "views": 10022
   },
   {
    "date": "2026-11-15",
-   "views": 4837
+   "views": 10477
   },
   {
    "date": "2026-11-16",
-   "views": 4025
+   "views": 9264
   },
   {
    "date": "2026-11-17",
-   "views": 3811
+   "views": 8767
   },
   {
    "date": "2026-11-18",
-   "views": 3858
+   "views": 8665
   },
   {
    "date": "2026-11-19",
-   "views": 4051
+   "views": 8709
   },
   {
    "date": "2026-11-20",
-   "views": 4274
+   "views": 8236
   },
   {
    "date": "2026-11-21",
-   "views": 4388
+   "views": 8877
   },
   {
    "date": "2026-11-22",
-   "views": 4485
+   "views": 9080
   },
   {
    "date": "2026-11-23",
-   "views": 7219
+   "views": 10242
   },
   {
    "date": "2026-11-24",
-   "views": 8836
+   "views": 12039
   },
   {
    "date": "2026-11-25",
-   "views": 6358
+   "views": 11276
   },
   {
    "date": "2026-11-26",
-   "views": 4994
+   "views": 12538
   },
   {
    "date": "2026-11-27",
-   "views": 27551
+   "views": 11618
   },
   {
    "date": "2026-11-28",
-   "views": 16599
+   "views": 11920
   },
   {
    "date": "2026-11-29",
-   "views": 10573
+   "views": 11817
   },
   {
    "date": "2026-11-30",
-   "views": 8865
+   "views": 9966
   },
   {
    "date": "2026-12-01",
-   "views": 6873
+   "views": 9326
   },
   {
    "date": "2026-12-02",
-   "views": 6782
+   "views": 9184
   },
   {
    "date": "2026-12-03",
-   "views": 6564
+   "views": 10710
   },
   {
    "date": "2026-12-04",
-   "views": 11624
+   "views": 13084
   },
   {
    "date": "2026-12-05",
-   "views": 7484
+   "views": 13187
   },
   {
    "date": "2026-12-06",
-   "views": 7193
+   "views": 13010
   },
   {
    "date": "2026-12-07",
-   "views": 6103
+   "views": 13428
   },
   {
    "date": "2026-12-08",
-   "views": 5210
+   "views": 21665
   },
   {
    "date": "2026-12-09",
-   "views": 7923
+   "views": 21806
   },
   {
    "date": "2026-12-10",
-   "views": 9123
+   "views": 20846
   },
   {
    "date": "2026-12-11",
-   "views": 35136
+   "views": 16849
   },
   {
    "date": "2026-12-12",
-   "views": 45036
+   "views": 17524
   },
   {
    "date": "2026-12-13",
-   "views": 48628
+   "views": 21089
   },
   {
    "date": "2026-12-14",
-   "views": 51205
+   "views": 23889
   },
   {
    "date": "2026-12-15",
-   "views": 47843
+   "views": 34132
+  },
+  {
+   "date": "2026-12-16",
+   "views": 83047
   }
  ],
- "wikipedia_title": "Justin_Timberlake",
+ "wikipedia_title": "Robert_Downey_Jr.",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

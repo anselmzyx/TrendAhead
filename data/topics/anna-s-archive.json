@@ -1,198 +1,198 @@
 {
- "title": "2027 PDC World Darts Championship",
- "slug": "2027-pdc-world-darts-championship",
- "score": 54,
- "status": "Building",
- "change_percent": 561,
- "growth_ratio": 6.61,
- "recent_avg": 63569,
- "baseline_avg": 9613,
- "explanation": "Attention is 6.6\u00d7 its 30-day baseline.",
+ "title": "Anna's Archive",
+ "slug": "anna-s-archive",
+ "score": 32,
+ "status": "Breaking out",
+ "change_percent": 130,
+ "growth_ratio": 2.3,
+ "recent_avg": 91512,
+ "baseline_avg": 39860,
+ "explanation": "Attention is 2.3\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 53956,
- "latest": 68057,
+ "abs_change": 51652,
+ "latest": 174912,
  "components": {
-  "acceleration": 0.483,
-  "anomaly": 0.404,
-  "persistence": 0.92,
+  "acceleration": 0.212,
+  "anomaly": 0.952,
+  "persistence": 0.2,
   "momentum": 0.867,
-  "volume": 0.902,
-  "spike_quality": 0.958
+  "volume": 0.981,
+  "spike_quality": 0.862
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is close to this topic's usual level.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 63,569 views/day over the last 3 days (30-day baseline: 9,613)."
+  "Averaging 91,512 views/day over the last 3 days (30-day baseline: 39,860)."
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "views": 1719
-  },
-  {
    "date": "2026-11-07",
-   "views": 1602
+   "views": 34577
   },
   {
    "date": "2026-11-08",
-   "views": 2775
+   "views": 38779
   },
   {
    "date": "2026-11-09",
-   "views": 1886
+   "views": 41929
   },
   {
    "date": "2026-11-10",
-   "views": 1333
+   "views": 40806
   },
   {
    "date": "2026-11-11",
-   "views": 1390
+   "views": 39585
   },
   {
    "date": "2026-11-12",
-   "views": 1419
+   "views": 37578
   },
   {
    "date": "2026-11-13",
-   "views": 1687
+   "views": 35969
   },
   {
    "date": "2026-11-14",
-   "views": 2759
+   "views": 34185
   },
   {
    "date": "2026-11-15",
-   "views": 2451
+   "views": 37685
   },
   {
    "date": "2026-11-16",
-   "views": 2050
+   "views": 43335
   },
   {
    "date": "2026-11-17",
-   "views": 2548
+   "views": 38320
   },
   {
    "date": "2026-11-18",
-   "views": 2325
+   "views": 37247
   },
   {
    "date": "2026-11-19",
-   "views": 2302
+   "views": 34520
   },
   {
    "date": "2026-11-20",
-   "views": 1990
+   "views": 33480
   },
   {
    "date": "2026-11-21",
-   "views": 2086
+   "views": 32734
   },
   {
    "date": "2026-11-22",
-   "views": 3908
+   "views": 34651
   },
   {
    "date": "2026-11-23",
-   "views": 3665
+   "views": 36473
   },
   {
    "date": "2026-11-24",
-   "views": 3000
+   "views": 38073
   },
   {
    "date": "2026-11-25",
-   "views": 2633
+   "views": 36755
   },
   {
    "date": "2026-11-26",
-   "views": 2705
+   "views": 34103
   },
   {
    "date": "2026-11-27",
-   "views": 3745
+   "views": 31838
   },
   {
    "date": "2026-11-28",
-   "views": 5114
+   "views": 33834
   },
   {
    "date": "2026-11-29",
-   "views": 10256
+   "views": 37802
   },
   {
    "date": "2026-11-30",
-   "views": 37339
+   "views": 44797
   },
   {
    "date": "2026-12-01",
-   "views": 18487
+   "views": 47102
   },
   {
    "date": "2026-12-02",
-   "views": 9591
+   "views": 46617
   },
   {
    "date": "2026-12-03",
-   "views": 7681
+   "views": 39255
   },
   {
    "date": "2026-12-04",
-   "views": 6239
+   "views": 37432
   },
   {
    "date": "2026-12-05",
-   "views": 5793
+   "views": 36666
   },
   {
    "date": "2026-12-06",
-   "views": 6430
+   "views": 42507
   },
   {
    "date": "2026-12-07",
-   "views": 7790
+   "views": 44644
   },
   {
    "date": "2026-12-08",
-   "views": 8110
+   "views": 43692
   },
   {
    "date": "2026-12-09",
-   "views": 9107
+   "views": 51869
   },
   {
    "date": "2026-12-10",
-   "views": 13290
+   "views": 47192
   },
   {
    "date": "2026-12-11",
-   "views": 42922
+   "views": 45239
   },
   {
    "date": "2026-12-12",
-   "views": 60375
+   "views": 45006
   },
   {
    "date": "2026-12-13",
-   "views": 67886
+   "views": 48751
   },
   {
    "date": "2026-12-14",
-   "views": 54763
+   "views": 55225
   },
   {
    "date": "2026-12-15",
-   "views": 68057
+   "views": 44399
+  },
+  {
+   "date": "2026-12-16",
+   "views": 174912
   }
  ],
- "wikipedia_title": "2027_PDC_World_Darts_Championship",
+ "wikipedia_title": "Anna's_Archive",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

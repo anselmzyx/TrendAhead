@@ -1,198 +1,197 @@
 {
- "title": "King (2026 film)",
- "slug": "king-2026-film",
- "score": 38,
+ "title": "Magneto (film character)",
+ "slug": "magneto-film-character",
+ "score": 46,
  "status": "Breaking out",
- "change_percent": 293,
- "growth_ratio": 3.93,
- "recent_avg": 50002,
- "baseline_avg": 12739,
- "explanation": "Attention is 3.9\u00d7 its 30-day baseline.",
+ "change_percent": 2171,
+ "growth_ratio": 22.71,
+ "recent_avg": 17415,
+ "baseline_avg": 767,
+ "explanation": "Attention is 23\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 37263,
- "latest": 108216,
+ "abs_change": 16648,
+ "latest": 48920,
  "components": {
-  "acceleration": 0.35,
-  "anomaly": 0.869,
-  "persistence": 0.4,
+  "acceleration": 0.798,
+  "anomaly": 1.0,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.849,
-  "spike_quality": 0.781
+  "volume": 0.62,
+  "spike_quality": 0.575
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 50,002 views/day over the last 3 days (30-day baseline: 12,739)."
+  "Averaging 17,415 views/day over the last 3 days (30-day baseline: 767)."
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "views": 14594
-  },
-  {
    "date": "2026-11-07",
-   "views": 13356
+   "views": 545
   },
   {
    "date": "2026-11-08",
-   "views": 11890
+   "views": 525
   },
   {
    "date": "2026-11-09",
-   "views": 11974
+   "views": 469
   },
   {
    "date": "2026-11-10",
-   "views": 11022
+   "views": 439
   },
   {
    "date": "2026-11-11",
-   "views": 10636
+   "views": 550
   },
   {
    "date": "2026-11-12",
-   "views": 11234
+   "views": 553
   },
   {
    "date": "2026-11-13",
-   "views": 10665
+   "views": 531
   },
   {
    "date": "2026-11-14",
-   "views": 10426
+   "views": 598
   },
   {
    "date": "2026-11-15",
-   "views": 10395
+   "views": 646
   },
   {
    "date": "2026-11-16",
-   "views": 9162
+   "views": 556
   },
   {
    "date": "2026-11-17",
-   "views": 8349
+   "views": 520
   },
   {
    "date": "2026-11-18",
-   "views": 7835
+   "views": 545
   },
   {
    "date": "2026-11-19",
-   "views": 7908
+   "views": 491
   },
   {
    "date": "2026-11-20",
-   "views": 7621
+   "views": 437
   },
   {
    "date": "2026-11-21",
-   "views": 8592
+   "views": 486
   },
   {
    "date": "2026-11-22",
-   "views": 8845
+   "views": 452
   },
   {
    "date": "2026-11-23",
-   "views": 8238
+   "views": 640
   },
   {
    "date": "2026-11-24",
-   "views": 8756
+   "views": 922
   },
   {
    "date": "2026-11-25",
-   "views": 8980
+   "views": 770
   },
   {
    "date": "2026-11-26",
-   "views": 9462
+   "views": 1205
   },
   {
    "date": "2026-11-27",
-   "views": 16570
+   "views": 1015
   },
   {
    "date": "2026-11-28",
-   "views": 26237
+   "views": 1093
   },
   {
    "date": "2026-11-29",
-   "views": 21253
+   "views": 901
   },
   {
    "date": "2026-11-30",
-   "views": 15697
+   "views": 800
   },
   {
    "date": "2026-12-01",
-   "views": 14744
+   "views": 771
   },
   {
    "date": "2026-12-02",
-   "views": 13515
+   "views": 763
   },
   {
    "date": "2026-12-03",
-   "views": 13757
+   "views": 704
   },
   {
    "date": "2026-12-04",
-   "views": 14106
+   "views": 667
   },
   {
    "date": "2026-12-05",
-   "views": 15623
+   "views": 831
   },
   {
    "date": "2026-12-06",
-   "views": 16060
+   "views": 830
   },
   {
    "date": "2026-12-07",
-   "views": 15863
+   "views": 723
   },
   {
    "date": "2026-12-08",
-   "views": 14997
+   "views": 884
   },
   {
    "date": "2026-12-09",
-   "views": 15749
+   "views": 874
   },
   {
    "date": "2026-12-10",
-   "views": 13967
+   "views": 911
   },
   {
    "date": "2026-12-11",
-   "views": 13393
+   "views": 818
   },
   {
    "date": "2026-12-12",
-   "views": 15397
+   "views": 921
   },
   {
    "date": "2026-12-13",
-   "views": 18047
+   "views": 1226
   },
   {
    "date": "2026-12-14",
-   "views": 23744
+   "views": 1605
   },
   {
    "date": "2026-12-15",
-   "views": 108216
+   "views": 1719
+  },
+  {
+   "date": "2026-12-16",
+   "views": 48920
   }
  ],
- "wikipedia_title": "King_(2026_film)",
+ "wikipedia_title": "Magneto_(film_character)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }

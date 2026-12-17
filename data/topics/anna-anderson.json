@@ -1,198 +1,197 @@
 {
- "title": "Jamie O'Hara (footballer)",
- "slug": "jamie-o-hara-footballer",
- "score": 43,
+ "title": "Anna Anderson",
+ "slug": "anna-anderson",
+ "score": 37,
  "status": "Breaking out",
- "change_percent": 1921,
- "growth_ratio": 20.22,
- "recent_avg": 23444,
- "baseline_avg": 1160,
- "explanation": "Attention is 20\u00d7 its 30-day baseline.",
+ "change_percent": 3469,
+ "growth_ratio": 35.66,
+ "recent_avg": 21233,
+ "baseline_avg": 595,
+ "explanation": "Attention is 36\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 22284,
- "latest": 46044,
+ "abs_change": 20638,
+ "latest": 61643,
  "components": {
-  "acceleration": 0.769,
+  "acceleration": 0.914,
   "anomaly": 1.0,
   "persistence": 0.4,
   "momentum": 0.933,
-  "volume": 0.685,
-  "spike_quality": 0.726
+  "volume": 0.664,
+  "spike_quality": 0.538
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 23,444 views/day over the last 3 days (30-day baseline: 1,160)."
+  "Averaging 21,233 views/day over the last 3 days (30-day baseline: 595)."
  ],
  "history": [
   {
-   "date": "2026-11-06",
-   "views": 889
-  },
-  {
    "date": "2026-11-07",
-   "views": 1219
+   "views": 657
   },
   {
    "date": "2026-11-08",
-   "views": 1069
+   "views": 587
   },
   {
    "date": "2026-11-09",
-   "views": 930
+   "views": 559
   },
   {
    "date": "2026-11-10",
-   "views": 865
+   "views": 464
   },
   {
    "date": "2026-11-11",
-   "views": 1052
+   "views": 500
   },
   {
    "date": "2026-11-12",
-   "views": 1186
+   "views": 535
   },
   {
    "date": "2026-11-13",
-   "views": 1592
+   "views": 490
   },
   {
    "date": "2026-11-14",
-   "views": 1054
+   "views": 540
   },
   {
    "date": "2026-11-15",
-   "views": 694
+   "views": 677
   },
   {
    "date": "2026-11-16",
-   "views": 1143
+   "views": 647
   },
   {
    "date": "2026-11-17",
-   "views": 810
+   "views": 718
   },
   {
    "date": "2026-11-18",
-   "views": 892
+   "views": 639
   },
   {
    "date": "2026-11-19",
-   "views": 526
+   "views": 608
   },
   {
    "date": "2026-11-20",
-   "views": 730
+   "views": 595
   },
   {
    "date": "2026-11-21",
-   "views": 741
+   "views": 586
   },
   {
    "date": "2026-11-22",
-   "views": 697
+   "views": 641
   },
   {
    "date": "2026-11-23",
-   "views": 606
+   "views": 575
   },
   {
    "date": "2026-11-24",
-   "views": 699
+   "views": 1014
   },
   {
    "date": "2026-11-25",
-   "views": 1015
+   "views": 582
   },
   {
    "date": "2026-11-26",
-   "views": 957
+   "views": 492
   },
   {
    "date": "2026-11-27",
-   "views": 699
+   "views": 520
   },
   {
    "date": "2026-11-28",
-   "views": 1089
+   "views": 600
   },
   {
    "date": "2026-11-29",
-   "views": 1194
+   "views": 583
   },
   {
    "date": "2026-11-30",
-   "views": 1328
+   "views": 505
   },
   {
    "date": "2026-12-01",
-   "views": 2136
+   "views": 517
   },
   {
    "date": "2026-12-02",
-   "views": 1372
+   "views": 541
   },
   {
    "date": "2026-12-03",
-   "views": 2417
+   "views": 548
   },
   {
    "date": "2026-12-04",
-   "views": 2594
+   "views": 568
   },
   {
    "date": "2026-12-05",
-   "views": 1612
+   "views": 583
   },
   {
    "date": "2026-12-06",
-   "views": 1169
+   "views": 677
   },
   {
    "date": "2026-12-07",
-   "views": 1042
+   "views": 640
   },
   {
    "date": "2026-12-08",
-   "views": 1122
+   "views": 578
   },
   {
    "date": "2026-12-09",
-   "views": 1339
+   "views": 506
   },
   {
    "date": "2026-12-10",
-   "views": 1358
+   "views": 549
   },
   {
    "date": "2026-12-11",
-   "views": 1257
+   "views": 442
   },
   {
    "date": "2026-12-12",
-   "views": 903
+   "views": 508
   },
   {
    "date": "2026-12-13",
-   "views": 754
+   "views": 685
   },
   {
    "date": "2026-12-14",
-   "views": 23533
+   "views": 574
   },
   {
    "date": "2026-12-15",
-   "views": 46044
+   "views": 1483
+  },
+  {
+   "date": "2026-12-16",
+   "views": 61643
   }
  ],
- "wikipedia_title": "Jamie_O'Hara_(footballer)",
+ "wikipedia_title": "Anna_Anderson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-15",
- "generated_at_utc": "2026-12-16T16:17:09+00:00"
+ "data_through": "2026-12-16",
+ "generated_at_utc": "2026-12-17T11:53:02+00:00"
 }
