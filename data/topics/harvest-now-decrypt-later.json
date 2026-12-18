@@ -1,198 +1,197 @@
 {
- "title": "MacKenzie Scott",
- "slug": "mackenzie-scott",
+ "title": "Harvest now, decrypt later",
+ "slug": "harvest-now-decrypt-later",
  "score": 37,
  "status": "Breaking out",
- "change_percent": 545,
- "growth_ratio": 6.45,
- "recent_avg": 20569,
- "baseline_avg": 3188,
- "explanation": "Attention is 6.5\u00d7 its 30-day baseline.",
+ "change_percent": 5043,
+ "growth_ratio": 51.43,
+ "recent_avg": 36975,
+ "baseline_avg": 719,
+ "explanation": "Attention is 51\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17381,
- "latest": 46738,
+ "abs_change": 36256,
+ "latest": 110187,
  "components": {
-  "acceleration": 0.477,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.657,
-  "spike_quality": 0.732
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 0.784,
+  "spike_quality": 0.511
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 20,569 views/day over the last 3 days (30-day baseline: 3,188)."
+  "Averaging 36,975 views/day over the last 3 days (30-day baseline: 719)."
  ],
  "history": [
   {
-   "date": "2026-11-07",
-   "views": 1673
-  },
-  {
    "date": "2026-11-08",
-   "views": 2095
+   "views": 83
   },
   {
    "date": "2026-11-09",
-   "views": 5761
+   "views": 106
   },
   {
    "date": "2026-11-10",
-   "views": 7964
+   "views": 144
   },
   {
    "date": "2026-11-11",
-   "views": 5835
+   "views": 123
   },
   {
    "date": "2026-11-12",
-   "views": 9288
+   "views": 118
   },
   {
    "date": "2026-11-13",
-   "views": 6374
+   "views": 113
   },
   {
    "date": "2026-11-14",
-   "views": 3728
+   "views": 101
   },
   {
    "date": "2026-11-15",
-   "views": 3486
+   "views": 71
   },
   {
    "date": "2026-11-16",
-   "views": 3540
+   "views": 111
   },
   {
    "date": "2026-11-17",
-   "views": 2671
+   "views": 130
   },
   {
    "date": "2026-11-18",
-   "views": 3953
+   "views": 118
   },
   {
    "date": "2026-11-19",
-   "views": 2666
+   "views": 130
   },
   {
    "date": "2026-11-20",
-   "views": 2074
+   "views": 119
   },
   {
    "date": "2026-11-21",
-   "views": 2009
+   "views": 94
   },
   {
    "date": "2026-11-22",
-   "views": 2213
+   "views": 113
   },
   {
    "date": "2026-11-23",
-   "views": 2706
+   "views": 142
   },
   {
    "date": "2026-11-24",
-   "views": 4048
+   "views": 142
   },
   {
    "date": "2026-11-25",
-   "views": 4715
+   "views": 220
   },
   {
    "date": "2026-11-26",
-   "views": 2938
+   "views": 283
   },
   {
    "date": "2026-11-27",
-   "views": 2369
+   "views": 155
   },
   {
    "date": "2026-11-28",
-   "views": 2251
+   "views": 200
   },
   {
    "date": "2026-11-29",
-   "views": 2111
+   "views": 179
   },
   {
    "date": "2026-11-30",
-   "views": 2305
+   "views": 538
   },
   {
    "date": "2026-12-01",
-   "views": 4021
+   "views": 423
   },
   {
    "date": "2026-12-02",
-   "views": 5097
+   "views": 405
   },
   {
    "date": "2026-12-03",
-   "views": 3593
+   "views": 8108
   },
   {
    "date": "2026-12-04",
-   "views": 2790
+   "views": 3189
   },
   {
    "date": "2026-12-05",
-   "views": 2634
+   "views": 1465
   },
   {
    "date": "2026-12-06",
-   "views": 2506
+   "views": 764
   },
   {
    "date": "2026-12-07",
-   "views": 3262
+   "views": 1059
   },
   {
    "date": "2026-12-08",
-   "views": 3194
+   "views": 809
   },
   {
    "date": "2026-12-09",
-   "views": 2920
+   "views": 646
   },
   {
    "date": "2026-12-10",
-   "views": 3688
+   "views": 549
   },
   {
    "date": "2026-12-11",
-   "views": 4919
+   "views": 417
   },
   {
    "date": "2026-12-12",
-   "views": 3787
+   "views": 268
   },
   {
    "date": "2026-12-13",
-   "views": 3456
+   "views": 322
   },
   {
    "date": "2026-12-14",
-   "views": 4673
+   "views": 399
   },
   {
    "date": "2026-12-15",
-   "views": 10297
+   "views": 335
   },
   {
    "date": "2026-12-16",
-   "views": 46738
+   "views": 404
+  },
+  {
+   "date": "2026-12-17",
+   "views": 110187
   }
  ],
- "wikipedia_title": "MacKenzie_Scott",
+ "wikipedia_title": "Harvest_now,_decrypt_later",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "2026 G20 Miami summit",
- "slug": "2026-g20-miami-summit",
- "score": 42,
- "status": "Peaked / fading",
- "change_percent": 1240,
- "growth_ratio": 13.39,
- "recent_avg": 44541,
- "baseline_avg": 3325,
- "explanation": "Attention surged to 13\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Epstein Files Transparency Act",
+ "slug": "epstein-files-transparency-act",
+ "score": 41,
+ "status": "Breaking out",
+ "change_percent": 1773,
+ "growth_ratio": 18.72,
+ "recent_avg": 16144,
+ "baseline_avg": 862,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 41216,
- "latest": 29450,
+ "abs_change": 15282,
+ "latest": 43799,
  "components": {
-  "acceleration": 0.663,
+  "acceleration": 0.749,
   "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 0.529,
-  "volume": 0.824,
-  "spike_quality": 0.676
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.604,
+  "spike_quality": 0.594
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 44,541 views/day over the last 3 days (30-day baseline: 3,325)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 16,144 views/day over the last 3 days (30-day baseline: 862)."
  ],
  "history": [
   {
-   "date": "2026-11-07",
-   "views": 688
-  },
-  {
    "date": "2026-11-08",
-   "views": 624
+   "views": 706
   },
   {
    "date": "2026-11-09",
-   "views": 1076
+   "views": 1049
   },
   {
    "date": "2026-11-10",
-   "views": 869
+   "views": 1380
   },
   {
    "date": "2026-11-11",
-   "views": 874
+   "views": 1073
   },
   {
    "date": "2026-11-12",
-   "views": 1001
+   "views": 835
   },
   {
    "date": "2026-11-13",
-   "views": 1139
+   "views": 672
   },
   {
    "date": "2026-11-14",
-   "views": 1163
+   "views": 527
   },
   {
    "date": "2026-11-15",
-   "views": 940
+   "views": 668
   },
   {
    "date": "2026-11-16",
-   "views": 1544
+   "views": 670
   },
   {
    "date": "2026-11-17",
-   "views": 1701
+   "views": 704
   },
   {
    "date": "2026-11-18",
-   "views": 2147
+   "views": 644
   },
   {
    "date": "2026-11-19",
-   "views": 3044
+   "views": 731
   },
   {
    "date": "2026-11-20",
-   "views": 2291
+   "views": 721
   },
   {
    "date": "2026-11-21",
-   "views": 1461
+   "views": 613
   },
   {
    "date": "2026-11-22",
-   "views": 1279
+   "views": 632
   },
   {
    "date": "2026-11-23",
-   "views": 1203
+   "views": 598
   },
   {
    "date": "2026-11-24",
-   "views": 1095
+   "views": 465
   },
   {
    "date": "2026-11-25",
-   "views": 1230
+   "views": 390
   },
   {
    "date": "2026-11-26",
-   "views": 1052
+   "views": 338
   },
   {
    "date": "2026-11-27",
-   "views": 1464
+   "views": 316
   },
   {
    "date": "2026-11-28",
-   "views": 960
+   "views": 311
   },
   {
    "date": "2026-11-29",
-   "views": 910
+   "views": 351
   },
   {
    "date": "2026-11-30",
-   "views": 1785
+   "views": 369
   },
   {
    "date": "2026-12-01",
-   "views": 2432
+   "views": 561
   },
   {
    "date": "2026-12-02",
-   "views": 3727
+   "views": 3175
   },
   {
    "date": "2026-12-03",
-   "views": 3775
+   "views": 2416
   },
   {
    "date": "2026-12-04",
-   "views": 3554
+   "views": 1745
   },
   {
    "date": "2026-12-05",
-   "views": 3169
+   "views": 1124
   },
   {
    "date": "2026-12-06",
-   "views": 3484
+   "views": 866
   },
   {
    "date": "2026-12-07",
-   "views": 4866
+   "views": 874
   },
   {
    "date": "2026-12-08",
-   "views": 5128
+   "views": 936
   },
   {
    "date": "2026-12-09",
-   "views": 5126
+   "views": 910
   },
   {
    "date": "2026-12-10",
-   "views": 6106
+   "views": 974
   },
   {
    "date": "2026-12-11",
-   "views": 7172
+   "views": 914
   },
   {
    "date": "2026-12-12",
-   "views": 8229
+   "views": 754
   },
   {
    "date": "2026-12-13",
-   "views": 17723
+   "views": 875
   },
   {
    "date": "2026-12-14",
-   "views": 50405
+   "views": 1226
   },
   {
    "date": "2026-12-15",
-   "views": 53767
+   "views": 1770
   },
   {
    "date": "2026-12-16",
-   "views": 29450
+   "views": 2863
+  },
+  {
+   "date": "2026-12-17",
+   "views": 43799
   }
  ],
- "wikipedia_title": "2026_G20_Miami_summit",
+ "wikipedia_title": "Epstein_Files_Transparency_Act",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }

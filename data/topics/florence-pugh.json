@@ -1,197 +1,198 @@
 {
- "title": "2026 Milwaukee mosque shooting",
- "slug": "2026-milwaukee-mosque-shooting",
- "score": 52,
- "status": "Elevated",
- "change_percent": 263859,
- "growth_ratio": 448.73,
- "recent_avg": 44873,
- "baseline_avg": 17,
- "explanation": "Attention is 449\u00d7 its 30-day baseline.",
+ "title": "Florence Pugh",
+ "slug": "florence-pugh",
+ "score": 35,
+ "status": "Building",
+ "change_percent": 109,
+ "growth_ratio": 2.09,
+ "recent_avg": 46658,
+ "baseline_avg": 22308,
+ "explanation": "Attention is 2.1\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 44856,
- "latest": 43085,
+ "abs_change": 24350,
+ "latest": 56302,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.84,
-  "momentum": 0.646,
-  "volume": 0.826,
-  "spike_quality": 0.705
+  "acceleration": 0.189,
+  "anomaly": 0.361,
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.834,
+  "spike_quality": 0.944
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is close to this topic's usual level.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 44,873 views/day over the last 3 days (30-day baseline: 17)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 46,658 views/day over the last 3 days (30-day baseline: 22,308)."
  ],
  "history": [
   {
-   "date": "2026-11-07",
-   "views": 0
-  },
-  {
    "date": "2026-11-08",
-   "views": 0
+   "views": 16095
   },
   {
    "date": "2026-11-09",
-   "views": 0
+   "views": 14567
   },
   {
    "date": "2026-11-10",
-   "views": 0
+   "views": 14732
   },
   {
    "date": "2026-11-11",
-   "views": 0
+   "views": 15901
   },
   {
    "date": "2026-11-12",
-   "views": 0
+   "views": 14597
   },
   {
    "date": "2026-11-13",
-   "views": 0
+   "views": 13848
   },
   {
    "date": "2026-11-14",
-   "views": 0
+   "views": 16726
   },
   {
    "date": "2026-11-15",
-   "views": 0
+   "views": 17978
   },
   {
    "date": "2026-11-16",
-   "views": 0
+   "views": 19221
   },
   {
    "date": "2026-11-17",
-   "views": 0
+   "views": 24355
   },
   {
    "date": "2026-11-18",
-   "views": 0
+   "views": 33058
   },
   {
    "date": "2026-11-19",
-   "views": 0
+   "views": 49066
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 20166
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 17808
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 19276
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 17644
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 17211
   },
   {
    "date": "2026-11-25",
-   "views": 0
+   "views": 16224
   },
   {
    "date": "2026-11-26",
-   "views": 0
+   "views": 17250
   },
   {
    "date": "2026-11-27",
-   "views": 0
+   "views": 18040
   },
   {
    "date": "2026-11-28",
-   "views": 0
+   "views": 20014
   },
   {
    "date": "2026-11-29",
-   "views": 0
+   "views": 19928
   },
   {
    "date": "2026-11-30",
-   "views": 0
+   "views": 15629
   },
   {
    "date": "2026-12-01",
-   "views": 0
+   "views": 14667
   },
   {
    "date": "2026-12-02",
-   "views": 0
+   "views": 13187
   },
   {
    "date": "2026-12-03",
-   "views": 0
+   "views": 29656
   },
   {
    "date": "2026-12-04",
-   "views": 0
+   "views": 27114
   },
   {
    "date": "2026-12-05",
-   "views": 0
+   "views": 25902
   },
   {
    "date": "2026-12-06",
-   "views": 0
+   "views": 25125
   },
   {
    "date": "2026-12-07",
-   "views": 0
+   "views": 24204
   },
   {
    "date": "2026-12-08",
-   "views": 0
+   "views": 24200
   },
   {
    "date": "2026-12-09",
-   "views": 0
+   "views": 22041
   },
   {
    "date": "2026-12-10",
-   "views": 0
+   "views": 23785
   },
   {
    "date": "2026-12-11",
-   "views": 0
+   "views": 21633
   },
   {
    "date": "2026-12-12",
-   "views": 268
+   "views": 22126
   },
   {
    "date": "2026-12-13",
-   "views": 245
+   "views": 27579
   },
   {
    "date": "2026-12-14",
-   "views": 33564
+   "views": 25150
   },
   {
    "date": "2026-12-15",
-   "views": 57969
+   "views": 36958
   },
   {
    "date": "2026-12-16",
-   "views": 43085
+   "views": 46715
+  },
+  {
+   "date": "2026-12-17",
+   "views": 56302
   }
  ],
- "wikipedia_title": "2026_Milwaukee_mosque_shooting",
+ "wikipedia_title": "Florence_Pugh",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }

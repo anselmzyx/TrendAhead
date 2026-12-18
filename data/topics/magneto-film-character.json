@@ -1,37 +1,33 @@
 {
  "title": "Magneto (film character)",
  "slug": "magneto-film-character",
- "score": 46,
- "status": "Breaking out",
- "change_percent": 2171,
- "growth_ratio": 22.71,
- "recent_avg": 17415,
- "baseline_avg": 767,
- "explanation": "Attention is 23\u00d7 its 30-day baseline.",
+ "score": 52,
+ "status": "Elevated",
+ "change_percent": 3727,
+ "growth_ratio": 38.26,
+ "recent_avg": 30614,
+ "baseline_avg": 800,
+ "explanation": "Attention is 38\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 16648,
- "latest": 48920,
+ "abs_change": 29814,
+ "latest": 41204,
  "components": {
-  "acceleration": 0.798,
+  "acceleration": 0.932,
   "anomaly": 1.0,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.62,
-  "spike_quality": 0.575
+  "persistence": 0.92,
+  "momentum": 0.705,
+  "volume": 0.743,
+  "spike_quality": 0.708
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 17,415 views/day over the last 3 days (30-day baseline: 767)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 30,614 views/day over the last 3 days (30-day baseline: 800)."
  ],
  "history": [
-  {
-   "date": "2026-11-07",
-   "views": 545
-  },
   {
    "date": "2026-11-08",
    "views": 525
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-16",
    "views": 48920
+  },
+  {
+   "date": "2026-12-17",
+   "views": 41204
   }
  ],
  "wikipedia_title": "Magneto_(film_character)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }

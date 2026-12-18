@@ -1,0 +1,198 @@
+{
+ "title": "XXX (film series)",
+ "slug": "xxx-film-series",
+ "score": 32,
+ "status": "Building",
+ "change_percent": 112,
+ "growth_ratio": 2.12,
+ "recent_avg": 66540,
+ "baseline_avg": 31450,
+ "explanation": "Attention is 2.1\u00d7 its 30-day baseline.",
+ "discovery": [
+  "improver"
+ ],
+ "abs_change": 35090,
+ "latest": 92911,
+ "components": {
+  "acceleration": 0.192,
+  "anomaly": 0.18,
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.912,
+  "spike_quality": 0.92
+ },
+ "why": [
+  "Recent attention is close to this topic's usual level.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 66,540 views/day over the last 3 days (30-day baseline: 31,450)."
+ ],
+ "history": [
+  {
+   "date": "2026-11-08",
+   "views": 21286
+  },
+  {
+   "date": "2026-11-09",
+   "views": 20651
+  },
+  {
+   "date": "2026-11-10",
+   "views": 20591
+  },
+  {
+   "date": "2026-11-11",
+   "views": 21064
+  },
+  {
+   "date": "2026-11-12",
+   "views": 22454
+  },
+  {
+   "date": "2026-11-13",
+   "views": 20065
+  },
+  {
+   "date": "2026-11-14",
+   "views": 41898
+  },
+  {
+   "date": "2026-11-15",
+   "views": 35361
+  },
+  {
+   "date": "2026-11-16",
+   "views": 33379
+  },
+  {
+   "date": "2026-11-17",
+   "views": 29688
+  },
+  {
+   "date": "2026-11-18",
+   "views": 40124
+  },
+  {
+   "date": "2026-11-19",
+   "views": 29389
+  },
+  {
+   "date": "2026-11-20",
+   "views": 58700
+  },
+  {
+   "date": "2026-11-21",
+   "views": 61892
+  },
+  {
+   "date": "2026-11-22",
+   "views": 70514
+  },
+  {
+   "date": "2026-11-23",
+   "views": 78216
+  },
+  {
+   "date": "2026-11-24",
+   "views": 61796
+  },
+  {
+   "date": "2026-11-25",
+   "views": 48542
+  },
+  {
+   "date": "2026-11-26",
+   "views": 53424
+  },
+  {
+   "date": "2026-11-27",
+   "views": 19186
+  },
+  {
+   "date": "2026-11-28",
+   "views": 13369
+  },
+  {
+   "date": "2026-11-29",
+   "views": 14005
+  },
+  {
+   "date": "2026-11-30",
+   "views": 11481
+  },
+  {
+   "date": "2026-12-01",
+   "views": 11828
+  },
+  {
+   "date": "2026-12-02",
+   "views": 9964
+  },
+  {
+   "date": "2026-12-03",
+   "views": 12186
+  },
+  {
+   "date": "2026-12-04",
+   "views": 12628
+  },
+  {
+   "date": "2026-12-05",
+   "views": 12048
+  },
+  {
+   "date": "2026-12-06",
+   "views": 12954
+  },
+  {
+   "date": "2026-12-07",
+   "views": 10682
+  },
+  {
+   "date": "2026-12-08",
+   "views": 14940
+  },
+  {
+   "date": "2026-12-09",
+   "views": 24174
+  },
+  {
+   "date": "2026-12-10",
+   "views": 31790
+  },
+  {
+   "date": "2026-12-11",
+   "views": 31106
+  },
+  {
+   "date": "2026-12-12",
+   "views": 29834
+  },
+  {
+   "date": "2026-12-13",
+   "views": 34180
+  },
+  {
+   "date": "2026-12-14",
+   "views": 36109
+  },
+  {
+   "date": "2026-12-15",
+   "views": 52131
+  },
+  {
+   "date": "2026-12-16",
+   "views": 54577
+  },
+  {
+   "date": "2026-12-17",
+   "views": 92911
+  }
+ ],
+ "wikipedia_title": "XXX_(film_series)",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
+}

@@ -1,38 +1,34 @@
 {
  "title": "List of Marvel Cinematic Universe films",
  "slug": "list-of-marvel-cinematic-universe-films",
- "score": 31,
- "status": "Breaking out",
- "change_percent": 88,
- "growth_ratio": 1.88,
- "recent_avg": 63460,
- "baseline_avg": 33816,
- "explanation": "Recent attention is +88% vs its 30-day baseline.",
+ "score": 47,
+ "status": "Building",
+ "change_percent": 137,
+ "growth_ratio": 2.37,
+ "recent_avg": 81489,
+ "baseline_avg": 34370,
+ "explanation": "Attention is 2.4\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 29644,
- "latest": 85027,
+ "abs_change": 47119,
+ "latest": 101834,
  "components": {
-  "acceleration": 0.161,
-  "anomaly": 0.516,
-  "persistence": 0.4,
+  "acceleration": 0.221,
+  "anomaly": 0.755,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.901,
-  "spike_quality": 0.945
+  "volume": 0.956,
+  "spike_quality": 0.943
  },
  "why": [
   "Recent attention is close to this topic's usual level.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 63,460 views/day over the last 3 days (30-day baseline: 33,816)."
+  "Averaging 81,489 views/day over the last 3 days (30-day baseline: 34,370)."
  ],
  "history": [
-  {
-   "date": "2026-11-07",
-   "views": 22518
-  },
   {
    "date": "2026-11-08",
    "views": 22515
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-16",
    "views": 85027
+  },
+  {
+   "date": "2026-12-17",
+   "views": 101834
   }
  ],
  "wikipedia_title": "List_of_Marvel_Cinematic_Universe_films",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }

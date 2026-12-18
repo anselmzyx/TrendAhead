@@ -1,38 +1,33 @@
 {
  "title": "Avengers: Doomsday",
  "slug": "avengers-doomsday",
- "score": 68,
- "status": "Breaking out",
- "change_percent": 921,
- "growth_ratio": 10.21,
- "recent_avg": 762377,
- "baseline_avg": 74655,
- "explanation": "Attention is 10\u00d7 its 30-day baseline.",
+ "score": 63,
+ "status": "Building",
+ "change_percent": 1354,
+ "growth_ratio": 14.54,
+ "recent_avg": 1155001,
+ "baseline_avg": 79447,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 687722,
- "latest": 1499071,
+ "abs_change": 1075554,
+ "latest": 1370914,
  "components": {
-  "acceleration": 0.594,
+  "acceleration": 0.684,
   "anomaly": 1.0,
   "persistence": 0.92,
-  "momentum": 1.0,
+  "momentum": 0.749,
   "volume": 1.0,
-  "spike_quality": 0.767
+  "spike_quality": 0.823
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 762,377 views/day over the last 3 days (30-day baseline: 74,655)."
+  "Averaging 1,155,001 views/day over the last 3 days (30-day baseline: 79,447)."
  ],
  "history": [
-  {
-   "date": "2026-11-07",
-   "views": 23631
-  },
   {
    "date": "2026-11-08",
    "views": 24482
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-16",
    "views": 1499071
+  },
+  {
+   "date": "2026-12-17",
+   "views": 1370914
   }
  ],
  "wikipedia_title": "Avengers:_Doomsday",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }

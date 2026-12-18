@@ -1,198 +1,197 @@
 {
- "title": "Killing of Alex Pretti",
- "slug": "killing-of-alex-pretti",
- "score": 49,
+ "title": "Howard Lutnick",
+ "slug": "howard-lutnick",
+ "score": 38,
  "status": "Breaking out",
- "change_percent": 2343,
- "growth_ratio": 24.43,
- "recent_avg": 39040,
- "baseline_avg": 1598,
- "explanation": "Attention is 24\u00d7 its 30-day baseline.",
+ "change_percent": 643,
+ "growth_ratio": 7.43,
+ "recent_avg": 57663,
+ "baseline_avg": 7758,
+ "explanation": "Attention is 7.4\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 37442,
- "latest": 66010,
+ "abs_change": 49905,
+ "latest": 153606,
  "components": {
-  "acceleration": 0.817,
-  "anomaly": 1.0,
+  "acceleration": 0.513,
+  "anomaly": 0.977,
   "persistence": 0.4,
   "momentum": 0.933,
-  "volume": 0.796,
-  "spike_quality": 0.769
+  "volume": 0.88,
+  "spike_quality": 0.628
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 39,040 views/day over the last 3 days (30-day baseline: 1,598)."
+  "Averaging 57,663 views/day over the last 3 days (30-day baseline: 7,758)."
  ],
  "history": [
   {
-   "date": "2026-11-07",
-   "views": 7261
-  },
-  {
    "date": "2026-11-08",
-   "views": 5969
+   "views": 1670
   },
   {
    "date": "2026-11-09",
-   "views": 6030
+   "views": 1955
   },
   {
    "date": "2026-11-10",
-   "views": 6278
+   "views": 2186
   },
   {
    "date": "2026-11-11",
-   "views": 4046
+   "views": 2917
   },
   {
    "date": "2026-11-12",
-   "views": 2589
+   "views": 9680
   },
   {
    "date": "2026-11-13",
-   "views": 2355
+   "views": 32315
   },
   {
    "date": "2026-11-14",
-   "views": 1990
+   "views": 14388
   },
   {
    "date": "2026-11-15",
-   "views": 1763
+   "views": 14899
   },
   {
    "date": "2026-11-16",
-   "views": 2051
+   "views": 15080
   },
   {
    "date": "2026-11-17",
-   "views": 2300
+   "views": 12324
   },
   {
    "date": "2026-11-18",
-   "views": 1881
+   "views": 8197
   },
   {
    "date": "2026-11-19",
-   "views": 1877
+   "views": 6407
   },
   {
    "date": "2026-11-20",
-   "views": 1625
+   "views": 6238
   },
   {
    "date": "2026-11-21",
-   "views": 1374
+   "views": 4860
   },
   {
    "date": "2026-11-22",
-   "views": 1411
+   "views": 5280
   },
   {
    "date": "2026-11-23",
-   "views": 1366
+   "views": 7695
   },
   {
    "date": "2026-11-24",
-   "views": 2609
+   "views": 6379
   },
   {
    "date": "2026-11-25",
-   "views": 2637
+   "views": 5857
   },
   {
    "date": "2026-11-26",
-   "views": 2053
+   "views": 2934
   },
   {
    "date": "2026-11-27",
-   "views": 1579
+   "views": 2703
   },
   {
    "date": "2026-11-28",
-   "views": 1319
+   "views": 2323
   },
   {
    "date": "2026-11-29",
-   "views": 1143
+   "views": 2117
   },
   {
    "date": "2026-11-30",
-   "views": 1233
+   "views": 2498
   },
   {
    "date": "2026-12-01",
-   "views": 1285
+   "views": 3298
   },
   {
    "date": "2026-12-02",
-   "views": 1292
+   "views": 9073
   },
   {
    "date": "2026-12-03",
-   "views": 1217
+   "views": 20520
   },
   {
    "date": "2026-12-04",
-   "views": 1190
+   "views": 21922
   },
   {
    "date": "2026-12-05",
-   "views": 1225
+   "views": 16126
   },
   {
    "date": "2026-12-06",
-   "views": 1283
+   "views": 8901
   },
   {
    "date": "2026-12-07",
-   "views": 1509
+   "views": 8383
   },
   {
    "date": "2026-12-08",
-   "views": 1847
+   "views": 5479
   },
   {
    "date": "2026-12-09",
-   "views": 1588
+   "views": 5027
   },
   {
    "date": "2026-12-10",
-   "views": 1330
+   "views": 4542
   },
   {
    "date": "2026-12-11",
-   "views": 1408
+   "views": 5349
   },
   {
    "date": "2026-12-12",
-   "views": 1325
+   "views": 6997
   },
   {
    "date": "2026-12-13",
-   "views": 1227
+   "views": 5733
   },
   {
    "date": "2026-12-14",
-   "views": 1190
+   "views": 5601
   },
   {
    "date": "2026-12-15",
-   "views": 49919
+   "views": 5424
   },
   {
    "date": "2026-12-16",
-   "views": 66010
+   "views": 13960
+  },
+  {
+   "date": "2026-12-17",
+   "views": 153606
   }
  ],
- "wikipedia_title": "Killing_of_Alex_Pretti",
+ "wikipedia_title": "Howard_Lutnick",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }

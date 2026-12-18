@@ -1,197 +1,197 @@
 {
- "title": "James McConnell (footballer, born 2004)",
- "slug": "james-mcconnell-footballer-born-2004",
- "score": 33,
+ "title": "Sara Duterte",
+ "slug": "sara-duterte",
+ "score": 32,
  "status": "Breaking out",
- "change_percent": 8578,
- "growth_ratio": 86.84,
- "recent_avg": 18136,
- "baseline_avg": 209,
- "explanation": "Attention is 87\u00d7 its 30-day baseline.",
+ "change_percent": 1990,
+ "growth_ratio": 20.91,
+ "recent_avg": 29726,
+ "baseline_avg": 1422,
+ "explanation": "Attention is 21\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17927,
- "latest": 54212,
+ "abs_change": 28304,
+ "latest": 86664,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.777,
   "anomaly": 1.0,
   "persistence": 0.2,
   "momentum": 0.933,
-  "volume": 0.629,
-  "spike_quality": 0.508
+  "volume": 0.737,
+  "spike_quality": 0.538
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 18,136 views/day over the last 3 days (30-day baseline: 209)."
+  "Averaging 29,726 views/day over the last 3 days (30-day baseline: 1,422)."
  ],
  "history": [
   {
-   "date": "2026-11-07",
-   "views": 113
-  },
-  {
    "date": "2026-11-08",
-   "views": 291
+   "views": 673
   },
   {
    "date": "2026-11-09",
-   "views": 192
+   "views": 836
   },
   {
    "date": "2026-11-10",
-   "views": 214
+   "views": 1000
   },
   {
    "date": "2026-11-11",
-   "views": 207
+   "views": 1200
   },
   {
    "date": "2026-11-12",
-   "views": 138
+   "views": 1140
   },
   {
    "date": "2026-11-13",
-   "views": 114
+   "views": 806
   },
   {
    "date": "2026-11-14",
-   "views": 93
+   "views": 799
   },
   {
    "date": "2026-11-15",
-   "views": 78
+   "views": 838
   },
   {
    "date": "2026-11-16",
-   "views": 82
+   "views": 964
   },
   {
    "date": "2026-11-17",
-   "views": 98
+   "views": 1285
   },
   {
    "date": "2026-11-18",
-   "views": 83
+   "views": 2584
   },
   {
    "date": "2026-11-19",
-   "views": 91
+   "views": 1424
   },
   {
    "date": "2026-11-20",
-   "views": 73
+   "views": 884
   },
   {
    "date": "2026-11-21",
-   "views": 85
+   "views": 735
   },
   {
    "date": "2026-11-22",
-   "views": 688
+   "views": 685
   },
   {
    "date": "2026-11-23",
-   "views": 305
+   "views": 688
   },
   {
    "date": "2026-11-24",
-   "views": 159
+   "views": 593
   },
   {
    "date": "2026-11-25",
-   "views": 261
+   "views": 588
   },
   {
    "date": "2026-11-26",
-   "views": 162
+   "views": 605
   },
   {
    "date": "2026-11-27",
-   "views": 131
+   "views": 804
   },
   {
    "date": "2026-11-28",
-   "views": 145
+   "views": 815
   },
   {
    "date": "2026-11-29",
-   "views": 455
+   "views": 1643
   },
   {
    "date": "2026-11-30",
-   "views": 106
+   "views": 4125
   },
   {
    "date": "2026-12-01",
-   "views": 96
+   "views": 2226
   },
   {
    "date": "2026-12-02",
-   "views": 268
+   "views": 1358
   },
   {
    "date": "2026-12-03",
-   "views": 195
+   "views": 1007
   },
   {
    "date": "2026-12-04",
-   "views": 178
+   "views": 5957
   },
   {
    "date": "2026-12-05",
-   "views": 1146
+   "views": 2940
   },
   {
    "date": "2026-12-06",
-   "views": 209
+   "views": 1743
   },
   {
    "date": "2026-12-07",
-   "views": 134
+   "views": 1437
   },
   {
    "date": "2026-12-08",
-   "views": 120
+   "views": 1156
   },
   {
    "date": "2026-12-09",
-   "views": 221
+   "views": 1075
   },
   {
    "date": "2026-12-10",
-   "views": 126
+   "views": 989
   },
   {
    "date": "2026-12-11",
-   "views": 112
+   "views": 892
   },
   {
    "date": "2026-12-12",
-   "views": 250
+   "views": 750
   },
   {
    "date": "2026-12-13",
-   "views": 115
+   "views": 898
   },
   {
    "date": "2026-12-14",
-   "views": 91
+   "views": 958
   },
   {
    "date": "2026-12-15",
-   "views": 104
+   "views": 932
   },
   {
    "date": "2026-12-16",
-   "views": 54212
+   "views": 1581
+  },
+  {
+   "date": "2026-12-17",
+   "views": 86664
   }
  ],
- "wikipedia_title": "James_McConnell_(footballer,_born_2004)",
+ "wikipedia_title": "Sara_Duterte",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }

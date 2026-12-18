@@ -1,198 +1,198 @@
 {
- "title": "Claudia Sheinbaum",
- "slug": "claudia-sheinbaum",
- "score": 30,
+ "title": "Pamela Smart",
+ "slug": "pamela-smart",
+ "score": 59,
  "status": "Breaking out",
- "change_percent": 354,
- "growth_ratio": 4.54,
- "recent_avg": 18689,
- "baseline_avg": 4113,
- "explanation": "Attention is 4.5\u00d7 its 30-day baseline.",
+ "change_percent": 2034,
+ "growth_ratio": 21.35,
+ "recent_avg": 26126,
+ "baseline_avg": 1224,
+ "explanation": "Attention is 21\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 14576,
- "latest": 38940,
+ "abs_change": 24902,
+ "latest": 45828,
  "components": {
-  "acceleration": 0.387,
-  "anomaly": 0.662,
-  "persistence": 0.4,
+  "acceleration": 0.782,
+  "anomaly": 1.0,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.636,
-  "spike_quality": 0.741
+  "volume": 0.709,
+  "spike_quality": 0.771
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 18,689 views/day over the last 3 days (30-day baseline: 4,113)."
+  "Averaging 26,126 views/day over the last 3 days (30-day baseline: 1,224)."
  ],
  "history": [
   {
-   "date": "2026-11-07",
-   "views": 3054
-  },
-  {
    "date": "2026-11-08",
-   "views": 2871
+   "views": 471
   },
   {
    "date": "2026-11-09",
-   "views": 2883
+   "views": 511
   },
   {
    "date": "2026-11-10",
-   "views": 2824
+   "views": 413
   },
   {
    "date": "2026-11-11",
-   "views": 2705
+   "views": 602
   },
   {
    "date": "2026-11-12",
-   "views": 3113
+   "views": 1160
   },
   {
    "date": "2026-11-13",
-   "views": 3378
+   "views": 896
   },
   {
    "date": "2026-11-14",
-   "views": 3032
+   "views": 981
   },
   {
    "date": "2026-11-15",
-   "views": 2799
+   "views": 1593
   },
   {
    "date": "2026-11-16",
-   "views": 3823
+   "views": 467
   },
   {
    "date": "2026-11-17",
-   "views": 4381
+   "views": 426
   },
   {
    "date": "2026-11-18",
-   "views": 5922
+   "views": 493
   },
   {
    "date": "2026-11-19",
-   "views": 10163
+   "views": 615
   },
   {
    "date": "2026-11-20",
-   "views": 8946
+   "views": 449
   },
   {
    "date": "2026-11-21",
-   "views": 9194
+   "views": 355
   },
   {
    "date": "2026-11-22",
-   "views": 8435
+   "views": 367
   },
   {
    "date": "2026-11-23",
-   "views": 6311
+   "views": 389
   },
   {
    "date": "2026-11-24",
-   "views": 3998
+   "views": 453
   },
   {
    "date": "2026-11-25",
-   "views": 3515
+   "views": 378
   },
   {
    "date": "2026-11-26",
-   "views": 3322
+   "views": 418
   },
   {
    "date": "2026-11-27",
-   "views": 3476
+   "views": 324
   },
   {
    "date": "2026-11-28",
-   "views": 4256
+   "views": 344
   },
   {
    "date": "2026-11-29",
-   "views": 3376
+   "views": 403
   },
   {
    "date": "2026-11-30",
-   "views": 3734
+   "views": 416
   },
   {
    "date": "2026-12-01",
-   "views": 3096
+   "views": 583
   },
   {
    "date": "2026-12-02",
-   "views": 2878
+   "views": 2337
   },
   {
    "date": "2026-12-03",
-   "views": 2859
+   "views": 2898
   },
   {
    "date": "2026-12-04",
-   "views": 2878
+   "views": 6516
   },
   {
    "date": "2026-12-05",
-   "views": 2548
+   "views": 2274
   },
   {
    "date": "2026-12-06",
-   "views": 2400
+   "views": 1445
   },
   {
    "date": "2026-12-07",
-   "views": 2519
+   "views": 1512
   },
   {
    "date": "2026-12-08",
-   "views": 2680
+   "views": 1274
   },
   {
    "date": "2026-12-09",
-   "views": 2521
+   "views": 1521
   },
   {
    "date": "2026-12-10",
-   "views": 2640
+   "views": 1342
   },
   {
    "date": "2026-12-11",
-   "views": 2364
+   "views": 1353
   },
   {
    "date": "2026-12-12",
-   "views": 2391
+   "views": 1377
   },
   {
    "date": "2026-12-13",
-   "views": 2920
+   "views": 1642
   },
   {
    "date": "2026-12-14",
-   "views": 5288
+   "views": 2750
   },
   {
    "date": "2026-12-15",
-   "views": 11838
+   "views": 2816
   },
   {
    "date": "2026-12-16",
-   "views": 38940
+   "views": 29734
+  },
+  {
+   "date": "2026-12-17",
+   "views": 45828
   }
  ],
- "wikipedia_title": "Claudia_Sheinbaum",
+ "wikipedia_title": "Pamela_Smart",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-16",
- "generated_at_utc": "2026-12-17T11:53:02+00:00"
+ "data_through": "2026-12-17",
+ "generated_at_utc": "2026-12-18T11:34:45+00:00"
 }
