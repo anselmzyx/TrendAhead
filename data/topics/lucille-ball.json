@@ -1,198 +1,198 @@
 {
- "title": "Anna's Archive",
- "slug": "anna-s-archive",
- "score": 46,
+ "title": "Lucille Ball",
+ "slug": "lucille-ball",
+ "score": 36,
  "status": "Breaking out",
- "change_percent": 268,
- "growth_ratio": 3.68,
- "recent_avg": 149443,
- "baseline_avg": 40561,
- "explanation": "Attention is 3.7\u00d7 its 30-day baseline.",
+ "change_percent": 489,
+ "growth_ratio": 5.89,
+ "recent_avg": 20903,
+ "baseline_avg": 3549,
+ "explanation": "Attention is 5.9\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 108882,
- "latest": 229018,
+ "abs_change": 17354,
+ "latest": 52684,
  "components": {
-  "acceleration": 0.333,
+  "acceleration": 0.453,
   "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 1.0,
-  "spike_quality": 0.875
+  "momentum": 1.0,
+  "volume": 0.66,
+  "spike_quality": 0.7
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 149,443 views/day over the last 3 days (30-day baseline: 40,561)."
+  "Averaging 20,903 views/day over the last 3 days (30-day baseline: 3,549)."
  ],
  "history": [
   {
-   "date": "2026-11-08",
-   "views": 38779
-  },
-  {
    "date": "2026-11-09",
-   "views": 41929
+   "views": 3310
   },
   {
    "date": "2026-11-10",
-   "views": 40806
+   "views": 4010
   },
   {
    "date": "2026-11-11",
-   "views": 39585
+   "views": 2931
   },
   {
    "date": "2026-11-12",
-   "views": 37578
+   "views": 2978
   },
   {
    "date": "2026-11-13",
-   "views": 35969
+   "views": 3086
   },
   {
    "date": "2026-11-14",
-   "views": 34185
+   "views": 3082
   },
   {
    "date": "2026-11-15",
-   "views": 37685
+   "views": 5915
   },
   {
    "date": "2026-11-16",
-   "views": 43335
+   "views": 3875
   },
   {
    "date": "2026-11-17",
-   "views": 38320
+   "views": 3144
   },
   {
    "date": "2026-11-18",
-   "views": 37247
+   "views": 3504
   },
   {
    "date": "2026-11-19",
-   "views": 34520
+   "views": 3129
   },
   {
    "date": "2026-11-20",
-   "views": 33480
+   "views": 3121
   },
   {
    "date": "2026-11-21",
-   "views": 32734
+   "views": 3012
   },
   {
    "date": "2026-11-22",
-   "views": 34651
+   "views": 3585
   },
   {
    "date": "2026-11-23",
-   "views": 36473
+   "views": 3391
   },
   {
    "date": "2026-11-24",
-   "views": 38073
+   "views": 3123
   },
   {
    "date": "2026-11-25",
-   "views": 36755
+   "views": 3023
   },
   {
    "date": "2026-11-26",
-   "views": 34103
+   "views": 2788
   },
   {
    "date": "2026-11-27",
-   "views": 31838
+   "views": 2873
   },
   {
    "date": "2026-11-28",
-   "views": 33834
+   "views": 2735
   },
   {
    "date": "2026-11-29",
-   "views": 37802
+   "views": 3924
   },
   {
    "date": "2026-11-30",
-   "views": 44797
+   "views": 4368
   },
   {
    "date": "2026-12-01",
-   "views": 47102
+   "views": 3004
   },
   {
    "date": "2026-12-02",
-   "views": 46617
+   "views": 3438
   },
   {
    "date": "2026-12-03",
-   "views": 39255
+   "views": 3806
   },
   {
    "date": "2026-12-04",
-   "views": 37432
+   "views": 3025
   },
   {
    "date": "2026-12-05",
-   "views": 36666
+   "views": 2936
   },
   {
    "date": "2026-12-06",
-   "views": 42507
+   "views": 3208
   },
   {
    "date": "2026-12-07",
-   "views": 44644
+   "views": 4468
   },
   {
    "date": "2026-12-08",
-   "views": 43692
+   "views": 4862
   },
   {
    "date": "2026-12-09",
-   "views": 51869
+   "views": 3871
   },
   {
    "date": "2026-12-10",
-   "views": 47192
+   "views": 3344
   },
   {
    "date": "2026-12-11",
-   "views": 45239
+   "views": 3519
   },
   {
    "date": "2026-12-12",
-   "views": 45006
+   "views": 4458
   },
   {
    "date": "2026-12-13",
-   "views": 48751
+   "views": 4898
   },
   {
    "date": "2026-12-14",
-   "views": 55225
+   "views": 4424
   },
   {
    "date": "2026-12-15",
-   "views": 44399
+   "views": 3607
   },
   {
    "date": "2026-12-16",
-   "views": 174912
+   "views": 4511
   },
   {
    "date": "2026-12-17",
-   "views": 229018
+   "views": 5515
+  },
+  {
+   "date": "2026-12-18",
+   "views": 52684
   }
  ],
- "wikipedia_title": "Anna's_Archive",
+ "wikipedia_title": "Lucille_Ball",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-17",
- "generated_at_utc": "2026-12-18T11:34:45+00:00"
+ "data_through": "2026-12-18",
+ "generated_at_utc": "2026-12-19T10:57:59+00:00"
 }

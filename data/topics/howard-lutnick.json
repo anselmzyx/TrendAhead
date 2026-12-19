@@ -1,37 +1,32 @@
 {
  "title": "Howard Lutnick",
  "slug": "howard-lutnick",
- "score": 38,
- "status": "Breaking out",
- "change_percent": 643,
- "growth_ratio": 7.43,
- "recent_avg": 57663,
- "baseline_avg": 7758,
- "explanation": "Attention is 7.4\u00d7 its 30-day baseline.",
+ "score": 32,
+ "status": "Elevated",
+ "change_percent": 1040,
+ "growth_ratio": 11.39,
+ "recent_avg": 84802,
+ "baseline_avg": 7442,
+ "explanation": "Attention is 11\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 49905,
- "latest": 153606,
+ "abs_change": 77360,
+ "latest": 86841,
  "components": {
-  "acceleration": 0.513,
-  "anomaly": 0.977,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.88,
-  "spike_quality": 0.628
+  "acceleration": 0.622,
+  "anomaly": 1.0,
+  "persistence": 0.52,
+  "momentum": 0.539,
+  "volume": 0.964,
+  "spike_quality": 0.544
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 57,663 views/day over the last 3 days (30-day baseline: 7,758)."
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
+  "Averaging 84,802 views/day over the last 3 days (30-day baseline: 7,442)."
  ],
  "history": [
-  {
-   "date": "2026-11-08",
-   "views": 1670
-  },
   {
    "date": "2026-11-09",
    "views": 1955
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-17",
    "views": 153606
+  },
+  {
+   "date": "2026-12-18",
+   "views": 86841
   }
  ],
  "wikipedia_title": "Howard_Lutnick",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-17",
- "generated_at_utc": "2026-12-18T11:34:45+00:00"
+ "data_through": "2026-12-18",
+ "generated_at_utc": "2026-12-19T10:57:59+00:00"
 }

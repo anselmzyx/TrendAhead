@@ -1,197 +1,197 @@
 {
- "title": "Impeachment trial of Sara Duterte",
- "slug": "impeachment-trial-of-sara-duterte",
- "score": 48,
+ "title": "Kurt Wagner (Marvel Cinematic Universe)",
+ "slug": "kurt-wagner-marvel-cinematic-universe",
+ "score": 59,
  "status": "Breaking out",
- "change_percent": 8832,
- "growth_ratio": 89.44,
- "recent_avg": 20007,
- "baseline_avg": 224,
- "explanation": "Attention is 89\u00d7 its 30-day baseline.",
+ "change_percent": 6979,
+ "growth_ratio": 70.88,
+ "recent_avg": 18194,
+ "baseline_avg": 257,
+ "explanation": "Attention is 71\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 19783,
- "latest": 57299,
+ "abs_change": 17937,
+ "latest": 41518,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.8,
+  "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.651,
-  "spike_quality": 0.538
+  "volume": 0.63,
+  "spike_quality": 0.653
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 20,007 views/day over the last 3 days (30-day baseline: 224)."
+  "Averaging 18,194 views/day over the last 3 days (30-day baseline: 257)."
  ],
  "history": [
   {
-   "date": "2026-11-08",
-   "views": 82
-  },
-  {
    "date": "2026-11-09",
-   "views": 167
+   "views": 87
   },
   {
    "date": "2026-11-10",
-   "views": 191
+   "views": 81
   },
   {
    "date": "2026-11-11",
-   "views": 182
+   "views": 173
   },
   {
    "date": "2026-11-12",
-   "views": 213
+   "views": 159
   },
   {
    "date": "2026-11-13",
-   "views": 182
+   "views": 141
   },
   {
    "date": "2026-11-14",
-   "views": 114
+   "views": 164
   },
   {
    "date": "2026-11-15",
-   "views": 138
+   "views": 178
   },
   {
    "date": "2026-11-16",
-   "views": 127
+   "views": 143
   },
   {
    "date": "2026-11-17",
-   "views": 175
+   "views": 126
   },
   {
    "date": "2026-11-18",
-   "views": 136
+   "views": 166
   },
   {
    "date": "2026-11-19",
-   "views": 206
+   "views": 138
   },
   {
    "date": "2026-11-20",
-   "views": 147
+   "views": 115
   },
   {
    "date": "2026-11-21",
-   "views": 129
+   "views": 115
   },
   {
    "date": "2026-11-22",
-   "views": 130
+   "views": 113
   },
   {
    "date": "2026-11-23",
-   "views": 171
+   "views": 457
   },
   {
    "date": "2026-11-24",
-   "views": 172
+   "views": 517
   },
   {
    "date": "2026-11-25",
-   "views": 149
+   "views": 337
   },
   {
    "date": "2026-11-26",
-   "views": 95
+   "views": 286
   },
   {
    "date": "2026-11-27",
-   "views": 118
+   "views": 249
   },
   {
    "date": "2026-11-28",
-   "views": 97
+   "views": 208
   },
   {
    "date": "2026-11-29",
-   "views": 108
+   "views": 230
   },
   {
    "date": "2026-11-30",
-   "views": 205
+   "views": 174
   },
   {
    "date": "2026-12-01",
-   "views": 222
+   "views": 168
   },
   {
    "date": "2026-12-02",
-   "views": 210
+   "views": 162
   },
   {
    "date": "2026-12-03",
-   "views": 194
+   "views": 164
   },
   {
    "date": "2026-12-04",
-   "views": 596
+   "views": 184
   },
   {
    "date": "2026-12-05",
-   "views": 335
+   "views": 181
   },
   {
    "date": "2026-12-06",
-   "views": 323
+   "views": 229
   },
   {
    "date": "2026-12-07",
-   "views": 347
+   "views": 223
   },
   {
    "date": "2026-12-08",
-   "views": 280
+   "views": 318
   },
   {
    "date": "2026-12-09",
-   "views": 316
+   "views": 303
   },
   {
    "date": "2026-12-10",
-   "views": 319
+   "views": 307
   },
   {
    "date": "2026-12-11",
-   "views": 297
+   "views": 332
   },
   {
    "date": "2026-12-12",
-   "views": 285
+   "views": 318
   },
   {
    "date": "2026-12-13",
-   "views": 287
+   "views": 377
   },
   {
    "date": "2026-12-14",
-   "views": 397
+   "views": 398
   },
   {
    "date": "2026-12-15",
-   "views": 740
+   "views": 663
   },
   {
    "date": "2026-12-16",
-   "views": 1981
+   "views": 1638
   },
   {
    "date": "2026-12-17",
-   "views": 57299
+   "views": 11427
+  },
+  {
+   "date": "2026-12-18",
+   "views": 41518
   }
  ],
- "wikipedia_title": "Impeachment_trial_of_Sara_Duterte",
+ "wikipedia_title": "Kurt_Wagner_(Marvel_Cinematic_Universe)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-17",
- "generated_at_utc": "2026-12-18T11:34:45+00:00"
+ "data_through": "2026-12-18",
+ "generated_at_utc": "2026-12-19T10:57:59+00:00"
 }

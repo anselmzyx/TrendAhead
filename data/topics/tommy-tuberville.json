@@ -1,37 +1,33 @@
 {
  "title": "Tommy Tuberville",
  "slug": "tommy-tuberville",
- "score": 29,
+ "score": 40,
  "status": "Breaking out",
- "change_percent": 845,
- "growth_ratio": 9.45,
- "recent_avg": 23085,
- "baseline_avg": 2443,
- "explanation": "Attention is 9.4\u00d7 its 30-day baseline.",
+ "change_percent": 1669,
+ "growth_ratio": 17.69,
+ "recent_avg": 42463,
+ "baseline_avg": 2401,
+ "explanation": "Attention is 18\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 20642,
- "latest": 65371,
+ "abs_change": 40062,
+ "latest": 59831,
  "components": {
-  "acceleration": 0.574,
+  "acceleration": 0.734,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.682,
-  "spike_quality": 0.579
+  "persistence": 0.32,
+  "momentum": 0.749,
+  "volume": 0.814,
+  "spike_quality": 0.756
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 23,085 views/day over the last 3 days (30-day baseline: 2,443)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 42,463 views/day over the last 3 days (30-day baseline: 2,401)."
  ],
  "history": [
-  {
-   "date": "2026-11-08",
-   "views": 6008
-  },
   {
    "date": "2026-11-09",
    "views": 4577
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-17",
    "views": 65371
+  },
+  {
+   "date": "2026-12-18",
+   "views": 59831
   }
  ],
  "wikipedia_title": "Tommy_Tuberville",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-17",
- "generated_at_utc": "2026-12-18T11:34:45+00:00"
+ "data_through": "2026-12-18",
+ "generated_at_utc": "2026-12-19T10:57:59+00:00"
 }

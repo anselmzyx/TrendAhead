@@ -1,37 +1,34 @@
 {
  "title": "Harvest now, decrypt later",
  "slug": "harvest-now-decrypt-later",
- "score": 37,
+ "score": 61,
  "status": "Breaking out",
- "change_percent": 5043,
- "growth_ratio": 51.43,
- "recent_avg": 36975,
- "baseline_avg": 719,
- "explanation": "Attention is 51\u00d7 its 30-day baseline.",
+ "change_percent": 10742,
+ "growth_ratio": 108.46,
+ "recent_avg": 78932,
+ "baseline_avg": 728,
+ "explanation": "Attention is 108\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 36256,
- "latest": 110187,
+ "abs_change": 78204,
+ "latest": 126206,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.784,
-  "spike_quality": 0.511
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.949,
+  "spike_quality": 0.774
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 36,975 views/day over the last 3 days (30-day baseline: 719)."
+  "Averaging 78,932 views/day over the last 3 days (30-day baseline: 728)."
  ],
  "history": [
-  {
-   "date": "2026-11-08",
-   "views": 83
-  },
   {
    "date": "2026-11-09",
    "views": 106
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-17",
    "views": 110187
+  },
+  {
+   "date": "2026-12-18",
+   "views": 126206
   }
  ],
  "wikipedia_title": "Harvest_now,_decrypt_later",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-17",
- "generated_at_utc": "2026-12-18T11:34:45+00:00"
+ "data_through": "2026-12-18",
+ "generated_at_utc": "2026-12-19T10:57:59+00:00"
 }

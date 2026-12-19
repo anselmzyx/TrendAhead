@@ -1,38 +1,34 @@
 {
  "title": "List of Marvel Cinematic Universe films",
  "slug": "list-of-marvel-cinematic-universe-films",
- "score": 47,
+ "score": 60,
  "status": "Building",
- "change_percent": 137,
- "growth_ratio": 2.37,
- "recent_avg": 81489,
- "baseline_avg": 34370,
- "explanation": "Attention is 2.4\u00d7 its 30-day baseline.",
+ "change_percent": 179,
+ "growth_ratio": 2.79,
+ "recent_avg": 98436,
+ "baseline_avg": 35235,
+ "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 47119,
- "latest": 101834,
+ "abs_change": 63201,
+ "latest": 108447,
  "components": {
-  "acceleration": 0.221,
-  "anomaly": 0.755,
-  "persistence": 0.6,
+  "acceleration": 0.263,
+  "anomaly": 0.845,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.956,
-  "spike_quality": 0.943
+  "volume": 0.997,
+  "spike_quality": 0.955
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 81,489 views/day over the last 3 days (30-day baseline: 34,370)."
+  "Averaging 98,436 views/day over the last 3 days (30-day baseline: 35,235)."
  ],
  "history": [
-  {
-   "date": "2026-11-08",
-   "views": 22515
-  },
   {
    "date": "2026-11-09",
    "views": 21611
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-17",
    "views": 101834
+  },
+  {
+   "date": "2026-12-18",
+   "views": 108447
   }
  ],
  "wikipedia_title": "List_of_Marvel_Cinematic_Universe_films",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-17",
- "generated_at_utc": "2026-12-18T11:34:45+00:00"
+ "data_through": "2026-12-18",
+ "generated_at_utc": "2026-12-19T10:57:59+00:00"
 }

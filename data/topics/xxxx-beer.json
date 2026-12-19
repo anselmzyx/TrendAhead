@@ -1,197 +1,198 @@
 {
- "title": ".xyz",
- "slug": "xyz",
- "score": 31,
- "status": "Elevated",
- "change_percent": 198,
- "growth_ratio": 2.98,
- "recent_avg": 81037,
- "baseline_avg": 27164,
- "explanation": "Attention is 3.0\u00d7 its 30-day baseline.",
+ "title": "XXXX (beer)",
+ "slug": "xxxx-beer",
+ "score": 32,
+ "status": "Breaking out",
+ "change_percent": 122,
+ "growth_ratio": 2.22,
+ "recent_avg": 77080,
+ "baseline_avg": 34698,
+ "explanation": "Attention is 2.2\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 53873,
- "latest": 70721,
+ "abs_change": 42382,
+ "latest": 102865,
  "components": {
-  "acceleration": 0.279,
-  "anomaly": 0.269,
-  "persistence": 0.72,
-  "momentum": 0.673,
-  "volume": 0.954,
-  "spike_quality": 0.838
+  "acceleration": 0.204,
+  "anomaly": 0.49,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.943,
+  "spike_quality": 0.909
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is close to this topic's usual level.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 81,037 views/day over the last 3 days (30-day baseline: 27,164)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 77,080 views/day over the last 3 days (30-day baseline: 34,698)."
  ],
  "history": [
   {
-   "date": "2026-11-08",
-   "views": 232334
-  },
-  {
    "date": "2026-11-09",
-   "views": 101534
+   "views": 50711
   },
   {
    "date": "2026-11-10",
-   "views": 13426
+   "views": 44466
   },
   {
    "date": "2026-11-11",
-   "views": 14411
+   "views": 46054
   },
   {
    "date": "2026-11-12",
-   "views": 13776
+   "views": 54049
   },
   {
    "date": "2026-11-13",
-   "views": 13362
+   "views": 49319
   },
   {
    "date": "2026-11-14",
-   "views": 17187
+   "views": 38117
   },
   {
    "date": "2026-11-15",
-   "views": 14734
+   "views": 39132
   },
   {
    "date": "2026-11-16",
-   "views": 14672
+   "views": 42579
   },
   {
    "date": "2026-11-17",
-   "views": 14506
+   "views": 46665
   },
   {
    "date": "2026-11-18",
-   "views": 12945
+   "views": 43619
   },
   {
    "date": "2026-11-19",
-   "views": 11574
+   "views": 42791
   },
   {
    "date": "2026-11-20",
-   "views": 12173
+   "views": 41564
   },
   {
    "date": "2026-11-21",
-   "views": 12866
+   "views": 41934
   },
   {
    "date": "2026-11-22",
-   "views": 14460
+   "views": 43084
   },
   {
    "date": "2026-11-23",
-   "views": 14893
+   "views": 42467
   },
   {
    "date": "2026-11-24",
-   "views": 11535
+   "views": 42480
   },
   {
    "date": "2026-11-25",
-   "views": 11948
+   "views": 35245
   },
   {
    "date": "2026-11-26",
-   "views": 12722
+   "views": 38775
   },
   {
    "date": "2026-11-27",
-   "views": 35900
+   "views": 35263
   },
   {
    "date": "2026-11-28",
-   "views": 24442
+   "views": 32403
   },
   {
    "date": "2026-11-29",
-   "views": 24372
+   "views": 35733
   },
   {
    "date": "2026-11-30",
-   "views": 21667
+   "views": 42194
   },
   {
    "date": "2026-12-01",
-   "views": 18409
+   "views": 40118
   },
   {
    "date": "2026-12-02",
-   "views": 13282
+   "views": 34650
   },
   {
    "date": "2026-12-03",
-   "views": 10622
+   "views": 38496
   },
   {
    "date": "2026-12-04",
-   "views": 15310
+   "views": 34691
   },
   {
    "date": "2026-12-05",
-   "views": 42013
+   "views": 35930
   },
   {
    "date": "2026-12-06",
-   "views": 79084
+   "views": 37030
   },
   {
    "date": "2026-12-07",
-   "views": 78162
+   "views": 28405
   },
   {
    "date": "2026-12-08",
-   "views": 70221
+   "views": 24994
   },
   {
    "date": "2026-12-09",
-   "views": 53351
+   "views": 19739
   },
   {
    "date": "2026-12-10",
-   "views": 37572
+   "views": 11150
   },
   {
    "date": "2026-12-11",
-   "views": 38013
+   "views": 15829
   },
   {
    "date": "2026-12-12",
-   "views": 19609
+   "views": 22652
   },
   {
    "date": "2026-12-13",
-   "views": 24290
+   "views": 29105
   },
   {
    "date": "2026-12-14",
-   "views": 49559
+   "views": 30874
   },
   {
    "date": "2026-12-15",
-   "views": 82752
+   "views": 30474
   },
   {
    "date": "2026-12-16",
-   "views": 89637
+   "views": 49917
   },
   {
    "date": "2026-12-17",
-   "views": 70721
+   "views": 78458
+  },
+  {
+   "date": "2026-12-18",
+   "views": 102865
   }
  ],
- "wikipedia_title": ".xyz",
+ "wikipedia_title": "XXXX_(beer)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-17",
- "generated_at_utc": "2026-12-18T11:34:45+00:00"
+ "data_through": "2026-12-18",
+ "generated_at_utc": "2026-12-19T10:57:59+00:00"
 }

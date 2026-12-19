@@ -1,198 +1,198 @@
 {
- "title": "Secret Wars",
- "slug": "secret-wars",
- "score": 51,
+ "title": "Dune (2021 film)",
+ "slug": "dune-2021-film",
+ "score": 53,
  "status": "Building",
- "change_percent": 959,
- "growth_ratio": 10.59,
- "recent_avg": 31509,
- "baseline_avg": 2976,
- "explanation": "Attention is 11\u00d7 its 30-day baseline.",
+ "change_percent": 220,
+ "growth_ratio": 3.2,
+ "recent_avg": 61511,
+ "baseline_avg": 19248,
+ "explanation": "Attention is 3.2\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 28533,
- "latest": 53232,
+ "abs_change": 42263,
+ "latest": 76574,
  "components": {
-  "acceleration": 0.603,
-  "anomaly": 1.0,
-  "persistence": 0.6,
+  "acceleration": 0.297,
+  "anomaly": 0.46,
+  "persistence": 0.92,
   "momentum": 1.0,
-  "volume": 0.749,
-  "spike_quality": 0.794
+  "volume": 0.894,
+  "spike_quality": 0.95
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 31,509 views/day over the last 3 days (30-day baseline: 2,976)."
+  "Averaging 61,511 views/day over the last 3 days (30-day baseline: 19,248)."
  ],
  "history": [
   {
-   "date": "2026-11-08",
-   "views": 818
-  },
-  {
    "date": "2026-11-09",
-   "views": 878
+   "views": 8293
   },
   {
    "date": "2026-11-10",
-   "views": 812
+   "views": 7439
   },
   {
    "date": "2026-11-11",
-   "views": 1940
+   "views": 7547
   },
   {
    "date": "2026-11-12",
-   "views": 1918
+   "views": 7120
   },
   {
    "date": "2026-11-13",
-   "views": 1701
+   "views": 9872
   },
   {
    "date": "2026-11-14",
-   "views": 1669
+   "views": 12060
   },
   {
    "date": "2026-11-15",
-   "views": 1747
+   "views": 12246
   },
   {
    "date": "2026-11-16",
-   "views": 2443
+   "views": 15219
   },
   {
    "date": "2026-11-17",
-   "views": 2587
+   "views": 15257
   },
   {
    "date": "2026-11-18",
-   "views": 1840
+   "views": 11703
   },
   {
    "date": "2026-11-19",
-   "views": 1620
+   "views": 9014
   },
   {
    "date": "2026-11-20",
-   "views": 1422
+   "views": 9101
   },
   {
    "date": "2026-11-21",
-   "views": 1262
+   "views": 11163
   },
   {
    "date": "2026-11-22",
-   "views": 1214
+   "views": 13935
   },
   {
    "date": "2026-11-23",
-   "views": 3903
+   "views": 10880
   },
   {
    "date": "2026-11-24",
-   "views": 5922
+   "views": 9829
   },
   {
    "date": "2026-11-25",
-   "views": 5087
+   "views": 10906
   },
   {
    "date": "2026-11-26",
-   "views": 4350
+   "views": 11406
   },
   {
    "date": "2026-11-27",
-   "views": 3771
+   "views": 12543
   },
   {
    "date": "2026-11-28",
-   "views": 3470
+   "views": 16734
   },
   {
    "date": "2026-11-29",
-   "views": 3331
+   "views": 16419
   },
   {
    "date": "2026-11-30",
-   "views": 3367
+   "views": 13370
   },
   {
    "date": "2026-12-01",
-   "views": 3167
+   "views": 13142
   },
   {
    "date": "2026-12-02",
-   "views": 2840
+   "views": 12465
   },
   {
    "date": "2026-12-03",
-   "views": 2918
+   "views": 18814
   },
   {
    "date": "2026-12-04",
-   "views": 3326
+   "views": 22181
   },
   {
    "date": "2026-12-05",
-   "views": 2983
+   "views": 24490
   },
   {
    "date": "2026-12-06",
-   "views": 2724
+   "views": 27739
   },
   {
    "date": "2026-12-07",
-   "views": 3000
+   "views": 22090
   },
   {
    "date": "2026-12-08",
-   "views": 2945
+   "views": 20640
   },
   {
    "date": "2026-12-09",
-   "views": 2727
+   "views": 21115
   },
   {
    "date": "2026-12-10",
-   "views": 2610
+   "views": 30435
   },
   {
    "date": "2026-12-11",
-   "views": 2624
+   "views": 26910
   },
   {
    "date": "2026-12-12",
-   "views": 2755
+   "views": 33067
   },
   {
    "date": "2026-12-13",
-   "views": 2910
+   "views": 39164
   },
   {
    "date": "2026-12-14",
-   "views": 4405
+   "views": 36216
   },
   {
    "date": "2026-12-15",
-   "views": 7705
+   "views": 41492
   },
   {
    "date": "2026-12-16",
-   "views": 33591
+   "views": 51344
   },
   {
    "date": "2026-12-17",
-   "views": 53232
+   "views": 56614
+  },
+  {
+   "date": "2026-12-18",
+   "views": 76574
   }
  ],
- "wikipedia_title": "Secret_Wars",
+ "wikipedia_title": "Dune_(2021_film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-17",
- "generated_at_utc": "2026-12-18T11:34:45+00:00"
+ "data_through": "2026-12-18",
+ "generated_at_utc": "2026-12-19T10:57:59+00:00"
 }
