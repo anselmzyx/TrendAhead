@@ -1,197 +1,197 @@
 {
- "title": "Tommy Tuberville",
- "slug": "tommy-tuberville",
- "score": 40,
+ "title": "Bear Bachmeier",
+ "slug": "bear-bachmeier",
+ "score": 45,
  "status": "Breaking out",
- "change_percent": 1669,
- "growth_ratio": 17.69,
- "recent_avg": 42463,
- "baseline_avg": 2401,
- "explanation": "Attention is 18\u00d7 its 30-day baseline.",
+ "change_percent": 3983,
+ "growth_ratio": 40.83,
+ "recent_avg": 33236,
+ "baseline_avg": 814,
+ "explanation": "Attention is 41\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 40062,
- "latest": 59831,
+ "abs_change": 32422,
+ "latest": 96619,
  "components": {
-  "acceleration": 0.734,
+  "acceleration": 0.948,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.749,
-  "volume": 0.814,
-  "spike_quality": 0.756
+  "persistence": 0.6,
+  "momentum": 0.933,
+  "volume": 0.761,
+  "spike_quality": 0.532
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 42,463 views/day over the last 3 days (30-day baseline: 2,401)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 33,236 views/day over the last 3 days (30-day baseline: 814)."
  ],
  "history": [
   {
-   "date": "2026-11-09",
-   "views": 4577
-  },
-  {
    "date": "2026-11-10",
-   "views": 4281
+   "views": 487
   },
   {
    "date": "2026-11-11",
-   "views": 4074
+   "views": 338
   },
   {
    "date": "2026-11-12",
-   "views": 4481
+   "views": 334
   },
   {
    "date": "2026-11-13",
-   "views": 3349
+   "views": 279
   },
   {
    "date": "2026-11-14",
-   "views": 3517
+   "views": 390
   },
   {
    "date": "2026-11-15",
-   "views": 2963
+   "views": 5174
   },
   {
    "date": "2026-11-16",
-   "views": 2895
+   "views": 388
   },
   {
    "date": "2026-11-17",
-   "views": 3872
+   "views": 274
   },
   {
    "date": "2026-11-18",
-   "views": 4558
+   "views": 299
   },
   {
    "date": "2026-11-19",
-   "views": 2823
+   "views": 231
   },
   {
    "date": "2026-11-20",
-   "views": 2159
+   "views": 184
   },
   {
    "date": "2026-11-21",
-   "views": 2181
+   "views": 5921
   },
   {
    "date": "2026-11-22",
-   "views": 2443
+   "views": 934
   },
   {
    "date": "2026-11-23",
-   "views": 2348
+   "views": 405
   },
   {
    "date": "2026-11-24",
-   "views": 3882
+   "views": 426
   },
   {
    "date": "2026-11-25",
-   "views": 3084
+   "views": 456
   },
   {
    "date": "2026-11-26",
-   "views": 2166
+   "views": 326
   },
   {
    "date": "2026-11-27",
-   "views": 2065
+   "views": 293
   },
   {
    "date": "2026-11-28",
-   "views": 2255
+   "views": 4593
   },
   {
    "date": "2026-11-29",
-   "views": 3805
+   "views": 2071
   },
   {
    "date": "2026-11-30",
-   "views": 2299
+   "views": 613
   },
   {
    "date": "2026-12-01",
-   "views": 1806
+   "views": 386
   },
   {
    "date": "2026-12-02",
-   "views": 2016
+   "views": 292
   },
   {
    "date": "2026-12-03",
-   "views": 2430
+   "views": 251
   },
   {
    "date": "2026-12-04",
-   "views": 2734
+   "views": 255
   },
   {
    "date": "2026-12-05",
-   "views": 2155
+   "views": 396
   },
   {
    "date": "2026-12-06",
-   "views": 1728
+   "views": 636
   },
   {
    "date": "2026-12-07",
-   "views": 1868
+   "views": 630
   },
   {
    "date": "2026-12-08",
-   "views": 2526
+   "views": 515
   },
   {
    "date": "2026-12-09",
-   "views": 1907
+   "views": 391
   },
   {
    "date": "2026-12-10",
-   "views": 1939
+   "views": 517
   },
   {
    "date": "2026-12-11",
-   "views": 1498
+   "views": 337
   },
   {
    "date": "2026-12-12",
-   "views": 1714
+   "views": 271
   },
   {
    "date": "2026-12-13",
-   "views": 1469
+   "views": 379
   },
   {
    "date": "2026-12-14",
-   "views": 1701
+   "views": 272
   },
   {
    "date": "2026-12-15",
-   "views": 1698
+   "views": 357
   },
   {
    "date": "2026-12-16",
-   "views": 2187
+   "views": 1510
   },
   {
    "date": "2026-12-17",
-   "views": 65371
+   "views": 762
   },
   {
    "date": "2026-12-18",
-   "views": 59831
+   "views": 2326
+  },
+  {
+   "date": "2026-12-19",
+   "views": 96619
   }
  ],
- "wikipedia_title": "Tommy_Tuberville",
+ "wikipedia_title": "Bear_Bachmeier",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

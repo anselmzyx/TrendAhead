@@ -1,38 +1,33 @@
 {
  "title": "XXX (film series)",
  "slug": "xxx-film-series",
- "score": 46,
- "status": "Building",
- "change_percent": 202,
- "growth_ratio": 3.02,
- "recent_avg": 96582,
- "baseline_avg": 32009,
- "explanation": "Attention is 3.0\u00d7 its 30-day baseline.",
+ "score": 28,
+ "status": "Peaked / fading",
+ "change_percent": 208,
+ "growth_ratio": 3.08,
+ "recent_avg": 100630,
+ "baseline_avg": 32715,
+ "explanation": "Attention surged to 3.1\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 64573,
- "latest": 142259,
+ "abs_change": 67915,
+ "latest": 66719,
  "components": {
-  "acceleration": 0.282,
-  "anomaly": 0.325,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.992,
-  "spike_quality": 0.896
+  "acceleration": 0.287,
+  "anomaly": 0.335,
+  "persistence": 0.92,
+  "momentum": 0.481,
+  "volume": 1.0,
+  "spike_quality": 0.645
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 96,582 views/day over the last 3 days (30-day baseline: 32,009)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 100,630 views/day over the last 3 days (30-day baseline: 32,715)."
  ],
  "history": [
-  {
-   "date": "2026-11-09",
-   "views": 20651
-  },
   {
    "date": "2026-11-10",
    "views": 20591
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-18",
    "views": 142259
+  },
+  {
+   "date": "2026-12-19",
+   "views": 66719
   }
  ],
  "wikipedia_title": "XXX_(film_series)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

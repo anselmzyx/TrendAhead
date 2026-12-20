@@ -1,197 +1,198 @@
 {
- "title": "Robert Downey Jr.",
- "slug": "robert-downey-jr",
- "score": 39,
- "status": "Elevated",
- "change_percent": 404,
- "growth_ratio": 5.04,
- "recent_avg": 69282,
- "baseline_avg": 13758,
- "explanation": "Attention is 5.0\u00d7 its 30-day baseline.",
+ "title": "Ranulph Fiennes",
+ "slug": "ranulph-fiennes",
+ "score": 45,
+ "status": "Breaking out",
+ "change_percent": 1663,
+ "growth_ratio": 17.63,
+ "recent_avg": 30215,
+ "baseline_avg": 1714,
+ "explanation": "Attention is 18\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 55524,
- "latest": 56091,
+ "abs_change": 28501,
+ "latest": 53982,
  "components": {
-  "acceleration": 0.413,
-  "anomaly": 0.94,
-  "persistence": 0.84,
-  "momentum": 0.472,
-  "volume": 0.92,
-  "spike_quality": 0.762
+  "acceleration": 0.733,
+  "anomaly": 1.0,
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.74,
+  "spike_quality": 0.747
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 69,282 views/day over the last 3 days (30-day baseline: 13,758)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 30,215 views/day over the last 3 days (30-day baseline: 1,714)."
  ],
  "history": [
   {
-   "date": "2026-11-09",
-   "views": 7262
-  },
-  {
    "date": "2026-11-10",
-   "views": 6384
+   "views": 742
   },
   {
    "date": "2026-11-11",
-   "views": 10950
+   "views": 619
   },
   {
    "date": "2026-11-12",
-   "views": 8600
+   "views": 523
   },
   {
    "date": "2026-11-13",
-   "views": 8585
+   "views": 1144
   },
   {
    "date": "2026-11-14",
-   "views": 10022
+   "views": 741
   },
   {
    "date": "2026-11-15",
-   "views": 10477
+   "views": 784
   },
   {
    "date": "2026-11-16",
-   "views": 9264
+   "views": 1099
   },
   {
    "date": "2026-11-17",
-   "views": 8767
+   "views": 1400
   },
   {
    "date": "2026-11-18",
-   "views": 8665
+   "views": 956
   },
   {
    "date": "2026-11-19",
-   "views": 8709
+   "views": 772
   },
   {
    "date": "2026-11-20",
-   "views": 8236
+   "views": 1181
   },
   {
    "date": "2026-11-21",
-   "views": 8877
+   "views": 929
   },
   {
    "date": "2026-11-22",
-   "views": 9080
+   "views": 1061
   },
   {
    "date": "2026-11-23",
-   "views": 10242
+   "views": 853
   },
   {
    "date": "2026-11-24",
-   "views": 12039
+   "views": 781
   },
   {
    "date": "2026-11-25",
-   "views": 11276
+   "views": 885
   },
   {
    "date": "2026-11-26",
-   "views": 12538
+   "views": 684
   },
   {
    "date": "2026-11-27",
-   "views": 11618
+   "views": 1086
   },
   {
    "date": "2026-11-28",
-   "views": 11920
+   "views": 805
   },
   {
    "date": "2026-11-29",
-   "views": 11817
+   "views": 753
   },
   {
    "date": "2026-11-30",
-   "views": 9966
+   "views": 6741
   },
   {
    "date": "2026-12-01",
-   "views": 9326
+   "views": 7315
   },
   {
    "date": "2026-12-02",
-   "views": 9184
+   "views": 1694
   },
   {
    "date": "2026-12-03",
-   "views": 10710
+   "views": 1571
   },
   {
    "date": "2026-12-04",
-   "views": 13084
+   "views": 1802
   },
   {
    "date": "2026-12-05",
-   "views": 13187
+   "views": 3118
   },
   {
    "date": "2026-12-06",
-   "views": 13010
+   "views": 3965
   },
   {
    "date": "2026-12-07",
-   "views": 13428
+   "views": 1199
   },
   {
    "date": "2026-12-08",
-   "views": 21665
+   "views": 2529
   },
   {
    "date": "2026-12-09",
-   "views": 21806
+   "views": 3187
   },
   {
    "date": "2026-12-10",
-   "views": 20846
+   "views": 1379
   },
   {
    "date": "2026-12-11",
-   "views": 16849
+   "views": 755
   },
   {
    "date": "2026-12-12",
-   "views": 17524
+   "views": 1044
   },
   {
    "date": "2026-12-13",
-   "views": 21089
+   "views": 844
   },
   {
    "date": "2026-12-14",
-   "views": 23889
+   "views": 790
   },
   {
    "date": "2026-12-15",
-   "views": 34132
+   "views": 665
   },
   {
    "date": "2026-12-16",
-   "views": 83047
+   "views": 678
   },
   {
    "date": "2026-12-17",
-   "views": 68708
+   "views": 597
   },
   {
    "date": "2026-12-18",
-   "views": 56091
+   "views": 36065
+  },
+  {
+   "date": "2026-12-19",
+   "views": 53982
   }
  ],
- "wikipedia_title": "Robert_Downey_Jr.",
+ "wikipedia_title": "Ranulph_Fiennes",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

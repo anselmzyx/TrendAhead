@@ -1,198 +1,198 @@
 {
- "title": "Anya Taylor-Joy",
- "slug": "anya-taylor-joy",
- "score": 51,
+ "title": "Dune: Part Two",
+ "slug": "dune-part-two",
+ "score": 59,
  "status": "Building",
- "change_percent": 291,
- "growth_ratio": 3.91,
- "recent_avg": 60869,
- "baseline_avg": 15564,
- "explanation": "Attention is 3.9\u00d7 its 30-day baseline.",
+ "change_percent": 283,
+ "growth_ratio": 3.83,
+ "recent_avg": 61507,
+ "baseline_avg": 16058,
+ "explanation": "Attention is 3.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 45305,
- "latest": 78060,
+ "abs_change": 45449,
+ "latest": 73452,
  "components": {
-  "acceleration": 0.349,
-  "anomaly": 0.379,
-  "persistence": 0.92,
-  "momentum": 0.933,
-  "volume": 0.892,
-  "spike_quality": 0.945
+  "acceleration": 0.343,
+  "anomaly": 0.491,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.894,
+  "spike_quality": 0.952
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 60,869 views/day over the last 3 days (30-day baseline: 15,564)."
+  "Averaging 61,507 views/day over the last 3 days (30-day baseline: 16,058)."
  ],
  "history": [
   {
-   "date": "2026-11-09",
-   "views": 8782
-  },
-  {
    "date": "2026-11-10",
-   "views": 7165
+   "views": 6066
   },
   {
    "date": "2026-11-11",
-   "views": 7165
+   "views": 5973
   },
   {
    "date": "2026-11-12",
-   "views": 7454
+   "views": 5501
   },
   {
    "date": "2026-11-13",
-   "views": 10170
+   "views": 6194
   },
   {
    "date": "2026-11-14",
-   "views": 9342
+   "views": 8498
   },
   {
    "date": "2026-11-15",
-   "views": 9577
+   "views": 9036
   },
   {
    "date": "2026-11-16",
-   "views": 9004
+   "views": 12432
   },
   {
    "date": "2026-11-17",
-   "views": 9816
+   "views": 13289
   },
   {
    "date": "2026-11-18",
-   "views": 8784
+   "views": 9732
   },
   {
    "date": "2026-11-19",
-   "views": 8042
+   "views": 7370
   },
   {
    "date": "2026-11-20",
-   "views": 7951
+   "views": 6835
   },
   {
    "date": "2026-11-21",
-   "views": 10384
+   "views": 7984
   },
   {
    "date": "2026-11-22",
-   "views": 10406
+   "views": 10251
   },
   {
    "date": "2026-11-23",
-   "views": 8846
+   "views": 8292
   },
   {
    "date": "2026-11-24",
-   "views": 9055
+   "views": 7703
   },
   {
    "date": "2026-11-25",
-   "views": 9151
+   "views": 8020
   },
   {
    "date": "2026-11-26",
-   "views": 9265
+   "views": 8614
   },
   {
    "date": "2026-11-27",
-   "views": 9250
+   "views": 9641
   },
   {
    "date": "2026-11-28",
-   "views": 10127
+   "views": 12183
   },
   {
    "date": "2026-11-29",
-   "views": 10975
+   "views": 12374
   },
   {
    "date": "2026-11-30",
-   "views": 9595
+   "views": 10542
   },
   {
    "date": "2026-12-01",
-   "views": 9872
+   "views": 10078
   },
   {
    "date": "2026-12-02",
-   "views": 9436
+   "views": 9442
   },
   {
    "date": "2026-12-03",
-   "views": 13415
+   "views": 14969
   },
   {
    "date": "2026-12-04",
-   "views": 13050
+   "views": 16882
   },
   {
    "date": "2026-12-05",
-   "views": 13167
+   "views": 16635
   },
   {
    "date": "2026-12-06",
-   "views": 15058
+   "views": 19376
   },
   {
    "date": "2026-12-07",
-   "views": 14230
+   "views": 16731
   },
   {
    "date": "2026-12-08",
-   "views": 18858
+   "views": 15605
   },
   {
    "date": "2026-12-09",
-   "views": 16104
+   "views": 16575
   },
   {
    "date": "2026-12-10",
-   "views": 35078
+   "views": 25876
   },
   {
    "date": "2026-12-11",
-   "views": 21062
+   "views": 20089
   },
   {
    "date": "2026-12-12",
-   "views": 22652
+   "views": 24628
   },
   {
    "date": "2026-12-13",
-   "views": 19424
+   "views": 30911
   },
   {
    "date": "2026-12-14",
-   "views": 37949
+   "views": 30142
   },
   {
    "date": "2026-12-15",
-   "views": 66902
+   "views": 36956
   },
   {
    "date": "2026-12-16",
-   "views": 50459
+   "views": 44001
   },
   {
    "date": "2026-12-17",
-   "views": 54087
+   "views": 48286
   },
   {
    "date": "2026-12-18",
-   "views": 78060
+   "views": 62783
+  },
+  {
+   "date": "2026-12-19",
+   "views": 73452
   }
  ],
- "wikipedia_title": "Anya_Taylor-Joy",
+ "wikipedia_title": "Dune:_Part_Two",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

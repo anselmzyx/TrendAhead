@@ -1,38 +1,34 @@
 {
  "title": "Dune (2021 film)",
  "slug": "dune-2021-film",
- "score": 53,
+ "score": 59,
  "status": "Building",
- "change_percent": 220,
- "growth_ratio": 3.2,
- "recent_avg": 61511,
- "baseline_avg": 19248,
- "explanation": "Attention is 3.2\u00d7 its 30-day baseline.",
+ "change_percent": 260,
+ "growth_ratio": 3.6,
+ "recent_avg": 73595,
+ "baseline_avg": 20452,
+ "explanation": "Attention is 3.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 42263,
- "latest": 76574,
+ "abs_change": 53143,
+ "latest": 87598,
  "components": {
-  "acceleration": 0.297,
-  "anomaly": 0.46,
-  "persistence": 0.92,
+  "acceleration": 0.327,
+  "anomaly": 0.492,
+  "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.894,
-  "spike_quality": 0.95
+  "volume": 0.933,
+  "spike_quality": 0.952
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 61,511 views/day over the last 3 days (30-day baseline: 19,248)."
+  "Averaging 73,595 views/day over the last 3 days (30-day baseline: 20,452)."
  ],
  "history": [
-  {
-   "date": "2026-11-09",
-   "views": 8293
-  },
   {
    "date": "2026-11-10",
    "views": 7439
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-18",
    "views": 76574
+  },
+  {
+   "date": "2026-12-19",
+   "views": 87598
   }
  ],
  "wikipedia_title": "Dune_(2021_film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

@@ -1,38 +1,34 @@
 {
  "title": "XXXX (beer)",
  "slug": "xxxx-beer",
- "score": 32,
- "status": "Breaking out",
- "change_percent": 122,
- "growth_ratio": 2.22,
- "recent_avg": 77080,
- "baseline_avg": 34698,
- "explanation": "Attention is 2.2\u00d7 its 30-day baseline.",
+ "score": 48,
+ "status": "Building",
+ "change_percent": 177,
+ "growth_ratio": 2.77,
+ "recent_avg": 96811,
+ "baseline_avg": 34942,
+ "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 42382,
- "latest": 102865,
+ "abs_change": 61869,
+ "latest": 109111,
  "components": {
-  "acceleration": 0.204,
-  "anomaly": 0.49,
-  "persistence": 0.4,
+  "acceleration": 0.26,
+  "anomaly": 0.689,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.943,
-  "spike_quality": 0.909
+  "volume": 0.993,
+  "spike_quality": 0.936
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 77,080 views/day over the last 3 days (30-day baseline: 34,698)."
+  "Averaging 96,811 views/day over the last 3 days (30-day baseline: 34,942)."
  ],
  "history": [
-  {
-   "date": "2026-11-09",
-   "views": 50711
-  },
   {
    "date": "2026-11-10",
    "views": 44466
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-18",
    "views": 102865
+  },
+  {
+   "date": "2026-12-19",
+   "views": 109111
   }
  ],
  "wikipedia_title": "XXXX_(beer)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

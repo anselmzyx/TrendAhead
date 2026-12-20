@@ -1,198 +1,197 @@
 {
- "title": "Lucille Ball",
- "slug": "lucille-ball",
- "score": 36,
+ "title": "John McEntee (political aide)",
+ "slug": "john-mcentee-political-aide",
+ "score": 31,
  "status": "Breaking out",
- "change_percent": 489,
- "growth_ratio": 5.89,
- "recent_avg": 20903,
- "baseline_avg": 3549,
- "explanation": "Attention is 5.9\u00d7 its 30-day baseline.",
+ "change_percent": 516,
+ "growth_ratio": 6.16,
+ "recent_avg": 16512,
+ "baseline_avg": 2679,
+ "explanation": "Attention is 6.2\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17354,
- "latest": 52684,
+ "abs_change": 13833,
+ "latest": 41566,
  "components": {
-  "acceleration": 0.453,
-  "anomaly": 1.0,
+  "acceleration": 0.465,
+  "anomaly": 0.961,
   "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.66,
-  "spike_quality": 0.7
+  "momentum": 0.933,
+  "volume": 0.609,
+  "spike_quality": 0.653
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 20,903 views/day over the last 3 days (30-day baseline: 3,549)."
+  "Averaging 16,512 views/day over the last 3 days (30-day baseline: 2,679)."
  ],
  "history": [
   {
-   "date": "2026-11-09",
-   "views": 3310
-  },
-  {
    "date": "2026-11-10",
-   "views": 4010
+   "views": 6961
   },
   {
    "date": "2026-11-11",
-   "views": 2931
+   "views": 6097
   },
   {
    "date": "2026-11-12",
-   "views": 2978
+   "views": 12235
   },
   {
    "date": "2026-11-13",
-   "views": 3086
+   "views": 9239
   },
   {
    "date": "2026-11-14",
-   "views": 3082
+   "views": 6674
   },
   {
    "date": "2026-11-15",
-   "views": 5915
+   "views": 8919
   },
   {
    "date": "2026-11-16",
-   "views": 3875
+   "views": 5711
   },
   {
    "date": "2026-11-17",
-   "views": 3144
+   "views": 4224
   },
   {
    "date": "2026-11-18",
-   "views": 3504
+   "views": 6090
   },
   {
    "date": "2026-11-19",
-   "views": 3129
+   "views": 3232
   },
   {
    "date": "2026-11-20",
-   "views": 3121
+   "views": 2604
   },
   {
    "date": "2026-11-21",
-   "views": 3012
+   "views": 2553
   },
   {
    "date": "2026-11-22",
-   "views": 3585
+   "views": 2550
   },
   {
    "date": "2026-11-23",
-   "views": 3391
+   "views": 4835
   },
   {
    "date": "2026-11-24",
-   "views": 3123
+   "views": 4615
   },
   {
    "date": "2026-11-25",
-   "views": 3023
+   "views": 3238
   },
   {
    "date": "2026-11-26",
-   "views": 2788
+   "views": 2705
   },
   {
    "date": "2026-11-27",
-   "views": 2873
+   "views": 3127
   },
   {
    "date": "2026-11-28",
-   "views": 2735
+   "views": 1897
   },
   {
    "date": "2026-11-29",
-   "views": 3924
+   "views": 2084
   },
   {
    "date": "2026-11-30",
-   "views": 4368
+   "views": 6657
   },
   {
    "date": "2026-12-01",
-   "views": 3004
+   "views": 4623
   },
   {
    "date": "2026-12-02",
-   "views": 3438
+   "views": 2324
   },
   {
    "date": "2026-12-03",
-   "views": 3806
+   "views": 1639
   },
   {
    "date": "2026-12-04",
-   "views": 3025
+   "views": 1175
   },
   {
    "date": "2026-12-05",
-   "views": 2936
+   "views": 1361
   },
   {
    "date": "2026-12-06",
-   "views": 3208
+   "views": 2153
   },
   {
    "date": "2026-12-07",
-   "views": 4468
+   "views": 1774
   },
   {
    "date": "2026-12-08",
-   "views": 4862
+   "views": 1763
   },
   {
    "date": "2026-12-09",
-   "views": 3871
+   "views": 1450
   },
   {
    "date": "2026-12-10",
-   "views": 3344
+   "views": 1932
   },
   {
    "date": "2026-12-11",
-   "views": 3519
+   "views": 1516
   },
   {
    "date": "2026-12-12",
-   "views": 4458
+   "views": 1436
   },
   {
    "date": "2026-12-13",
-   "views": 4898
+   "views": 1351
   },
   {
    "date": "2026-12-14",
-   "views": 4424
+   "views": 1209
   },
   {
    "date": "2026-12-15",
-   "views": 3607
+   "views": 1215
   },
   {
    "date": "2026-12-16",
-   "views": 4511
+   "views": 3047
   },
   {
    "date": "2026-12-17",
-   "views": 5515
+   "views": 2988
   },
   {
    "date": "2026-12-18",
-   "views": 52684
+   "views": 4983
+  },
+  {
+   "date": "2026-12-19",
+   "views": 41566
   }
  ],
- "wikipedia_title": "Lucille_Ball",
+ "wikipedia_title": "John_McEntee_(political_aide)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

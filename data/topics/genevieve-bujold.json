@@ -1,37 +1,34 @@
 {
  "title": "Genevi\u00e8ve Bujold",
  "slug": "genevieve-bujold",
- "score": 30,
+ "score": 54,
  "status": "Breaking out",
- "change_percent": 2360,
- "growth_ratio": 24.61,
- "recent_avg": 15818,
- "baseline_avg": 643,
- "explanation": "Attention is 25\u00d7 its 30-day baseline.",
+ "change_percent": 8187,
+ "growth_ratio": 82.91,
+ "recent_avg": 46489,
+ "baseline_avg": 561,
+ "explanation": "Attention is 83\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 15175,
- "latest": 46669,
+ "abs_change": 45928,
+ "latest": 92395,
  "components": {
-  "acceleration": 0.819,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.6,
-  "spike_quality": 0.54
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.834,
+  "spike_quality": 0.703
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 15,818 views/day over the last 3 days (30-day baseline: 643)."
+  "Averaging 46,489 views/day over the last 3 days (30-day baseline: 561)."
  ],
  "history": [
-  {
-   "date": "2026-11-09",
-   "views": 597
-  },
   {
    "date": "2026-11-10",
    "views": 610
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-18",
    "views": 46669
+  },
+  {
+   "date": "2026-12-19",
+   "views": 92395
   }
  ],
  "wikipedia_title": "Genevi\u00e8ve_Bujold",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

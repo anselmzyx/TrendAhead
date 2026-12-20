@@ -1,37 +1,33 @@
 {
  "title": "Kurt Wagner (Marvel Cinematic Universe)",
  "slug": "kurt-wagner-marvel-cinematic-universe",
- "score": 59,
- "status": "Breaking out",
- "change_percent": 6979,
- "growth_ratio": 70.88,
- "recent_avg": 18194,
- "baseline_avg": 257,
- "explanation": "Attention is 71\u00d7 its 30-day baseline.",
+ "score": 36,
+ "status": "Peaked / fading",
+ "change_percent": 7913,
+ "growth_ratio": 80.25,
+ "recent_avg": 24600,
+ "baseline_avg": 307,
+ "explanation": "Attention surged to 80\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 17937,
- "latest": 41518,
+ "abs_change": 24293,
+ "latest": 20854,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.63,
-  "spike_quality": 0.653
+  "persistence": 0.92,
+  "momentum": 0.501,
+  "volume": 0.695,
+  "spike_quality": 0.519
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 18,194 views/day over the last 3 days (30-day baseline: 257)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 24,600 views/day over the last 3 days (30-day baseline: 307)."
  ],
  "history": [
-  {
-   "date": "2026-11-09",
-   "views": 87
-  },
   {
    "date": "2026-11-10",
    "views": 81
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-18",
    "views": 41518
+  },
+  {
+   "date": "2026-12-19",
+   "views": 20854
   }
  ],
  "wikipedia_title": "Kurt_Wagner_(Marvel_Cinematic_Universe)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

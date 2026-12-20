@@ -1,196 +1,197 @@
 {
- "title": "Howard Lutnick",
- "slug": "howard-lutnick",
- "score": 32,
- "status": "Elevated",
- "change_percent": 1040,
- "growth_ratio": 11.39,
- "recent_avg": 84802,
- "baseline_avg": 7442,
- "explanation": "Attention is 11\u00d7 its 30-day baseline.",
+ "title": "Going postal",
+ "slug": "going-postal",
+ "score": 49,
+ "status": "Breaking out",
+ "change_percent": 19387,
+ "growth_ratio": 194.87,
+ "recent_avg": 89252,
+ "baseline_avg": 458,
+ "explanation": "Attention is 195\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 77360,
- "latest": 86841,
+ "abs_change": 88794,
+ "latest": 249437,
  "components": {
-  "acceleration": 0.622,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.539,
-  "volume": 0.964,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.975,
   "spike_quality": 0.544
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 84,802 views/day over the last 3 days (30-day baseline: 7,442)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 89,252 views/day over the last 3 days (30-day baseline: 458)."
  ],
  "history": [
   {
-   "date": "2026-11-09",
-   "views": 1955
-  },
-  {
    "date": "2026-11-10",
-   "views": 2186
+   "views": 458
   },
   {
    "date": "2026-11-11",
-   "views": 2917
+   "views": 445
   },
   {
    "date": "2026-11-12",
-   "views": 9680
+   "views": 437
   },
   {
    "date": "2026-11-13",
-   "views": 32315
+   "views": 474
   },
   {
    "date": "2026-11-14",
-   "views": 14388
+   "views": 368
   },
   {
    "date": "2026-11-15",
-   "views": 14899
+   "views": 313
   },
   {
    "date": "2026-11-16",
-   "views": 15080
+   "views": 391
   },
   {
    "date": "2026-11-17",
-   "views": 12324
+   "views": 400
   },
   {
    "date": "2026-11-18",
-   "views": 8197
+   "views": 453
   },
   {
    "date": "2026-11-19",
-   "views": 6407
+   "views": 440
   },
   {
    "date": "2026-11-20",
-   "views": 6238
+   "views": 583
   },
   {
    "date": "2026-11-21",
-   "views": 4860
+   "views": 431
   },
   {
    "date": "2026-11-22",
-   "views": 5280
+   "views": 407
   },
   {
    "date": "2026-11-23",
-   "views": 7695
+   "views": 410
   },
   {
    "date": "2026-11-24",
-   "views": 6379
+   "views": 441
   },
   {
    "date": "2026-11-25",
-   "views": 5857
+   "views": 468
   },
   {
    "date": "2026-11-26",
-   "views": 2934
+   "views": 454
   },
   {
    "date": "2026-11-27",
-   "views": 2703
+   "views": 394
   },
   {
    "date": "2026-11-28",
-   "views": 2323
+   "views": 398
   },
   {
    "date": "2026-11-29",
-   "views": 2117
+   "views": 389
   },
   {
    "date": "2026-11-30",
-   "views": 2498
+   "views": 446
   },
   {
    "date": "2026-12-01",
-   "views": 3298
+   "views": 676
   },
   {
    "date": "2026-12-02",
-   "views": 9073
+   "views": 431
   },
   {
    "date": "2026-12-03",
-   "views": 20520
+   "views": 445
   },
   {
    "date": "2026-12-04",
-   "views": 21922
+   "views": 430
   },
   {
    "date": "2026-12-05",
-   "views": 16126
+   "views": 469
   },
   {
    "date": "2026-12-06",
-   "views": 8901
+   "views": 454
   },
   {
    "date": "2026-12-07",
-   "views": 8383
+   "views": 430
   },
   {
    "date": "2026-12-08",
-   "views": 5479
+   "views": 450
   },
   {
    "date": "2026-12-09",
-   "views": 5027
+   "views": 366
   },
   {
    "date": "2026-12-10",
-   "views": 4542
+   "views": 560
   },
   {
    "date": "2026-12-11",
-   "views": 5349
+   "views": 490
   },
   {
    "date": "2026-12-12",
-   "views": 6997
+   "views": 452
   },
   {
    "date": "2026-12-13",
-   "views": 5733
+   "views": 512
   },
   {
    "date": "2026-12-14",
-   "views": 5601
+   "views": 454
   },
   {
    "date": "2026-12-15",
-   "views": 5424
+   "views": 500
   },
   {
    "date": "2026-12-16",
-   "views": 13960
+   "views": 507
   },
   {
    "date": "2026-12-17",
-   "views": 153606
+   "views": 512
   },
   {
    "date": "2026-12-18",
-   "views": 86841
+   "views": 17807
+  },
+  {
+   "date": "2026-12-19",
+   "views": 249437
   }
  ],
- "wikipedia_title": "Howard_Lutnick",
+ "wikipedia_title": "Going_postal",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }

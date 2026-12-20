@@ -1,37 +1,34 @@
 {
  "title": "Killing of Brian Thompson",
  "slug": "killing-of-brian-thompson",
- "score": 29,
- "status": "Breaking out",
- "change_percent": 503,
- "growth_ratio": 6.03,
- "recent_avg": 17092,
- "baseline_avg": 2836,
- "explanation": "Attention is 6.0\u00d7 its 30-day baseline.",
+ "score": 48,
+ "status": "Building",
+ "change_percent": 1186,
+ "growth_ratio": 12.86,
+ "recent_avg": 36870,
+ "baseline_avg": 2868,
+ "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 14256,
- "latest": 46111,
+ "abs_change": 34002,
+ "latest": 61868,
  "components": {
-  "acceleration": 0.459,
-  "anomaly": 0.714,
+  "acceleration": 0.653,
+  "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.616,
-  "spike_quality": 0.683
+  "momentum": 1.0,
+  "volume": 0.783,
+  "spike_quality": 0.797
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 17,092 views/day over the last 3 days (30-day baseline: 2,836)."
+  "Averaging 36,870 views/day over the last 3 days (30-day baseline: 2,868)."
  ],
  "history": [
-  {
-   "date": "2026-11-09",
-   "views": 2006
-  },
   {
    "date": "2026-11-10",
    "views": 2558
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-18",
    "views": 46111
+  },
+  {
+   "date": "2026-12-19",
+   "views": 61868
   }
  ],
  "wikipedia_title": "Killing_of_Brian_Thompson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-18",
- "generated_at_utc": "2026-12-19T10:57:59+00:00"
+ "data_through": "2026-12-19",
+ "generated_at_utc": "2026-12-20T11:05:04+00:00"
 }
