@@ -1,42 +1,33 @@
 {
  "title": "Dune: Part Three",
  "slug": "dune-part-three",
- "score": 70,
- "status": "Building",
- "change_percent": 582,
- "growth_ratio": 6.82,
- "recent_avg": 274376,
- "baseline_avg": 40214,
- "explanation": "Attention is 6.8\u00d7 its 30-day baseline.",
+ "score": 43,
+ "status": "Elevated",
+ "change_percent": 482,
+ "growth_ratio": 5.82,
+ "recent_avg": 319166,
+ "baseline_avg": 54867,
+ "explanation": "Attention is 5.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 234162,
- "latest": 329988,
+ "abs_change": 264299,
+ "latest": 299921,
  "components": {
-  "acceleration": 0.491,
-  "anomaly": 0.657,
-  "persistence": 1.0,
-  "momentum": 1.0,
+  "acceleration": 0.45,
+  "anomaly": 0.416,
+  "persistence": 0.84,
+  "momentum": 0.612,
   "volume": 1.0,
-  "spike_quality": 0.928
+  "spike_quality": 0.927
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 274,376 views/day over the last 3 days (30-day baseline: 40,214)."
+  "Averaging 319,166 views/day over the last 3 days (30-day baseline: 54,867)."
  ],
  "history": [
-  {
-   "date": "2026-11-10",
-   "views": 10149
-  },
-  {
-   "date": "2026-11-11",
-   "views": 10198
-  },
   {
    "date": "2026-11-12",
    "views": 9585
@@ -188,11 +179,19 @@
   {
    "date": "2026-12-19",
    "views": 329988
+  },
+  {
+   "date": "2026-12-20",
+   "views": 327588
+  },
+  {
+   "date": "2026-12-21",
+   "views": 299921
   }
  ],
  "wikipedia_title": "Dune:_Part_Three",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

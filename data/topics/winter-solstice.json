@@ -1,197 +1,198 @@
 {
- "title": "List of Marvel Cinematic Universe films",
- "slug": "list-of-marvel-cinematic-universe-films",
- "score": 49,
- "status": "Building",
- "change_percent": 178,
- "growth_ratio": 2.78,
- "recent_avg": 103331,
- "baseline_avg": 37154,
- "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
+ "title": "Winter solstice",
+ "slug": "winter-solstice",
+ "score": 60,
+ "status": "Breaking out",
+ "change_percent": 1200,
+ "growth_ratio": 13.0,
+ "recent_avg": 31024,
+ "baseline_avg": 2387,
+ "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 66177,
- "latest": 99711,
+ "abs_change": 28637,
+ "latest": 69518,
  "components": {
-  "acceleration": 0.261,
-  "anomaly": 0.574,
-  "persistence": 0.92,
-  "momentum": 0.752,
-  "volume": 1.0,
-  "spike_quality": 0.928
+  "acceleration": 0.656,
+  "anomaly": 1.0,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.746,
+  "spike_quality": 0.719
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 103,331 views/day over the last 3 days (30-day baseline: 37,154)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 31,024 views/day over the last 3 days (30-day baseline: 2,387)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 21654
-  },
-  {
-   "date": "2026-11-11",
-   "views": 25638
-  },
-  {
    "date": "2026-11-12",
-   "views": 25222
+   "views": 1157
   },
   {
    "date": "2026-11-13",
-   "views": 27785
+   "views": 1005
   },
   {
    "date": "2026-11-14",
-   "views": 31107
+   "views": 915
   },
   {
    "date": "2026-11-15",
-   "views": 31675
+   "views": 1212
   },
   {
    "date": "2026-11-16",
-   "views": 27447
+   "views": 1463
   },
   {
    "date": "2026-11-17",
-   "views": 25472
+   "views": 1347
   },
   {
    "date": "2026-11-18",
-   "views": 24672
+   "views": 1284
   },
   {
    "date": "2026-11-19",
-   "views": 22870
+   "views": 1280
   },
   {
    "date": "2026-11-20",
-   "views": 23667
+   "views": 1153
   },
   {
    "date": "2026-11-21",
-   "views": 26726
+   "views": 1022
   },
   {
    "date": "2026-11-22",
-   "views": 27302
+   "views": 1249
   },
   {
    "date": "2026-11-23",
-   "views": 33557
+   "views": 1494
   },
   {
    "date": "2026-11-24",
-   "views": 38458
+   "views": 1344
   },
   {
    "date": "2026-11-25",
-   "views": 34392
+   "views": 1209
   },
   {
    "date": "2026-11-26",
-   "views": 35555
+   "views": 1217
   },
   {
    "date": "2026-11-27",
-   "views": 35563
+   "views": 1247
   },
   {
    "date": "2026-11-28",
-   "views": 38277
+   "views": 1285
   },
   {
    "date": "2026-11-29",
-   "views": 38445
+   "views": 1516
   },
   {
    "date": "2026-11-30",
-   "views": 34014
+   "views": 2145
   },
   {
    "date": "2026-12-01",
-   "views": 32281
+   "views": 2492
   },
   {
    "date": "2026-12-02",
-   "views": 32506
+   "views": 2143
   },
   {
    "date": "2026-12-03",
-   "views": 31426
+   "views": 2150
   },
   {
    "date": "2026-12-04",
-   "views": 34320
+   "views": 2012
   },
   {
    "date": "2026-12-05",
-   "views": 36473
+   "views": 1782
   },
   {
    "date": "2026-12-06",
-   "views": 39225
+   "views": 2107
   },
   {
    "date": "2026-12-07",
-   "views": 36022
+   "views": 3011
   },
   {
    "date": "2026-12-08",
-   "views": 37236
+   "views": 3098
   },
   {
    "date": "2026-12-09",
-   "views": 36908
+   "views": 2788
   },
   {
    "date": "2026-12-10",
-   "views": 39192
+   "views": 2923
   },
   {
    "date": "2026-12-11",
-   "views": 39218
+   "views": 2863
   },
   {
    "date": "2026-12-12",
-   "views": 43260
+   "views": 2497
   },
   {
    "date": "2026-12-13",
-   "views": 47204
+   "views": 3125
   },
   {
    "date": "2026-12-14",
-   "views": 47749
+   "views": 4188
   },
   {
    "date": "2026-12-15",
-   "views": 57605
+   "views": 4292
   },
   {
    "date": "2026-12-16",
-   "views": 85027
+   "views": 4346
   },
   {
    "date": "2026-12-17",
-   "views": 101834
+   "views": 4474
   },
   {
    "date": "2026-12-18",
-   "views": 108447
+   "views": 5155
   },
   {
    "date": "2026-12-19",
-   "views": 99711
+   "views": 7340
+  },
+  {
+   "date": "2026-12-20",
+   "views": 16214
+  },
+  {
+   "date": "2026-12-21",
+   "views": 69518
   }
  ],
- "wikipedia_title": "List_of_Marvel_Cinematic_Universe_films",
+ "wikipedia_title": "Winter_solstice",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

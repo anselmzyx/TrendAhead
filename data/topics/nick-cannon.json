@@ -1,198 +1,198 @@
 {
- "title": "Florence Pugh",
- "slug": "florence-pugh",
- "score": 54,
+ "title": "Nick Cannon",
+ "slug": "nick-cannon",
+ "score": 74,
  "status": "Building",
- "change_percent": 151,
- "growth_ratio": 2.51,
- "recent_avg": 59998,
- "baseline_avg": 23857,
- "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
+ "change_percent": 1022,
+ "growth_ratio": 11.22,
+ "recent_avg": 104161,
+ "baseline_avg": 9283,
+ "explanation": "Attention is 11\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 36141,
- "latest": 63804,
+ "abs_change": 94878,
+ "latest": 109476,
  "components": {
-  "acceleration": 0.236,
-  "anomaly": 0.434,
-  "persistence": 1.0,
+  "acceleration": 0.618,
+  "anomaly": 1.0,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.889,
-  "spike_quality": 0.966
+  "volume": 1.0,
+  "spike_quality": 0.914
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 59,998 views/day over the last 3 days (30-day baseline: 23,857)."
+  "Averaging 104,161 views/day over the last 3 days (30-day baseline: 9,283)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 14732
-  },
-  {
-   "date": "2026-11-11",
-   "views": 15901
-  },
-  {
    "date": "2026-11-12",
-   "views": 14597
+   "views": 3836
   },
   {
    "date": "2026-11-13",
-   "views": 13848
+   "views": 2898
   },
   {
    "date": "2026-11-14",
-   "views": 16726
+   "views": 2973
   },
   {
    "date": "2026-11-15",
-   "views": 17978
+   "views": 5394
   },
   {
    "date": "2026-11-16",
-   "views": 19221
+   "views": 2679
   },
   {
    "date": "2026-11-17",
-   "views": 24355
+   "views": 6103
   },
   {
    "date": "2026-11-18",
-   "views": 33058
+   "views": 16643
   },
   {
    "date": "2026-11-19",
-   "views": 49066
+   "views": 6992
   },
   {
    "date": "2026-11-20",
-   "views": 20166
+   "views": 4838
   },
   {
    "date": "2026-11-21",
-   "views": 17808
+   "views": 6916
   },
   {
    "date": "2026-11-22",
-   "views": 19276
+   "views": 5855
   },
   {
    "date": "2026-11-23",
-   "views": 17644
+   "views": 4489
   },
   {
    "date": "2026-11-24",
-   "views": 17211
+   "views": 3835
   },
   {
    "date": "2026-11-25",
-   "views": 16224
+   "views": 3455
   },
   {
    "date": "2026-11-26",
-   "views": 17250
+   "views": 3594
   },
   {
    "date": "2026-11-27",
-   "views": 18040
+   "views": 4172
   },
   {
    "date": "2026-11-28",
-   "views": 20014
+   "views": 4260
   },
   {
    "date": "2026-11-29",
-   "views": 19928
+   "views": 4183
   },
   {
    "date": "2026-11-30",
-   "views": 15629
+   "views": 3794
   },
   {
    "date": "2026-12-01",
-   "views": 14667
+   "views": 4480
   },
   {
    "date": "2026-12-02",
-   "views": 13187
+   "views": 4565
   },
   {
    "date": "2026-12-03",
-   "views": 29656
+   "views": 5575
   },
   {
    "date": "2026-12-04",
-   "views": 27114
+   "views": 5870
   },
   {
    "date": "2026-12-05",
-   "views": 25902
+   "views": 9187
   },
   {
    "date": "2026-12-06",
-   "views": 25125
+   "views": 11423
   },
   {
    "date": "2026-12-07",
-   "views": 24204
+   "views": 10516
   },
   {
    "date": "2026-12-08",
-   "views": 24200
+   "views": 11186
   },
   {
    "date": "2026-12-09",
-   "views": 22041
+   "views": 9868
   },
   {
    "date": "2026-12-10",
-   "views": 23785
+   "views": 18101
   },
   {
    "date": "2026-12-11",
-   "views": 21633
+   "views": 19902
   },
   {
    "date": "2026-12-12",
-   "views": 22126
+   "views": 18719
   },
   {
    "date": "2026-12-13",
-   "views": 27579
+   "views": 16080
   },
   {
    "date": "2026-12-14",
-   "views": 25150
+   "views": 10902
   },
   {
    "date": "2026-12-15",
-   "views": 36958
+   "views": 9383
   },
   {
    "date": "2026-12-16",
-   "views": 46715
+   "views": 10589
   },
   {
    "date": "2026-12-17",
-   "views": 56302
+   "views": 7703
   },
   {
    "date": "2026-12-18",
-   "views": 59887
+   "views": 38067
   },
   {
    "date": "2026-12-19",
-   "views": 63804
+   "views": 93551
+  },
+  {
+   "date": "2026-12-20",
+   "views": 109456
+  },
+  {
+   "date": "2026-12-21",
+   "views": 109476
   }
  ],
- "wikipedia_title": "Florence_Pugh",
+ "wikipedia_title": "Nick_Cannon",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Going postal",
- "slug": "going-postal",
- "score": 49,
+ "title": "Carlos Tevez",
+ "slug": "carlos-tevez",
+ "score": 39,
  "status": "Breaking out",
- "change_percent": 19387,
- "growth_ratio": 194.87,
- "recent_avg": 89252,
- "baseline_avg": 458,
- "explanation": "Attention is 195\u00d7 its 30-day baseline.",
+ "change_percent": 943,
+ "growth_ratio": 10.43,
+ "recent_avg": 32712,
+ "baseline_avg": 3135,
+ "explanation": "Attention is 10\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 88794,
- "latest": 249437,
+ "abs_change": 29577,
+ "latest": 80721,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.599,
   "anomaly": 1.0,
   "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.975,
-  "spike_quality": 0.544
+  "volume": 0.757,
+  "spike_quality": 0.634
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 89,252 views/day over the last 3 days (30-day baseline: 458)."
+  "Averaging 32,712 views/day over the last 3 days (30-day baseline: 3,135)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 458
-  },
-  {
-   "date": "2026-11-11",
-   "views": 445
-  },
-  {
    "date": "2026-11-12",
-   "views": 437
+   "views": 1173
   },
   {
    "date": "2026-11-13",
-   "views": 474
+   "views": 1097
   },
   {
    "date": "2026-11-14",
-   "views": 368
+   "views": 1076
   },
   {
    "date": "2026-11-15",
-   "views": 313
+   "views": 1159
   },
   {
    "date": "2026-11-16",
-   "views": 391
+   "views": 1458
   },
   {
    "date": "2026-11-17",
-   "views": 400
+   "views": 1498
   },
   {
    "date": "2026-11-18",
-   "views": 453
+   "views": 1085
   },
   {
    "date": "2026-11-19",
-   "views": 440
+   "views": 1065
   },
   {
    "date": "2026-11-20",
-   "views": 583
+   "views": 973
   },
   {
    "date": "2026-11-21",
-   "views": 431
+   "views": 1440
   },
   {
    "date": "2026-11-22",
-   "views": 407
+   "views": 3259
   },
   {
    "date": "2026-11-23",
-   "views": 410
+   "views": 2514
   },
   {
    "date": "2026-11-24",
-   "views": 441
+   "views": 1418
   },
   {
    "date": "2026-11-25",
-   "views": 468
+   "views": 1362
   },
   {
    "date": "2026-11-26",
-   "views": 454
+   "views": 5229
   },
   {
    "date": "2026-11-27",
-   "views": 394
+   "views": 10178
   },
   {
    "date": "2026-11-28",
-   "views": 398
+   "views": 4743
   },
   {
    "date": "2026-11-29",
-   "views": 389
+   "views": 2010
   },
   {
    "date": "2026-11-30",
-   "views": 446
+   "views": 1713
   },
   {
    "date": "2026-12-01",
-   "views": 676
+   "views": 1392
   },
   {
    "date": "2026-12-02",
-   "views": 431
+   "views": 9330
   },
   {
    "date": "2026-12-03",
-   "views": 445
+   "views": 9919
   },
   {
    "date": "2026-12-04",
-   "views": 430
+   "views": 10503
   },
   {
    "date": "2026-12-05",
-   "views": 469
+   "views": 4533
   },
   {
    "date": "2026-12-06",
-   "views": 454
+   "views": 2823
   },
   {
    "date": "2026-12-07",
-   "views": 430
+   "views": 2047
   },
   {
    "date": "2026-12-08",
-   "views": 450
+   "views": 1801
   },
   {
    "date": "2026-12-09",
-   "views": 366
+   "views": 1728
   },
   {
    "date": "2026-12-10",
-   "views": 560
+   "views": 1407
   },
   {
    "date": "2026-12-11",
-   "views": 490
+   "views": 1596
   },
   {
    "date": "2026-12-12",
-   "views": 452
+   "views": 1369
   },
   {
    "date": "2026-12-13",
-   "views": 512
+   "views": 1605
   },
   {
    "date": "2026-12-14",
-   "views": 454
+   "views": 1479
   },
   {
    "date": "2026-12-15",
-   "views": 500
+   "views": 1379
   },
   {
    "date": "2026-12-16",
-   "views": 507
+   "views": 1423
   },
   {
    "date": "2026-12-17",
-   "views": 512
+   "views": 1523
   },
   {
    "date": "2026-12-18",
-   "views": 17807
+   "views": 2291
   },
   {
    "date": "2026-12-19",
-   "views": 249437
+   "views": 3814
+  },
+  {
+   "date": "2026-12-20",
+   "views": 13600
+  },
+  {
+   "date": "2026-12-21",
+   "views": 80721
   }
  ],
- "wikipedia_title": "Going_postal",
+ "wikipedia_title": "Carlos_Tevez",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

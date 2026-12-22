@@ -1,197 +1,196 @@
 {
- "title": "Kalani Sitake",
- "slug": "kalani-sitake",
- "score": 41,
+ "title": "Bob Gaudio",
+ "slug": "bob-gaudio",
+ "score": 33,
  "status": "Breaking out",
- "change_percent": 3310,
- "growth_ratio": 34.09,
- "recent_avg": 26942,
- "baseline_avg": 790,
- "explanation": "Attention is 34\u00d7 its 30-day baseline.",
+ "change_percent": 4786,
+ "growth_ratio": 48.83,
+ "recent_avg": 28486,
+ "baseline_avg": 583,
+ "explanation": "Attention is 49\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 26152,
- "latest": 74860,
+ "abs_change": 27903,
+ "latest": 84558,
  "components": {
-  "acceleration": 0.902,
+  "acceleration": 0.994,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.715,
-  "spike_quality": 0.556
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.727,
+  "spike_quality": 0.532
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 26,942 views/day over the last 3 days (30-day baseline: 790)."
+  "Averaging 28,486 views/day over the last 3 days (30-day baseline: 583)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 370
-  },
-  {
-   "date": "2026-11-11",
-   "views": 326
-  },
-  {
    "date": "2026-11-12",
-   "views": 282
+   "views": 509
   },
   {
    "date": "2026-11-13",
-   "views": 214
+   "views": 484
   },
   {
    "date": "2026-11-14",
-   "views": 289
+   "views": 705
   },
   {
    "date": "2026-11-15",
-   "views": 1713
+   "views": 617
   },
   {
    "date": "2026-11-16",
-   "views": 264
+   "views": 580
   },
   {
    "date": "2026-11-17",
-   "views": 223
+   "views": 875
   },
   {
    "date": "2026-11-18",
-   "views": 263
+   "views": 807
   },
   {
    "date": "2026-11-19",
-   "views": 182
+   "views": 550
   },
   {
    "date": "2026-11-20",
-   "views": 217
+   "views": 486
   },
   {
    "date": "2026-11-21",
-   "views": 2102
+   "views": 876
   },
   {
    "date": "2026-11-22",
-   "views": 799
+   "views": 610
   },
   {
    "date": "2026-11-23",
-   "views": 370
+   "views": 451
   },
   {
    "date": "2026-11-24",
-   "views": 268
+   "views": 357
   },
   {
    "date": "2026-11-25",
-   "views": 236
+   "views": 400
   },
   {
    "date": "2026-11-26",
-   "views": 234
+   "views": 459
   },
   {
    "date": "2026-11-27",
-   "views": 239
+   "views": 401
   },
   {
    "date": "2026-11-28",
-   "views": 2187
+   "views": 558
   },
   {
    "date": "2026-11-29",
-   "views": 923
+   "views": 601
   },
   {
    "date": "2026-11-30",
-   "views": 444
+   "views": 387
   },
   {
    "date": "2026-12-01",
-   "views": 476
+   "views": 336
   },
   {
    "date": "2026-12-02",
-   "views": 363
+   "views": 333
   },
   {
    "date": "2026-12-03",
-   "views": 487
+   "views": 391
   },
   {
    "date": "2026-12-04",
-   "views": 389
+   "views": 411
   },
   {
    "date": "2026-12-05",
-   "views": 602
+   "views": 590
   },
   {
    "date": "2026-12-06",
-   "views": 1871
+   "views": 545
   },
   {
    "date": "2026-12-07",
-   "views": 1107
+   "views": 543
   },
   {
    "date": "2026-12-08",
-   "views": 831
+   "views": 363
   },
   {
    "date": "2026-12-09",
-   "views": 561
+   "views": 441
   },
   {
    "date": "2026-12-10",
-   "views": 3134
+   "views": 378
   },
   {
    "date": "2026-12-11",
-   "views": 1913
+   "views": 353
   },
   {
    "date": "2026-12-12",
-   "views": 1250
+   "views": 445
   },
   {
    "date": "2026-12-13",
-   "views": 595
+   "views": 1145
   },
   {
    "date": "2026-12-14",
-   "views": 464
+   "views": 1002
   },
   {
    "date": "2026-12-15",
-   "views": 549
+   "views": 1767
   },
   {
    "date": "2026-12-16",
-   "views": 431
+   "views": 1030
   },
   {
    "date": "2026-12-17",
-   "views": 481
+   "views": 759
   },
   {
    "date": "2026-12-18",
-   "views": 5485
+   "views": 532
   },
   {
    "date": "2026-12-19",
-   "views": 74860
+   "views": 457
+  },
+  {
+   "date": "2026-12-20",
+   "views": 442
+  },
+  {
+   "date": "2026-12-21",
+   "views": 84558
   }
  ],
- "wikipedia_title": "Kalani_Sitake",
+ "wikipedia_title": "Bob_Gaudio",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

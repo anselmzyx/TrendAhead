@@ -1,197 +1,197 @@
 {
- "title": "Bear Bachmeier",
- "slug": "bear-bachmeier",
- "score": 45,
+ "title": "Tommy DeVito (musician)",
+ "slug": "tommy-devito-musician",
+ "score": 32,
  "status": "Breaking out",
- "change_percent": 3983,
- "growth_ratio": 40.83,
- "recent_avg": 33236,
- "baseline_avg": 814,
- "explanation": "Attention is 41\u00d7 its 30-day baseline.",
+ "change_percent": 2527,
+ "growth_ratio": 26.27,
+ "recent_avg": 20254,
+ "baseline_avg": 771,
+ "explanation": "Attention is 26\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 32422,
- "latest": 96619,
+ "abs_change": 19483,
+ "latest": 59748,
  "components": {
-  "acceleration": 0.948,
+  "acceleration": 0.835,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.2,
   "momentum": 0.933,
-  "volume": 0.761,
-  "spike_quality": 0.532
+  "volume": 0.653,
+  "spike_quality": 0.546
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,236 views/day over the last 3 days (30-day baseline: 814)."
+  "Averaging 20,254 views/day over the last 3 days (30-day baseline: 771)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 487
-  },
-  {
-   "date": "2026-11-11",
-   "views": 338
-  },
-  {
    "date": "2026-11-12",
-   "views": 334
+   "views": 415
   },
   {
    "date": "2026-11-13",
-   "views": 279
+   "views": 460
   },
   {
    "date": "2026-11-14",
-   "views": 390
+   "views": 704
   },
   {
    "date": "2026-11-15",
-   "views": 5174
+   "views": 943
   },
   {
    "date": "2026-11-16",
-   "views": 388
+   "views": 548
   },
   {
    "date": "2026-11-17",
-   "views": 274
+   "views": 453
   },
   {
    "date": "2026-11-18",
-   "views": 299
+   "views": 560
   },
   {
    "date": "2026-11-19",
-   "views": 231
+   "views": 505
   },
   {
    "date": "2026-11-20",
-   "views": 184
+   "views": 498
   },
   {
    "date": "2026-11-21",
-   "views": 5921
+   "views": 872
   },
   {
    "date": "2026-11-22",
-   "views": 934
+   "views": 632
   },
   {
    "date": "2026-11-23",
-   "views": 405
+   "views": 436
   },
   {
    "date": "2026-11-24",
-   "views": 426
+   "views": 411
   },
   {
    "date": "2026-11-25",
-   "views": 456
+   "views": 419
   },
   {
    "date": "2026-11-26",
-   "views": 326
+   "views": 462
   },
   {
    "date": "2026-11-27",
-   "views": 293
+   "views": 392
   },
   {
    "date": "2026-11-28",
-   "views": 4593
+   "views": 663
   },
   {
    "date": "2026-11-29",
-   "views": 2071
+   "views": 1159
   },
   {
    "date": "2026-11-30",
-   "views": 613
+   "views": 634
   },
   {
    "date": "2026-12-01",
-   "views": 386
+   "views": 423
   },
   {
    "date": "2026-12-02",
-   "views": 292
+   "views": 401
   },
   {
    "date": "2026-12-03",
-   "views": 251
+   "views": 418
   },
   {
    "date": "2026-12-04",
-   "views": 255
+   "views": 445
   },
   {
    "date": "2026-12-05",
-   "views": 396
+   "views": 622
   },
   {
    "date": "2026-12-06",
-   "views": 636
+   "views": 1827
   },
   {
    "date": "2026-12-07",
-   "views": 630
+   "views": 2013
   },
   {
    "date": "2026-12-08",
-   "views": 515
+   "views": 597
   },
   {
    "date": "2026-12-09",
-   "views": 391
+   "views": 525
   },
   {
    "date": "2026-12-10",
-   "views": 517
+   "views": 588
   },
   {
    "date": "2026-12-11",
-   "views": 337
+   "views": 1232
   },
   {
    "date": "2026-12-12",
-   "views": 271
+   "views": 568
   },
   {
    "date": "2026-12-13",
-   "views": 379
+   "views": 1288
   },
   {
    "date": "2026-12-14",
-   "views": 272
+   "views": 1024
   },
   {
    "date": "2026-12-15",
-   "views": 357
+   "views": 1746
   },
   {
    "date": "2026-12-16",
-   "views": 1510
+   "views": 1066
   },
   {
    "date": "2026-12-17",
-   "views": 762
+   "views": 711
   },
   {
    "date": "2026-12-18",
-   "views": 2326
+   "views": 557
   },
   {
    "date": "2026-12-19",
-   "views": 96619
+   "views": 500
+  },
+  {
+   "date": "2026-12-20",
+   "views": 514
+  },
+  {
+   "date": "2026-12-21",
+   "views": 59748
   }
  ],
- "wikipedia_title": "Bear_Bachmeier",
+ "wikipedia_title": "Tommy_DeVito_(musician)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

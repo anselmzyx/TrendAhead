@@ -1,198 +1,197 @@
 {
- "title": "Dune: Part Two",
- "slug": "dune-part-two",
- "score": 59,
+ "title": "Mariah Carey",
+ "slug": "mariah-carey",
+ "score": 54,
  "status": "Building",
- "change_percent": 283,
- "growth_ratio": 3.83,
- "recent_avg": 61507,
- "baseline_avg": 16058,
- "explanation": "Attention is 3.8\u00d7 its 30-day baseline.",
+ "change_percent": 383,
+ "growth_ratio": 4.83,
+ "recent_avg": 72160,
+ "baseline_avg": 14950,
+ "explanation": "Attention is 4.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 45449,
- "latest": 73452,
+ "abs_change": 57210,
+ "latest": 78038,
  "components": {
-  "acceleration": 0.343,
-  "anomaly": 0.491,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.894,
-  "spike_quality": 0.952
+  "acceleration": 0.402,
+  "anomaly": 1.0,
+  "persistence": 0.72,
+  "momentum": 0.797,
+  "volume": 0.929,
+  "spike_quality": 0.921
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 61,507 views/day over the last 3 days (30-day baseline: 16,058)."
+  "Averaging 72,160 views/day over the last 3 days (30-day baseline: 14,950)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 6066
-  },
-  {
-   "date": "2026-11-11",
-   "views": 5973
-  },
-  {
    "date": "2026-11-12",
-   "views": 5501
+   "views": 7920
   },
   {
    "date": "2026-11-13",
-   "views": 6194
+   "views": 7756
   },
   {
    "date": "2026-11-14",
-   "views": 8498
+   "views": 7883
   },
   {
    "date": "2026-11-15",
-   "views": 9036
+   "views": 31236
   },
   {
    "date": "2026-11-16",
-   "views": 12432
+   "views": 8008
   },
   {
    "date": "2026-11-17",
-   "views": 13289
+   "views": 8169
   },
   {
    "date": "2026-11-18",
-   "views": 9732
+   "views": 13822
   },
   {
    "date": "2026-11-19",
-   "views": 7370
+   "views": 12178
   },
   {
    "date": "2026-11-20",
-   "views": 6835
+   "views": 13254
   },
   {
    "date": "2026-11-21",
-   "views": 7984
+   "views": 11976
   },
   {
    "date": "2026-11-22",
-   "views": 10251
+   "views": 11678
   },
   {
    "date": "2026-11-23",
-   "views": 8292
+   "views": 10937
   },
   {
    "date": "2026-11-24",
-   "views": 7703
+   "views": 10178
   },
   {
    "date": "2026-11-25",
-   "views": 8020
+   "views": 8840
   },
   {
    "date": "2026-11-26",
-   "views": 8614
+   "views": 9843
   },
   {
    "date": "2026-11-27",
-   "views": 9641
+   "views": 10406
   },
   {
    "date": "2026-11-28",
-   "views": 12183
+   "views": 11935
   },
   {
    "date": "2026-11-29",
-   "views": 12374
+   "views": 11351
   },
   {
    "date": "2026-11-30",
-   "views": 10542
+   "views": 12430
   },
   {
    "date": "2026-12-01",
-   "views": 10078
+   "views": 13589
   },
   {
    "date": "2026-12-02",
-   "views": 9442
+   "views": 13804
   },
   {
    "date": "2026-12-03",
-   "views": 14969
+   "views": 16141
   },
   {
    "date": "2026-12-04",
-   "views": 16882
+   "views": 14402
   },
   {
    "date": "2026-12-05",
-   "views": 16635
+   "views": 20390
   },
   {
    "date": "2026-12-06",
-   "views": 19376
+   "views": 15642
   },
   {
    "date": "2026-12-07",
-   "views": 16731
+   "views": 12019
   },
   {
    "date": "2026-12-08",
-   "views": 15605
+   "views": 18510
   },
   {
    "date": "2026-12-09",
-   "views": 16575
+   "views": 15087
   },
   {
    "date": "2026-12-10",
-   "views": 25876
+   "views": 13148
   },
   {
    "date": "2026-12-11",
-   "views": 20089
+   "views": 22418
   },
   {
    "date": "2026-12-12",
-   "views": 24628
+   "views": 23405
   },
   {
    "date": "2026-12-13",
-   "views": 30911
+   "views": 29980
   },
   {
    "date": "2026-12-14",
-   "views": 30142
+   "views": 16157
   },
   {
    "date": "2026-12-15",
-   "views": 36956
+   "views": 13681
   },
   {
    "date": "2026-12-16",
-   "views": 44001
+   "views": 13975
   },
   {
    "date": "2026-12-17",
-   "views": 48286
+   "views": 12908
   },
   {
    "date": "2026-12-18",
-   "views": 62783
+   "views": 28242
   },
   {
    "date": "2026-12-19",
-   "views": 73452
+   "views": 60036
+  },
+  {
+   "date": "2026-12-20",
+   "views": 78406
+  },
+  {
+   "date": "2026-12-21",
+   "views": 78038
   }
  ],
- "wikipedia_title": "Dune:_Part_Two",
+ "wikipedia_title": "Mariah_Carey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

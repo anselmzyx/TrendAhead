@@ -1,197 +1,197 @@
 {
- "title": "Avengers: Secret Wars",
- "slug": "avengers-secret-wars",
- "score": 57,
- "status": "Elevated",
- "change_percent": 1304,
- "growth_ratio": 14.04,
- "recent_avg": 236396,
- "baseline_avg": 16840,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "title": "Tito Sotto",
+ "slug": "tito-sotto",
+ "score": 47,
+ "status": "Breaking out",
+ "change_percent": 4498,
+ "growth_ratio": 45.94,
+ "recent_avg": 15862,
+ "baseline_avg": 345,
+ "explanation": "Attention is 46\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 219556,
- "latest": 215420,
+ "abs_change": 15517,
+ "latest": 45368,
  "components": {
-  "acceleration": 0.675,
-  "anomaly": 0.752,
-  "persistence": 0.92,
-  "momentum": 0.693,
-  "volume": 1.0,
-  "spike_quality": 0.837
+  "acceleration": 0.978,
+  "anomaly": 1.0,
+  "persistence": 0.84,
+  "momentum": 0.933,
+  "volume": 0.6,
+  "spike_quality": 0.575
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 236,396 views/day over the last 3 days (30-day baseline: 16,840)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 15,862 views/day over the last 3 days (30-day baseline: 345)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 1944
-  },
-  {
-   "date": "2026-11-11",
-   "views": 3583
-  },
-  {
    "date": "2026-11-12",
-   "views": 3181
+   "views": 221
   },
   {
    "date": "2026-11-13",
-   "views": 3287
+   "views": 304
   },
   {
    "date": "2026-11-14",
-   "views": 3782
+   "views": 273
   },
   {
    "date": "2026-11-15",
-   "views": 3943
+   "views": 239
   },
   {
    "date": "2026-11-16",
-   "views": 3786
+   "views": 283
   },
   {
    "date": "2026-11-17",
-   "views": 3494
+   "views": 247
   },
   {
    "date": "2026-11-18",
-   "views": 3120
+   "views": 300
   },
   {
    "date": "2026-11-19",
-   "views": 2764
+   "views": 256
   },
   {
    "date": "2026-11-20",
-   "views": 2632
+   "views": 267
   },
   {
    "date": "2026-11-21",
-   "views": 2643
+   "views": 226
   },
   {
    "date": "2026-11-22",
-   "views": 2859
+   "views": 211
   },
   {
    "date": "2026-11-23",
-   "views": 6152
+   "views": 273
   },
   {
    "date": "2026-11-24",
-   "views": 7517
+   "views": 212
   },
   {
    "date": "2026-11-25",
-   "views": 5584
+   "views": 181
   },
   {
    "date": "2026-11-26",
-   "views": 5444
+   "views": 197
   },
   {
    "date": "2026-11-27",
-   "views": 5280
+   "views": 248
   },
   {
    "date": "2026-11-28",
-   "views": 4937
+   "views": 248
   },
   {
    "date": "2026-11-29",
-   "views": 4926
+   "views": 293
   },
   {
    "date": "2026-11-30",
-   "views": 4608
+   "views": 260
   },
   {
    "date": "2026-12-01",
-   "views": 4310
+   "views": 214
   },
   {
    "date": "2026-12-02",
-   "views": 3923
+   "views": 173
   },
   {
    "date": "2026-12-03",
-   "views": 3993
+   "views": 192
   },
   {
    "date": "2026-12-04",
-   "views": 18237
+   "views": 219
   },
   {
    "date": "2026-12-05",
-   "views": 16440
+   "views": 208
   },
   {
    "date": "2026-12-06",
-   "views": 16977
+   "views": 256
   },
   {
    "date": "2026-12-07",
-   "views": 18017
+   "views": 192
   },
   {
    "date": "2026-12-08",
-   "views": 19521
+   "views": 267
   },
   {
    "date": "2026-12-09",
-   "views": 18490
+   "views": 217
   },
   {
    "date": "2026-12-10",
-   "views": 18472
+   "views": 217
   },
   {
    "date": "2026-12-11",
-   "views": 18651
+   "views": 157
   },
   {
    "date": "2026-12-12",
-   "views": 19143
+   "views": 233
   },
   {
    "date": "2026-12-13",
-   "views": 21790
+   "views": 181
   },
   {
    "date": "2026-12-14",
-   "views": 28360
+   "views": 238
   },
   {
    "date": "2026-12-15",
-   "views": 53871
+   "views": 189
   },
   {
    "date": "2026-12-16",
-   "views": 163040
+   "views": 198
   },
   {
    "date": "2026-12-17",
-   "views": 231356
+   "views": 2674
   },
   {
    "date": "2026-12-18",
-   "views": 262411
+   "views": 1460
   },
   {
    "date": "2026-12-19",
-   "views": 215420
+   "views": 931
+  },
+  {
+   "date": "2026-12-20",
+   "views": 1286
+  },
+  {
+   "date": "2026-12-21",
+   "views": 45368
   }
  ],
- "wikipedia_title": "Avengers:_Secret_Wars",
+ "wikipedia_title": "Tito_Sotto",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

@@ -1,198 +1,197 @@
 {
- "title": "Genevi\u00e8ve Bujold",
- "slug": "genevieve-bujold",
- "score": 54,
- "status": "Breaking out",
- "change_percent": 8187,
- "growth_ratio": 82.91,
- "recent_avg": 46489,
- "baseline_avg": 561,
- "explanation": "Attention is 83\u00d7 its 30-day baseline.",
+ "title": "2026 in film",
+ "slug": "2026-in-film",
+ "score": 42,
+ "status": "Building",
+ "change_percent": 304,
+ "growth_ratio": 4.04,
+ "recent_avg": 51910,
+ "baseline_avg": 12841,
+ "explanation": "Attention is 4.0\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 45928,
- "latest": 92395,
+ "abs_change": 39069,
+ "latest": 63172,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.357,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.834,
-  "spike_quality": 0.703
+  "persistence": 0.52,
+  "momentum": 0.763,
+  "volume": 0.858,
+  "spike_quality": 0.871
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 46,489 views/day over the last 3 days (30-day baseline: 561)."
+  "Averaging 51,910 views/day over the last 3 days (30-day baseline: 12,841)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 610
-  },
-  {
-   "date": "2026-11-11",
-   "views": 473
-  },
-  {
    "date": "2026-11-12",
-   "views": 572
+   "views": 13195
   },
   {
    "date": "2026-11-13",
-   "views": 432
+   "views": 13136
   },
   {
    "date": "2026-11-14",
-   "views": 481
+   "views": 12905
   },
   {
    "date": "2026-11-15",
-   "views": 6521
+   "views": 14237
   },
   {
    "date": "2026-11-16",
-   "views": 2838
+   "views": 15153
   },
   {
    "date": "2026-11-17",
-   "views": 646
+   "views": 14036
   },
   {
    "date": "2026-11-18",
-   "views": 703
+   "views": 12737
   },
   {
    "date": "2026-11-19",
-   "views": 657
+   "views": 12026
   },
   {
    "date": "2026-11-20",
-   "views": 581
+   "views": 11890
   },
   {
    "date": "2026-11-21",
-   "views": 795
+   "views": 12379
   },
   {
    "date": "2026-11-22",
-   "views": 618
+   "views": 13680
   },
   {
    "date": "2026-11-23",
-   "views": 428
+   "views": 13062
   },
   {
    "date": "2026-11-24",
-   "views": 637
+   "views": 11683
   },
   {
    "date": "2026-11-25",
-   "views": 819
+   "views": 11464
   },
   {
    "date": "2026-11-26",
-   "views": 705
+   "views": 11553
   },
   {
    "date": "2026-11-27",
-   "views": 703
+   "views": 11758
   },
   {
    "date": "2026-11-28",
-   "views": 500
+   "views": 12235
   },
   {
    "date": "2026-11-29",
-   "views": 506
+   "views": 13676
   },
   {
    "date": "2026-11-30",
-   "views": 460
+   "views": 13329
   },
   {
    "date": "2026-12-01",
-   "views": 398
+   "views": 13018
   },
   {
    "date": "2026-12-02",
-   "views": 594
+   "views": 11870
   },
   {
    "date": "2026-12-03",
-   "views": 592
+   "views": 11824
   },
   {
    "date": "2026-12-04",
-   "views": 432
+   "views": 11674
   },
   {
    "date": "2026-12-05",
-   "views": 448
+   "views": 11560
   },
   {
    "date": "2026-12-06",
-   "views": 448
+   "views": 13378
   },
   {
    "date": "2026-12-07",
-   "views": 399
+   "views": 15578
   },
   {
    "date": "2026-12-08",
-   "views": 438
+   "views": 12622
   },
   {
    "date": "2026-12-09",
-   "views": 372
+   "views": 12357
   },
   {
    "date": "2026-12-10",
-   "views": 379
+   "views": 11149
   },
   {
    "date": "2026-12-11",
-   "views": 540
+   "views": 10983
   },
   {
    "date": "2026-12-12",
-   "views": 891
+   "views": 11311
   },
   {
    "date": "2026-12-13",
-   "views": 695
+   "views": 13987
   },
   {
    "date": "2026-12-14",
-   "views": 626
+   "views": 15163
   },
   {
    "date": "2026-12-15",
-   "views": 431
+   "views": 13230
   },
   {
    "date": "2026-12-16",
-   "views": 381
+   "views": 14453
   },
   {
    "date": "2026-12-17",
-   "views": 404
+   "views": 15033
   },
   {
    "date": "2026-12-18",
-   "views": 46669
+   "views": 17299
   },
   {
    "date": "2026-12-19",
-   "views": 92395
+   "views": 25260
+  },
+  {
+   "date": "2026-12-20",
+   "views": 67299
+  },
+  {
+   "date": "2026-12-21",
+   "views": 63172
   }
  ],
- "wikipedia_title": "Genevi\u00e8ve_Bujold",
+ "wikipedia_title": "2026_in_film",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

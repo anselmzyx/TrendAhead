@@ -1,197 +1,198 @@
 {
- "title": "Kirk Ferentz",
- "slug": "kirk-ferentz",
- "score": 32,
- "status": "Breaking out",
- "change_percent": 1244,
- "growth_ratio": 13.43,
- "recent_avg": 28269,
- "baseline_avg": 2104,
- "explanation": "Attention is 13\u00d7 its 30-day baseline.",
+ "title": "Antti Niemi (ice hockey)",
+ "slug": "antti-niemi-ice-hockey",
+ "score": 25,
+ "status": "Peaked / fading",
+ "change_percent": 234341,
+ "growth_ratio": 750.21,
+ "recent_avg": 75021,
+ "baseline_avg": 32,
+ "explanation": "Attention surged to 750\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 26165,
- "latest": 80254,
+ "abs_change": 74989,
+ "latest": 65759,
  "components": {
-  "acceleration": 0.664,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 1.0,
-  "volume": 0.726,
-  "spike_quality": 0.556
+  "persistence": 0.32,
+  "momentum": 0.448,
+  "volume": 0.938,
+  "spike_quality": 0.377
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 28,269 views/day over the last 3 days (30-day baseline: 2,104)."
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 75,021 views/day over the last 3 days (30-day baseline: 32)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 561
-  },
-  {
-   "date": "2026-11-11",
-   "views": 460
-  },
-  {
    "date": "2026-11-12",
-   "views": 349
+   "views": 47
   },
   {
    "date": "2026-11-13",
-   "views": 343
+   "views": 24
   },
   {
    "date": "2026-11-14",
-   "views": 628
+   "views": 29
   },
   {
    "date": "2026-11-15",
-   "views": 6154
+   "views": 49
   },
   {
    "date": "2026-11-16",
-   "views": 699
+   "views": 34
   },
   {
    "date": "2026-11-17",
-   "views": 520
+   "views": 35
   },
   {
    "date": "2026-11-18",
-   "views": 472
+   "views": 51
   },
   {
    "date": "2026-11-19",
-   "views": 487
+   "views": 27
   },
   {
    "date": "2026-11-20",
-   "views": 332
+   "views": 32
   },
   {
    "date": "2026-11-21",
-   "views": 2878
+   "views": 21
   },
   {
    "date": "2026-11-22",
-   "views": 2232
+   "views": 41
   },
   {
    "date": "2026-11-23",
-   "views": 1161
+   "views": 30
   },
   {
    "date": "2026-11-24",
-   "views": 990
+   "views": 31
   },
   {
    "date": "2026-11-25",
-   "views": 666
+   "views": 28
   },
   {
    "date": "2026-11-26",
-   "views": 515
+   "views": 22
   },
   {
    "date": "2026-11-27",
-   "views": 9375
+   "views": 30
   },
   {
    "date": "2026-11-28",
-   "views": 3471
+   "views": 30
   },
   {
    "date": "2026-11-29",
-   "views": 2326
+   "views": 37
   },
   {
    "date": "2026-11-30",
-   "views": 1354
+   "views": 26
   },
   {
    "date": "2026-12-01",
-   "views": 3614
+   "views": 35
   },
   {
    "date": "2026-12-02",
-   "views": 3307
+   "views": 38
   },
   {
    "date": "2026-12-03",
-   "views": 2610
+   "views": 25
   },
   {
    "date": "2026-12-04",
-   "views": 1268
+   "views": 40
   },
   {
    "date": "2026-12-05",
-   "views": 1055
+   "views": 20
   },
   {
    "date": "2026-12-06",
-   "views": 3812
+   "views": 31
   },
   {
    "date": "2026-12-07",
-   "views": 8326
+   "views": 43
   },
   {
    "date": "2026-12-08",
-   "views": 2789
+   "views": 42
   },
   {
    "date": "2026-12-09",
-   "views": 1702
+   "views": 34
   },
   {
    "date": "2026-12-10",
-   "views": 1462
+   "views": 27
   },
   {
    "date": "2026-12-11",
-   "views": 1471
+   "views": 40
   },
   {
    "date": "2026-12-12",
-   "views": 985
+   "views": 42
   },
   {
    "date": "2026-12-13",
-   "views": 1069
+   "views": 23
   },
   {
    "date": "2026-12-14",
-   "views": 849
+   "views": 32
   },
   {
    "date": "2026-12-15",
-   "views": 999
+   "views": 33
   },
   {
    "date": "2026-12-16",
-   "views": 1034
+   "views": 44
   },
   {
    "date": "2026-12-17",
-   "views": 1624
+   "views": 38
   },
   {
    "date": "2026-12-18",
-   "views": 2930
+   "views": 29
   },
   {
    "date": "2026-12-19",
-   "views": 80254
+   "views": 36
+  },
+  {
+   "date": "2026-12-20",
+   "views": 159268
+  },
+  {
+   "date": "2026-12-21",
+   "views": 65759
   }
  ],
- "wikipedia_title": "Kirk_Ferentz",
+ "wikipedia_title": "Antti_Niemi_(ice_hockey)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

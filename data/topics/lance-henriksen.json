@@ -1,197 +1,197 @@
 {
- "title": "Kurt Wagner (Marvel Cinematic Universe)",
- "slug": "kurt-wagner-marvel-cinematic-universe",
- "score": 36,
- "status": "Peaked / fading",
- "change_percent": 7913,
- "growth_ratio": 80.25,
- "recent_avg": 24600,
- "baseline_avg": 307,
- "explanation": "Attention surged to 80\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Lance Henriksen",
+ "slug": "lance-henriksen",
+ "score": 43,
+ "status": "Breaking out",
+ "change_percent": 9050,
+ "growth_ratio": 91.51,
+ "recent_avg": 108616,
+ "baseline_avg": 1187,
+ "explanation": "Attention is 92\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 24293,
- "latest": 20854,
+ "abs_change": 107429,
+ "latest": 323468,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 0.501,
-  "volume": 0.695,
-  "spike_quality": 0.519
+  "persistence": 0.2,
+  "momentum": 1.0,
+  "volume": 1.0,
+  "spike_quality": 0.511
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 24,600 views/day over the last 3 days (30-day baseline: 307)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 108,616 views/day over the last 3 days (30-day baseline: 1,187)."
  ],
  "history": [
   {
-   "date": "2026-11-10",
-   "views": 81
-  },
-  {
-   "date": "2026-11-11",
-   "views": 173
-  },
-  {
    "date": "2026-11-12",
-   "views": 159
+   "views": 1137
   },
   {
    "date": "2026-11-13",
-   "views": 141
+   "views": 1209
   },
   {
    "date": "2026-11-14",
-   "views": 164
+   "views": 1478
   },
   {
    "date": "2026-11-15",
-   "views": 178
+   "views": 1514
   },
   {
    "date": "2026-11-16",
-   "views": 143
+   "views": 1599
   },
   {
    "date": "2026-11-17",
-   "views": 126
+   "views": 1163
   },
   {
    "date": "2026-11-18",
-   "views": 166
+   "views": 1075
   },
   {
    "date": "2026-11-19",
-   "views": 138
+   "views": 1174
   },
   {
    "date": "2026-11-20",
-   "views": 115
+   "views": 1087
   },
   {
    "date": "2026-11-21",
-   "views": 115
+   "views": 1290
   },
   {
    "date": "2026-11-22",
-   "views": 113
+   "views": 1344
   },
   {
    "date": "2026-11-23",
-   "views": 457
+   "views": 1165
   },
   {
    "date": "2026-11-24",
-   "views": 517
+   "views": 1044
   },
   {
    "date": "2026-11-25",
-   "views": 337
+   "views": 1133
   },
   {
    "date": "2026-11-26",
-   "views": 286
+   "views": 1182
   },
   {
    "date": "2026-11-27",
-   "views": 249
+   "views": 1247
   },
   {
    "date": "2026-11-28",
-   "views": 208
+   "views": 1428
   },
   {
    "date": "2026-11-29",
-   "views": 230
+   "views": 1474
   },
   {
    "date": "2026-11-30",
-   "views": 174
+   "views": 1510
   },
   {
    "date": "2026-12-01",
-   "views": 168
+   "views": 1298
   },
   {
    "date": "2026-12-02",
-   "views": 162
+   "views": 1135
   },
   {
    "date": "2026-12-03",
-   "views": 164
+   "views": 1046
   },
   {
    "date": "2026-12-04",
-   "views": 184
+   "views": 1189
   },
   {
    "date": "2026-12-05",
-   "views": 181
+   "views": 1179
   },
   {
    "date": "2026-12-06",
-   "views": 229
+   "views": 1385
   },
   {
    "date": "2026-12-07",
-   "views": 223
+   "views": 1433
   },
   {
    "date": "2026-12-08",
-   "views": 318
+   "views": 1005
   },
   {
    "date": "2026-12-09",
-   "views": 303
+   "views": 1103
   },
   {
    "date": "2026-12-10",
-   "views": 307
+   "views": 1010
   },
   {
    "date": "2026-12-11",
-   "views": 332
+   "views": 943
   },
   {
    "date": "2026-12-12",
-   "views": 318
+   "views": 1549
   },
   {
    "date": "2026-12-13",
-   "views": 377
+   "views": 1271
   },
   {
    "date": "2026-12-14",
-   "views": 398
+   "views": 1032
   },
   {
    "date": "2026-12-15",
-   "views": 663
+   "views": 992
   },
   {
    "date": "2026-12-16",
-   "views": 1638
+   "views": 957
   },
   {
    "date": "2026-12-17",
-   "views": 11427
+   "views": 947
   },
   {
    "date": "2026-12-18",
-   "views": 41518
+   "views": 1055
   },
   {
    "date": "2026-12-19",
-   "views": 20854
+   "views": 1123
+  },
+  {
+   "date": "2026-12-20",
+   "views": 1257
+  },
+  {
+   "date": "2026-12-21",
+   "views": 323468
   }
  ],
- "wikipedia_title": "Kurt_Wagner_(Marvel_Cinematic_Universe)",
+ "wikipedia_title": "Lance_Henriksen",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }

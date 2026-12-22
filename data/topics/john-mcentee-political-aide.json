@@ -1,41 +1,33 @@
 {
  "title": "John McEntee (political aide)",
  "slug": "john-mcentee-political-aide",
- "score": 31,
- "status": "Breaking out",
- "change_percent": 516,
- "growth_ratio": 6.16,
- "recent_avg": 16512,
- "baseline_avg": 2679,
- "explanation": "Attention is 6.2\u00d7 its 30-day baseline.",
+ "score": 57,
+ "status": "Building",
+ "change_percent": 1859,
+ "growth_ratio": 19.59,
+ "recent_avg": 50948,
+ "baseline_avg": 2601,
+ "explanation": "Attention is 20\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 13833,
- "latest": 41566,
+ "abs_change": 48347,
+ "latest": 54198,
  "components": {
-  "acceleration": 0.465,
-  "anomaly": 0.961,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.609,
-  "spike_quality": 0.653
+  "acceleration": 0.76,
+  "anomaly": 1.0,
+  "persistence": 0.72,
+  "momentum": 0.77,
+  "volume": 0.854,
+  "spike_quality": 0.856
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 16,512 views/day over the last 3 days (30-day baseline: 2,679)."
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 50,948 views/day over the last 3 days (30-day baseline: 2,601)."
  ],
  "history": [
-  {
-   "date": "2026-11-10",
-   "views": 6961
-  },
-  {
-   "date": "2026-11-11",
-   "views": 6097
-  },
   {
    "date": "2026-11-12",
    "views": 12235
@@ -187,11 +179,19 @@
   {
    "date": "2026-12-19",
    "views": 41566
+  },
+  {
+   "date": "2026-12-20",
+   "views": 57081
+  },
+  {
+   "date": "2026-12-21",
+   "views": 54198
   }
  ],
  "wikipedia_title": "John_McEntee_(political_aide)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-19",
- "generated_at_utc": "2026-12-20T11:05:04+00:00"
+ "data_through": "2026-12-21",
+ "generated_at_utc": "2026-12-22T12:56:17+00:00"
 }
