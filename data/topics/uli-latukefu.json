@@ -1,197 +1,197 @@
 {
- "title": "Lance Henriksen",
- "slug": "lance-henriksen",
- "score": 43,
+ "title": "Uli Latukefu",
+ "slug": "uli-latukefu",
+ "score": 46,
  "status": "Breaking out",
- "change_percent": 9050,
- "growth_ratio": 91.51,
- "recent_avg": 108616,
- "baseline_avg": 1187,
- "explanation": "Attention is 92\u00d7 its 30-day baseline.",
+ "change_percent": 3827,
+ "growth_ratio": 39.29,
+ "recent_avg": 25994,
+ "baseline_avg": 662,
+ "explanation": "Attention is 39\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 107429,
- "latest": 323468,
+ "abs_change": 25332,
+ "latest": 75873,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.938,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.511
+  "persistence": 0.72,
+  "momentum": 0.933,
+  "volume": 0.707,
+  "spike_quality": 0.54
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 108,616 views/day over the last 3 days (30-day baseline: 1,187)."
+  "Averaging 25,994 views/day over the last 3 days (30-day baseline: 662)."
  ],
  "history": [
   {
-   "date": "2026-11-12",
-   "views": 1137
-  },
-  {
    "date": "2026-11-13",
-   "views": 1209
+   "views": 763
   },
   {
    "date": "2026-11-14",
-   "views": 1478
+   "views": 897
   },
   {
    "date": "2026-11-15",
-   "views": 1514
+   "views": 940
   },
   {
    "date": "2026-11-16",
-   "views": 1599
+   "views": 817
   },
   {
    "date": "2026-11-17",
-   "views": 1163
+   "views": 780
   },
   {
    "date": "2026-11-18",
-   "views": 1075
+   "views": 786
   },
   {
    "date": "2026-11-19",
-   "views": 1174
+   "views": 593
   },
   {
    "date": "2026-11-20",
-   "views": 1087
+   "views": 616
   },
   {
    "date": "2026-11-21",
-   "views": 1290
+   "views": 619
   },
   {
    "date": "2026-11-22",
-   "views": 1344
+   "views": 682
   },
   {
    "date": "2026-11-23",
-   "views": 1165
+   "views": 592
   },
   {
    "date": "2026-11-24",
-   "views": 1044
+   "views": 575
   },
   {
    "date": "2026-11-25",
-   "views": 1133
+   "views": 629
   },
   {
    "date": "2026-11-26",
-   "views": 1182
+   "views": 528
   },
   {
    "date": "2026-11-27",
-   "views": 1247
+   "views": 546
   },
   {
    "date": "2026-11-28",
-   "views": 1428
+   "views": 618
   },
   {
    "date": "2026-11-29",
-   "views": 1474
+   "views": 714
   },
   {
    "date": "2026-11-30",
-   "views": 1510
+   "views": 722
   },
   {
    "date": "2026-12-01",
-   "views": 1298
+   "views": 768
   },
   {
    "date": "2026-12-02",
-   "views": 1135
+   "views": 553
   },
   {
    "date": "2026-12-03",
-   "views": 1046
+   "views": 639
   },
   {
    "date": "2026-12-04",
-   "views": 1189
+   "views": 561
   },
   {
    "date": "2026-12-05",
-   "views": 1179
+   "views": 611
   },
   {
    "date": "2026-12-06",
-   "views": 1385
+   "views": 792
   },
   {
    "date": "2026-12-07",
-   "views": 1433
+   "views": 738
   },
   {
    "date": "2026-12-08",
-   "views": 1005
+   "views": 771
   },
   {
    "date": "2026-12-09",
-   "views": 1103
+   "views": 826
   },
   {
    "date": "2026-12-10",
-   "views": 1010
+   "views": 627
   },
   {
    "date": "2026-12-11",
-   "views": 943
+   "views": 594
   },
   {
    "date": "2026-12-12",
-   "views": 1549
+   "views": 509
   },
   {
    "date": "2026-12-13",
-   "views": 1271
+   "views": 475
   },
   {
    "date": "2026-12-14",
-   "views": 1032
+   "views": 490
   },
   {
    "date": "2026-12-15",
-   "views": 992
+   "views": 511
   },
   {
    "date": "2026-12-16",
-   "views": 957
+   "views": 501
   },
   {
    "date": "2026-12-17",
-   "views": 947
+   "views": 474
   },
   {
    "date": "2026-12-18",
-   "views": 1055
+   "views": 1363
   },
   {
    "date": "2026-12-19",
-   "views": 1123
+   "views": 1206
   },
   {
    "date": "2026-12-20",
-   "views": 1257
+   "views": 960
   },
   {
    "date": "2026-12-21",
-   "views": 323468
+   "views": 1149
+  },
+  {
+   "date": "2026-12-22",
+   "views": 75873
   }
  ],
- "wikipedia_title": "Lance_Henriksen",
+ "wikipedia_title": "Uli_Latukefu",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

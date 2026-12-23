@@ -1,37 +1,33 @@
 {
  "title": "Ray Gunn",
  "slug": "ray-gunn",
- "score": 52,
- "status": "Building",
- "change_percent": 811,
- "growth_ratio": 9.11,
- "recent_avg": 90058,
- "baseline_avg": 9887,
- "explanation": "Attention is 9.1\u00d7 its 30-day baseline.",
+ "score": 38,
+ "status": "Elevated",
+ "change_percent": 563,
+ "growth_ratio": 6.63,
+ "recent_avg": 84907,
+ "baseline_avg": 12815,
+ "explanation": "Attention is 6.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 80171,
- "latest": 82501,
+ "abs_change": 72092,
+ "latest": 75879,
  "components": {
-  "acceleration": 0.565,
-  "anomaly": 0.904,
-  "persistence": 0.72,
-  "momentum": 0.714,
-  "volume": 0.977,
-  "spike_quality": 0.85
+  "acceleration": 0.483,
+  "anomaly": 0.423,
+  "persistence": 0.84,
+  "momentum": 0.539,
+  "volume": 0.964,
+  "spike_quality": 0.842
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 90,058 views/day over the last 3 days (30-day baseline: 9,887)."
+  "Averaging 84,907 views/day over the last 3 days (30-day baseline: 12,815)."
  ],
  "history": [
-  {
-   "date": "2026-11-12",
-   "views": 11133
-  },
   {
    "date": "2026-11-13",
    "views": 12238
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-21",
    "views": 82501
+  },
+  {
+   "date": "2026-12-22",
+   "views": 75879
   }
  ],
  "wikipedia_title": "Ray_Gunn",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

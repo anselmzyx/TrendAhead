@@ -1,37 +1,33 @@
 {
  "title": "Timoth\u00e9e Chalamet",
  "slug": "timothee-chalamet",
- "score": 47,
+ "score": 30,
  "status": "Elevated",
- "change_percent": 308,
- "growth_ratio": 4.08,
- "recent_avg": 70987,
- "baseline_avg": 17399,
- "explanation": "Attention is 4.1\u00d7 its 30-day baseline.",
+ "change_percent": 293,
+ "growth_ratio": 3.93,
+ "recent_avg": 72807,
+ "baseline_avg": 18518,
+ "explanation": "Attention is 3.9\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 53588,
- "latest": 76022,
+ "abs_change": 54289,
+ "latest": 51353,
  "components": {
-  "acceleration": 0.359,
-  "anomaly": 0.72,
-  "persistence": 0.92,
-  "momentum": 0.701,
-  "volume": 0.926,
-  "spike_quality": 0.841
+  "acceleration": 0.35,
+  "anomaly": 0.606,
+  "persistence": 0.84,
+  "momentum": 0.405,
+  "volume": 0.931,
+  "spike_quality": 0.718
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 70,987 views/day over the last 3 days (30-day baseline: 17,399)."
+  "Averaging 72,807 views/day over the last 3 days (30-day baseline: 18,518)."
  ],
  "history": [
-  {
-   "date": "2026-11-12",
-   "views": 8615
-  },
   {
    "date": "2026-11-13",
    "views": 12770
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-21",
    "views": 76022
+  },
+  {
+   "date": "2026-12-22",
+   "views": 51353
   }
  ],
  "wikipedia_title": "Timoth\u00e9e_Chalamet",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

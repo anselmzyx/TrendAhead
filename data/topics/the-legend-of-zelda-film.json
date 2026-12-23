@@ -1,197 +1,197 @@
 {
- "title": "Tito Sotto",
- "slug": "tito-sotto",
- "score": 47,
+ "title": "The Legend of Zelda (film)",
+ "slug": "the-legend-of-zelda-film",
+ "score": 50,
  "status": "Breaking out",
- "change_percent": 4498,
- "growth_ratio": 45.94,
- "recent_avg": 15862,
- "baseline_avg": 345,
- "explanation": "Attention is 46\u00d7 its 30-day baseline.",
+ "change_percent": 1922,
+ "growth_ratio": 20.22,
+ "recent_avg": 64609,
+ "baseline_avg": 3196,
+ "explanation": "Attention is 20\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 15517,
- "latest": 45368,
+ "abs_change": 61413,
+ "latest": 183252,
  "components": {
-  "acceleration": 0.978,
+  "acceleration": 0.769,
   "anomaly": 1.0,
-  "persistence": 0.84,
+  "persistence": 0.72,
   "momentum": 0.933,
-  "volume": 0.6,
-  "spike_quality": 0.575
+  "volume": 0.905,
+  "spike_quality": 0.577
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Interest has stayed elevated for more than one day.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 15,862 views/day over the last 3 days (30-day baseline: 345)."
+  "Averaging 64,609 views/day over the last 3 days (30-day baseline: 3,196)."
  ],
  "history": [
   {
-   "date": "2026-11-12",
-   "views": 221
-  },
-  {
    "date": "2026-11-13",
-   "views": 304
+   "views": 2982
   },
   {
    "date": "2026-11-14",
-   "views": 273
+   "views": 3193
   },
   {
    "date": "2026-11-15",
-   "views": 239
+   "views": 3348
   },
   {
    "date": "2026-11-16",
-   "views": 283
+   "views": 3206
   },
   {
    "date": "2026-11-17",
-   "views": 247
+   "views": 3036
   },
   {
    "date": "2026-11-18",
-   "views": 300
+   "views": 3060
   },
   {
    "date": "2026-11-19",
-   "views": 256
+   "views": 2576
   },
   {
    "date": "2026-11-20",
-   "views": 267
+   "views": 2425
   },
   {
    "date": "2026-11-21",
-   "views": 226
+   "views": 2546
   },
   {
    "date": "2026-11-22",
-   "views": 211
+   "views": 2696
   },
   {
    "date": "2026-11-23",
-   "views": 273
+   "views": 2542
   },
   {
    "date": "2026-11-24",
-   "views": 212
+   "views": 2637
   },
   {
    "date": "2026-11-25",
-   "views": 181
+   "views": 2869
   },
   {
    "date": "2026-11-26",
-   "views": 197
+   "views": 2514
   },
   {
    "date": "2026-11-27",
-   "views": 248
+   "views": 2407
   },
   {
    "date": "2026-11-28",
-   "views": 248
+   "views": 2641
   },
   {
    "date": "2026-11-29",
-   "views": 293
+   "views": 2858
   },
   {
    "date": "2026-11-30",
-   "views": 260
+   "views": 3039
   },
   {
    "date": "2026-12-01",
-   "views": 214
+   "views": 3381
   },
   {
    "date": "2026-12-02",
-   "views": 173
+   "views": 2765
   },
   {
    "date": "2026-12-03",
-   "views": 192
+   "views": 2680
   },
   {
    "date": "2026-12-04",
-   "views": 219
+   "views": 2723
   },
   {
    "date": "2026-12-05",
-   "views": 208
+   "views": 2853
   },
   {
    "date": "2026-12-06",
-   "views": 256
+   "views": 3161
   },
   {
    "date": "2026-12-07",
-   "views": 192
+   "views": 3740
   },
   {
    "date": "2026-12-08",
-   "views": 267
+   "views": 4599
   },
   {
    "date": "2026-12-09",
-   "views": 217
+   "views": 5127
   },
   {
    "date": "2026-12-10",
-   "views": 217
+   "views": 3787
   },
   {
    "date": "2026-12-11",
-   "views": 157
+   "views": 3686
   },
   {
    "date": "2026-12-12",
-   "views": 233
+   "views": 2659
   },
   {
    "date": "2026-12-13",
-   "views": 181
+   "views": 2560
   },
   {
    "date": "2026-12-14",
-   "views": 238
+   "views": 2725
   },
   {
    "date": "2026-12-15",
-   "views": 189
+   "views": 2840
   },
   {
    "date": "2026-12-16",
-   "views": 198
+   "views": 2779
   },
   {
    "date": "2026-12-17",
-   "views": 2674
+   "views": 2710
   },
   {
    "date": "2026-12-18",
-   "views": 1460
+   "views": 6398
   },
   {
    "date": "2026-12-19",
-   "views": 931
+   "views": 5534
   },
   {
    "date": "2026-12-20",
-   "views": 1286
+   "views": 4657
   },
   {
    "date": "2026-12-21",
-   "views": 45368
+   "views": 5918
+  },
+  {
+   "date": "2026-12-22",
+   "views": 183252
   }
  ],
- "wikipedia_title": "Tito_Sotto",
+ "wikipedia_title": "The_Legend_of_Zelda_(film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Fredonian Rebellion",
- "slug": "fredonian-rebellion",
- "score": 38,
+ "title": "Richard Portnow",
+ "slug": "richard-portnow",
+ "score": 47,
  "status": "Breaking out",
- "change_percent": 16518,
- "growth_ratio": 156.21,
- "recent_avg": 15621,
- "baseline_avg": 94,
- "explanation": "Attention is 156\u00d7 its 30-day baseline.",
+ "change_percent": 35055,
+ "growth_ratio": 352.37,
+ "recent_avg": 60115,
+ "baseline_avg": 171,
+ "explanation": "Attention is 352\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 15527,
- "latest": 46215,
+ "abs_change": 59944,
+ "latest": 158334,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
+  "persistence": 0.4,
   "momentum": 0.933,
-  "volume": 0.597,
-  "spike_quality": 0.519
+  "volume": 0.889,
+  "spike_quality": 0.573
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 15,621 views/day over the last 3 days (30-day baseline: 94)."
+  "Averaging 60,115 views/day over the last 3 days (30-day baseline: 171)."
  ],
  "history": [
   {
-   "date": "2026-11-12",
-   "views": 102
-  },
-  {
    "date": "2026-11-13",
-   "views": 100
+   "views": 457
   },
   {
    "date": "2026-11-14",
-   "views": 58
+   "views": 423
   },
   {
    "date": "2026-11-15",
-   "views": 69
+   "views": 267
   },
   {
    "date": "2026-11-16",
-   "views": 115
+   "views": 315
   },
   {
    "date": "2026-11-17",
-   "views": 134
+   "views": 191
   },
   {
    "date": "2026-11-18",
-   "views": 132
+   "views": 166
   },
   {
    "date": "2026-11-19",
-   "views": 114
+   "views": 175
   },
   {
    "date": "2026-11-20",
-   "views": 80
+   "views": 147
   },
   {
    "date": "2026-11-21",
-   "views": 46
+   "views": 211
   },
   {
    "date": "2026-11-22",
-   "views": 65
+   "views": 273
   },
   {
    "date": "2026-11-23",
-   "views": 51
+   "views": 168
   },
   {
    "date": "2026-11-24",
-   "views": 55
-  },
-  {
-   "date": "2026-11-25",
-   "views": 53
-  },
-  {
-   "date": "2026-11-26",
-   "views": 56
-  },
-  {
-   "date": "2026-11-27",
-   "views": 55
-  },
-  {
-   "date": "2026-11-28",
-   "views": 62
-  },
-  {
-   "date": "2026-11-29",
-   "views": 73
-  },
-  {
-   "date": "2026-11-30",
-   "views": 79
-  },
-  {
-   "date": "2026-12-01",
-   "views": 81
-  },
-  {
-   "date": "2026-12-02",
-   "views": 84
-  },
-  {
-   "date": "2026-12-03",
-   "views": 95
-  },
-  {
-   "date": "2026-12-04",
-   "views": 105
-  },
-  {
-   "date": "2026-12-05",
-   "views": 64
-  },
-  {
-   "date": "2026-12-06",
-   "views": 70
-  },
-  {
-   "date": "2026-12-07",
-   "views": 78
-  },
-  {
-   "date": "2026-12-08",
-   "views": 75
-  },
-  {
-   "date": "2026-12-09",
-   "views": 68
-  },
-  {
-   "date": "2026-12-10",
-   "views": 83
-  },
-  {
-   "date": "2026-12-11",
-   "views": 89
-  },
-  {
-   "date": "2026-12-12",
-   "views": 76
-  },
-  {
-   "date": "2026-12-13",
-   "views": 69
-  },
-  {
-   "date": "2026-12-14",
-   "views": 84
-  },
-  {
-   "date": "2026-12-15",
-   "views": 120
-  },
-  {
-   "date": "2026-12-16",
-   "views": 522
-  },
-  {
-   "date": "2026-12-17",
    "views": 176
   },
   {
+   "date": "2026-11-25",
+   "views": 177
+  },
+  {
+   "date": "2026-11-26",
+   "views": 169
+  },
+  {
+   "date": "2026-11-27",
+   "views": 190
+  },
+  {
+   "date": "2026-11-28",
+   "views": 237
+  },
+  {
+   "date": "2026-11-29",
+   "views": 234
+  },
+  {
+   "date": "2026-11-30",
+   "views": 147
+  },
+  {
+   "date": "2026-12-01",
+   "views": 120
+  },
+  {
+   "date": "2026-12-02",
+   "views": 135
+  },
+  {
+   "date": "2026-12-03",
+   "views": 107
+  },
+  {
+   "date": "2026-12-04",
+   "views": 150
+  },
+  {
+   "date": "2026-12-05",
+   "views": 178
+  },
+  {
+   "date": "2026-12-06",
+   "views": 197
+  },
+  {
+   "date": "2026-12-07",
+   "views": 164
+  },
+  {
+   "date": "2026-12-08",
+   "views": 158
+  },
+  {
+   "date": "2026-12-09",
+   "views": 152
+  },
+  {
+   "date": "2026-12-10",
+   "views": 164
+  },
+  {
+   "date": "2026-12-11",
+   "views": 155
+  },
+  {
+   "date": "2026-12-12",
+   "views": 176
+  },
+  {
+   "date": "2026-12-13",
+   "views": 206
+  },
+  {
+   "date": "2026-12-14",
+   "views": 151
+  },
+  {
+   "date": "2026-12-15",
+   "views": 131
+  },
+  {
+   "date": "2026-12-16",
+   "views": 132
+  },
+  {
+   "date": "2026-12-17",
+   "views": 129
+  },
+  {
    "date": "2026-12-18",
-   "views": 80
+   "views": 158
   },
   {
    "date": "2026-12-19",
-   "views": 65
+   "views": 226
   },
   {
    "date": "2026-12-20",
-   "views": 584
+   "views": 141
   },
   {
    "date": "2026-12-21",
-   "views": 46215
+   "views": 21870
+  },
+  {
+   "date": "2026-12-22",
+   "views": 158334
   }
  ],
- "wikipedia_title": "Fredonian_Rebellion",
+ "wikipedia_title": "Richard_Portnow",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

@@ -1,0 +1,197 @@
+{
+ "title": "Bo Bragason",
+ "slug": "bo-bragason",
+ "score": 43,
+ "status": "Breaking out",
+ "change_percent": 1837,
+ "growth_ratio": 19.37,
+ "recent_avg": 32951,
+ "baseline_avg": 1701,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "discovery": [
+  "new entrant"
+ ],
+ "abs_change": 31250,
+ "latest": 94089,
+ "components": {
+  "acceleration": 0.758,
+  "anomaly": 1.0,
+  "persistence": 0.6,
+  "momentum": 0.933,
+  "volume": 0.759,
+  "spike_quality": 0.567
+ },
+ "why": [
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 32,951 views/day over the last 3 days (30-day baseline: 1,701)."
+ ],
+ "history": [
+  {
+   "date": "2026-11-13",
+   "views": 1551
+  },
+  {
+   "date": "2026-11-14",
+   "views": 1783
+  },
+  {
+   "date": "2026-11-15",
+   "views": 1971
+  },
+  {
+   "date": "2026-11-16",
+   "views": 1772
+  },
+  {
+   "date": "2026-11-17",
+   "views": 1700
+  },
+  {
+   "date": "2026-11-18",
+   "views": 1727
+  },
+  {
+   "date": "2026-11-19",
+   "views": 1486
+  },
+  {
+   "date": "2026-11-20",
+   "views": 1484
+  },
+  {
+   "date": "2026-11-21",
+   "views": 1565
+  },
+  {
+   "date": "2026-11-22",
+   "views": 1729
+  },
+  {
+   "date": "2026-11-23",
+   "views": 1537
+  },
+  {
+   "date": "2026-11-24",
+   "views": 1457
+  },
+  {
+   "date": "2026-11-25",
+   "views": 1791
+  },
+  {
+   "date": "2026-11-26",
+   "views": 1684
+  },
+  {
+   "date": "2026-11-27",
+   "views": 1572
+  },
+  {
+   "date": "2026-11-28",
+   "views": 1745
+  },
+  {
+   "date": "2026-11-29",
+   "views": 1888
+  },
+  {
+   "date": "2026-11-30",
+   "views": 1883
+  },
+  {
+   "date": "2026-12-01",
+   "views": 1935
+  },
+  {
+   "date": "2026-12-02",
+   "views": 1578
+  },
+  {
+   "date": "2026-12-03",
+   "views": 1537
+  },
+  {
+   "date": "2026-12-04",
+   "views": 1845
+  },
+  {
+   "date": "2026-12-05",
+   "views": 1980
+  },
+  {
+   "date": "2026-12-06",
+   "views": 1818
+  },
+  {
+   "date": "2026-12-07",
+   "views": 1919
+  },
+  {
+   "date": "2026-12-08",
+   "views": 2028
+  },
+  {
+   "date": "2026-12-09",
+   "views": 2095
+  },
+  {
+   "date": "2026-12-10",
+   "views": 1520
+  },
+  {
+   "date": "2026-12-11",
+   "views": 1571
+  },
+  {
+   "date": "2026-12-12",
+   "views": 1380
+  },
+  {
+   "date": "2026-12-13",
+   "views": 1340
+  },
+  {
+   "date": "2026-12-14",
+   "views": 1352
+  },
+  {
+   "date": "2026-12-15",
+   "views": 1278
+  },
+  {
+   "date": "2026-12-16",
+   "views": 1245
+  },
+  {
+   "date": "2026-12-17",
+   "views": 1201
+  },
+  {
+   "date": "2026-12-18",
+   "views": 2589
+  },
+  {
+   "date": "2026-12-19",
+   "views": 2489
+  },
+  {
+   "date": "2026-12-20",
+   "views": 2137
+  },
+  {
+   "date": "2026-12-21",
+   "views": 2627
+  },
+  {
+   "date": "2026-12-22",
+   "views": 94089
+  }
+ ],
+ "wikipedia_title": "Bo_Bragason",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
+}

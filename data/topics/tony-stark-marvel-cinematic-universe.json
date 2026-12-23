@@ -1,198 +1,197 @@
 {
- "title": "Tabby Stoecker",
- "slug": "tabby-stoecker",
- "score": 18,
+ "title": "Tony Stark (Marvel Cinematic Universe)",
+ "slug": "tony-stark-marvel-cinematic-universe",
+ "score": 28,
  "status": "Peaked / fading",
- "change_percent": 10677,
- "growth_ratio": 107.75,
- "recent_avg": 59597,
- "baseline_avg": 553,
- "explanation": "Attention surged to 108\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 1112,
+ "growth_ratio": 12.12,
+ "recent_avg": 40069,
+ "baseline_avg": 3305,
+ "explanation": "Attention surged to 12\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 59044,
- "latest": 12427,
+ "abs_change": 36764,
+ "latest": 27706,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.64,
-  "momentum": 0.132,
-  "volume": 0.888,
-  "spike_quality": 0.273
+  "acceleration": 0.638,
+  "anomaly": 0.589,
+  "persistence": 0.76,
+  "momentum": 0.372,
+  "volume": 0.801,
+  "spike_quality": 0.668
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 59,597 views/day over the last 3 days (30-day baseline: 553)."
+  "Averaging 40,069 views/day over the last 3 days (30-day baseline: 3,305)."
  ],
  "history": [
   {
-   "date": "2026-11-12",
-   "views": 131
-  },
-  {
    "date": "2026-11-13",
-   "views": 73
+   "views": 1077
   },
   {
    "date": "2026-11-14",
-   "views": 940
+   "views": 1285
   },
   {
    "date": "2026-11-15",
-   "views": 547
+   "views": 1296
   },
   {
    "date": "2026-11-16",
-   "views": 222
+   "views": 1099
   },
   {
    "date": "2026-11-17",
-   "views": 108
+   "views": 1018
   },
   {
    "date": "2026-11-18",
-   "views": 86
+   "views": 939
   },
   {
    "date": "2026-11-19",
-   "views": 69
+   "views": 915
   },
   {
    "date": "2026-11-20",
-   "views": 82
+   "views": 940
   },
   {
    "date": "2026-11-21",
-   "views": 900
+   "views": 968
   },
   {
    "date": "2026-11-22",
-   "views": 691
+   "views": 917
   },
   {
    "date": "2026-11-23",
-   "views": 286
+   "views": 1012
   },
   {
    "date": "2026-11-24",
-   "views": 185
+   "views": 1230
   },
   {
    "date": "2026-11-25",
-   "views": 107
+   "views": 1090
   },
   {
    "date": "2026-11-26",
-   "views": 75
+   "views": 1013
   },
   {
    "date": "2026-11-27",
-   "views": 74
+   "views": 1100
   },
   {
    "date": "2026-11-28",
-   "views": 1016
+   "views": 1135
   },
   {
    "date": "2026-11-29",
-   "views": 835
+   "views": 1203
   },
   {
    "date": "2026-11-30",
-   "views": 404
+   "views": 1099
   },
   {
    "date": "2026-12-01",
-   "views": 249
+   "views": 989
   },
   {
    "date": "2026-12-02",
-   "views": 161
+   "views": 1070
   },
   {
    "date": "2026-12-03",
-   "views": 94
+   "views": 1181
   },
   {
    "date": "2026-12-04",
-   "views": 116
+   "views": 1309
   },
   {
    "date": "2026-12-05",
-   "views": 671
+   "views": 1233
   },
   {
    "date": "2026-12-06",
-   "views": 827
+   "views": 1225
   },
   {
    "date": "2026-12-07",
-   "views": 412
+   "views": 1255
   },
   {
    "date": "2026-12-08",
-   "views": 165
+   "views": 1232
   },
   {
    "date": "2026-12-09",
-   "views": 212
+   "views": 1160
   },
   {
    "date": "2026-12-10",
-   "views": 131
+   "views": 1263
   },
   {
    "date": "2026-12-11",
-   "views": 90
+   "views": 1228
   },
   {
    "date": "2026-12-12",
-   "views": 1511
+   "views": 1259
   },
   {
    "date": "2026-12-13",
-   "views": 1707
+   "views": 1477
   },
   {
    "date": "2026-12-14",
-   "views": 190
+   "views": 1544
   },
   {
    "date": "2026-12-15",
-   "views": 78
+   "views": 1958
   },
   {
    "date": "2026-12-16",
-   "views": 198
+   "views": 8124
   },
   {
    "date": "2026-12-17",
-   "views": 687
+   "views": 17014
   },
   {
    "date": "2026-12-18",
-   "views": 4370
+   "views": 11908
   },
   {
    "date": "2026-12-19",
-   "views": 114911
+   "views": 31025
   },
   {
    "date": "2026-12-20",
-   "views": 51454
+   "views": 54524
   },
   {
    "date": "2026-12-21",
-   "views": 12427
+   "views": 37978
+  },
+  {
+   "date": "2026-12-22",
+   "views": 27706
   }
  ],
- "wikipedia_title": "Tabby_Stoecker",
+ "wikipedia_title": "Tony_Stark_(Marvel_Cinematic_Universe)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

@@ -1,37 +1,33 @@
 {
  "title": "2026 in film",
  "slug": "2026-in-film",
- "score": 42,
- "status": "Building",
- "change_percent": 304,
- "growth_ratio": 4.04,
- "recent_avg": 51910,
- "baseline_avg": 12841,
- "explanation": "Attention is 4.0\u00d7 its 30-day baseline.",
+ "score": 37,
+ "status": "Elevated",
+ "change_percent": 354,
+ "growth_ratio": 4.54,
+ "recent_avg": 60258,
+ "baseline_avg": 13282,
+ "explanation": "Attention is 4.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 39069,
- "latest": 63172,
+ "abs_change": 46976,
+ "latest": 50302,
  "components": {
-  "acceleration": 0.357,
+  "acceleration": 0.387,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.763,
-  "volume": 0.858,
-  "spike_quality": 0.871
+  "persistence": 0.64,
+  "momentum": 0.515,
+  "volume": 0.89,
+  "spike_quality": 0.802
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 51,910 views/day over the last 3 days (30-day baseline: 12,841)."
+  "Averaging 60,258 views/day over the last 3 days (30-day baseline: 13,282)."
  ],
  "history": [
-  {
-   "date": "2026-11-12",
-   "views": 13195
-  },
   {
    "date": "2026-11-13",
    "views": 13136
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-21",
    "views": 63172
+  },
+  {
+   "date": "2026-12-22",
+   "views": 50302
   }
  ],
  "wikipedia_title": "2026_in_film",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

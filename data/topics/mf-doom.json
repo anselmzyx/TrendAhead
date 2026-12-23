@@ -1,198 +1,197 @@
 {
- "title": "XXXX (beer)",
- "slug": "xxxx-beer",
- "score": 59,
- "status": "Building",
- "change_percent": 190,
- "growth_ratio": 2.9,
- "recent_avg": 110275,
- "baseline_avg": 37977,
- "explanation": "Attention is 2.9\u00d7 its 30-day baseline.",
+ "title": "MF Doom",
+ "slug": "mf-doom",
+ "score": 24,
+ "status": "Elevated",
+ "change_percent": 203,
+ "growth_ratio": 3.03,
+ "recent_avg": 33522,
+ "baseline_avg": 11081,
+ "explanation": "Attention is 3.0\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 72298,
- "latest": 111495,
+ "abs_change": 22441,
+ "latest": 26394,
  "components": {
-  "acceleration": 0.272,
-  "anomaly": 0.431,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.974
+  "acceleration": 0.283,
+  "anomaly": 0.236,
+  "persistence": 0.84,
+  "momentum": 0.45,
+  "volume": 0.763,
+  "spike_quality": 0.767
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 110,275 views/day over the last 3 days (30-day baseline: 37,977)."
+  "Averaging 33,522 views/day over the last 3 days (30-day baseline: 11,081)."
  ],
  "history": [
   {
-   "date": "2026-11-12",
-   "views": 54049
-  },
-  {
    "date": "2026-11-13",
-   "views": 49319
+   "views": 2833
   },
   {
    "date": "2026-11-14",
-   "views": 38117
+   "views": 2684
   },
   {
    "date": "2026-11-15",
-   "views": 39132
+   "views": 2658
   },
   {
    "date": "2026-11-16",
-   "views": 42579
+   "views": 2610
   },
   {
    "date": "2026-11-17",
-   "views": 46665
+   "views": 3100
   },
   {
    "date": "2026-11-18",
-   "views": 43619
+   "views": 3029
   },
   {
    "date": "2026-11-19",
-   "views": 42791
+   "views": 4602
   },
   {
    "date": "2026-11-20",
-   "views": 41564
+   "views": 3092
   },
   {
    "date": "2026-11-21",
-   "views": 41934
+   "views": 2720
   },
   {
    "date": "2026-11-22",
-   "views": 43084
+   "views": 2754
   },
   {
    "date": "2026-11-23",
-   "views": 42467
+   "views": 3380
   },
   {
    "date": "2026-11-24",
-   "views": 42480
+   "views": 21853
   },
   {
    "date": "2026-11-25",
-   "views": 35245
+   "views": 5329
   },
   {
    "date": "2026-11-26",
-   "views": 38775
+   "views": 4097
   },
   {
    "date": "2026-11-27",
-   "views": 35263
+   "views": 4874
   },
   {
    "date": "2026-11-28",
-   "views": 32403
+   "views": 6640
   },
   {
    "date": "2026-11-29",
-   "views": 35733
+   "views": 8299
   },
   {
    "date": "2026-11-30",
-   "views": 42194
+   "views": 9150
   },
   {
    "date": "2026-12-01",
-   "views": 40118
+   "views": 8713
   },
   {
    "date": "2026-12-02",
-   "views": 34650
+   "views": 8625
   },
   {
    "date": "2026-12-03",
-   "views": 38496
+   "views": 4728
   },
   {
    "date": "2026-12-04",
-   "views": 34691
+   "views": 5001
   },
   {
    "date": "2026-12-05",
-   "views": 35930
+   "views": 4803
   },
   {
    "date": "2026-12-06",
-   "views": 37030
+   "views": 3797
   },
   {
    "date": "2026-12-07",
-   "views": 28405
+   "views": 3456
   },
   {
    "date": "2026-12-08",
-   "views": 24994
+   "views": 3863
   },
   {
    "date": "2026-12-09",
-   "views": 19739
+   "views": 3681
   },
   {
    "date": "2026-12-10",
-   "views": 11150
+   "views": 8783
   },
   {
    "date": "2026-12-11",
-   "views": 15829
+   "views": 33524
   },
   {
    "date": "2026-12-12",
-   "views": 22652
+   "views": 39666
   },
   {
    "date": "2026-12-13",
-   "views": 29105
+   "views": 21553
   },
   {
    "date": "2026-12-14",
-   "views": 30874
+   "views": 16800
   },
   {
    "date": "2026-12-15",
-   "views": 30474
+   "views": 16158
   },
   {
    "date": "2026-12-16",
-   "views": 49917
+   "views": 16890
   },
   {
    "date": "2026-12-17",
-   "views": 78458
+   "views": 15191
   },
   {
    "date": "2026-12-18",
-   "views": 102865
+   "views": 18940
   },
   {
    "date": "2026-12-19",
-   "views": 109111
+   "views": 26058
   },
   {
    "date": "2026-12-20",
-   "views": 110219
+   "views": 41356
   },
   {
    "date": "2026-12-21",
-   "views": 111495
+   "views": 32815
+  },
+  {
+   "date": "2026-12-22",
+   "views": 26394
   }
  ],
- "wikipedia_title": "XXXX_(beer)",
+ "wikipedia_title": "MF_Doom",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

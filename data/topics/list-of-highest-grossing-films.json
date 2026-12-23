@@ -1,197 +1,197 @@
 {
- "title": "Dune Messiah",
- "slug": "dune-messiah",
+ "title": "List of highest-grossing films",
+ "slug": "list-of-highest-grossing-films",
  "score": 44,
  "status": "Building",
- "change_percent": 436,
- "growth_ratio": 5.36,
- "recent_avg": 50872,
- "baseline_avg": 9490,
- "explanation": "Attention is 5.4\u00d7 its 30-day baseline.",
+ "change_percent": 164,
+ "growth_ratio": 2.64,
+ "recent_avg": 49053,
+ "baseline_avg": 18552,
+ "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 41382,
- "latest": 47891,
+ "abs_change": 30501,
+ "latest": 47887,
  "components": {
-  "acceleration": 0.429,
-  "anomaly": 0.434,
-  "persistence": 0.84,
-  "momentum": 0.745,
-  "volume": 0.853,
-  "spike_quality": 0.927
+  "acceleration": 0.249,
+  "anomaly": 0.562,
+  "persistence": 0.92,
+  "momentum": 0.748,
+  "volume": 0.845,
+  "spike_quality": 0.926
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is close to this topic's usual level.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 50,872 views/day over the last 3 days (30-day baseline: 9,490)."
+  "Averaging 49,053 views/day over the last 3 days (30-day baseline: 18,552)."
  ],
  "history": [
   {
-   "date": "2026-11-12",
-   "views": 2328
-  },
-  {
    "date": "2026-11-13",
-   "views": 2166
+   "views": 21917
   },
   {
    "date": "2026-11-14",
-   "views": 2837
+   "views": 20994
   },
   {
    "date": "2026-11-15",
-   "views": 3090
+   "views": 21536
   },
   {
    "date": "2026-11-16",
-   "views": 4643
+   "views": 21444
   },
   {
    "date": "2026-11-17",
-   "views": 4760
+   "views": 23300
   },
   {
    "date": "2026-11-18",
-   "views": 3670
+   "views": 19444
   },
   {
    "date": "2026-11-19",
-   "views": 3014
+   "views": 17475
   },
   {
    "date": "2026-11-20",
-   "views": 2583
+   "views": 18810
   },
   {
    "date": "2026-11-21",
-   "views": 2901
+   "views": 19661
   },
   {
    "date": "2026-11-22",
-   "views": 3549
+   "views": 18239
   },
   {
    "date": "2026-11-23",
-   "views": 3295
+   "views": 18479
   },
   {
    "date": "2026-11-24",
-   "views": 3403
+   "views": 17392
   },
   {
    "date": "2026-11-25",
-   "views": 3678
+   "views": 16064
   },
   {
    "date": "2026-11-26",
-   "views": 3395
+   "views": 17514
   },
   {
    "date": "2026-11-27",
-   "views": 4013
+   "views": 16831
   },
   {
    "date": "2026-11-28",
-   "views": 4802
+   "views": 21273
   },
   {
    "date": "2026-11-29",
-   "views": 5620
+   "views": 20379
   },
   {
    "date": "2026-11-30",
-   "views": 5218
+   "views": 17913
   },
   {
    "date": "2026-12-01",
-   "views": 4759
+   "views": 15579
   },
   {
    "date": "2026-12-02",
-   "views": 4227
+   "views": 14839
   },
   {
    "date": "2026-12-03",
-   "views": 7519
+   "views": 15320
   },
   {
    "date": "2026-12-04",
-   "views": 6377
+   "views": 14679
   },
   {
    "date": "2026-12-05",
-   "views": 5700
+   "views": 15532
   },
   {
    "date": "2026-12-06",
-   "views": 6512
+   "views": 16849
   },
   {
    "date": "2026-12-07",
-   "views": 6650
+   "views": 17660
   },
   {
    "date": "2026-12-08",
-   "views": 6990
+   "views": 15446
   },
   {
    "date": "2026-12-09",
-   "views": 8130
+   "views": 14581
   },
   {
    "date": "2026-12-10",
-   "views": 15380
+   "views": 13684
   },
   {
    "date": "2026-12-11",
-   "views": 9883
+   "views": 13719
   },
   {
    "date": "2026-12-12",
-   "views": 9316
+   "views": 14415
   },
   {
    "date": "2026-12-13",
-   "views": 10702
+   "views": 15823
   },
   {
    "date": "2026-12-14",
-   "views": 12148
+   "views": 17148
   },
   {
    "date": "2026-12-15",
-   "views": 18661
+   "views": 17220
   },
   {
    "date": "2026-12-16",
-   "views": 34338
+   "views": 21891
   },
   {
    "date": "2026-12-17",
-   "views": 29924
+   "views": 28056
   },
   {
    "date": "2026-12-18",
-   "views": 42000
+   "views": 34924
   },
   {
    "date": "2026-12-19",
-   "views": 51995
+   "views": 36636
   },
   {
    "date": "2026-12-20",
-   "views": 52731
+   "views": 46842
   },
   {
    "date": "2026-12-21",
-   "views": 47891
+   "views": 52429
+  },
+  {
+   "date": "2026-12-22",
+   "views": 47887
   }
  ],
- "wikipedia_title": "Dune_Messiah",
+ "wikipedia_title": "List_of_highest-grossing_films",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

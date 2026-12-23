@@ -1,38 +1,33 @@
 {
  "title": "Nick Cannon",
  "slug": "nick-cannon",
- "score": 74,
+ "score": 55,
  "status": "Building",
- "change_percent": 1022,
- "growth_ratio": 11.22,
- "recent_avg": 104161,
- "baseline_avg": 9283,
- "explanation": "Attention is 11\u00d7 its 30-day baseline.",
+ "change_percent": 772,
+ "growth_ratio": 8.72,
+ "recent_avg": 106107,
+ "baseline_avg": 12169,
+ "explanation": "Attention is 8.7\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 94878,
- "latest": 109476,
+ "abs_change": 93938,
+ "latest": 99390,
  "components": {
-  "acceleration": 0.618,
-  "anomaly": 1.0,
-  "persistence": 0.8,
-  "momentum": 1.0,
+  "acceleration": 0.554,
+  "anomaly": 0.563,
+  "persistence": 0.92,
+  "momentum": 0.745,
   "volume": 1.0,
-  "spike_quality": 0.914
+  "spike_quality": 0.901
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 104,161 views/day over the last 3 days (30-day baseline: 9,283)."
+  "Averaging 106,107 views/day over the last 3 days (30-day baseline: 12,169)."
  ],
  "history": [
-  {
-   "date": "2026-11-12",
-   "views": 3836
-  },
   {
    "date": "2026-11-13",
    "views": 2898
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-21",
    "views": 109476
+  },
+  {
+   "date": "2026-12-22",
+   "views": 99390
   }
  ],
  "wikipedia_title": "Nick_Cannon",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

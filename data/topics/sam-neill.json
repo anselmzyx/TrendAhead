@@ -1,196 +1,197 @@
 {
- "title": "The Four Seasons (band)",
- "slug": "the-four-seasons-band",
- "score": 32,
+ "title": "Sam Neill",
+ "slug": "sam-neill",
+ "score": 28,
  "status": "Breaking out",
- "change_percent": 2784,
- "growth_ratio": 28.84,
- "recent_avg": 33019,
- "baseline_avg": 1145,
- "explanation": "Attention is 29\u00d7 its 30-day baseline.",
+ "change_percent": 356,
+ "growth_ratio": 4.56,
+ "recent_avg": 33699,
+ "baseline_avg": 7388,
+ "explanation": "Attention is 4.6\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 31874,
- "latest": 97393,
+ "abs_change": 26311,
+ "latest": 84979,
  "components": {
-  "acceleration": 0.859,
-  "anomaly": 1.0,
+  "acceleration": 0.388,
+  "anomaly": 0.965,
   "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.759,
-  "spike_quality": 0.547
+  "momentum": 0.867,
+  "volume": 0.764,
+  "spike_quality": 0.687
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 33,019 views/day over the last 3 days (30-day baseline: 1,145)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 33,699 views/day over the last 3 days (30-day baseline: 7,388)."
  ],
  "history": [
   {
-   "date": "2026-11-12",
-   "views": 822
-  },
-  {
    "date": "2026-11-13",
-   "views": 981
+   "views": 5398
   },
   {
    "date": "2026-11-14",
-   "views": 1442
+   "views": 6497
   },
   {
    "date": "2026-11-15",
-   "views": 1335
+   "views": 6556
   },
   {
    "date": "2026-11-16",
-   "views": 1101
+   "views": 6255
   },
   {
    "date": "2026-11-17",
-   "views": 1033
+   "views": 5976
   },
   {
    "date": "2026-11-18",
-   "views": 1065
+   "views": 5908
   },
   {
    "date": "2026-11-19",
-   "views": 1031
+   "views": 5177
   },
   {
    "date": "2026-11-20",
-   "views": 896
+   "views": 5110
   },
   {
    "date": "2026-11-21",
-   "views": 1575
+   "views": 7497
   },
   {
    "date": "2026-11-22",
-   "views": 1079
+   "views": 6667
   },
   {
    "date": "2026-11-23",
-   "views": 863
+   "views": 5548
   },
   {
    "date": "2026-11-24",
-   "views": 747
+   "views": 5427
   },
   {
    "date": "2026-11-25",
-   "views": 813
+   "views": 5612
   },
   {
    "date": "2026-11-26",
-   "views": 907
+   "views": 6934
   },
   {
    "date": "2026-11-27",
-   "views": 918
+   "views": 6682
   },
   {
    "date": "2026-11-28",
-   "views": 1446
+   "views": 6397
   },
   {
    "date": "2026-11-29",
-   "views": 1436
+   "views": 8147
   },
   {
    "date": "2026-11-30",
-   "views": 977
+   "views": 5460
   },
   {
    "date": "2026-12-01",
-   "views": 773
+   "views": 6518
   },
   {
    "date": "2026-12-02",
-   "views": 785
+   "views": 12451
   },
   {
    "date": "2026-12-03",
-   "views": 829
+   "views": 8316
   },
   {
    "date": "2026-12-04",
-   "views": 819
+   "views": 6816
   },
   {
    "date": "2026-12-05",
-   "views": 1104
+   "views": 6587
   },
   {
    "date": "2026-12-06",
-   "views": 1004
+   "views": 6695
   },
   {
    "date": "2026-12-07",
-   "views": 1178
+   "views": 7011
   },
   {
    "date": "2026-12-08",
-   "views": 881
+   "views": 15903
   },
   {
    "date": "2026-12-09",
-   "views": 1134
+   "views": 16548
   },
   {
    "date": "2026-12-10",
-   "views": 839
+   "views": 8807
   },
   {
    "date": "2026-12-11",
-   "views": 1040
+   "views": 6975
   },
   {
    "date": "2026-12-12",
-   "views": 954
+   "views": 6463
   },
   {
    "date": "2026-12-13",
-   "views": 1915
+   "views": 6865
   },
   {
    "date": "2026-12-14",
-   "views": 1623
+   "views": 5825
   },
   {
    "date": "2026-12-15",
-   "views": 2785
+   "views": 6272
   },
   {
    "date": "2026-12-16",
-   "views": 1745
+   "views": 6177
   },
   {
    "date": "2026-12-17",
-   "views": 1229
+   "views": 5314
   },
   {
    "date": "2026-12-18",
-   "views": 1017
+   "views": 5844
   },
   {
    "date": "2026-12-19",
-   "views": 883
+   "views": 6769
   },
   {
    "date": "2026-12-20",
-   "views": 782
+   "views": 8523
   },
   {
    "date": "2026-12-21",
-   "views": 97393
+   "views": 7596
+  },
+  {
+   "date": "2026-12-22",
+   "views": 84979
   }
  ],
- "wikipedia_title": "The_Four_Seasons_(band)",
+ "wikipedia_title": "Sam_Neill",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }

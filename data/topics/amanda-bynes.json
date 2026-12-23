@@ -1,196 +1,197 @@
 {
- "title": "Alysson (footballer, born 2006)",
- "slug": "alysson-footballer-born-2006",
- "score": 23,
+ "title": "Amanda Bynes",
+ "slug": "amanda-bynes",
+ "score": 31,
  "status": "Breaking out",
- "change_percent": 1144,
- "growth_ratio": 12.45,
- "recent_avg": 16177,
- "baseline_avg": 1300,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "change_percent": 802,
+ "growth_ratio": 9.02,
+ "recent_avg": 27512,
+ "baseline_avg": 3051,
+ "explanation": "Attention is 9.0\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 14877,
- "latest": 47542,
+ "abs_change": 24461,
+ "latest": 75144,
  "components": {
-  "acceleration": 0.645,
-  "anomaly": 0.743,
+  "acceleration": 0.562,
+  "anomaly": 1.0,
   "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.604,
-  "spike_quality": 0.57
+  "momentum": 0.933,
+  "volume": 0.72,
+  "spike_quality": 0.616
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 16,177 views/day over the last 3 days (30-day baseline: 1,300)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 27,512 views/day over the last 3 days (30-day baseline: 3,051)."
  ],
  "history": [
   {
-   "date": "2026-11-12",
-   "views": 523
-  },
-  {
    "date": "2026-11-13",
-   "views": 391
+   "views": 3831
   },
   {
    "date": "2026-11-14",
-   "views": 389
+   "views": 4460
   },
   {
    "date": "2026-11-15",
-   "views": 268
+   "views": 4835
   },
   {
    "date": "2026-11-16",
-   "views": 245
+   "views": 3466
   },
   {
    "date": "2026-11-17",
-   "views": 283
+   "views": 3021
   },
   {
    "date": "2026-11-18",
-   "views": 211
+   "views": 3038
   },
   {
    "date": "2026-11-19",
-   "views": 215
+   "views": 2803
   },
   {
    "date": "2026-11-20",
-   "views": 298
+   "views": 2458
   },
   {
    "date": "2026-11-21",
-   "views": 590
+   "views": 2858
   },
   {
    "date": "2026-11-22",
-   "views": 230
+   "views": 3479
   },
   {
    "date": "2026-11-23",
-   "views": 182
+   "views": 3049
   },
   {
    "date": "2026-11-24",
-   "views": 1042
+   "views": 2696
   },
   {
    "date": "2026-11-25",
-   "views": 275
+   "views": 2738
   },
   {
    "date": "2026-11-26",
-   "views": 194
+   "views": 4114
   },
   {
    "date": "2026-11-27",
-   "views": 210
+   "views": 2733
   },
   {
    "date": "2026-11-28",
-   "views": 3290
+   "views": 2832
   },
   {
    "date": "2026-11-29",
-   "views": 1163
+   "views": 2842
   },
   {
    "date": "2026-11-30",
-   "views": 445
+   "views": 2422
   },
   {
    "date": "2026-12-01",
-   "views": 347
+   "views": 2787
   },
   {
    "date": "2026-12-02",
-   "views": 410
+   "views": 3377
   },
   {
    "date": "2026-12-03",
-   "views": 397
+   "views": 2528
   },
   {
    "date": "2026-12-04",
-   "views": 287
+   "views": 3245
   },
   {
    "date": "2026-12-05",
-   "views": 2764
+   "views": 3266
   },
   {
    "date": "2026-12-06",
-   "views": 1983
+   "views": 4426
   },
   {
    "date": "2026-12-07",
-   "views": 680
+   "views": 3617
   },
   {
    "date": "2026-12-08",
-   "views": 1238
+   "views": 2739
   },
   {
    "date": "2026-12-09",
-   "views": 614
+   "views": 2687
   },
   {
    "date": "2026-12-10",
-   "views": 321
+   "views": 2498
   },
   {
    "date": "2026-12-11",
-   "views": 244
+   "views": 3745
   },
   {
    "date": "2026-12-12",
-   "views": 220
+   "views": 4670
   },
   {
    "date": "2026-12-13",
-   "views": 9916
+   "views": 3235
   },
   {
    "date": "2026-12-14",
-   "views": 5918
+   "views": 2771
   },
   {
    "date": "2026-12-15",
-   "views": 2029
+   "views": 2473
   },
   {
    "date": "2026-12-16",
-   "views": 1720
+   "views": 2434
   },
   {
    "date": "2026-12-17",
-   "views": 1125
+   "views": 2514
   },
   {
    "date": "2026-12-18",
-   "views": 646
+   "views": 3007
   },
   {
    "date": "2026-12-19",
-   "views": 528
+   "views": 3302
   },
   {
    "date": "2026-12-20",
-   "views": 461
+   "views": 3130
   },
   {
    "date": "2026-12-21",
-   "views": 47542
+   "views": 4263
+  },
+  {
+   "date": "2026-12-22",
+   "views": 75144
   }
  ],
- "wikipedia_title": "Alysson_(footballer,_born_2006)",
+ "wikipedia_title": "Amanda_Bynes",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-21",
- "generated_at_utc": "2026-12-22T12:56:17+00:00"
+ "data_through": "2026-12-22",
+ "generated_at_utc": "2026-12-23T12:37:55+00:00"
 }
