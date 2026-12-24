@@ -1,197 +1,198 @@
 {
- "title": "MF Doom",
- "slug": "mf-doom",
- "score": 24,
- "status": "Elevated",
- "change_percent": 203,
- "growth_ratio": 3.03,
- "recent_avg": 33522,
- "baseline_avg": 11081,
- "explanation": "Attention is 3.0\u00d7 its 30-day baseline.",
+ "title": "Jumanji: Open World",
+ "slug": "jumanji-open-world",
+ "score": 46,
+ "status": "Building",
+ "change_percent": 237,
+ "growth_ratio": 3.37,
+ "recent_avg": 32458,
+ "baseline_avg": 9643,
+ "explanation": "Attention is 3.4\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 22441,
- "latest": 26394,
+ "abs_change": 22815,
+ "latest": 43203,
  "components": {
-  "acceleration": 0.283,
-  "anomaly": 0.236,
+  "acceleration": 0.31,
+  "anomaly": 0.523,
   "persistence": 0.84,
-  "momentum": 0.45,
-  "volume": 0.763,
-  "spike_quality": 0.767
+  "momentum": 0.933,
+  "volume": 0.756,
+  "spike_quality": 0.939
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 33,522 views/day over the last 3 days (30-day baseline: 11,081)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 32,458 views/day over the last 3 days (30-day baseline: 9,643)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 2833
-  },
-  {
    "date": "2026-11-14",
-   "views": 2684
+   "views": 4792
   },
   {
    "date": "2026-11-15",
-   "views": 2658
+   "views": 7209
   },
   {
    "date": "2026-11-16",
-   "views": 2610
+   "views": 6544
   },
   {
    "date": "2026-11-17",
-   "views": 3100
+   "views": 4537
   },
   {
    "date": "2026-11-18",
-   "views": 3029
+   "views": 4277
   },
   {
    "date": "2026-11-19",
-   "views": 4602
+   "views": 3943
   },
   {
    "date": "2026-11-20",
-   "views": 3092
+   "views": 4054
   },
   {
    "date": "2026-11-21",
-   "views": 2720
+   "views": 5340
   },
   {
    "date": "2026-11-22",
-   "views": 2754
+   "views": 5832
   },
   {
    "date": "2026-11-23",
-   "views": 3380
+   "views": 4915
   },
   {
    "date": "2026-11-24",
-   "views": 21853
+   "views": 4866
   },
   {
    "date": "2026-11-25",
-   "views": 5329
+   "views": 5930
   },
   {
    "date": "2026-11-26",
-   "views": 4097
+   "views": 8290
   },
   {
    "date": "2026-11-27",
-   "views": 4874
+   "views": 6747
   },
   {
    "date": "2026-11-28",
-   "views": 6640
+   "views": 8859
   },
   {
    "date": "2026-11-29",
-   "views": 8299
+   "views": 9275
   },
   {
    "date": "2026-11-30",
-   "views": 9150
+   "views": 7805
   },
   {
    "date": "2026-12-01",
-   "views": 8713
+   "views": 6845
   },
   {
    "date": "2026-12-02",
-   "views": 8625
+   "views": 6649
   },
   {
    "date": "2026-12-03",
-   "views": 4728
+   "views": 6636
   },
   {
    "date": "2026-12-04",
-   "views": 5001
+   "views": 7003
   },
   {
    "date": "2026-12-05",
-   "views": 4803
+   "views": 7784
   },
   {
    "date": "2026-12-06",
-   "views": 3797
+   "views": 8090
   },
   {
    "date": "2026-12-07",
-   "views": 3456
+   "views": 8415
   },
   {
    "date": "2026-12-08",
-   "views": 3863
+   "views": 7490
   },
   {
    "date": "2026-12-09",
-   "views": 3681
+   "views": 8064
   },
   {
    "date": "2026-12-10",
-   "views": 8783
+   "views": 8352
   },
   {
    "date": "2026-12-11",
-   "views": 33524
+   "views": 10102
   },
   {
    "date": "2026-12-12",
-   "views": 39666
+   "views": 11159
   },
   {
    "date": "2026-12-13",
-   "views": 21553
+   "views": 12989
   },
   {
    "date": "2026-12-14",
-   "views": 16800
+   "views": 10431
   },
   {
    "date": "2026-12-15",
-   "views": 16158
+   "views": 11980
   },
   {
    "date": "2026-12-16",
-   "views": 16890
+   "views": 11904
   },
   {
    "date": "2026-12-17",
-   "views": 15191
+   "views": 17498
   },
   {
    "date": "2026-12-18",
-   "views": 18940
+   "views": 19524
   },
   {
    "date": "2026-12-19",
-   "views": 26058
+   "views": 18420
   },
   {
    "date": "2026-12-20",
-   "views": 41356
+   "views": 22084
   },
   {
    "date": "2026-12-21",
-   "views": 32815
+   "views": 21434
   },
   {
    "date": "2026-12-22",
-   "views": 26394
+   "views": 32736
+  },
+  {
+   "date": "2026-12-23",
+   "views": 43203
   }
  ],
- "wikipedia_title": "MF_Doom",
+ "wikipedia_title": "Jumanji:_Open_World",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

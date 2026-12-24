@@ -1,198 +1,197 @@
 {
- "title": "Frankie Valli",
- "slug": "frankie-valli",
- "score": 20,
- "status": "Peaked / fading",
- "change_percent": 7749,
- "growth_ratio": 78.49,
- "recent_avg": 274235,
- "baseline_avg": 3494,
- "explanation": "Attention surged to 78\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Dina Ruiz",
+ "slug": "dina-ruiz",
+ "score": 35,
+ "status": "Breaking out",
+ "change_percent": 31977,
+ "growth_ratio": 321.51,
+ "recent_avg": 37209,
+ "baseline_avg": 116,
+ "explanation": "Attention is 322\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 270741,
- "latest": 186284,
+ "abs_change": 37093,
+ "latest": 111431,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.31,
-  "volume": 1.0,
-  "spike_quality": 0.292
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.785,
+  "spike_quality": 0.503
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 274,235 views/day over the last 3 days (30-day baseline: 3,494)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 37,209 views/day over the last 3 days (30-day baseline: 116)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 1999
-  },
-  {
    "date": "2026-11-14",
-   "views": 5775
+   "views": 110
   },
   {
    "date": "2026-11-15",
-   "views": 2819
+   "views": 140
   },
   {
    "date": "2026-11-16",
-   "views": 1979
+   "views": 102
   },
   {
    "date": "2026-11-17",
-   "views": 2396
+   "views": 100
   },
   {
    "date": "2026-11-18",
-   "views": 2218
+   "views": 68
   },
   {
    "date": "2026-11-19",
-   "views": 2178
+   "views": 68
   },
   {
    "date": "2026-11-20",
-   "views": 1964
+   "views": 69
   },
   {
    "date": "2026-11-21",
-   "views": 2651
+   "views": 102
   },
   {
    "date": "2026-11-22",
-   "views": 2207
+   "views": 100
   },
   {
    "date": "2026-11-23",
-   "views": 1963
+   "views": 103
   },
   {
    "date": "2026-11-24",
-   "views": 1633
+   "views": 71
   },
   {
    "date": "2026-11-25",
-   "views": 1985
+   "views": 84
   },
   {
    "date": "2026-11-26",
-   "views": 2084
+   "views": 68
   },
   {
    "date": "2026-11-27",
-   "views": 1836
+   "views": 83
   },
   {
    "date": "2026-11-28",
-   "views": 2661
+   "views": 133
   },
   {
    "date": "2026-11-29",
-   "views": 3166
+   "views": 152
   },
   {
    "date": "2026-11-30",
-   "views": 2036
+   "views": 554
   },
   {
    "date": "2026-12-01",
-   "views": 1750
+   "views": 335
   },
   {
    "date": "2026-12-02",
-   "views": 1686
+   "views": 206
   },
   {
    "date": "2026-12-03",
-   "views": 1836
+   "views": 112
   },
   {
    "date": "2026-12-04",
-   "views": 1907
+   "views": 115
   },
   {
    "date": "2026-12-05",
-   "views": 2316
+   "views": 119
   },
   {
    "date": "2026-12-06",
-   "views": 2271
+   "views": 133
   },
   {
    "date": "2026-12-07",
-   "views": 1848
+   "views": 81
   },
   {
    "date": "2026-12-08",
-   "views": 1635
+   "views": 64
   },
   {
    "date": "2026-12-09",
-   "views": 2274
+   "views": 45
   },
   {
    "date": "2026-12-10",
-   "views": 2196
+   "views": 56
   },
   {
    "date": "2026-12-11",
-   "views": 1699
+   "views": 51
   },
   {
    "date": "2026-12-12",
-   "views": 2507
+   "views": 99
   },
   {
    "date": "2026-12-13",
-   "views": 12076
+   "views": 94
   },
   {
    "date": "2026-12-14",
-   "views": 8571
+   "views": 75
   },
   {
    "date": "2026-12-15",
-   "views": 15552
+   "views": 44
   },
   {
    "date": "2026-12-16",
-   "views": 8995
+   "views": 65
   },
   {
    "date": "2026-12-17",
-   "views": 4740
+   "views": 67
   },
   {
    "date": "2026-12-18",
-   "views": 3619
+   "views": 77
   },
   {
    "date": "2026-12-19",
-   "views": 3151
+   "views": 91
   },
   {
    "date": "2026-12-20",
-   "views": 2588
+   "views": 93
   },
   {
    "date": "2026-12-21",
-   "views": 633832
+   "views": 116
   },
   {
    "date": "2026-12-22",
-   "views": 186284
+   "views": 80
+  },
+  {
+   "date": "2026-12-23",
+   "views": 111431
   }
  ],
- "wikipedia_title": "Frankie_Valli",
+ "wikipedia_title": "Dina_Ruiz",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

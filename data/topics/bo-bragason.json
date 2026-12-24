@@ -1,37 +1,32 @@
 {
  "title": "Bo Bragason",
  "slug": "bo-bragason",
- "score": 43,
- "status": "Breaking out",
- "change_percent": 1837,
- "growth_ratio": 19.37,
- "recent_avg": 32951,
- "baseline_avg": 1701,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "score": 42,
+ "status": "Elevated",
+ "change_percent": 3161,
+ "growth_ratio": 32.61,
+ "recent_avg": 56180,
+ "baseline_avg": 1723,
+ "explanation": "Attention is 33\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 31250,
- "latest": 94089,
+ "abs_change": 54457,
+ "latest": 71824,
  "components": {
-  "acceleration": 0.758,
+  "acceleration": 0.891,
   "anomaly": 1.0,
-  "persistence": 0.6,
-  "momentum": 0.933,
-  "volume": 0.759,
-  "spike_quality": 0.567
+  "persistence": 0.52,
+  "momentum": 0.658,
+  "volume": 0.875,
+  "spike_quality": 0.655
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 32,951 views/day over the last 3 days (30-day baseline: 1,701)."
+  "Averaging 56,180 views/day over the last 3 days (30-day baseline: 1,723)."
  ],
  "history": [
-  {
-   "date": "2026-11-13",
-   "views": 1551
-  },
   {
    "date": "2026-11-14",
    "views": 1783
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-22",
    "views": 94089
+  },
+  {
+   "date": "2026-12-23",
+   "views": 71824
   }
  ],
  "wikipedia_title": "Bo_Bragason",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

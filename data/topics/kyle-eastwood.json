@@ -1,197 +1,197 @@
 {
- "title": "Sam Neill",
- "slug": "sam-neill",
- "score": 28,
+ "title": "Kyle Eastwood",
+ "slug": "kyle-eastwood",
+ "score": 38,
  "status": "Breaking out",
- "change_percent": 356,
- "growth_ratio": 4.56,
- "recent_avg": 33699,
- "baseline_avg": 7388,
- "explanation": "Attention is 4.6\u00d7 its 30-day baseline.",
+ "change_percent": 7557,
+ "growth_ratio": 76.54,
+ "recent_avg": 68534,
+ "baseline_avg": 895,
+ "explanation": "Attention is 77\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 26311,
- "latest": 84979,
+ "abs_change": 67639,
+ "latest": 203809,
  "components": {
-  "acceleration": 0.388,
-  "anomaly": 0.965,
+  "acceleration": 1.0,
+  "anomaly": 1.0,
   "persistence": 0.2,
   "momentum": 0.867,
-  "volume": 0.764,
-  "spike_quality": 0.687
+  "volume": 0.918,
+  "spike_quality": 0.513
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,699 views/day over the last 3 days (30-day baseline: 7,388)."
+  "Averaging 68,534 views/day over the last 3 days (30-day baseline: 895)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 5398
-  },
-  {
    "date": "2026-11-14",
-   "views": 6497
+   "views": 1203
   },
   {
    "date": "2026-11-15",
-   "views": 6556
+   "views": 1166
   },
   {
    "date": "2026-11-16",
-   "views": 6255
+   "views": 819
   },
   {
    "date": "2026-11-17",
-   "views": 5976
+   "views": 2069
   },
   {
    "date": "2026-11-18",
-   "views": 5908
+   "views": 1371
   },
   {
    "date": "2026-11-19",
-   "views": 5177
+   "views": 960
   },
   {
    "date": "2026-11-20",
-   "views": 5110
+   "views": 737
   },
   {
    "date": "2026-11-21",
-   "views": 7497
+   "views": 807
   },
   {
    "date": "2026-11-22",
-   "views": 6667
+   "views": 869
   },
   {
    "date": "2026-11-23",
-   "views": 5548
+   "views": 756
   },
   {
    "date": "2026-11-24",
-   "views": 5427
+   "views": 696
   },
   {
    "date": "2026-11-25",
-   "views": 5612
+   "views": 602
   },
   {
    "date": "2026-11-26",
-   "views": 6934
+   "views": 635
   },
   {
    "date": "2026-11-27",
-   "views": 6682
+   "views": 654
   },
   {
    "date": "2026-11-28",
-   "views": 6397
+   "views": 1009
   },
   {
    "date": "2026-11-29",
-   "views": 8147
+   "views": 1231
   },
   {
    "date": "2026-11-30",
-   "views": 5460
+   "views": 3369
   },
   {
    "date": "2026-12-01",
-   "views": 6518
+   "views": 2487
   },
   {
    "date": "2026-12-02",
-   "views": 12451
+   "views": 1334
   },
   {
    "date": "2026-12-03",
-   "views": 8316
+   "views": 901
   },
   {
    "date": "2026-12-04",
-   "views": 6816
+   "views": 782
   },
   {
    "date": "2026-12-05",
-   "views": 6587
+   "views": 901
   },
   {
    "date": "2026-12-06",
-   "views": 6695
+   "views": 875
   },
   {
    "date": "2026-12-07",
-   "views": 7011
+   "views": 663
   },
   {
    "date": "2026-12-08",
-   "views": 15903
+   "views": 553
   },
   {
    "date": "2026-12-09",
-   "views": 16548
+   "views": 500
   },
   {
    "date": "2026-12-10",
-   "views": 8807
+   "views": 501
   },
   {
    "date": "2026-12-11",
-   "views": 6975
+   "views": 533
   },
   {
    "date": "2026-12-12",
-   "views": 6463
+   "views": 730
   },
   {
    "date": "2026-12-13",
-   "views": 6865
+   "views": 885
   },
   {
    "date": "2026-12-14",
-   "views": 5825
+   "views": 579
   },
   {
    "date": "2026-12-15",
-   "views": 6272
+   "views": 563
   },
   {
    "date": "2026-12-16",
-   "views": 6177
+   "views": 566
   },
   {
    "date": "2026-12-17",
-   "views": 5314
+   "views": 558
   },
   {
    "date": "2026-12-18",
-   "views": 5844
+   "views": 691
   },
   {
    "date": "2026-12-19",
-   "views": 6769
+   "views": 821
   },
   {
    "date": "2026-12-20",
-   "views": 8523
+   "views": 810
   },
   {
    "date": "2026-12-21",
-   "views": 7596
+   "views": 1043
   },
   {
    "date": "2026-12-22",
-   "views": 84979
+   "views": 750
+  },
+  {
+   "date": "2026-12-23",
+   "views": 203809
   }
  ],
- "wikipedia_title": "Sam_Neill",
+ "wikipedia_title": "Kyle_Eastwood",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

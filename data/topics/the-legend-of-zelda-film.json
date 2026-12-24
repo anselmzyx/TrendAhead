@@ -1,37 +1,32 @@
 {
  "title": "The Legend of Zelda (film)",
  "slug": "the-legend-of-zelda-film",
- "score": 50,
- "status": "Breaking out",
- "change_percent": 1922,
- "growth_ratio": 20.22,
- "recent_avg": 64609,
- "baseline_avg": 3196,
- "explanation": "Attention is 20\u00d7 its 30-day baseline.",
+ "score": 41,
+ "status": "Elevated",
+ "change_percent": 3001,
+ "growth_ratio": 31.01,
+ "recent_avg": 101419,
+ "baseline_avg": 3270,
+ "explanation": "Attention is 31\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 61413,
- "latest": 183252,
+ "abs_change": 98149,
+ "latest": 115088,
  "components": {
-  "acceleration": 0.769,
+  "acceleration": 0.878,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.933,
-  "volume": 0.905,
-  "spike_quality": 0.577
+  "persistence": 0.64,
+  "momentum": 0.577,
+  "volume": 1.0,
+  "spike_quality": 0.567
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 64,609 views/day over the last 3 days (30-day baseline: 3,196)."
+  "Averaging 101,419 views/day over the last 3 days (30-day baseline: 3,270)."
  ],
  "history": [
-  {
-   "date": "2026-11-13",
-   "views": 2982
-  },
   {
    "date": "2026-11-14",
    "views": 3193
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-22",
    "views": 183252
+  },
+  {
+   "date": "2026-12-23",
+   "views": 115088
   }
  ],
  "wikipedia_title": "The_Legend_of_Zelda_(film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

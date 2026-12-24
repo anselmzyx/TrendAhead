@@ -1,197 +1,197 @@
 {
- "title": "Benjamin Evan Ainsworth",
- "slug": "benjamin-evan-ainsworth",
- "score": 45,
+ "title": "Scott Eastwood",
+ "slug": "scott-eastwood",
+ "score": 39,
  "status": "Breaking out",
- "change_percent": 2055,
- "growth_ratio": 21.55,
- "recent_avg": 28815,
- "baseline_avg": 1337,
- "explanation": "Attention is 22\u00d7 its 30-day baseline.",
+ "change_percent": 3839,
+ "growth_ratio": 39.39,
+ "recent_avg": 118989,
+ "baseline_avg": 3021,
+ "explanation": "Attention is 39\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 27478,
- "latest": 82425,
+ "abs_change": 115968,
+ "latest": 350912,
  "components": {
-  "acceleration": 0.785,
+  "acceleration": 0.939,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.933,
-  "volume": 0.73,
-  "spike_quality": 0.564
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 1.0,
+  "spike_quality": 0.525
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 28,815 views/day over the last 3 days (30-day baseline: 1,337)."
+  "Averaging 118,989 views/day over the last 3 days (30-day baseline: 3,021)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 1302
-  },
-  {
    "date": "2026-11-14",
-   "views": 1410
+   "views": 4373
   },
   {
    "date": "2026-11-15",
-   "views": 1518
+   "views": 4362
   },
   {
    "date": "2026-11-16",
-   "views": 1391
+   "views": 3226
   },
   {
    "date": "2026-11-17",
-   "views": 1393
+   "views": 3268
   },
   {
    "date": "2026-11-18",
-   "views": 1532
+   "views": 3438
   },
   {
    "date": "2026-11-19",
-   "views": 1097
+   "views": 3017
   },
   {
    "date": "2026-11-20",
-   "views": 1358
+   "views": 2940
   },
   {
    "date": "2026-11-21",
-   "views": 1285
+   "views": 3614
   },
   {
    "date": "2026-11-22",
-   "views": 1322
+   "views": 4019
   },
   {
    "date": "2026-11-23",
-   "views": 1458
+   "views": 3530
   },
   {
    "date": "2026-11-24",
-   "views": 1724
+   "views": 2877
   },
   {
    "date": "2026-11-25",
-   "views": 2268
+   "views": 2493
   },
   {
    "date": "2026-11-26",
-   "views": 1587
+   "views": 2612
   },
   {
    "date": "2026-11-27",
-   "views": 1335
+   "views": 2973
   },
   {
    "date": "2026-11-28",
-   "views": 1334
+   "views": 4516
   },
   {
    "date": "2026-11-29",
-   "views": 1412
+   "views": 4203
   },
   {
    "date": "2026-11-30",
-   "views": 1524
+   "views": 6444
   },
   {
    "date": "2026-12-01",
-   "views": 1806
+   "views": 5251
   },
   {
    "date": "2026-12-02",
-   "views": 1122
+   "views": 3733
   },
   {
    "date": "2026-12-03",
-   "views": 1130
+   "views": 2620
   },
   {
    "date": "2026-12-04",
-   "views": 996
+   "views": 2669
   },
   {
    "date": "2026-12-05",
-   "views": 1151
+   "views": 2914
   },
   {
    "date": "2026-12-06",
-   "views": 1254
+   "views": 3089
   },
   {
    "date": "2026-12-07",
-   "views": 1361
+   "views": 2675
   },
   {
    "date": "2026-12-08",
-   "views": 1391
+   "views": 2231
   },
   {
    "date": "2026-12-09",
-   "views": 1496
+   "views": 1971
   },
   {
    "date": "2026-12-10",
-   "views": 1116
+   "views": 2074
   },
   {
    "date": "2026-12-11",
-   "views": 1027
+   "views": 1976
   },
   {
    "date": "2026-12-12",
-   "views": 871
+   "views": 2555
   },
   {
    "date": "2026-12-13",
-   "views": 879
+   "views": 3117
   },
   {
    "date": "2026-12-14",
-   "views": 847
+   "views": 2336
   },
   {
    "date": "2026-12-15",
-   "views": 884
+   "views": 2052
   },
   {
    "date": "2026-12-16",
-   "views": 905
+   "views": 2222
   },
   {
    "date": "2026-12-17",
-   "views": 888
+   "views": 2124
   },
   {
    "date": "2026-12-18",
-   "views": 2276
+   "views": 2214
   },
   {
    "date": "2026-12-19",
-   "views": 2114
+   "views": 2772
   },
   {
    "date": "2026-12-20",
-   "views": 1763
+   "views": 2744
   },
   {
    "date": "2026-12-21",
-   "views": 2257
+   "views": 3371
   },
   {
    "date": "2026-12-22",
-   "views": 82425
+   "views": 2683
+  },
+  {
+   "date": "2026-12-23",
+   "views": 350912
   }
  ],
- "wikipedia_title": "Benjamin_Evan_Ainsworth",
+ "wikipedia_title": "Scott_Eastwood",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

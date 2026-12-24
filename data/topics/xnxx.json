@@ -1,38 +1,34 @@
 {
  "title": "XNXX",
  "slug": "xnxx",
- "score": 25,
- "status": "Breaking out",
- "change_percent": 76,
- "growth_ratio": 1.76,
- "recent_avg": 54933,
- "baseline_avg": 31280,
- "explanation": "Recent attention is +76% vs its 30-day baseline.",
+ "score": 36,
+ "status": "Building",
+ "change_percent": 101,
+ "growth_ratio": 2.01,
+ "recent_avg": 62980,
+ "baseline_avg": 31324,
+ "explanation": "Attention is 2.0\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 23653,
- "latest": 67011,
+ "abs_change": 31656,
+ "latest": 69598,
  "components": {
-  "acceleration": 0.144,
-  "anomaly": 0.267,
-  "persistence": 0.4,
+  "acceleration": 0.179,
+  "anomaly": 0.355,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.87,
-  "spike_quality": 0.959
+  "volume": 0.9,
+  "spike_quality": 0.968
  },
  "why": [
   "Recent attention is close to this topic's usual level.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 54,933 views/day over the last 3 days (30-day baseline: 31,280)."
+  "Averaging 62,980 views/day over the last 3 days (30-day baseline: 31,324)."
  ],
  "history": [
-  {
-   "date": "2026-11-13",
-   "views": 88074
-  },
   {
    "date": "2026-11-14",
    "views": 85368
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-22",
    "views": 67011
+  },
+  {
+   "date": "2026-12-23",
+   "views": 69598
   }
  ],
  "wikipedia_title": "XNXX",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

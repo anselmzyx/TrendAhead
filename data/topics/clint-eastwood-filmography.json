@@ -1,198 +1,197 @@
 {
- "title": "Kelly Morrison",
- "slug": "kelly-morrison",
- "score": 21,
- "status": "Peaked / fading",
- "change_percent": 5780,
- "growth_ratio": 58.83,
- "recent_avg": 24520,
- "baseline_avg": 417,
- "explanation": "Attention surged to 59\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Clint Eastwood filmography",
+ "slug": "clint-eastwood-filmography",
+ "score": 40,
+ "status": "Breaking out",
+ "change_percent": 7698,
+ "growth_ratio": 77.98,
+ "recent_avg": 216173,
+ "baseline_avg": 2772,
+ "explanation": "Attention is 78\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 24103,
- "latest": 20206,
+ "abs_change": 213401,
+ "latest": 643320,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.429,
-  "volume": 0.695,
-  "spike_quality": 0.366
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 1.0,
+  "spike_quality": 0.512
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 24,520 views/day over the last 3 days (30-day baseline: 417)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 216,173 views/day over the last 3 days (30-day baseline: 2,772)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 796
-  },
-  {
    "date": "2026-11-14",
-   "views": 628
+   "views": 3288
   },
   {
    "date": "2026-11-15",
-   "views": 528
+   "views": 3820
   },
   {
    "date": "2026-11-16",
-   "views": 435
+   "views": 2573
   },
   {
    "date": "2026-11-17",
-   "views": 431
+   "views": 2357
   },
   {
    "date": "2026-11-18",
-   "views": 663
+   "views": 2327
   },
   {
    "date": "2026-11-19",
-   "views": 578
+   "views": 1951
   },
   {
    "date": "2026-11-20",
-   "views": 829
+   "views": 2230
   },
   {
    "date": "2026-11-21",
-   "views": 454
+   "views": 2582
   },
   {
    "date": "2026-11-22",
-   "views": 408
+   "views": 2713
   },
   {
    "date": "2026-11-23",
-   "views": 455
+   "views": 2553
   },
   {
    "date": "2026-11-24",
-   "views": 390
+   "views": 2067
   },
   {
    "date": "2026-11-25",
-   "views": 334
+   "views": 2071
   },
   {
    "date": "2026-11-26",
-   "views": 305
+   "views": 2340
   },
   {
    "date": "2026-11-27",
-   "views": 342
+   "views": 2589
   },
   {
    "date": "2026-11-28",
-   "views": 292
+   "views": 3316
   },
   {
    "date": "2026-11-29",
-   "views": 335
+   "views": 8056
   },
   {
    "date": "2026-11-30",
-   "views": 333
+   "views": 5109
   },
   {
    "date": "2026-12-01",
-   "views": 399
+   "views": 4757
   },
   {
    "date": "2026-12-02",
-   "views": 376
+   "views": 3946
   },
   {
    "date": "2026-12-03",
-   "views": 451
+   "views": 2721
   },
   {
    "date": "2026-12-04",
-   "views": 526
+   "views": 2645
   },
   {
    "date": "2026-12-05",
-   "views": 339
+   "views": 3066
   },
   {
    "date": "2026-12-06",
-   "views": 415
+   "views": 2967
   },
   {
    "date": "2026-12-07",
-   "views": 355
+   "views": 2253
   },
   {
    "date": "2026-12-08",
-   "views": 443
+   "views": 2084
   },
   {
    "date": "2026-12-09",
-   "views": 528
+   "views": 1933
   },
   {
    "date": "2026-12-10",
-   "views": 430
+   "views": 2014
   },
   {
    "date": "2026-12-11",
-   "views": 393
+   "views": 2015
   },
   {
    "date": "2026-12-12",
-   "views": 311
+   "views": 2290
   },
   {
    "date": "2026-12-13",
-   "views": 307
+   "views": 2629
   },
   {
    "date": "2026-12-14",
-   "views": 276
+   "views": 2057
   },
   {
    "date": "2026-12-15",
-   "views": 366
+   "views": 1860
   },
   {
    "date": "2026-12-16",
-   "views": 464
+   "views": 1891
   },
   {
    "date": "2026-12-17",
-   "views": 771
+   "views": 1871
   },
   {
    "date": "2026-12-18",
-   "views": 514
+   "views": 1928
   },
   {
    "date": "2026-12-19",
-   "views": 362
+   "views": 2339
   },
   {
    "date": "2026-12-20",
-   "views": 422
+   "views": 2501
   },
   {
    "date": "2026-12-21",
-   "views": 52933
+   "views": 2928
   },
   {
    "date": "2026-12-22",
-   "views": 20206
+   "views": 2270
+  },
+  {
+   "date": "2026-12-23",
+   "views": 643320
   }
  ],
- "wikipedia_title": "Kelly_Morrison",
+ "wikipedia_title": "Clint_Eastwood_filmography",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

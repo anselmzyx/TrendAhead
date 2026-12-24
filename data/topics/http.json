@@ -1,198 +1,197 @@
 {
- "title": "Carlos Tevez",
- "slug": "carlos-tevez",
- "score": 22,
- "status": "Peaked / fading",
- "change_percent": 1163,
- "growth_ratio": 12.63,
- "recent_avg": 40749,
- "baseline_avg": 3227,
- "explanation": "Attention surged to 13\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "HTTP",
+ "slug": "http",
+ "score": 37,
+ "status": "Breaking out",
+ "change_percent": 3028,
+ "growth_ratio": 31.29,
+ "recent_avg": 40731,
+ "baseline_avg": 1302,
+ "explanation": "Attention is 31\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 37522,
- "latest": 27926,
+ "abs_change": 39429,
+ "latest": 119830,
  "components": {
-  "acceleration": 0.648,
+  "acceleration": 0.88,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.408,
+  "persistence": 0.2,
+  "momentum": 1.0,
   "volume": 0.805,
-  "spike_quality": 0.398
+  "spike_quality": 0.531
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 40,749 views/day over the last 3 days (30-day baseline: 3,227)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 40,731 views/day over the last 3 days (30-day baseline: 1,302)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 1097
-  },
-  {
    "date": "2026-11-14",
-   "views": 1076
+   "views": 1402
   },
   {
    "date": "2026-11-15",
-   "views": 1159
+   "views": 1348
   },
   {
    "date": "2026-11-16",
-   "views": 1458
+   "views": 1812
   },
   {
    "date": "2026-11-17",
-   "views": 1498
+   "views": 1504
   },
   {
    "date": "2026-11-18",
-   "views": 1085
+   "views": 1604
   },
   {
    "date": "2026-11-19",
-   "views": 1065
+   "views": 1705
   },
   {
    "date": "2026-11-20",
-   "views": 973
+   "views": 1387
   },
   {
    "date": "2026-11-21",
-   "views": 1440
+   "views": 1023
   },
   {
    "date": "2026-11-22",
-   "views": 3259
+   "views": 1503
   },
   {
    "date": "2026-11-23",
-   "views": 2514
+   "views": 1216
   },
   {
    "date": "2026-11-24",
-   "views": 1418
+   "views": 1348
   },
   {
    "date": "2026-11-25",
-   "views": 1362
+   "views": 1356
   },
   {
    "date": "2026-11-26",
-   "views": 5229
+   "views": 1252
   },
   {
    "date": "2026-11-27",
-   "views": 10178
+   "views": 1402
   },
   {
    "date": "2026-11-28",
-   "views": 4743
+   "views": 1025
   },
   {
    "date": "2026-11-29",
-   "views": 2010
+   "views": 1219
   },
   {
    "date": "2026-11-30",
-   "views": 1713
+   "views": 1335
   },
   {
    "date": "2026-12-01",
-   "views": 1392
+   "views": 1316
   },
   {
    "date": "2026-12-02",
-   "views": 9330
+   "views": 1616
   },
   {
    "date": "2026-12-03",
-   "views": 9919
+   "views": 1751
   },
   {
    "date": "2026-12-04",
-   "views": 10503
+   "views": 1174
   },
   {
    "date": "2026-12-05",
-   "views": 4533
+   "views": 1184
   },
   {
    "date": "2026-12-06",
-   "views": 2823
+   "views": 1208
   },
   {
    "date": "2026-12-07",
-   "views": 2047
+   "views": 1324
   },
   {
    "date": "2026-12-08",
-   "views": 1801
+   "views": 1542
   },
   {
    "date": "2026-12-09",
-   "views": 1728
+   "views": 1496
   },
   {
    "date": "2026-12-10",
-   "views": 1407
-  },
-  {
-   "date": "2026-12-11",
-   "views": 1596
-  },
-  {
-   "date": "2026-12-12",
-   "views": 1369
-  },
-  {
-   "date": "2026-12-13",
-   "views": 1605
-  },
-  {
-   "date": "2026-12-14",
-   "views": 1479
-  },
-  {
-   "date": "2026-12-15",
    "views": 1379
   },
   {
+   "date": "2026-12-11",
+   "views": 1285
+  },
+  {
+   "date": "2026-12-12",
+   "views": 1002
+  },
+  {
+   "date": "2026-12-13",
+   "views": 1043
+  },
+  {
+   "date": "2026-12-14",
+   "views": 1253
+  },
+  {
+   "date": "2026-12-15",
+   "views": 1424
+  },
+  {
    "date": "2026-12-16",
-   "views": 1423
+   "views": 1960
   },
   {
    "date": "2026-12-17",
-   "views": 1523
+   "views": 1299
   },
   {
    "date": "2026-12-18",
-   "views": 2291
+   "views": 1184
   },
   {
    "date": "2026-12-19",
-   "views": 3814
+   "views": 999
   },
   {
    "date": "2026-12-20",
-   "views": 13600
+   "views": 933
   },
   {
    "date": "2026-12-21",
-   "views": 80721
+   "views": 1157
   },
   {
    "date": "2026-12-22",
-   "views": 27926
+   "views": 1205
+  },
+  {
+   "date": "2026-12-23",
+   "views": 119830
   }
  ],
- "wikipedia_title": "Carlos_Tevez",
+ "wikipedia_title": "HTTP",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

@@ -1,0 +1,197 @@
+{
+ "title": "Alison Eastwood",
+ "slug": "alison-eastwood",
+ "score": 37,
+ "status": "Breaking out",
+ "change_percent": 4350,
+ "growth_ratio": 44.48,
+ "recent_avg": 63633,
+ "baseline_avg": 1430,
+ "explanation": "Attention is 44\u00d7 its 30-day baseline.",
+ "discovery": [
+  "new entrant"
+ ],
+ "abs_change": 62203,
+ "latest": 188980,
+ "components": {
+  "acceleration": 0.97,
+  "anomaly": 1.0,
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.902,
+  "spike_quality": 0.517
+ },
+ "why": [
+  "Recent attention is far above this topic's own 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 63,633 views/day over the last 3 days (30-day baseline: 1,430)."
+ ],
+ "history": [
+  {
+   "date": "2026-11-14",
+   "views": 1174
+  },
+  {
+   "date": "2026-11-15",
+   "views": 1231
+  },
+  {
+   "date": "2026-11-16",
+   "views": 912
+  },
+  {
+   "date": "2026-11-17",
+   "views": 1071
+  },
+  {
+   "date": "2026-11-18",
+   "views": 892
+  },
+  {
+   "date": "2026-11-19",
+   "views": 721
+  },
+  {
+   "date": "2026-11-20",
+   "views": 727
+  },
+  {
+   "date": "2026-11-21",
+   "views": 837
+  },
+  {
+   "date": "2026-11-22",
+   "views": 944
+  },
+  {
+   "date": "2026-11-23",
+   "views": 882
+  },
+  {
+   "date": "2026-11-24",
+   "views": 832
+  },
+  {
+   "date": "2026-11-25",
+   "views": 702
+  },
+  {
+   "date": "2026-11-26",
+   "views": 745
+  },
+  {
+   "date": "2026-11-27",
+   "views": 712
+  },
+  {
+   "date": "2026-11-28",
+   "views": 1021
+  },
+  {
+   "date": "2026-11-29",
+   "views": 2361
+  },
+  {
+   "date": "2026-11-30",
+   "views": 10700
+  },
+  {
+   "date": "2026-12-01",
+   "views": 5781
+  },
+  {
+   "date": "2026-12-02",
+   "views": 2414
+  },
+  {
+   "date": "2026-12-03",
+   "views": 1091
+  },
+  {
+   "date": "2026-12-04",
+   "views": 901
+  },
+  {
+   "date": "2026-12-05",
+   "views": 970
+  },
+  {
+   "date": "2026-12-06",
+   "views": 962
+  },
+  {
+   "date": "2026-12-07",
+   "views": 821
+  },
+  {
+   "date": "2026-12-08",
+   "views": 635
+  },
+  {
+   "date": "2026-12-09",
+   "views": 623
+  },
+  {
+   "date": "2026-12-10",
+   "views": 646
+  },
+  {
+   "date": "2026-12-11",
+   "views": 593
+  },
+  {
+   "date": "2026-12-12",
+   "views": 826
+  },
+  {
+   "date": "2026-12-13",
+   "views": 970
+  },
+  {
+   "date": "2026-12-14",
+   "views": 673
+  },
+  {
+   "date": "2026-12-15",
+   "views": 660
+  },
+  {
+   "date": "2026-12-16",
+   "views": 689
+  },
+  {
+   "date": "2026-12-17",
+   "views": 669
+  },
+  {
+   "date": "2026-12-18",
+   "views": 1032
+  },
+  {
+   "date": "2026-12-19",
+   "views": 1243
+  },
+  {
+   "date": "2026-12-20",
+   "views": 978
+  },
+  {
+   "date": "2026-12-21",
+   "views": 1108
+  },
+  {
+   "date": "2026-12-22",
+   "views": 810
+  },
+  {
+   "date": "2026-12-23",
+   "views": 188980
+  }
+ ],
+ "wikipedia_title": "Alison_Eastwood",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
+}

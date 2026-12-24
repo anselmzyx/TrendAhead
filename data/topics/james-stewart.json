@@ -1,197 +1,198 @@
 {
- "title": "Nick Cannon",
- "slug": "nick-cannon",
- "score": 55,
+ "title": "James Stewart",
+ "slug": "james-stewart",
+ "score": 48,
  "status": "Building",
- "change_percent": 772,
- "growth_ratio": 8.72,
- "recent_avg": 106107,
- "baseline_avg": 12169,
- "explanation": "Attention is 8.7\u00d7 its 30-day baseline.",
+ "change_percent": 151,
+ "growth_ratio": 2.51,
+ "recent_avg": 25665,
+ "baseline_avg": 10209,
+ "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 93938,
- "latest": 99390,
+ "abs_change": 15456,
+ "latest": 29403,
  "components": {
-  "acceleration": 0.554,
-  "anomaly": 0.563,
-  "persistence": 0.92,
-  "momentum": 0.745,
-  "volume": 1.0,
-  "spike_quality": 0.901
+  "acceleration": 0.236,
+  "anomaly": 0.445,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.705,
+  "spike_quality": 0.962
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is close to this topic's usual level.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 106,107 views/day over the last 3 days (30-day baseline: 12,169)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 25,665 views/day over the last 3 days (30-day baseline: 10,209)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 2898
-  },
-  {
    "date": "2026-11-14",
-   "views": 2973
+   "views": 12662
   },
   {
    "date": "2026-11-15",
-   "views": 5394
+   "views": 14182
   },
   {
    "date": "2026-11-16",
-   "views": 2679
+   "views": 12494
   },
   {
    "date": "2026-11-17",
-   "views": 6103
+   "views": 11594
   },
   {
    "date": "2026-11-18",
-   "views": 16643
+   "views": 8536
   },
   {
    "date": "2026-11-19",
-   "views": 6992
+   "views": 7134
   },
   {
    "date": "2026-11-20",
-   "views": 4838
+   "views": 5953
   },
   {
    "date": "2026-11-21",
-   "views": 6916
+   "views": 7561
   },
   {
    "date": "2026-11-22",
-   "views": 5855
+   "views": 8812
   },
   {
    "date": "2026-11-23",
-   "views": 4489
+   "views": 7197
   },
   {
    "date": "2026-11-24",
-   "views": 3835
+   "views": 6460
   },
   {
    "date": "2026-11-25",
-   "views": 3455
+   "views": 6436
   },
   {
    "date": "2026-11-26",
-   "views": 3594
+   "views": 7584
   },
   {
    "date": "2026-11-27",
-   "views": 4172
+   "views": 7928
   },
   {
    "date": "2026-11-28",
-   "views": 4260
+   "views": 8316
   },
   {
    "date": "2026-11-29",
-   "views": 4183
+   "views": 9491
   },
   {
    "date": "2026-11-30",
-   "views": 3794
+   "views": 7028
   },
   {
    "date": "2026-12-01",
-   "views": 4480
+   "views": 6876
   },
   {
    "date": "2026-12-02",
-   "views": 4565
+   "views": 9914
   },
   {
    "date": "2026-12-03",
-   "views": 5575
+   "views": 9795
   },
   {
    "date": "2026-12-04",
-   "views": 5870
+   "views": 7611
   },
   {
    "date": "2026-12-05",
-   "views": 9187
+   "views": 10455
   },
   {
    "date": "2026-12-06",
-   "views": 11423
+   "views": 13293
   },
   {
    "date": "2026-12-07",
-   "views": 10516
+   "views": 9866
   },
   {
    "date": "2026-12-08",
-   "views": 11186
+   "views": 7038
   },
   {
    "date": "2026-12-09",
-   "views": 9868
+   "views": 7140
   },
   {
    "date": "2026-12-10",
-   "views": 18101
+   "views": 7768
   },
   {
    "date": "2026-12-11",
-   "views": 19902
+   "views": 9451
   },
   {
    "date": "2026-12-12",
-   "views": 18719
+   "views": 12953
   },
   {
    "date": "2026-12-13",
-   "views": 16080
+   "views": 16925
   },
   {
    "date": "2026-12-14",
-   "views": 10902
+   "views": 13128
   },
   {
    "date": "2026-12-15",
-   "views": 9383
+   "views": 12602
   },
   {
    "date": "2026-12-16",
-   "views": 10589
+   "views": 10115
   },
   {
    "date": "2026-12-17",
-   "views": 7703
+   "views": 13802
   },
   {
    "date": "2026-12-18",
-   "views": 38067
+   "views": 14559
   },
   {
    "date": "2026-12-19",
-   "views": 93551
+   "views": 15495
   },
   {
    "date": "2026-12-20",
-   "views": 109456
+   "views": 20660
   },
   {
    "date": "2026-12-21",
-   "views": 109476
+   "views": 21069
   },
   {
    "date": "2026-12-22",
-   "views": 99390
+   "views": 26523
+  },
+  {
+   "date": "2026-12-23",
+   "views": 29403
   }
  ],
- "wikipedia_title": "Nick_Cannon",
+ "wikipedia_title": "James_Stewart",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

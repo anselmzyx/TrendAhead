@@ -1,197 +1,197 @@
 {
- "title": "Lauren Boebert",
- "slug": "lauren-boebert",
- "score": 39,
+ "title": "Unforgiven",
+ "slug": "unforgiven",
+ "score": 38,
  "status": "Breaking out",
- "change_percent": 1297,
- "growth_ratio": 13.97,
- "recent_avg": 33214,
- "baseline_avg": 2377,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "change_percent": 2625,
+ "growth_ratio": 27.25,
+ "recent_avg": 37802,
+ "baseline_avg": 1387,
+ "explanation": "Attention is 27\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 30837,
- "latest": 81547,
+ "abs_change": 36415,
+ "latest": 108838,
  "components": {
-  "acceleration": 0.674,
+  "acceleration": 0.845,
   "anomaly": 1.0,
   "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.761,
-  "spike_quality": 0.639
+  "momentum": 0.867,
+  "volume": 0.789,
+  "spike_quality": 0.547
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,214 views/day over the last 3 days (30-day baseline: 2,377)."
+  "Averaging 37,802 views/day over the last 3 days (30-day baseline: 1,387)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 34292
-  },
-  {
    "date": "2026-11-14",
-   "views": 40834
+   "views": 1501
   },
   {
    "date": "2026-11-15",
-   "views": 13714
+   "views": 1585
   },
   {
    "date": "2026-11-16",
-   "views": 8323
+   "views": 1340
   },
   {
    "date": "2026-11-17",
-   "views": 5212
+   "views": 1338
   },
   {
    "date": "2026-11-18",
-   "views": 4835
+   "views": 1673
   },
   {
    "date": "2026-11-19",
-   "views": 3816
+   "views": 1209
   },
   {
    "date": "2026-11-20",
-   "views": 8982
+   "views": 1206
   },
   {
    "date": "2026-11-21",
-   "views": 5142
+   "views": 1325
   },
   {
    "date": "2026-11-22",
-   "views": 4103
+   "views": 1317
   },
   {
    "date": "2026-11-23",
-   "views": 3473
+   "views": 1196
   },
   {
    "date": "2026-11-24",
-   "views": 2696
+   "views": 1101
   },
   {
    "date": "2026-11-25",
-   "views": 2256
+   "views": 1224
   },
   {
    "date": "2026-11-26",
-   "views": 1751
+   "views": 1201
   },
   {
    "date": "2026-11-27",
-   "views": 1576
+   "views": 1261
   },
   {
    "date": "2026-11-28",
-   "views": 1432
+   "views": 1388
   },
   {
    "date": "2026-11-29",
-   "views": 2580
+   "views": 1334
   },
   {
    "date": "2026-11-30",
-   "views": 2112
+   "views": 1343
   },
   {
    "date": "2026-12-01",
-   "views": 2256
+   "views": 1309
   },
   {
    "date": "2026-12-02",
-   "views": 1901
+   "views": 1350
   },
   {
    "date": "2026-12-03",
-   "views": 1513
+   "views": 1309
   },
   {
    "date": "2026-12-04",
-   "views": 1869
+   "views": 3230
   },
   {
    "date": "2026-12-05",
-   "views": 2370
+   "views": 2082
   },
   {
    "date": "2026-12-06",
-   "views": 2557
+   "views": 2227
   },
   {
    "date": "2026-12-07",
-   "views": 2884
+   "views": 1239
   },
   {
    "date": "2026-12-08",
-   "views": 1882
+   "views": 1059
   },
   {
    "date": "2026-12-09",
-   "views": 1557
+   "views": 992
   },
   {
    "date": "2026-12-10",
-   "views": 2427
+   "views": 1025
   },
   {
    "date": "2026-12-11",
-   "views": 1944
+   "views": 949
   },
   {
    "date": "2026-12-12",
-   "views": 1348
+   "views": 2535
   },
   {
    "date": "2026-12-13",
-   "views": 1124
+   "views": 1360
   },
   {
    "date": "2026-12-14",
-   "views": 1051
+   "views": 1161
   },
   {
    "date": "2026-12-15",
-   "views": 1067
+   "views": 1085
   },
   {
    "date": "2026-12-16",
-   "views": 1057
+   "views": 1039
   },
   {
    "date": "2026-12-17",
-   "views": 2248
+   "views": 1211
   },
   {
    "date": "2026-12-18",
-   "views": 2224
+   "views": 1158
   },
   {
    "date": "2026-12-19",
-   "views": 1942
+   "views": 1088
   },
   {
    "date": "2026-12-20",
-   "views": 1217
+   "views": 1515
   },
   {
    "date": "2026-12-21",
-   "views": 16878
+   "views": 3334
   },
   {
    "date": "2026-12-22",
-   "views": 81547
+   "views": 1234
+  },
+  {
+   "date": "2026-12-23",
+   "views": 108838
   }
  ],
- "wikipedia_title": "Lauren_Boebert",
+ "wikipedia_title": "Unforgiven",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

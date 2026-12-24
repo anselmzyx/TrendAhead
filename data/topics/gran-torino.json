@@ -1,0 +1,197 @@
+{
+ "title": "Gran Torino",
+ "slug": "gran-torino",
+ "score": 38,
+ "status": "Breaking out",
+ "change_percent": 3554,
+ "growth_ratio": 36.53,
+ "recent_avg": 31605,
+ "baseline_avg": 865,
+ "explanation": "Attention is 37\u00d7 its 30-day baseline.",
+ "discovery": [
+  "new entrant"
+ ],
+ "abs_change": 30740,
+ "latest": 92948,
+ "components": {
+  "acceleration": 0.92,
+  "anomaly": 1.0,
+  "persistence": 0.4,
+  "momentum": 0.867,
+  "volume": 0.75,
+  "spike_quality": 0.535
+ },
+ "why": [
+  "Recent attention is far above this topic's own 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 31,605 views/day over the last 3 days (30-day baseline: 865)."
+ ],
+ "history": [
+  {
+   "date": "2026-11-14",
+   "views": 1023
+  },
+  {
+   "date": "2026-11-15",
+   "views": 1027
+  },
+  {
+   "date": "2026-11-16",
+   "views": 759
+  },
+  {
+   "date": "2026-11-17",
+   "views": 730
+  },
+  {
+   "date": "2026-11-18",
+   "views": 708
+  },
+  {
+   "date": "2026-11-19",
+   "views": 663
+  },
+  {
+   "date": "2026-11-20",
+   "views": 1573
+  },
+  {
+   "date": "2026-11-21",
+   "views": 971
+  },
+  {
+   "date": "2026-11-22",
+   "views": 1012
+  },
+  {
+   "date": "2026-11-23",
+   "views": 895
+  },
+  {
+   "date": "2026-11-24",
+   "views": 799
+  },
+  {
+   "date": "2026-11-25",
+   "views": 1215
+  },
+  {
+   "date": "2026-11-26",
+   "views": 998
+  },
+  {
+   "date": "2026-11-27",
+   "views": 859
+  },
+  {
+   "date": "2026-11-28",
+   "views": 890
+  },
+  {
+   "date": "2026-11-29",
+   "views": 807
+  },
+  {
+   "date": "2026-11-30",
+   "views": 956
+  },
+  {
+   "date": "2026-12-01",
+   "views": 1097
+  },
+  {
+   "date": "2026-12-02",
+   "views": 998
+  },
+  {
+   "date": "2026-12-03",
+   "views": 704
+  },
+  {
+   "date": "2026-12-04",
+   "views": 851
+  },
+  {
+   "date": "2026-12-05",
+   "views": 796
+  },
+  {
+   "date": "2026-12-06",
+   "views": 784
+  },
+  {
+   "date": "2026-12-07",
+   "views": 701
+  },
+  {
+   "date": "2026-12-08",
+   "views": 604
+  },
+  {
+   "date": "2026-12-09",
+   "views": 661
+  },
+  {
+   "date": "2026-12-10",
+   "views": 661
+  },
+  {
+   "date": "2026-12-11",
+   "views": 737
+  },
+  {
+   "date": "2026-12-12",
+   "views": 886
+  },
+  {
+   "date": "2026-12-13",
+   "views": 794
+  },
+  {
+   "date": "2026-12-14",
+   "views": 755
+  },
+  {
+   "date": "2026-12-15",
+   "views": 819
+  },
+  {
+   "date": "2026-12-16",
+   "views": 703
+  },
+  {
+   "date": "2026-12-17",
+   "views": 665
+  },
+  {
+   "date": "2026-12-18",
+   "views": 626
+  },
+  {
+   "date": "2026-12-19",
+   "views": 1921
+  },
+  {
+   "date": "2026-12-20",
+   "views": 789
+  },
+  {
+   "date": "2026-12-21",
+   "views": 1102
+  },
+  {
+   "date": "2026-12-22",
+   "views": 764
+  },
+  {
+   "date": "2026-12-23",
+   "views": 92948
+  }
+ ],
+ "wikipedia_title": "Gran_Torino",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
+}

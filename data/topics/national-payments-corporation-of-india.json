@@ -1,197 +1,198 @@
 {
- "title": "List of highest-grossing films",
- "slug": "list-of-highest-grossing-films",
- "score": 44,
+ "title": "National Payments Corporation of India",
+ "slug": "national-payments-corporation-of-india",
+ "score": 71,
  "status": "Building",
- "change_percent": 164,
- "growth_ratio": 2.64,
- "recent_avg": 49053,
- "baseline_avg": 18552,
- "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
+ "change_percent": 1325,
+ "growth_ratio": 14.25,
+ "recent_avg": 40313,
+ "baseline_avg": 2829,
+ "explanation": "Attention is 14\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 30501,
- "latest": 47887,
+ "abs_change": 37484,
+ "latest": 49764,
  "components": {
-  "acceleration": 0.249,
-  "anomaly": 0.562,
+  "acceleration": 0.679,
+  "anomaly": 1.0,
   "persistence": 0.92,
-  "momentum": 0.748,
-  "volume": 0.845,
-  "spike_quality": 0.926
+  "momentum": 1.0,
+  "volume": 0.803,
+  "spike_quality": 0.902
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 49,053 views/day over the last 3 days (30-day baseline: 18,552)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 40,313 views/day over the last 3 days (30-day baseline: 2,829)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 21917
-  },
-  {
    "date": "2026-11-14",
-   "views": 20994
+   "views": 1738
   },
   {
    "date": "2026-11-15",
-   "views": 21536
+   "views": 1288
   },
   {
    "date": "2026-11-16",
-   "views": 21444
+   "views": 1517
   },
   {
    "date": "2026-11-17",
-   "views": 23300
+   "views": 1943
   },
   {
    "date": "2026-11-18",
-   "views": 19444
+   "views": 1404
   },
   {
    "date": "2026-11-19",
-   "views": 17475
+   "views": 1312
   },
   {
    "date": "2026-11-20",
-   "views": 18810
+   "views": 1321
   },
   {
    "date": "2026-11-21",
-   "views": 19661
+   "views": 1663
   },
   {
    "date": "2026-11-22",
-   "views": 18239
+   "views": 989
   },
   {
    "date": "2026-11-23",
-   "views": 18479
+   "views": 1242
   },
   {
    "date": "2026-11-24",
-   "views": 17392
+   "views": 981
   },
   {
    "date": "2026-11-25",
-   "views": 16064
+   "views": 1062
   },
   {
    "date": "2026-11-26",
-   "views": 17514
+   "views": 1337
   },
   {
    "date": "2026-11-27",
-   "views": 16831
+   "views": 1024
   },
   {
    "date": "2026-11-28",
-   "views": 21273
+   "views": 1171
   },
   {
    "date": "2026-11-29",
-   "views": 20379
+   "views": 996
   },
   {
    "date": "2026-11-30",
-   "views": 17913
+   "views": 1257
   },
   {
    "date": "2026-12-01",
-   "views": 15579
+   "views": 1433
   },
   {
    "date": "2026-12-02",
-   "views": 14839
+   "views": 1351
   },
   {
    "date": "2026-12-03",
-   "views": 15320
+   "views": 1445
   },
   {
    "date": "2026-12-04",
-   "views": 14679
+   "views": 1177
   },
   {
    "date": "2026-12-05",
-   "views": 15532
+   "views": 1091
   },
   {
    "date": "2026-12-06",
-   "views": 16849
+   "views": 889
   },
   {
    "date": "2026-12-07",
-   "views": 17660
+   "views": 1268
   },
   {
    "date": "2026-12-08",
-   "views": 15446
+   "views": 1860
   },
   {
    "date": "2026-12-09",
-   "views": 14581
+   "views": 1959
   },
   {
    "date": "2026-12-10",
-   "views": 13684
+   "views": 2226
   },
   {
    "date": "2026-12-11",
-   "views": 13719
+   "views": 2158
   },
   {
    "date": "2026-12-12",
-   "views": 14415
+   "views": 1768
   },
   {
    "date": "2026-12-13",
-   "views": 15823
+   "views": 1538
   },
   {
    "date": "2026-12-14",
-   "views": 17148
+   "views": 2811
   },
   {
    "date": "2026-12-15",
-   "views": 17220
+   "views": 7235
   },
   {
    "date": "2026-12-16",
-   "views": 21891
+   "views": 3548
   },
   {
    "date": "2026-12-17",
-   "views": 28056
+   "views": 5984
   },
   {
    "date": "2026-12-18",
-   "views": 34924
+   "views": 10492
   },
   {
    "date": "2026-12-19",
-   "views": 36636
+   "views": 10260
   },
   {
    "date": "2026-12-20",
-   "views": 46842
+   "views": 12641
   },
   {
    "date": "2026-12-21",
-   "views": 52429
+   "views": 33271
   },
   {
    "date": "2026-12-22",
-   "views": 47887
+   "views": 37903
+  },
+  {
+   "date": "2026-12-23",
+   "views": 49764
   }
  ],
- "wikipedia_title": "List_of_highest-grossing_films",
+ "wikipedia_title": "National_Payments_Corporation_of_India",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Rav Wilding",
- "slug": "rav-wilding",
- "score": 38,
+ "title": "Personal life of Clint Eastwood",
+ "slug": "personal-life-of-clint-eastwood",
+ "score": 39,
  "status": "Breaking out",
- "change_percent": 4941,
- "growth_ratio": 50.42,
- "recent_avg": 40829,
- "baseline_avg": 810,
- "explanation": "Attention is 50\u00d7 its 30-day baseline.",
+ "change_percent": 9389,
+ "growth_ratio": 94.88,
+ "recent_avg": 96028,
+ "baseline_avg": 1012,
+ "explanation": "Attention is 95\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 40019,
- "latest": 121790,
+ "abs_change": 95016,
+ "latest": 286401,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
   "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.805,
-  "spike_quality": 0.528
+  "momentum": 0.867,
+  "volume": 0.991,
+  "spike_quality": 0.509
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 40,829 views/day over the last 3 days (30-day baseline: 810)."
+  "Averaging 96,028 views/day over the last 3 days (30-day baseline: 1,012)."
  ],
  "history": [
   {
-   "date": "2026-11-13",
-   "views": 346
-  },
-  {
    "date": "2026-11-14",
-   "views": 233
+   "views": 1018
   },
   {
    "date": "2026-11-15",
-   "views": 194
+   "views": 1243
   },
   {
    "date": "2026-11-16",
-   "views": 2965
+   "views": 805
   },
   {
    "date": "2026-11-17",
-   "views": 2031
+   "views": 857
   },
   {
    "date": "2026-11-18",
-   "views": 3982
+   "views": 782
   },
   {
    "date": "2026-11-19",
-   "views": 2483
+   "views": 701
   },
   {
    "date": "2026-11-20",
-   "views": 2034
+   "views": 689
   },
   {
    "date": "2026-11-21",
-   "views": 436
+   "views": 798
   },
   {
    "date": "2026-11-22",
-   "views": 334
+   "views": 908
   },
   {
    "date": "2026-11-23",
-   "views": 1470
+   "views": 929
   },
   {
    "date": "2026-11-24",
-   "views": 462
+   "views": 628
   },
   {
    "date": "2026-11-25",
-   "views": 784
+   "views": 617
   },
   {
    "date": "2026-11-26",
-   "views": 787
+   "views": 655
   },
   {
    "date": "2026-11-27",
-   "views": 865
+   "views": 700
   },
   {
    "date": "2026-11-28",
-   "views": 246
+   "views": 1142
   },
   {
    "date": "2026-11-29",
-   "views": 408
+   "views": 1494
   },
   {
    "date": "2026-11-30",
-   "views": 879
+   "views": 4099
   },
   {
    "date": "2026-12-01",
-   "views": 438
+   "views": 2770
   },
   {
    "date": "2026-12-02",
-   "views": 844
+   "views": 1648
   },
   {
    "date": "2026-12-03",
-   "views": 935
+   "views": 1262
   },
   {
    "date": "2026-12-04",
-   "views": 881
+   "views": 958
   },
   {
    "date": "2026-12-05",
-   "views": 197
+   "views": 1040
   },
   {
    "date": "2026-12-06",
-   "views": 586
+   "views": 1167
   },
   {
    "date": "2026-12-07",
-   "views": 1671
+   "views": 687
   },
   {
    "date": "2026-12-08",
-   "views": 913
+   "views": 547
   },
   {
    "date": "2026-12-09",
-   "views": 963
+   "views": 560
   },
   {
    "date": "2026-12-10",
-   "views": 869
+   "views": 563
   },
   {
    "date": "2026-12-11",
-   "views": 942
+   "views": 540
   },
   {
    "date": "2026-12-12",
-   "views": 198
+   "views": 730
   },
   {
    "date": "2026-12-13",
-   "views": 203
+   "views": 1167
   },
   {
    "date": "2026-12-14",
-   "views": 227
+   "views": 619
   },
   {
    "date": "2026-12-15",
-   "views": 189
+   "views": 585
   },
   {
    "date": "2026-12-16",
-   "views": 679
+   "views": 594
   },
   {
    "date": "2026-12-17",
-   "views": 3477
+   "views": 586
   },
   {
    "date": "2026-12-18",
-   "views": 1057
+   "views": 667
   },
   {
    "date": "2026-12-19",
-   "views": 318
+   "views": 782
   },
   {
    "date": "2026-12-20",
-   "views": 267
+   "views": 922
   },
   {
    "date": "2026-12-21",
-   "views": 429
+   "views": 971
   },
   {
    "date": "2026-12-22",
-   "views": 121790
+   "views": 713
+  },
+  {
+   "date": "2026-12-23",
+   "views": 286401
   }
  ],
- "wikipedia_title": "Rav_Wilding",
+ "wikipedia_title": "Personal_life_of_Clint_Eastwood",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-22",
- "generated_at_utc": "2026-12-23T12:37:55+00:00"
+ "data_through": "2026-12-23",
+ "generated_at_utc": "2026-12-24T12:45:04+00:00"
 }
