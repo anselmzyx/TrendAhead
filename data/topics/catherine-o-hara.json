@@ -1,197 +1,198 @@
 {
- "title": "2026 in film",
- "slug": "2026-in-film",
+ "title": "Catherine O'Hara",
+ "slug": "catherine-o-hara",
  "score": 37,
- "status": "Elevated",
- "change_percent": 267,
- "growth_ratio": 3.67,
- "recent_avg": 55487,
- "baseline_avg": 15129,
- "explanation": "Attention is 3.7\u00d7 its 30-day baseline.",
+ "status": "Building",
+ "change_percent": 160,
+ "growth_ratio": 2.6,
+ "recent_avg": 44229,
+ "baseline_avg": 16985,
+ "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 40358,
- "latest": 52988,
+ "abs_change": 27244,
+ "latest": 73124,
  "components": {
-  "acceleration": 0.332,
-  "anomaly": 0.402,
-  "persistence": 0.84,
-  "momentum": 0.672,
-  "volume": 0.872,
-  "spike_quality": 0.842
+  "acceleration": 0.245,
+  "anomaly": 0.573,
+  "persistence": 0.6,
+  "momentum": 0.933,
+  "volume": 0.823,
+  "spike_quality": 0.889
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is close to this topic's usual level.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 55,487 views/day over the last 3 days (30-day baseline: 15,129)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 44,229 views/day over the last 3 days (30-day baseline: 16,985)."
  ],
  "history": [
   {
-   "date": "2026-11-14",
-   "views": 12905
-  },
-  {
    "date": "2026-11-15",
-   "views": 14237
+   "views": 12335
   },
   {
    "date": "2026-11-16",
-   "views": 15153
+   "views": 9243
   },
   {
    "date": "2026-11-17",
-   "views": 14036
+   "views": 8445
   },
   {
    "date": "2026-11-18",
-   "views": 12737
+   "views": 8147
   },
   {
    "date": "2026-11-19",
-   "views": 12026
+   "views": 7972
   },
   {
    "date": "2026-11-20",
-   "views": 11890
+   "views": 8779
   },
   {
    "date": "2026-11-21",
-   "views": 12379
+   "views": 16600
   },
   {
    "date": "2026-11-22",
-   "views": 13680
+   "views": 17006
   },
   {
    "date": "2026-11-23",
-   "views": 13062
+   "views": 11986
   },
   {
    "date": "2026-11-24",
-   "views": 11683
+   "views": 9991
   },
   {
    "date": "2026-11-25",
-   "views": 11464
+   "views": 9701
   },
   {
    "date": "2026-11-26",
-   "views": 11553
+   "views": 15199
   },
   {
    "date": "2026-11-27",
-   "views": 11758
+   "views": 18074
   },
   {
    "date": "2026-11-28",
-   "views": 12235
+   "views": 16799
   },
   {
    "date": "2026-11-29",
-   "views": 13676
+   "views": 19995
   },
   {
    "date": "2026-11-30",
-   "views": 13329
+   "views": 11272
   },
   {
    "date": "2026-12-01",
-   "views": 13018
+   "views": 12099
   },
   {
    "date": "2026-12-02",
-   "views": 11870
+   "views": 17660
   },
   {
    "date": "2026-12-03",
-   "views": 11824
+   "views": 13077
   },
   {
    "date": "2026-12-04",
-   "views": 11674
+   "views": 15974
   },
   {
    "date": "2026-12-05",
-   "views": 11560
+   "views": 26723
   },
   {
    "date": "2026-12-06",
-   "views": 13378
+   "views": 24350
   },
   {
    "date": "2026-12-07",
-   "views": 15578
+   "views": 19401
   },
   {
    "date": "2026-12-08",
-   "views": 12622
+   "views": 14800
   },
   {
    "date": "2026-12-09",
-   "views": 12357
+   "views": 14363
   },
   {
    "date": "2026-12-10",
-   "views": 11149
+   "views": 14089
   },
   {
    "date": "2026-12-11",
-   "views": 10983
+   "views": 13464
   },
   {
    "date": "2026-12-12",
-   "views": 11311
+   "views": 19942
   },
   {
    "date": "2026-12-13",
-   "views": 13987
+   "views": 25955
   },
   {
    "date": "2026-12-14",
-   "views": 15163
+   "views": 19368
   },
   {
    "date": "2026-12-15",
-   "views": 13230
+   "views": 14640
   },
   {
    "date": "2026-12-16",
-   "views": 14453
+   "views": 13235
   },
   {
    "date": "2026-12-17",
-   "views": 15033
+   "views": 13417
   },
   {
    "date": "2026-12-18",
-   "views": 17299
+   "views": 15937
   },
   {
    "date": "2026-12-19",
-   "views": 25260
+   "views": 22271
   },
   {
    "date": "2026-12-20",
-   "views": 67299
+   "views": 26763
   },
   {
    "date": "2026-12-21",
-   "views": 63172
+   "views": 22012
   },
   {
    "date": "2026-12-22",
-   "views": 50302
+   "views": 21663
   },
   {
    "date": "2026-12-23",
-   "views": 52988
+   "views": 37901
+  },
+  {
+   "date": "2026-12-24",
+   "views": 73124
   }
  ],
- "wikipedia_title": "2026_in_film",
+ "wikipedia_title": "Catherine_O'Hara",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

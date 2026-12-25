@@ -1,197 +1,197 @@
 {
- "title": "Kyle Eastwood",
- "slug": "kyle-eastwood",
- "score": 38,
+ "title": "King (2026 film)",
+ "slug": "king-2026-film",
+ "score": 62,
  "status": "Breaking out",
- "change_percent": 7557,
- "growth_ratio": 76.54,
- "recent_avg": 68534,
- "baseline_avg": 895,
- "explanation": "Attention is 77\u00d7 its 30-day baseline.",
+ "change_percent": 807,
+ "growth_ratio": 9.07,
+ "recent_avg": 214882,
+ "baseline_avg": 23682,
+ "explanation": "Attention is 9.1\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 67639,
- "latest": 203809,
+ "abs_change": 191200,
+ "latest": 536651,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.918,
-  "spike_quality": 0.513
+  "acceleration": 0.564,
+  "anomaly": 0.95,
+  "persistence": 0.92,
+  "momentum": 1.0,
+  "volume": 1.0,
+  "spike_quality": 0.693
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 68,534 views/day over the last 3 days (30-day baseline: 895)."
+  "Averaging 214,882 views/day over the last 3 days (30-day baseline: 23,682)."
  ],
  "history": [
   {
-   "date": "2026-11-14",
-   "views": 1203
-  },
-  {
    "date": "2026-11-15",
-   "views": 1166
+   "views": 10395
   },
   {
    "date": "2026-11-16",
-   "views": 819
+   "views": 9162
   },
   {
    "date": "2026-11-17",
-   "views": 2069
+   "views": 8349
   },
   {
    "date": "2026-11-18",
-   "views": 1371
+   "views": 7835
   },
   {
    "date": "2026-11-19",
-   "views": 960
+   "views": 7908
   },
   {
    "date": "2026-11-20",
-   "views": 737
+   "views": 7621
   },
   {
    "date": "2026-11-21",
-   "views": 807
+   "views": 8592
   },
   {
    "date": "2026-11-22",
-   "views": 869
+   "views": 8845
   },
   {
    "date": "2026-11-23",
-   "views": 756
+   "views": 8238
   },
   {
    "date": "2026-11-24",
-   "views": 696
+   "views": 8756
   },
   {
    "date": "2026-11-25",
-   "views": 602
+   "views": 8980
   },
   {
    "date": "2026-11-26",
-   "views": 635
+   "views": 9462
   },
   {
    "date": "2026-11-27",
-   "views": 654
+   "views": 16570
   },
   {
    "date": "2026-11-28",
-   "views": 1009
+   "views": 26237
   },
   {
    "date": "2026-11-29",
-   "views": 1231
+   "views": 21253
   },
   {
    "date": "2026-11-30",
-   "views": 3369
+   "views": 15697
   },
   {
    "date": "2026-12-01",
-   "views": 2487
+   "views": 14744
   },
   {
    "date": "2026-12-02",
-   "views": 1334
+   "views": 13515
   },
   {
    "date": "2026-12-03",
-   "views": 901
+   "views": 13757
   },
   {
    "date": "2026-12-04",
-   "views": 782
+   "views": 14106
   },
   {
    "date": "2026-12-05",
-   "views": 901
+   "views": 15623
   },
   {
    "date": "2026-12-06",
-   "views": 875
+   "views": 16060
   },
   {
    "date": "2026-12-07",
-   "views": 663
+   "views": 15863
   },
   {
    "date": "2026-12-08",
-   "views": 553
+   "views": 14997
   },
   {
    "date": "2026-12-09",
-   "views": 500
+   "views": 15749
   },
   {
    "date": "2026-12-10",
-   "views": 501
+   "views": 13967
   },
   {
    "date": "2026-12-11",
-   "views": 533
+   "views": 13393
   },
   {
    "date": "2026-12-12",
-   "views": 730
+   "views": 15397
   },
   {
    "date": "2026-12-13",
-   "views": 885
+   "views": 18047
   },
   {
    "date": "2026-12-14",
-   "views": 579
+   "views": 23744
   },
   {
    "date": "2026-12-15",
-   "views": 563
+   "views": 108216
   },
   {
    "date": "2026-12-16",
-   "views": 566
+   "views": 63332
   },
   {
    "date": "2026-12-17",
-   "views": 558
+   "views": 39348
   },
   {
    "date": "2026-12-18",
-   "views": 691
+   "views": 38642
   },
   {
    "date": "2026-12-19",
-   "views": 821
+   "views": 36297
   },
   {
    "date": "2026-12-20",
-   "views": 810
+   "views": 41201
   },
   {
    "date": "2026-12-21",
-   "views": 1043
+   "views": 40420
   },
   {
    "date": "2026-12-22",
-   "views": 750
+   "views": 45834
   },
   {
    "date": "2026-12-23",
-   "views": 203809
+   "views": 62161
+  },
+  {
+   "date": "2026-12-24",
+   "views": 536651
   }
  ],
- "wikipedia_title": "Kyle_Eastwood",
+ "wikipedia_title": "King_(2026_film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

@@ -1,37 +1,32 @@
 {
  "title": "Dina Ruiz",
  "slug": "dina-ruiz",
- "score": 35,
- "status": "Breaking out",
- "change_percent": 31977,
- "growth_ratio": 321.51,
- "recent_avg": 37209,
+ "score": 29,
+ "status": "Elevated",
+ "change_percent": 50234,
+ "growth_ratio": 502.47,
+ "recent_avg": 58387,
  "baseline_avg": 116,
- "explanation": "Attention is 322\u00d7 its 30-day baseline.",
+ "explanation": "Attention is 502\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 37093,
- "latest": 111431,
+ "abs_change": 58271,
+ "latest": 63649,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.785,
-  "spike_quality": 0.503
+  "persistence": 0.32,
+  "momentum": 0.476,
+  "volume": 0.883,
+  "spike_quality": 0.499
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 37,209 views/day over the last 3 days (30-day baseline: 116)."
+  "Averaging 58,387 views/day over the last 3 days (30-day baseline: 116)."
  ],
  "history": [
-  {
-   "date": "2026-11-14",
-   "views": 110
-  },
   {
    "date": "2026-11-15",
    "views": 140
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-23",
    "views": 111431
+  },
+  {
+   "date": "2026-12-24",
+   "views": 63649
   }
  ],
  "wikipedia_title": "Dina_Ruiz",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

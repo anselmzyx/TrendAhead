@@ -1,38 +1,33 @@
 {
  "title": "National Payments Corporation of India",
  "slug": "national-payments-corporation-of-india",
- "score": 71,
+ "score": 53,
  "status": "Building",
- "change_percent": 1325,
- "growth_ratio": 14.25,
- "recent_avg": 40313,
- "baseline_avg": 2829,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "change_percent": 1042,
+ "growth_ratio": 11.42,
+ "recent_avg": 44315,
+ "baseline_avg": 3882,
+ "explanation": "Attention is 11\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 37484,
- "latest": 49764,
+ "abs_change": 40433,
+ "latest": 45278,
  "components": {
-  "acceleration": 0.679,
-  "anomaly": 1.0,
+  "acceleration": 0.622,
+  "anomaly": 0.644,
   "persistence": 0.92,
-  "momentum": 1.0,
-  "volume": 0.803,
-  "spike_quality": 0.902
+  "momentum": 0.746,
+  "volume": 0.823,
+  "spike_quality": 0.893
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 40,313 views/day over the last 3 days (30-day baseline: 2,829)."
+  "Averaging 44,315 views/day over the last 3 days (30-day baseline: 3,882)."
  ],
  "history": [
-  {
-   "date": "2026-11-14",
-   "views": 1738
-  },
   {
    "date": "2026-11-15",
    "views": 1288
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-23",
    "views": 49764
+  },
+  {
+   "date": "2026-12-24",
+   "views": 45278
   }
  ],
  "wikipedia_title": "National_Payments_Corporation_of_India",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

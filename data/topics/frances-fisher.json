@@ -1,37 +1,34 @@
 {
  "title": "Frances Fisher",
  "slug": "frances-fisher",
- "score": 38,
- "status": "Breaking out",
- "change_percent": 3458,
- "growth_ratio": 35.59,
- "recent_avg": 76859,
- "baseline_avg": 2160,
- "explanation": "Attention is 36\u00d7 its 30-day baseline.",
+ "score": 24,
+ "status": "Peaked / fading",
+ "change_percent": 4738,
+ "growth_ratio": 48.38,
+ "recent_avg": 105802,
+ "baseline_avg": 2187,
+ "explanation": "Attention surged to 48\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 74699,
- "latest": 225857,
+ "abs_change": 103615,
+ "latest": 89600,
  "components": {
-  "acceleration": 0.913,
+  "acceleration": 0.992,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.943,
-  "spike_quality": 0.533
+  "persistence": 0.32,
+  "momentum": 0.371,
+  "volume": 1.0,
+  "spike_quality": 0.379
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 76,859 views/day over the last 3 days (30-day baseline: 2,160)."
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 105,802 views/day over the last 3 days (30-day baseline: 2,187)."
  ],
  "history": [
-  {
-   "date": "2026-11-14",
-   "views": 2352
-  },
   {
    "date": "2026-11-15",
    "views": 2607
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-23",
    "views": 225857
+  },
+  {
+   "date": "2026-12-24",
+   "views": 89600
   }
  ],
  "wikipedia_title": "Frances_Fisher",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

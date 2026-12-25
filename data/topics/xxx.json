@@ -1,197 +1,198 @@
 {
- "title": "Clint Eastwood",
- "slug": "clint-eastwood",
- "score": 40,
- "status": "Breaking out",
- "change_percent": 10625,
- "growth_ratio": 107.25,
- "recent_avg": 1390513,
- "baseline_avg": 12965,
- "explanation": "Attention is 107\u00d7 its 30-day baseline.",
+ "title": ".xxx",
+ "slug": "xxx",
+ "score": 30,
+ "status": "Building",
+ "change_percent": 129,
+ "growth_ratio": 2.29,
+ "recent_avg": 382928,
+ "baseline_avg": 167459,
+ "explanation": "Attention is 2.3\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 1377548,
- "latest": 4144898,
+ "abs_change": 215469,
+ "latest": 545218,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
+  "acceleration": 0.211,
+  "anomaly": 0.334,
+  "persistence": 0.4,
+  "momentum": 1.0,
   "volume": 1.0,
-  "spike_quality": 0.51
+  "spike_quality": 0.916
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is close to this topic's usual level.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 1,390,513 views/day over the last 3 days (30-day baseline: 12,965)."
+  "Averaging 382,928 views/day over the last 3 days (30-day baseline: 167,459)."
  ],
  "history": [
   {
-   "date": "2026-11-14",
-   "views": 16142
-  },
-  {
    "date": "2026-11-15",
-   "views": 18626
+   "views": 105406
   },
   {
    "date": "2026-11-16",
-   "views": 12787
+   "views": 153348
   },
   {
    "date": "2026-11-17",
-   "views": 11719
+   "views": 144538
   },
   {
    "date": "2026-11-18",
-   "views": 10838
+   "views": 139577
   },
   {
    "date": "2026-11-19",
-   "views": 10058
+   "views": 128793
   },
   {
    "date": "2026-11-20",
-   "views": 11047
+   "views": 122207
   },
   {
    "date": "2026-11-21",
-   "views": 11989
+   "views": 148049
   },
   {
    "date": "2026-11-22",
-   "views": 12466
+   "views": 113918
   },
   {
    "date": "2026-11-23",
-   "views": 12196
+   "views": 111570
   },
   {
    "date": "2026-11-24",
-   "views": 9758
+   "views": 83971
   },
   {
    "date": "2026-11-25",
-   "views": 9387
+   "views": 50360
   },
   {
    "date": "2026-11-26",
-   "views": 10590
+   "views": 89101
   },
   {
    "date": "2026-11-27",
-   "views": 11095
+   "views": 249819
   },
   {
    "date": "2026-11-28",
-   "views": 15594
+   "views": 237541
   },
   {
    "date": "2026-11-29",
-   "views": 16873
+   "views": 257864
   },
   {
    "date": "2026-11-30",
-   "views": 27020
+   "views": 263700
   },
   {
    "date": "2026-12-01",
-   "views": 27516
+   "views": 199770
   },
   {
    "date": "2026-12-02",
-   "views": 22262
+   "views": 254564
   },
   {
    "date": "2026-12-03",
-   "views": 14151
+   "views": 165671
   },
   {
    "date": "2026-12-04",
-   "views": 13838
+   "views": 100281
   },
   {
    "date": "2026-12-05",
-   "views": 15119
+   "views": 94576
   },
   {
    "date": "2026-12-06",
-   "views": 15063
+   "views": 101504
   },
   {
    "date": "2026-12-07",
-   "views": 10200
+   "views": 135078
   },
   {
    "date": "2026-12-08",
-   "views": 9189
+   "views": 174320
   },
   {
    "date": "2026-12-09",
-   "views": 8772
+   "views": 169217
   },
   {
    "date": "2026-12-10",
-   "views": 8812
+   "views": 148961
   },
   {
    "date": "2026-12-11",
-   "views": 9000
+   "views": 139573
   },
   {
    "date": "2026-12-12",
-   "views": 10971
+   "views": 150672
   },
   {
    "date": "2026-12-13",
-   "views": 14313
+   "views": 155161
   },
   {
    "date": "2026-12-14",
-   "views": 10283
+   "views": 164874
   },
   {
    "date": "2026-12-15",
-   "views": 9508
+   "views": 175968
   },
   {
    "date": "2026-12-16",
-   "views": 9697
+   "views": 221697
   },
   {
    "date": "2026-12-17",
-   "views": 9519
+   "views": 261224
   },
   {
    "date": "2026-12-18",
-   "views": 9660
+   "views": 314966
   },
   {
    "date": "2026-12-19",
-   "views": 10953
+   "views": 172127
   },
   {
    "date": "2026-12-20",
-   "views": 13157
+   "views": 156649
   },
   {
    "date": "2026-12-21",
-   "views": 15563
+   "views": 109080
   },
   {
    "date": "2026-12-22",
-   "views": 11078
+   "views": 203577
   },
   {
    "date": "2026-12-23",
-   "views": 4144898
+   "views": 399988
+  },
+  {
+   "date": "2026-12-24",
+   "views": 545218
   }
  ],
- "wikipedia_title": "Clint_Eastwood",
+ "wikipedia_title": ".xxx",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

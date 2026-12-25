@@ -1,0 +1,197 @@
+{
+ "title": "XXX: Return of Xander Cage",
+ "slug": "xxx-return-of-xander-cage",
+ "score": 42,
+ "status": "Building",
+ "change_percent": 576,
+ "growth_ratio": 6.76,
+ "recent_avg": 172923,
+ "baseline_avg": 25569,
+ "explanation": "Attention is 6.8\u00d7 its 30-day baseline.",
+ "discovery": [
+  "improver"
+ ],
+ "abs_change": 147354,
+ "latest": 190144,
+ "components": {
+  "acceleration": 0.489,
+  "anomaly": 0.549,
+  "persistence": 0.52,
+  "momentum": 0.799,
+  "volume": 1.0,
+  "spike_quality": 0.892
+ },
+ "why": [
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 172,923 views/day over the last 3 days (30-day baseline: 25,569)."
+ ],
+ "history": [
+  {
+   "date": "2026-11-15",
+   "views": 6659
+  },
+  {
+   "date": "2026-11-16",
+   "views": 7028
+  },
+  {
+   "date": "2026-11-17",
+   "views": 6286
+  },
+  {
+   "date": "2026-11-18",
+   "views": 6981
+  },
+  {
+   "date": "2026-11-19",
+   "views": 40344
+  },
+  {
+   "date": "2026-11-20",
+   "views": 54947
+  },
+  {
+   "date": "2026-11-21",
+   "views": 62709
+  },
+  {
+   "date": "2026-11-22",
+   "views": 91679
+  },
+  {
+   "date": "2026-11-23",
+   "views": 76359
+  },
+  {
+   "date": "2026-11-24",
+   "views": 101704
+  },
+  {
+   "date": "2026-11-25",
+   "views": 50873
+  },
+  {
+   "date": "2026-11-26",
+   "views": 51421
+  },
+  {
+   "date": "2026-11-27",
+   "views": 38109
+  },
+  {
+   "date": "2026-11-28",
+   "views": 52795
+  },
+  {
+   "date": "2026-11-29",
+   "views": 47787
+  },
+  {
+   "date": "2026-11-30",
+   "views": 43204
+  },
+  {
+   "date": "2026-12-01",
+   "views": 31061
+  },
+  {
+   "date": "2026-12-02",
+   "views": 6928
+  },
+  {
+   "date": "2026-12-03",
+   "views": 7034
+  },
+  {
+   "date": "2026-12-04",
+   "views": 6740
+  },
+  {
+   "date": "2026-12-05",
+   "views": 6462
+  },
+  {
+   "date": "2026-12-06",
+   "views": 6363
+  },
+  {
+   "date": "2026-12-07",
+   "views": 7017
+  },
+  {
+   "date": "2026-12-08",
+   "views": 6762
+  },
+  {
+   "date": "2026-12-09",
+   "views": 6687
+  },
+  {
+   "date": "2026-12-10",
+   "views": 7131
+  },
+  {
+   "date": "2026-12-11",
+   "views": 6546
+  },
+  {
+   "date": "2026-12-12",
+   "views": 7145
+  },
+  {
+   "date": "2026-12-13",
+   "views": 6860
+  },
+  {
+   "date": "2026-12-14",
+   "views": 6872
+  },
+  {
+   "date": "2026-12-15",
+   "views": 7089
+  },
+  {
+   "date": "2026-12-16",
+   "views": 8951
+  },
+  {
+   "date": "2026-12-17",
+   "views": 13316
+  },
+  {
+   "date": "2026-12-18",
+   "views": 13937
+  },
+  {
+   "date": "2026-12-19",
+   "views": 12077
+  },
+  {
+   "date": "2026-12-20",
+   "views": 11961
+  },
+  {
+   "date": "2026-12-21",
+   "views": 26201
+  },
+  {
+   "date": "2026-12-22",
+   "views": 138081
+  },
+  {
+   "date": "2026-12-23",
+   "views": 190545
+  },
+  {
+   "date": "2026-12-24",
+   "views": 190144
+  }
+ ],
+ "wikipedia_title": "XXX:_Return_of_Xander_Cage",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
+}

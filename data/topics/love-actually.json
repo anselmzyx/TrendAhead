@@ -1,198 +1,198 @@
 {
- "title": "James Stewart",
- "slug": "james-stewart",
- "score": 48,
+ "title": "Love Actually",
+ "slug": "love-actually",
+ "score": 47,
  "status": "Building",
- "change_percent": 151,
- "growth_ratio": 2.51,
- "recent_avg": 25665,
- "baseline_avg": 10209,
- "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
+ "change_percent": 179,
+ "growth_ratio": 2.79,
+ "recent_avg": 40996,
+ "baseline_avg": 14697,
+ "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 15456,
- "latest": 29403,
+ "abs_change": 26299,
+ "latest": 64022,
  "components": {
-  "acceleration": 0.236,
-  "anomaly": 0.445,
-  "persistence": 1.0,
+  "acceleration": 0.262,
+  "anomaly": 0.42,
+  "persistence": 0.92,
   "momentum": 1.0,
-  "volume": 0.705,
-  "spike_quality": 0.962
+  "volume": 0.806,
+  "spike_quality": 0.91
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 25,665 views/day over the last 3 days (30-day baseline: 10,209)."
+  "Averaging 40,996 views/day over the last 3 days (30-day baseline: 14,697)."
  ],
  "history": [
   {
-   "date": "2026-11-14",
-   "views": 12662
-  },
-  {
    "date": "2026-11-15",
-   "views": 14182
+   "views": 5106
   },
   {
    "date": "2026-11-16",
-   "views": 12494
+   "views": 4176
   },
   {
    "date": "2026-11-17",
-   "views": 11594
+   "views": 4718
   },
   {
    "date": "2026-11-18",
-   "views": 8536
+   "views": 5643
   },
   {
    "date": "2026-11-19",
-   "views": 7134
+   "views": 4716
   },
   {
    "date": "2026-11-20",
-   "views": 5953
+   "views": 4224
   },
   {
    "date": "2026-11-21",
-   "views": 7561
+   "views": 5543
   },
   {
    "date": "2026-11-22",
-   "views": 8812
+   "views": 6331
   },
   {
    "date": "2026-11-23",
-   "views": 7197
+   "views": 5809
   },
   {
    "date": "2026-11-24",
-   "views": 6460
+   "views": 4992
   },
   {
    "date": "2026-11-25",
-   "views": 6436
+   "views": 5155
   },
   {
    "date": "2026-11-26",
-   "views": 7584
+   "views": 6621
   },
   {
    "date": "2026-11-27",
-   "views": 7928
+   "views": 8284
   },
   {
    "date": "2026-11-28",
-   "views": 8316
+   "views": 15601
   },
   {
    "date": "2026-11-29",
-   "views": 9491
+   "views": 13646
   },
   {
    "date": "2026-11-30",
-   "views": 7028
+   "views": 9215
   },
   {
    "date": "2026-12-01",
-   "views": 6876
+   "views": 8325
   },
   {
    "date": "2026-12-02",
-   "views": 9914
+   "views": 8570
   },
   {
    "date": "2026-12-03",
-   "views": 9795
+   "views": 12523
   },
   {
    "date": "2026-12-04",
-   "views": 7611
+   "views": 14198
   },
   {
    "date": "2026-12-05",
-   "views": 10455
+   "views": 15100
   },
   {
    "date": "2026-12-06",
-   "views": 13293
+   "views": 17310
   },
   {
    "date": "2026-12-07",
-   "views": 9866
+   "views": 14329
   },
   {
    "date": "2026-12-08",
-   "views": 7038
+   "views": 22093
   },
   {
    "date": "2026-12-09",
-   "views": 7140
+   "views": 14815
   },
   {
    "date": "2026-12-10",
-   "views": 7768
+   "views": 14925
   },
   {
    "date": "2026-12-11",
-   "views": 9451
+   "views": 14437
   },
   {
    "date": "2026-12-12",
-   "views": 12953
+   "views": 20863
   },
   {
    "date": "2026-12-13",
-   "views": 16925
+   "views": 27440
   },
   {
    "date": "2026-12-14",
-   "views": 13128
+   "views": 17452
   },
   {
    "date": "2026-12-15",
-   "views": 12602
+   "views": 14888
   },
   {
    "date": "2026-12-16",
-   "views": 10115
+   "views": 14264
   },
   {
    "date": "2026-12-17",
-   "views": 13802
+   "views": 21462
   },
   {
    "date": "2026-12-18",
-   "views": 14559
+   "views": 19305
   },
   {
    "date": "2026-12-19",
-   "views": 15495
+   "views": 23282
   },
   {
    "date": "2026-12-20",
-   "views": 20660
+   "views": 26214
   },
   {
    "date": "2026-12-21",
-   "views": 21069
+   "views": 23472
   },
   {
    "date": "2026-12-22",
-   "views": 26523
+   "views": 26194
   },
   {
    "date": "2026-12-23",
-   "views": 29403
+   "views": 32771
+  },
+  {
+   "date": "2026-12-24",
+   "views": 64022
   }
  ],
- "wikipedia_title": "James_Stewart",
+ "wikipedia_title": "Love_Actually",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

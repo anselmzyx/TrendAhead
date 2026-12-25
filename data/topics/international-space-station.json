@@ -1,196 +1,197 @@
 {
- "title": "Bo Bragason",
- "slug": "bo-bragason",
- "score": 42,
- "status": "Elevated",
- "change_percent": 3161,
- "growth_ratio": 32.61,
- "recent_avg": 56180,
- "baseline_avg": 1723,
- "explanation": "Attention is 33\u00d7 its 30-day baseline.",
+ "title": "International Space Station",
+ "slug": "international-space-station",
+ "score": 33,
+ "status": "Breaking out",
+ "change_percent": 1355,
+ "growth_ratio": 14.56,
+ "recent_avg": 33557,
+ "baseline_avg": 2306,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 54457,
- "latest": 71824,
+ "abs_change": 31251,
+ "latest": 96676,
  "components": {
-  "acceleration": 0.891,
+  "acceleration": 0.685,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.658,
-  "volume": 0.875,
-  "spike_quality": 0.655
+  "persistence": 0.2,
+  "momentum": 1.0,
+  "volume": 0.763,
+  "spike_quality": 0.556
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Averaging 56,180 views/day over the last 3 days (30-day baseline: 1,723)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 33,557 views/day over the last 3 days (30-day baseline: 2,306)."
  ],
  "history": [
   {
-   "date": "2026-11-14",
-   "views": 1783
-  },
-  {
    "date": "2026-11-15",
-   "views": 1971
+   "views": 2497
   },
   {
    "date": "2026-11-16",
-   "views": 1772
+   "views": 3110
   },
   {
    "date": "2026-11-17",
-   "views": 1700
+   "views": 2403
   },
   {
    "date": "2026-11-18",
-   "views": 1727
+   "views": 2118
   },
   {
    "date": "2026-11-19",
-   "views": 1486
+   "views": 1992
   },
   {
    "date": "2026-11-20",
-   "views": 1484
+   "views": 2420
   },
   {
    "date": "2026-11-21",
-   "views": 1565
+   "views": 2000
   },
   {
    "date": "2026-11-22",
-   "views": 1729
+   "views": 2024
   },
   {
    "date": "2026-11-23",
-   "views": 1537
+   "views": 2273
   },
   {
    "date": "2026-11-24",
-   "views": 1457
+   "views": 3009
   },
   {
    "date": "2026-11-25",
-   "views": 1791
+   "views": 4963
   },
   {
    "date": "2026-11-26",
-   "views": 1684
+   "views": 3299
   },
   {
    "date": "2026-11-27",
-   "views": 1572
+   "views": 2417
   },
   {
    "date": "2026-11-28",
-   "views": 1745
+   "views": 2263
   },
   {
    "date": "2026-11-29",
-   "views": 1888
+   "views": 2522
   },
   {
    "date": "2026-11-30",
-   "views": 1883
+   "views": 3316
   },
   {
    "date": "2026-12-01",
-   "views": 1935
+   "views": 2727
   },
   {
    "date": "2026-12-02",
-   "views": 1578
+   "views": 2736
   },
   {
    "date": "2026-12-03",
-   "views": 1537
+   "views": 3575
   },
   {
    "date": "2026-12-04",
-   "views": 1845
+   "views": 2888
   },
   {
    "date": "2026-12-05",
-   "views": 1980
+   "views": 2084
   },
   {
    "date": "2026-12-06",
-   "views": 1818
+   "views": 2142
   },
   {
    "date": "2026-12-07",
-   "views": 1919
+   "views": 2127
   },
   {
    "date": "2026-12-08",
-   "views": 2028
+   "views": 2151
   },
   {
    "date": "2026-12-09",
-   "views": 2095
+   "views": 2084
   },
   {
    "date": "2026-12-10",
-   "views": 1520
+   "views": 1927
   },
   {
    "date": "2026-12-11",
-   "views": 1571
+   "views": 1832
   },
   {
    "date": "2026-12-12",
-   "views": 1380
+   "views": 1670
   },
   {
    "date": "2026-12-13",
-   "views": 1340
+   "views": 1798
   },
   {
    "date": "2026-12-14",
-   "views": 1352
+   "views": 1804
   },
   {
    "date": "2026-12-15",
-   "views": 1278
+   "views": 1680
   },
   {
    "date": "2026-12-16",
-   "views": 1245
+   "views": 1807
   },
   {
    "date": "2026-12-17",
-   "views": 1201
+   "views": 1788
   },
   {
    "date": "2026-12-18",
-   "views": 2589
+   "views": 1723
   },
   {
    "date": "2026-12-19",
-   "views": 2489
+   "views": 1407
   },
   {
    "date": "2026-12-20",
-   "views": 2137
+   "views": 1400
   },
   {
    "date": "2026-12-21",
-   "views": 2627
+   "views": 1729
   },
   {
    "date": "2026-12-22",
-   "views": 94089
+   "views": 1989
   },
   {
    "date": "2026-12-23",
-   "views": 71824
+   "views": 2007
+  },
+  {
+   "date": "2026-12-24",
+   "views": 96676
   }
  ],
- "wikipedia_title": "Bo_Bragason",
+ "wikipedia_title": "International_Space_Station",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

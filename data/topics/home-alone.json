@@ -1,197 +1,198 @@
 {
- "title": "Gran Torino",
- "slug": "gran-torino",
- "score": 38,
- "status": "Breaking out",
- "change_percent": 3554,
- "growth_ratio": 36.53,
- "recent_avg": 31605,
- "baseline_avg": 865,
- "explanation": "Attention is 37\u00d7 its 30-day baseline.",
+ "title": "Home Alone",
+ "slug": "home-alone",
+ "score": 39,
+ "status": "Building",
+ "change_percent": 150,
+ "growth_ratio": 2.5,
+ "recent_avg": 44350,
+ "baseline_avg": 17756,
+ "explanation": "Attention is 2.5\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 30740,
- "latest": 92948,
+ "abs_change": 26594,
+ "latest": 71005,
  "components": {
-  "acceleration": 0.92,
-  "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.867,
-  "volume": 0.75,
-  "spike_quality": 0.535
+  "acceleration": 0.234,
+  "anomaly": 0.468,
+  "persistence": 0.72,
+  "momentum": 0.933,
+  "volume": 0.823,
+  "spike_quality": 0.908
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is close to this topic's usual level.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 31,605 views/day over the last 3 days (30-day baseline: 865)."
+  "Averaging 44,350 views/day over the last 3 days (30-day baseline: 17,756)."
  ],
  "history": [
   {
-   "date": "2026-11-14",
-   "views": 1023
-  },
-  {
    "date": "2026-11-15",
-   "views": 1027
+   "views": 6793
   },
   {
    "date": "2026-11-16",
-   "views": 759
+   "views": 5801
   },
   {
    "date": "2026-11-17",
-   "views": 730
+   "views": 6568
   },
   {
    "date": "2026-11-18",
-   "views": 708
+   "views": 7081
   },
   {
    "date": "2026-11-19",
-   "views": 663
+   "views": 5535
   },
   {
    "date": "2026-11-20",
-   "views": 1573
+   "views": 8770
   },
   {
    "date": "2026-11-21",
-   "views": 971
+   "views": 17171
   },
   {
    "date": "2026-11-22",
-   "views": 1012
+   "views": 14099
   },
   {
    "date": "2026-11-23",
-   "views": 895
+   "views": 11269
   },
   {
    "date": "2026-11-24",
-   "views": 799
+   "views": 9570
   },
   {
    "date": "2026-11-25",
-   "views": 1215
+   "views": 9075
   },
   {
    "date": "2026-11-26",
-   "views": 998
+   "views": 12049
   },
   {
    "date": "2026-11-27",
-   "views": 859
+   "views": 15425
   },
   {
    "date": "2026-11-28",
-   "views": 890
+   "views": 15326
   },
   {
    "date": "2026-11-29",
-   "views": 807
+   "views": 18404
   },
   {
    "date": "2026-11-30",
-   "views": 956
+   "views": 11784
   },
   {
    "date": "2026-12-01",
-   "views": 1097
+   "views": 12043
   },
   {
    "date": "2026-12-02",
-   "views": 998
+   "views": 13838
   },
   {
    "date": "2026-12-03",
-   "views": 704
+   "views": 12928
   },
   {
    "date": "2026-12-04",
-   "views": 851
+   "views": 16709
   },
   {
    "date": "2026-12-05",
-   "views": 796
+   "views": 25645
   },
   {
    "date": "2026-12-06",
-   "views": 784
+   "views": 26140
   },
   {
    "date": "2026-12-07",
-   "views": 701
+   "views": 20292
   },
   {
    "date": "2026-12-08",
-   "views": 604
+   "views": 16081
   },
   {
    "date": "2026-12-09",
-   "views": 661
+   "views": 15520
   },
   {
    "date": "2026-12-10",
-   "views": 661
+   "views": 15730
   },
   {
    "date": "2026-12-11",
-   "views": 737
+   "views": 16096
   },
   {
    "date": "2026-12-12",
-   "views": 886
+   "views": 22491
   },
   {
    "date": "2026-12-13",
-   "views": 794
+   "views": 27332
   },
   {
    "date": "2026-12-14",
-   "views": 755
+   "views": 22211
   },
   {
    "date": "2026-12-15",
-   "views": 819
+   "views": 17341
   },
   {
    "date": "2026-12-16",
-   "views": 703
+   "views": 15810
   },
   {
    "date": "2026-12-17",
-   "views": 665
+   "views": 16858
   },
   {
    "date": "2026-12-18",
-   "views": 626
+   "views": 19614
   },
   {
    "date": "2026-12-19",
-   "views": 1921
+   "views": 24588
   },
   {
    "date": "2026-12-20",
-   "views": 789
+   "views": 31772
   },
   {
    "date": "2026-12-21",
-   "views": 1102
+   "views": 26639
   },
   {
    "date": "2026-12-22",
-   "views": 764
+   "views": 26563
   },
   {
    "date": "2026-12-23",
-   "views": 92948
+   "views": 35482
+  },
+  {
+   "date": "2026-12-24",
+   "views": 71005
   }
  ],
- "wikipedia_title": "Gran_Torino",
+ "wikipedia_title": "Home_Alone",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

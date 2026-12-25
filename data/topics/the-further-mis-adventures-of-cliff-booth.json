@@ -1,197 +1,198 @@
 {
- "title": "Clint Eastwood filmography",
- "slug": "clint-eastwood-filmography",
- "score": 40,
+ "title": "The Further Mis-Adventures of Cliff Booth",
+ "slug": "the-further-mis-adventures-of-cliff-booth",
+ "score": 39,
  "status": "Breaking out",
- "change_percent": 7698,
- "growth_ratio": 77.98,
- "recent_avg": 216173,
- "baseline_avg": 2772,
- "explanation": "Attention is 78\u00d7 its 30-day baseline.",
+ "change_percent": 376,
+ "growth_ratio": 4.76,
+ "recent_avg": 113187,
+ "baseline_avg": 23761,
+ "explanation": "Attention is 4.8\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 213401,
- "latest": 643320,
+ "abs_change": 89426,
+ "latest": 207045,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
+  "acceleration": 0.399,
+  "anomaly": 0.673,
+  "persistence": 0.4,
+  "momentum": 1.0,
   "volume": 1.0,
-  "spike_quality": 0.512
+  "spike_quality": 0.773
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 216,173 views/day over the last 3 days (30-day baseline: 2,772)."
+  "Averaging 113,187 views/day over the last 3 days (30-day baseline: 23,761)."
  ],
  "history": [
   {
-   "date": "2026-11-14",
-   "views": 3288
-  },
-  {
    "date": "2026-11-15",
-   "views": 3820
+   "views": 21865
   },
   {
    "date": "2026-11-16",
-   "views": 2573
+   "views": 16991
   },
   {
    "date": "2026-11-17",
-   "views": 2357
+   "views": 31776
   },
   {
    "date": "2026-11-18",
-   "views": 2327
+   "views": 30114
   },
   {
    "date": "2026-11-19",
-   "views": 1951
+   "views": 28093
   },
   {
    "date": "2026-11-20",
-   "views": 2230
+   "views": 36526
   },
   {
    "date": "2026-11-21",
-   "views": 2582
+   "views": 22187
   },
   {
    "date": "2026-11-22",
-   "views": 2713
+   "views": 26547
   },
   {
    "date": "2026-11-23",
-   "views": 2553
+   "views": 24822
   },
   {
    "date": "2026-11-24",
-   "views": 2067
+   "views": 25127
   },
   {
    "date": "2026-11-25",
-   "views": 2071
+   "views": 42683
   },
   {
    "date": "2026-11-26",
-   "views": 2340
+   "views": 58402
   },
   {
    "date": "2026-11-27",
-   "views": 2589
+   "views": 51252
   },
   {
    "date": "2026-11-28",
-   "views": 3316
+   "views": 45228
   },
   {
    "date": "2026-11-29",
-   "views": 8056
+   "views": 44129
   },
   {
    "date": "2026-11-30",
-   "views": 5109
+   "views": 43033
   },
   {
    "date": "2026-12-01",
-   "views": 4757
+   "views": 33918
   },
   {
    "date": "2026-12-02",
-   "views": 3946
+   "views": 25103
   },
   {
    "date": "2026-12-03",
-   "views": 2721
+   "views": 22816
   },
   {
    "date": "2026-12-04",
-   "views": 2645
+   "views": 20615
   },
   {
    "date": "2026-12-05",
-   "views": 3066
+   "views": 20948
   },
   {
    "date": "2026-12-06",
-   "views": 2967
+   "views": 22247
   },
   {
    "date": "2026-12-07",
-   "views": 2253
+   "views": 20091
   },
   {
    "date": "2026-12-08",
-   "views": 2084
+   "views": 17005
   },
   {
    "date": "2026-12-09",
-   "views": 1933
+   "views": 16208
   },
   {
    "date": "2026-12-10",
-   "views": 2014
+   "views": 14908
   },
   {
    "date": "2026-12-11",
-   "views": 2015
+   "views": 13296
   },
   {
    "date": "2026-12-12",
-   "views": 2290
+   "views": 13318
   },
   {
    "date": "2026-12-13",
-   "views": 2629
+   "views": 13670
   },
   {
    "date": "2026-12-14",
-   "views": 2057
+   "views": 12910
   },
   {
    "date": "2026-12-15",
-   "views": 1860
+   "views": 12783
   },
   {
    "date": "2026-12-16",
-   "views": 1891
+   "views": 11500
   },
   {
    "date": "2026-12-17",
-   "views": 1871
+   "views": 10685
   },
   {
    "date": "2026-12-18",
-   "views": 1928
+   "views": 11236
   },
   {
    "date": "2026-12-19",
-   "views": 2339
+   "views": 11851
   },
   {
    "date": "2026-12-20",
-   "views": 2501
+   "views": 12299
   },
   {
    "date": "2026-12-21",
-   "views": 2928
+   "views": 14190
   },
   {
    "date": "2026-12-22",
-   "views": 2270
+   "views": 15495
   },
   {
    "date": "2026-12-23",
-   "views": 643320
+   "views": 117022
+  },
+  {
+   "date": "2026-12-24",
+   "views": 207045
   }
  ],
- "wikipedia_title": "Clint_Eastwood_filmography",
+ "wikipedia_title": "The_Further_Mis-Adventures_of_Cliff_Booth",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }

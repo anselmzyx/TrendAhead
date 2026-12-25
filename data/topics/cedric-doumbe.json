@@ -1,197 +1,197 @@
 {
- "title": "Dina Eastwood",
- "slug": "dina-eastwood",
- "score": 37,
+ "title": "C\u00e9dric Doumb\u00e9",
+ "slug": "cedric-doumbe",
+ "score": 67,
  "status": "Breaking out",
- "change_percent": 6161,
- "growth_ratio": 62.6,
- "recent_avg": 58411,
- "baseline_avg": 933,
- "explanation": "Attention is 63\u00d7 its 30-day baseline.",
+ "change_percent": 2930,
+ "growth_ratio": 30.29,
+ "recent_avg": 49443,
+ "baseline_avg": 1632,
+ "explanation": "Attention is 30\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 57478,
- "latest": 173560,
+ "abs_change": 47811,
+ "latest": 111704,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.872,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.883,
-  "spike_quality": 0.515
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.847,
+  "spike_quality": 0.689
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 58,411 views/day over the last 3 days (30-day baseline: 933)."
+  "Averaging 49,443 views/day over the last 3 days (30-day baseline: 1,632)."
  ],
  "history": [
   {
-   "date": "2026-11-14",
-   "views": 1147
-  },
-  {
    "date": "2026-11-15",
-   "views": 1134
+   "views": 2100
   },
   {
    "date": "2026-11-16",
-   "views": 849
+   "views": 1627
   },
   {
    "date": "2026-11-17",
-   "views": 890
+   "views": 1100
   },
   {
    "date": "2026-11-18",
-   "views": 744
+   "views": 1188
   },
   {
    "date": "2026-11-19",
-   "views": 678
+   "views": 1276
   },
   {
    "date": "2026-11-20",
-   "views": 658
+   "views": 890
   },
   {
    "date": "2026-11-21",
-   "views": 745
+   "views": 792
   },
   {
    "date": "2026-11-22",
-   "views": 742
+   "views": 745
   },
   {
    "date": "2026-11-23",
-   "views": 773
+   "views": 711
   },
   {
    "date": "2026-11-24",
-   "views": 640
+   "views": 693
   },
   {
    "date": "2026-11-25",
-   "views": 614
+   "views": 651
   },
   {
    "date": "2026-11-26",
-   "views": 656
+   "views": 627
   },
   {
    "date": "2026-11-27",
-   "views": 822
+   "views": 652
   },
   {
    "date": "2026-11-28",
-   "views": 1019
+   "views": 576
   },
   {
    "date": "2026-11-29",
-   "views": 1307
+   "views": 590
   },
   {
    "date": "2026-11-30",
-   "views": 3501
+   "views": 561
   },
   {
    "date": "2026-12-01",
-   "views": 2372
+   "views": 501
   },
   {
    "date": "2026-12-02",
-   "views": 1632
+   "views": 461
   },
   {
    "date": "2026-12-03",
-   "views": 1018
+   "views": 1029
   },
   {
    "date": "2026-12-04",
-   "views": 891
+   "views": 1288
   },
   {
    "date": "2026-12-05",
-   "views": 1018
+   "views": 1596
   },
   {
    "date": "2026-12-06",
-   "views": 1028
+   "views": 1197
   },
   {
    "date": "2026-12-07",
-   "views": 666
+   "views": 770
   },
   {
    "date": "2026-12-08",
-   "views": 579
+   "views": 1495
   },
   {
    "date": "2026-12-09",
-   "views": 519
+   "views": 2024
   },
   {
    "date": "2026-12-10",
-   "views": 560
+   "views": 1485
   },
   {
    "date": "2026-12-11",
-   "views": 548
+   "views": 1492
   },
   {
    "date": "2026-12-12",
-   "views": 705
+   "views": 2707
   },
   {
    "date": "2026-12-13",
-   "views": 956
+   "views": 1586
   },
   {
    "date": "2026-12-14",
-   "views": 653
+   "views": 1624
   },
   {
    "date": "2026-12-15",
-   "views": 582
+   "views": 1945
   },
   {
    "date": "2026-12-16",
-   "views": 629
+   "views": 2920
   },
   {
    "date": "2026-12-17",
-   "views": 614
+   "views": 2041
   },
   {
    "date": "2026-12-18",
-   "views": 618
+   "views": 2028
   },
   {
    "date": "2026-12-19",
-   "views": 710
+   "views": 4253
   },
   {
    "date": "2026-12-20",
-   "views": 876
+   "views": 4662
   },
   {
    "date": "2026-12-21",
-   "views": 1011
+   "views": 6065
   },
   {
    "date": "2026-12-22",
-   "views": 662
+   "views": 11033
   },
   {
    "date": "2026-12-23",
-   "views": 173560
+   "views": 25593
+  },
+  {
+   "date": "2026-12-24",
+   "views": 111704
   }
  ],
- "wikipedia_title": "Dina_Eastwood",
+ "wikipedia_title": "C\u00e9dric_Doumb\u00e9",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-23",
- "generated_at_utc": "2026-12-24T12:45:04+00:00"
+ "data_through": "2026-12-24",
+ "generated_at_utc": "2026-12-25T12:33:34+00:00"
 }
