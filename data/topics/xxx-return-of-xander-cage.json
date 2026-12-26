@@ -1,37 +1,33 @@
 {
  "title": "XXX: Return of Xander Cage",
  "slug": "xxx-return-of-xander-cage",
- "score": 42,
- "status": "Building",
- "change_percent": 576,
- "growth_ratio": 6.76,
- "recent_avg": 172923,
- "baseline_avg": 25569,
- "explanation": "Attention is 6.8\u00d7 its 30-day baseline.",
+ "score": 29,
+ "status": "Elevated",
+ "change_percent": 517,
+ "growth_ratio": 6.17,
+ "recent_avg": 167318,
+ "baseline_avg": 27116,
+ "explanation": "Attention is 6.2\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 147354,
- "latest": 190144,
+ "abs_change": 140202,
+ "latest": 121266,
  "components": {
-  "acceleration": 0.489,
-  "anomaly": 0.549,
-  "persistence": 0.52,
-  "momentum": 0.799,
+  "acceleration": 0.465,
+  "anomaly": 0.444,
+  "persistence": 0.64,
+  "momentum": 0.449,
   "volume": 1.0,
-  "spike_quality": 0.892
+  "spike_quality": 0.741
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 172,923 views/day over the last 3 days (30-day baseline: 25,569)."
+  "Averaging 167,318 views/day over the last 3 days (30-day baseline: 27,116)."
  ],
  "history": [
-  {
-   "date": "2026-11-15",
-   "views": 6659
-  },
   {
    "date": "2026-11-16",
    "views": 7028
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-24",
    "views": 190144
+  },
+  {
+   "date": "2026-12-25",
+   "views": 121266
   }
  ],
  "wikipedia_title": "XXX:_Return_of_Xander_Cage",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

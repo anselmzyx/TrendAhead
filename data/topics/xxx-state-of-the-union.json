@@ -1,197 +1,197 @@
 {
- "title": "PMSF",
- "slug": "pmsf",
- "score": 27,
- "status": "Peaked / fading",
- "change_percent": 69902,
- "growth_ratio": 693.02,
- "recent_avg": 69302,
- "baseline_avg": 99,
- "explanation": "Attention surged to 693\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "XXX: State of the Union",
+ "slug": "xxx-state-of-the-union",
+ "score": 30,
+ "status": "Elevated",
+ "change_percent": 668,
+ "growth_ratio": 7.68,
+ "recent_avg": 146950,
+ "baseline_avg": 19123,
+ "explanation": "Attention is 7.7\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 69203,
- "latest": 31257,
+ "abs_change": 127827,
+ "latest": 121567,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
+  "acceleration": 0.521,
+  "anomaly": 0.523,
   "persistence": 0.64,
-  "momentum": 0.256,
-  "volume": 0.92,
-  "spike_quality": 0.466
+  "momentum": 0.454,
+  "volume": 1.0,
+  "spike_quality": 0.711
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 69,302 views/day over the last 3 days (30-day baseline: 99)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 146,950 views/day over the last 3 days (30-day baseline: 19,123)."
  ],
  "history": [
   {
-   "date": "2026-11-15",
-   "views": 32
-  },
-  {
    "date": "2026-11-16",
-   "views": 65
+   "views": 3439
   },
   {
    "date": "2026-11-17",
-   "views": 64
+   "views": 3181
   },
   {
    "date": "2026-11-18",
-   "views": 50
+   "views": 3174
   },
   {
    "date": "2026-11-19",
-   "views": 68
+   "views": 26468
   },
   {
    "date": "2026-11-20",
-   "views": 45
+   "views": 40853
   },
   {
    "date": "2026-11-21",
-   "views": 44
+   "views": 76640
   },
   {
    "date": "2026-11-22",
-   "views": 34
+   "views": 68918
   },
   {
    "date": "2026-11-23",
-   "views": 67
+   "views": 50036
   },
   {
    "date": "2026-11-24",
-   "views": 69
+   "views": 64938
   },
   {
    "date": "2026-11-25",
-   "views": 49
+   "views": 37335
   },
   {
    "date": "2026-11-26",
-   "views": 66
+   "views": 51028
   },
   {
    "date": "2026-11-27",
-   "views": 41
+   "views": 52664
   },
   {
    "date": "2026-11-28",
-   "views": 45
+   "views": 48110
   },
   {
    "date": "2026-11-29",
-   "views": 41
+   "views": 34926
   },
   {
    "date": "2026-11-30",
-   "views": 71
+   "views": 35532
   },
   {
    "date": "2026-12-01",
-   "views": 64
+   "views": 27916
   },
   {
    "date": "2026-12-02",
-   "views": 51
+   "views": 2530
   },
   {
    "date": "2026-12-03",
-   "views": 47
+   "views": 2464
   },
   {
    "date": "2026-12-04",
-   "views": 58
+   "views": 2293
   },
   {
    "date": "2026-12-05",
-   "views": 43
+   "views": 2217
   },
   {
    "date": "2026-12-06",
-   "views": 28
+   "views": 2288
   },
   {
    "date": "2026-12-07",
-   "views": 70
+   "views": 2134
   },
   {
    "date": "2026-12-08",
-   "views": 126
+   "views": 2472
   },
   {
    "date": "2026-12-09",
-   "views": 79
+   "views": 2581
   },
   {
    "date": "2026-12-10",
-   "views": 57
+   "views": 3162
   },
   {
    "date": "2026-12-11",
-   "views": 56
+   "views": 3122
   },
   {
    "date": "2026-12-12",
-   "views": 65
+   "views": 3206
   },
   {
    "date": "2026-12-13",
-   "views": 67
+   "views": 3366
   },
   {
    "date": "2026-12-14",
-   "views": 93
+   "views": 3585
   },
   {
    "date": "2026-12-15",
-   "views": 78
+   "views": 3048
   },
   {
    "date": "2026-12-16",
-   "views": 96
+   "views": 3174
   },
   {
    "date": "2026-12-17",
-   "views": 82
+   "views": 3793
   },
   {
    "date": "2026-12-18",
-   "views": 72
+   "views": 4608
   },
   {
    "date": "2026-12-19",
-   "views": 69
+   "views": 3718
   },
   {
    "date": "2026-12-20",
-   "views": 67
+   "views": 3732
   },
   {
    "date": "2026-12-21",
-   "views": 1121
+   "views": 17207
   },
   {
    "date": "2026-12-22",
-   "views": 98887
+   "views": 96493
   },
   {
    "date": "2026-12-23",
-   "views": 77762
+   "views": 188332
   },
   {
    "date": "2026-12-24",
-   "views": 31257
+   "views": 130950
+  },
+  {
+   "date": "2026-12-25",
+   "views": 121567
   }
  ],
- "wikipedia_title": "PMSF",
+ "wikipedia_title": "XXX:_State_of_the_Union",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

@@ -1,38 +1,33 @@
 {
  "title": "Elizabeth Debicki",
  "slug": "elizabeth-debicki",
- "score": 40,
- "status": "Breaking out",
- "change_percent": 482,
- "growth_ratio": 5.82,
- "recent_avg": 49494,
- "baseline_avg": 8498,
- "explanation": "Attention is 5.8\u00d7 its 30-day baseline.",
+ "score": 44,
+ "status": "Building",
+ "change_percent": 815,
+ "growth_ratio": 9.15,
+ "recent_avg": 75561,
+ "baseline_avg": 8261,
+ "explanation": "Attention is 9.2\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 40996,
- "latest": 98230,
+ "abs_change": 67300,
+ "latest": 83599,
  "components": {
-  "acceleration": 0.45,
+  "acceleration": 0.566,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.847,
-  "spike_quality": 0.742
+  "persistence": 0.52,
+  "momentum": 0.711,
+  "volume": 0.939,
+  "spike_quality": 0.777
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 49,494 views/day over the last 3 days (30-day baseline: 8,498)."
+  "Averaging 75,561 views/day over the last 3 days (30-day baseline: 8,261)."
  ],
  "history": [
-  {
-   "date": "2026-11-15",
-   "views": 9230
-  },
   {
    "date": "2026-11-16",
    "views": 7984
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-24",
    "views": 98230
+  },
+  {
+   "date": "2026-12-25",
+   "views": 83599
   }
  ],
  "wikipedia_title": "Elizabeth_Debicki",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

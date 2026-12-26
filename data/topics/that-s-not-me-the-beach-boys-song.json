@@ -1,198 +1,197 @@
 {
- "title": "Frances Fisher",
- "slug": "frances-fisher",
- "score": 24,
- "status": "Peaked / fading",
- "change_percent": 4738,
- "growth_ratio": 48.38,
- "recent_avg": 105802,
- "baseline_avg": 2187,
- "explanation": "Attention surged to 48\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "That's Not Me (The Beach Boys song)",
+ "slug": "that-s-not-me-the-beach-boys-song",
+ "score": 35,
+ "status": "Breaking out",
+ "change_percent": 71264,
+ "growth_ratio": 413.91,
+ "recent_avg": 41391,
+ "baseline_avg": 58,
+ "explanation": "Attention is 414\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 103615,
- "latest": 89600,
+ "abs_change": 41333,
+ "latest": 124102,
  "components": {
-  "acceleration": 0.992,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.371,
-  "volume": 1.0,
-  "spike_quality": 0.379
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.808,
+  "spike_quality": 0.501
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 105,802 views/day over the last 3 days (30-day baseline: 2,187)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 41,391 views/day over the last 3 days (30-day baseline: 58)."
  ],
  "history": [
   {
-   "date": "2026-11-15",
-   "views": 2607
-  },
-  {
    "date": "2026-11-16",
-   "views": 1978
+   "views": 23
   },
   {
    "date": "2026-11-17",
-   "views": 1818
+   "views": 20
   },
   {
    "date": "2026-11-18",
-   "views": 1742
+   "views": 14
   },
   {
    "date": "2026-11-19",
-   "views": 1633
+   "views": 12
   },
   {
    "date": "2026-11-20",
-   "views": 1570
+   "views": 13
   },
   {
    "date": "2026-11-21",
-   "views": 1958
+   "views": 9
   },
   {
    "date": "2026-11-22",
-   "views": 2089
+   "views": 18
   },
   {
    "date": "2026-11-23",
-   "views": 1921
+   "views": 16
   },
   {
    "date": "2026-11-24",
-   "views": 1648
+   "views": 16
   },
   {
    "date": "2026-11-25",
-   "views": 1433
+   "views": 20
   },
   {
    "date": "2026-11-26",
-   "views": 1718
+   "views": 18
   },
   {
    "date": "2026-11-27",
-   "views": 1638
+   "views": 20
   },
   {
    "date": "2026-11-28",
-   "views": 2118
+   "views": 10
   },
   {
    "date": "2026-11-29",
-   "views": 2394
+   "views": 379
   },
   {
    "date": "2026-11-30",
-   "views": 4503
+   "views": 197
   },
   {
    "date": "2026-12-01",
-   "views": 3253
+   "views": 106
   },
   {
    "date": "2026-12-02",
-   "views": 2777
+   "views": 95
   },
   {
    "date": "2026-12-03",
-   "views": 2119
+   "views": 70
   },
   {
    "date": "2026-12-04",
-   "views": 2306
+   "views": 65
   },
   {
    "date": "2026-12-05",
-   "views": 2431
+   "views": 51
   },
   {
    "date": "2026-12-06",
-   "views": 2902
+   "views": 68
   },
   {
    "date": "2026-12-07",
-   "views": 1828
+   "views": 50
   },
   {
    "date": "2026-12-08",
-   "views": 1677
+   "views": 38
   },
   {
    "date": "2026-12-09",
-   "views": 1477
+   "views": 51
   },
   {
    "date": "2026-12-10",
-   "views": 1394
+   "views": 60
   },
   {
    "date": "2026-12-11",
-   "views": 1602
+   "views": 36
   },
   {
    "date": "2026-12-12",
-   "views": 2738
+   "views": 38
   },
   {
    "date": "2026-12-13",
-   "views": 2608
+   "views": 26
   },
   {
    "date": "2026-12-14",
-   "views": 1919
+   "views": 39
   },
   {
    "date": "2026-12-15",
-   "views": 1731
+   "views": 30
   },
   {
    "date": "2026-12-16",
-   "views": 1826
+   "views": 41
   },
   {
    "date": "2026-12-17",
-   "views": 1970
+   "views": 39
   },
   {
    "date": "2026-12-18",
-   "views": 2190
+   "views": 20
   },
   {
    "date": "2026-12-19",
-   "views": 2177
+   "views": 38
   },
   {
    "date": "2026-12-20",
-   "views": 2444
+   "views": 36
   },
   {
    "date": "2026-12-21",
-   "views": 2771
+   "views": 29
   },
   {
    "date": "2026-12-22",
-   "views": 1949
+   "views": 23
   },
   {
    "date": "2026-12-23",
-   "views": 225857
+   "views": 35
   },
   {
    "date": "2026-12-24",
-   "views": 89600
+   "views": 35
+  },
+  {
+   "date": "2026-12-25",
+   "views": 124102
   }
  ],
- "wikipedia_title": "Frances_Fisher",
+ "wikipedia_title": "That's_Not_Me_(The_Beach_Boys_song)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

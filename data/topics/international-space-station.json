@@ -1,37 +1,34 @@
 {
  "title": "International Space Station",
  "slug": "international-space-station",
- "score": 33,
- "status": "Breaking out",
- "change_percent": 1355,
- "growth_ratio": 14.56,
- "recent_avg": 33557,
- "baseline_avg": 2306,
- "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+ "score": 23,
+ "status": "Peaked / fading",
+ "change_percent": 1945,
+ "growth_ratio": 20.45,
+ "recent_avg": 47123,
+ "baseline_avg": 2304,
+ "explanation": "Attention surged to 20\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 31251,
- "latest": 96676,
+ "abs_change": 44819,
+ "latest": 42686,
  "components": {
-  "acceleration": 0.685,
+  "acceleration": 0.771,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 1.0,
-  "volume": 0.763,
-  "spike_quality": 0.556
+  "persistence": 0.32,
+  "momentum": 0.465,
+  "volume": 0.837,
+  "spike_quality": 0.423
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,557 views/day over the last 3 days (30-day baseline: 2,306)."
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 47,123 views/day over the last 3 days (30-day baseline: 2,304)."
  ],
  "history": [
-  {
-   "date": "2026-11-15",
-   "views": 2497
-  },
   {
    "date": "2026-11-16",
    "views": 3110
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-24",
    "views": 96676
+  },
+  {
+   "date": "2026-12-25",
+   "views": 42686
   }
  ],
  "wikipedia_title": "International_Space_Station",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

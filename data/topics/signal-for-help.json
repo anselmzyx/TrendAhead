@@ -1,198 +1,198 @@
 {
- "title": "Scott Eastwood",
- "slug": "scott-eastwood",
- "score": 23,
- "status": "Peaked / fading",
- "change_percent": 5250,
- "growth_ratio": 53.51,
- "recent_avg": 161193,
- "baseline_avg": 3013,
- "explanation": "Attention surged to 54\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Signal for Help",
+ "slug": "signal-for-help",
+ "score": 66,
+ "status": "Breaking out",
+ "change_percent": 43596,
+ "growth_ratio": 438.6,
+ "recent_avg": 58553,
+ "baseline_avg": 134,
+ "explanation": "Attention is 439\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 158180,
- "latest": 129984,
+ "abs_change": 58419,
+ "latest": 90023,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.356,
-  "volume": 1.0,
-  "spike_quality": 0.355
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.884,
+  "spike_quality": 0.785
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 161,193 views/day over the last 3 days (30-day baseline: 3,013)."
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 58,553 views/day over the last 3 days (30-day baseline: 134)."
  ],
  "history": [
   {
-   "date": "2026-11-15",
-   "views": 4362
-  },
-  {
    "date": "2026-11-16",
-   "views": 3226
+   "views": 107
   },
   {
    "date": "2026-11-17",
-   "views": 3268
+   "views": 100
   },
   {
    "date": "2026-11-18",
-   "views": 3438
+   "views": 109
   },
   {
    "date": "2026-11-19",
-   "views": 3017
+   "views": 92
   },
   {
    "date": "2026-11-20",
-   "views": 2940
+   "views": 93
   },
   {
    "date": "2026-11-21",
-   "views": 3614
+   "views": 104
   },
   {
    "date": "2026-11-22",
-   "views": 4019
+   "views": 112
   },
   {
    "date": "2026-11-23",
-   "views": 3530
+   "views": 143
   },
   {
    "date": "2026-11-24",
-   "views": 2877
+   "views": 120
   },
   {
    "date": "2026-11-25",
-   "views": 2493
+   "views": 221
   },
   {
    "date": "2026-11-26",
-   "views": 2612
+   "views": 134
   },
   {
    "date": "2026-11-27",
-   "views": 2973
+   "views": 140
   },
   {
    "date": "2026-11-28",
-   "views": 4516
+   "views": 129
   },
   {
    "date": "2026-11-29",
-   "views": 4203
+   "views": 104
   },
   {
    "date": "2026-11-30",
-   "views": 6444
+   "views": 130
   },
   {
    "date": "2026-12-01",
-   "views": 5251
+   "views": 113
   },
   {
    "date": "2026-12-02",
-   "views": 3733
+   "views": 81
   },
   {
    "date": "2026-12-03",
-   "views": 2620
+   "views": 86
   },
   {
    "date": "2026-12-04",
-   "views": 2669
+   "views": 84
   },
   {
    "date": "2026-12-05",
-   "views": 2914
+   "views": 125
   },
   {
    "date": "2026-12-06",
-   "views": 3089
+   "views": 85
   },
   {
    "date": "2026-12-07",
-   "views": 2675
+   "views": 507
   },
   {
    "date": "2026-12-08",
-   "views": 2231
+   "views": 222
   },
   {
    "date": "2026-12-09",
-   "views": 1971
+   "views": 123
   },
   {
    "date": "2026-12-10",
-   "views": 2074
+   "views": 105
   },
   {
    "date": "2026-12-11",
-   "views": 1976
+   "views": 123
   },
   {
    "date": "2026-12-12",
-   "views": 2555
+   "views": 96
   },
   {
    "date": "2026-12-13",
-   "views": 3117
+   "views": 103
   },
   {
    "date": "2026-12-14",
-   "views": 2336
+   "views": 98
   },
   {
    "date": "2026-12-15",
-   "views": 2052
+   "views": 99
   },
   {
    "date": "2026-12-16",
-   "views": 2222
+   "views": 97
   },
   {
    "date": "2026-12-17",
-   "views": 2124
+   "views": 110
   },
   {
    "date": "2026-12-18",
-   "views": 2214
+   "views": 99
   },
   {
    "date": "2026-12-19",
-   "views": 2772
+   "views": 127
   },
   {
    "date": "2026-12-20",
-   "views": 2744
+   "views": 130
   },
   {
    "date": "2026-12-21",
-   "views": 3371
+   "views": 142
   },
   {
    "date": "2026-12-22",
-   "views": 2683
+   "views": 129
   },
   {
    "date": "2026-12-23",
-   "views": 350912
+   "views": 746
   },
   {
    "date": "2026-12-24",
-   "views": 129984
+   "views": 84891
+  },
+  {
+   "date": "2026-12-25",
+   "views": 90023
   }
  ],
- "wikipedia_title": "Scott_Eastwood",
+ "wikipedia_title": "Signal_for_Help",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "C\u00e9dric Doumb\u00e9",
- "slug": "cedric-doumbe",
- "score": 67,
+ "title": "Jake Paul",
+ "slug": "jake-paul",
+ "score": 55,
  "status": "Breaking out",
- "change_percent": 2930,
- "growth_ratio": 30.29,
- "recent_avg": 49443,
- "baseline_avg": 1632,
- "explanation": "Attention is 30\u00d7 its 30-day baseline.",
+ "change_percent": 1626,
+ "growth_ratio": 17.26,
+ "recent_avg": 70333,
+ "baseline_avg": 4076,
+ "explanation": "Attention is 17\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 47811,
- "latest": 111704,
+ "abs_change": 66257,
+ "latest": 152434,
  "components": {
-  "acceleration": 0.872,
+  "acceleration": 0.728,
   "anomaly": 1.0,
-  "persistence": 1.0,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.847,
-  "spike_quality": 0.689
+  "volume": 0.924,
+  "spike_quality": 0.698
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Interest has stayed elevated for more than one day.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 49,443 views/day over the last 3 days (30-day baseline: 1,632)."
+  "Averaging 70,333 views/day over the last 3 days (30-day baseline: 4,076)."
  ],
  "history": [
   {
-   "date": "2026-11-15",
-   "views": 2100
-  },
-  {
    "date": "2026-11-16",
-   "views": 1627
+   "views": 2450
   },
   {
    "date": "2026-11-17",
-   "views": 1100
+   "views": 2419
   },
   {
    "date": "2026-11-18",
-   "views": 1188
+   "views": 3021
   },
   {
    "date": "2026-11-19",
-   "views": 1276
+   "views": 2600
   },
   {
    "date": "2026-11-20",
-   "views": 890
+   "views": 2190
   },
   {
    "date": "2026-11-21",
-   "views": 792
+   "views": 2218
   },
   {
    "date": "2026-11-22",
-   "views": 745
+   "views": 2303
   },
   {
    "date": "2026-11-23",
-   "views": 711
+   "views": 2554
   },
   {
    "date": "2026-11-24",
-   "views": 693
+   "views": 2435
   },
   {
    "date": "2026-11-25",
-   "views": 651
+   "views": 2364
   },
   {
    "date": "2026-11-26",
-   "views": 627
+   "views": 3094
   },
   {
    "date": "2026-11-27",
-   "views": 652
+   "views": 2317
   },
   {
    "date": "2026-11-28",
-   "views": 576
+   "views": 2855
   },
   {
    "date": "2026-11-29",
-   "views": 590
+   "views": 2673
   },
   {
    "date": "2026-11-30",
-   "views": 561
+   "views": 2419
   },
   {
    "date": "2026-12-01",
-   "views": 501
+   "views": 2345
   },
   {
    "date": "2026-12-02",
-   "views": 461
+   "views": 2353
   },
   {
    "date": "2026-12-03",
-   "views": 1029
+   "views": 2487
   },
   {
    "date": "2026-12-04",
-   "views": 1288
+   "views": 2554
   },
   {
    "date": "2026-12-05",
-   "views": 1596
+   "views": 2671
   },
   {
    "date": "2026-12-06",
-   "views": 1197
+   "views": 2673
   },
   {
    "date": "2026-12-07",
-   "views": 770
+   "views": 2577
   },
   {
    "date": "2026-12-08",
-   "views": 1495
+   "views": 3307
   },
   {
    "date": "2026-12-09",
-   "views": 2024
+   "views": 5124
   },
   {
    "date": "2026-12-10",
-   "views": 1485
+   "views": 5037
   },
   {
    "date": "2026-12-11",
-   "views": 1492
+   "views": 6580
   },
   {
    "date": "2026-12-12",
-   "views": 2707
+   "views": 18159
   },
   {
    "date": "2026-12-13",
-   "views": 1586
+   "views": 5882
   },
   {
    "date": "2026-12-14",
-   "views": 1624
+   "views": 5090
   },
   {
    "date": "2026-12-15",
-   "views": 1945
+   "views": 4283
   },
   {
    "date": "2026-12-16",
-   "views": 2920
+   "views": 4183
   },
   {
    "date": "2026-12-17",
-   "views": 2041
+   "views": 3452
   },
   {
    "date": "2026-12-18",
-   "views": 2028
+   "views": 3130
   },
   {
    "date": "2026-12-19",
-   "views": 4253
+   "views": 3938
   },
   {
    "date": "2026-12-20",
-   "views": 4662
+   "views": 4859
   },
   {
    "date": "2026-12-21",
-   "views": 6065
+   "views": 5342
   },
   {
    "date": "2026-12-22",
-   "views": 11033
+   "views": 5538
   },
   {
    "date": "2026-12-23",
-   "views": 25593
+   "views": 10843
   },
   {
    "date": "2026-12-24",
-   "views": 111704
+   "views": 47721
+  },
+  {
+   "date": "2026-12-25",
+   "views": 152434
   }
  ],
- "wikipedia_title": "C\u00e9dric_Doumb\u00e9",
+ "wikipedia_title": "Jake_Paul",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

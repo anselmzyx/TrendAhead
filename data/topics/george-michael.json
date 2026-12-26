@@ -1,198 +1,198 @@
 {
- "title": "Love Actually",
- "slug": "love-actually",
- "score": 47,
+ "title": "George Michael",
+ "slug": "george-michael",
+ "score": 48,
  "status": "Building",
- "change_percent": 179,
- "growth_ratio": 2.79,
- "recent_avg": 40996,
- "baseline_avg": 14697,
- "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
+ "change_percent": 258,
+ "growth_ratio": 3.58,
+ "recent_avg": 82860,
+ "baseline_avg": 23153,
+ "explanation": "Attention is 3.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 26299,
- "latest": 64022,
+ "abs_change": 59707,
+ "latest": 160512,
  "components": {
-  "acceleration": 0.262,
-  "anomaly": 0.42,
-  "persistence": 0.92,
+  "acceleration": 0.326,
+  "anomaly": 0.499,
+  "persistence": 0.8,
   "momentum": 1.0,
-  "volume": 0.806,
-  "spike_quality": 0.91
+  "volume": 0.959,
+  "spike_quality": 0.834
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 40,996 views/day over the last 3 days (30-day baseline: 14,697)."
+  "Averaging 82,860 views/day over the last 3 days (30-day baseline: 23,153)."
  ],
  "history": [
   {
-   "date": "2026-11-15",
-   "views": 5106
-  },
-  {
    "date": "2026-11-16",
-   "views": 4176
+   "views": 11566
   },
   {
    "date": "2026-11-17",
-   "views": 4718
+   "views": 10068
   },
   {
    "date": "2026-11-18",
-   "views": 5643
+   "views": 9927
   },
   {
    "date": "2026-11-19",
-   "views": 4716
+   "views": 9333
   },
   {
    "date": "2026-11-20",
-   "views": 4224
+   "views": 9444
   },
   {
    "date": "2026-11-21",
-   "views": 5543
+   "views": 11319
   },
   {
    "date": "2026-11-22",
-   "views": 6331
+   "views": 12159
   },
   {
    "date": "2026-11-23",
-   "views": 5809
+   "views": 9653
   },
   {
    "date": "2026-11-24",
-   "views": 4992
+   "views": 10155
   },
   {
    "date": "2026-11-25",
-   "views": 5155
+   "views": 10403
   },
   {
    "date": "2026-11-26",
-   "views": 6621
+   "views": 10869
   },
   {
    "date": "2026-11-27",
-   "views": 8284
+   "views": 12518
   },
   {
    "date": "2026-11-28",
-   "views": 15601
+   "views": 13018
   },
   {
    "date": "2026-11-29",
-   "views": 13646
+   "views": 13206
   },
   {
    "date": "2026-11-30",
-   "views": 9215
+   "views": 14164
   },
   {
    "date": "2026-12-01",
-   "views": 8325
+   "views": 14221
   },
   {
    "date": "2026-12-02",
-   "views": 8570
+   "views": 19064
   },
   {
    "date": "2026-12-03",
-   "views": 12523
+   "views": 16977
   },
   {
    "date": "2026-12-04",
-   "views": 14198
+   "views": 21307
   },
   {
    "date": "2026-12-05",
-   "views": 15100
+   "views": 20920
   },
   {
    "date": "2026-12-06",
-   "views": 17310
+   "views": 20389
   },
   {
    "date": "2026-12-07",
-   "views": 14329
+   "views": 16702
   },
   {
    "date": "2026-12-08",
-   "views": 22093
+   "views": 16101
   },
   {
    "date": "2026-12-09",
-   "views": 14815
+   "views": 29645
   },
   {
    "date": "2026-12-10",
-   "views": 14925
+   "views": 24501
   },
   {
    "date": "2026-12-11",
-   "views": 14437
+   "views": 23168
   },
   {
    "date": "2026-12-12",
-   "views": 20863
+   "views": 65434
   },
   {
    "date": "2026-12-13",
-   "views": 27440
+   "views": 44977
   },
   {
    "date": "2026-12-14",
-   "views": 17452
+   "views": 26042
   },
   {
    "date": "2026-12-15",
-   "views": 14888
+   "views": 23260
   },
   {
    "date": "2026-12-16",
-   "views": 14264
+   "views": 22565
   },
   {
    "date": "2026-12-17",
-   "views": 21462
+   "views": 27911
   },
   {
    "date": "2026-12-18",
-   "views": 19305
+   "views": 40780
   },
   {
    "date": "2026-12-19",
-   "views": 23282
+   "views": 33134
   },
   {
    "date": "2026-12-20",
-   "views": 26214
+   "views": 29340
   },
   {
    "date": "2026-12-21",
-   "views": 23472
+   "views": 27638
   },
   {
    "date": "2026-12-22",
-   "views": 26194
+   "views": 36538
   },
   {
    "date": "2026-12-23",
-   "views": 32771
+   "views": 37028
   },
   {
    "date": "2026-12-24",
-   "views": 64022
+   "views": 51040
+  },
+  {
+   "date": "2026-12-25",
+   "views": 160512
   }
  ],
- "wikipedia_title": "Love_Actually",
+ "wikipedia_title": "George_Michael",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

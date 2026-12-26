@@ -1,38 +1,34 @@
 {
  "title": "It's a Wonderful Life",
  "slug": "it-s-a-wonderful-life",
- "score": 46,
+ "score": 61,
  "status": "Building",
- "change_percent": 294,
- "growth_ratio": 3.94,
- "recent_avg": 41545,
- "baseline_avg": 10554,
- "explanation": "Attention is 3.9\u00d7 its 30-day baseline.",
+ "change_percent": 585,
+ "growth_ratio": 6.85,
+ "recent_avg": 79109,
+ "baseline_avg": 11555,
+ "explanation": "Attention is 6.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 30991,
- "latest": 59505,
+ "abs_change": 67554,
+ "latest": 146777,
  "components": {
-  "acceleration": 0.35,
-  "anomaly": 0.509,
+  "acceleration": 0.492,
+  "anomaly": 0.927,
   "persistence": 0.84,
-  "momentum": 0.867,
-  "volume": 0.809,
-  "spike_quality": 0.922
+  "momentum": 0.933,
+  "volume": 0.949,
+  "spike_quality": 0.836
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 41,545 views/day over the last 3 days (30-day baseline: 10,554)."
+  "Averaging 79,109 views/day over the last 3 days (30-day baseline: 11,555)."
  ],
  "history": [
-  {
-   "date": "2026-11-15",
-   "views": 4098
-  },
   {
    "date": "2026-11-16",
    "views": 3920
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-24",
    "views": 59505
+  },
+  {
+   "date": "2026-12-25",
+   "views": 146777
   }
  ],
  "wikipedia_title": "It's_a_Wonderful_Life",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

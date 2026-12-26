@@ -1,198 +1,198 @@
 {
- "title": "Jumanji: Open World",
- "slug": "jumanji-open-world",
- "score": 58,
- "status": "Building",
- "change_percent": 329,
- "growth_ratio": 4.29,
- "recent_avg": 43668,
- "baseline_avg": 10179,
- "explanation": "Attention is 4.3\u00d7 its 30-day baseline.",
+ "title": "Macaulay Culkin",
+ "slug": "macaulay-culkin",
+ "score": 39,
+ "status": "Breaking out",
+ "change_percent": 182,
+ "growth_ratio": 2.82,
+ "recent_avg": 96449,
+ "baseline_avg": 34146,
+ "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 33489,
- "latest": 55064,
+ "abs_change": 62303,
+ "latest": 145412,
  "components": {
-  "acceleration": 0.372,
-  "anomaly": 0.702,
-  "persistence": 0.92,
+  "acceleration": 0.265,
+  "anomaly": 0.682,
+  "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.82,
-  "spike_quality": 0.932
+  "volume": 0.992,
+  "spike_quality": 0.897
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 43,668 views/day over the last 3 days (30-day baseline: 10,179)."
+  "Averaging 96,449 views/day over the last 3 days (30-day baseline: 34,146)."
  ],
  "history": [
   {
-   "date": "2026-11-15",
-   "views": 7209
-  },
-  {
    "date": "2026-11-16",
-   "views": 6544
+   "views": 11640
   },
   {
    "date": "2026-11-17",
-   "views": 4537
+   "views": 14809
   },
   {
    "date": "2026-11-18",
-   "views": 4277
+   "views": 18313
   },
   {
    "date": "2026-11-19",
-   "views": 3943
+   "views": 16839
   },
   {
    "date": "2026-11-20",
-   "views": 4054
+   "views": 21438
   },
   {
    "date": "2026-11-21",
-   "views": 5340
+   "views": 35844
   },
   {
    "date": "2026-11-22",
-   "views": 5832
+   "views": 32629
   },
   {
    "date": "2026-11-23",
-   "views": 4915
+   "views": 25940
   },
   {
    "date": "2026-11-24",
-   "views": 4866
+   "views": 22211
   },
   {
    "date": "2026-11-25",
-   "views": 5930
+   "views": 25360
   },
   {
    "date": "2026-11-26",
-   "views": 8290
+   "views": 27011
   },
   {
    "date": "2026-11-27",
-   "views": 6747
+   "views": 31265
   },
   {
    "date": "2026-11-28",
-   "views": 8859
+   "views": 31172
   },
   {
    "date": "2026-11-29",
-   "views": 9275
+   "views": 36021
   },
   {
    "date": "2026-11-30",
-   "views": 7805
+   "views": 23943
   },
   {
    "date": "2026-12-01",
-   "views": 6845
+   "views": 22448
   },
   {
    "date": "2026-12-02",
-   "views": 6649
+   "views": 25986
   },
   {
    "date": "2026-12-03",
-   "views": 6636
+   "views": 25813
   },
   {
    "date": "2026-12-04",
-   "views": 7003
+   "views": 33824
   },
   {
    "date": "2026-12-05",
-   "views": 7784
+   "views": 54590
   },
   {
    "date": "2026-12-06",
-   "views": 8090
+   "views": 56942
   },
   {
    "date": "2026-12-07",
-   "views": 8415
+   "views": 44382
   },
   {
    "date": "2026-12-08",
-   "views": 7490
+   "views": 36964
   },
   {
    "date": "2026-12-09",
-   "views": 8064
+   "views": 30027
   },
   {
    "date": "2026-12-10",
-   "views": 8352
+   "views": 33482
   },
   {
    "date": "2026-12-11",
-   "views": 10102
+   "views": 29937
   },
   {
    "date": "2026-12-12",
-   "views": 11159
+   "views": 39502
   },
   {
    "date": "2026-12-13",
-   "views": 12989
+   "views": 49166
   },
   {
    "date": "2026-12-14",
-   "views": 10431
+   "views": 38746
   },
   {
    "date": "2026-12-15",
-   "views": 11980
+   "views": 28669
   },
   {
    "date": "2026-12-16",
-   "views": 11904
+   "views": 26595
   },
   {
    "date": "2026-12-17",
-   "views": 17498
+   "views": 29624
   },
   {
    "date": "2026-12-18",
-   "views": 19524
+   "views": 30071
   },
   {
    "date": "2026-12-19",
-   "views": 18420
+   "views": 40178
   },
   {
    "date": "2026-12-20",
-   "views": 22084
+   "views": 48661
   },
   {
    "date": "2026-12-21",
-   "views": 21434
+   "views": 40205
   },
   {
    "date": "2026-12-22",
-   "views": 32736
+   "views": 35653
   },
   {
    "date": "2026-12-23",
-   "views": 43203
+   "views": 48409
   },
   {
    "date": "2026-12-24",
-   "views": 55064
+   "views": 95526
+  },
+  {
+   "date": "2026-12-25",
+   "views": 145412
   }
  ],
- "wikipedia_title": "Jumanji:_Open_World",
+ "wikipedia_title": "Macaulay_Culkin",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

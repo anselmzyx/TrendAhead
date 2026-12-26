@@ -1,38 +1,34 @@
 {
  "title": "Catherine O'Hara",
  "slug": "catherine-o-hara",
- "score": 37,
+ "score": 54,
  "status": "Building",
- "change_percent": 160,
- "growth_ratio": 2.6,
- "recent_avg": 44229,
- "baseline_avg": 16985,
- "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
+ "change_percent": 308,
+ "growth_ratio": 4.08,
+ "recent_avg": 69861,
+ "baseline_avg": 17141,
+ "explanation": "Attention is 4.1\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 27244,
- "latest": 73124,
+ "abs_change": 52720,
+ "latest": 98557,
  "components": {
-  "acceleration": 0.245,
-  "anomaly": 0.573,
+  "acceleration": 0.359,
+  "anomaly": 1.0,
   "persistence": 0.6,
-  "momentum": 0.933,
-  "volume": 0.823,
-  "spike_quality": 0.889
+  "momentum": 1.0,
+  "volume": 0.922,
+  "spike_quality": 0.893
  },
  "why": [
-  "Recent attention is close to this topic's usual level.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 44,229 views/day over the last 3 days (30-day baseline: 16,985)."
+  "Averaging 69,861 views/day over the last 3 days (30-day baseline: 17,141)."
  ],
  "history": [
-  {
-   "date": "2026-11-15",
-   "views": 12335
-  },
   {
    "date": "2026-11-16",
    "views": 9243
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-24",
    "views": 73124
+  },
+  {
+   "date": "2026-12-25",
+   "views": 98557
   }
  ],
  "wikipedia_title": "Catherine_O'Hara",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }

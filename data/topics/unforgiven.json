@@ -1,37 +1,34 @@
 {
  "title": "Unforgiven",
  "slug": "unforgiven",
- "score": 30,
+ "score": 23,
  "status": "Peaked / fading",
- "change_percent": 3731,
- "growth_ratio": 38.31,
- "recent_avg": 55708,
- "baseline_avg": 1454,
- "explanation": "Attention surged to 38\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 4345,
+ "growth_ratio": 44.44,
+ "recent_avg": 64496,
+ "baseline_avg": 1451,
+ "explanation": "Attention surged to 44\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 54254,
- "latest": 57052,
+ "abs_change": 63045,
+ "latest": 27599,
  "components": {
-  "acceleration": 0.932,
+  "acceleration": 0.97,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.448,
-  "volume": 0.873,
-  "spike_quality": 0.481
+  "persistence": 0.64,
+  "momentum": 0.219,
+  "volume": 0.905,
+  "spike_quality": 0.394
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 55,708 views/day over the last 3 days (30-day baseline: 1,454)."
+  "Averaging 64,496 views/day over the last 3 days (30-day baseline: 1,451)."
  ],
  "history": [
-  {
-   "date": "2026-11-15",
-   "views": 1585
-  },
   {
    "date": "2026-11-16",
    "views": 1340
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-24",
    "views": 57052
+  },
+  {
+   "date": "2026-12-25",
+   "views": 27599
   }
  ],
  "wikipedia_title": "Unforgiven",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-24",
- "generated_at_utc": "2026-12-25T12:33:34+00:00"
+ "data_through": "2026-12-25",
+ "generated_at_utc": "2026-12-26T11:53:43+00:00"
 }
