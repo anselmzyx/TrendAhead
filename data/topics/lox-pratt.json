@@ -1,197 +1,198 @@
 {
- "title": "Elizabeth Debicki",
- "slug": "elizabeth-debicki",
- "score": 44,
- "status": "Building",
- "change_percent": 815,
- "growth_ratio": 9.15,
- "recent_avg": 75561,
- "baseline_avg": 8261,
- "explanation": "Attention is 9.2\u00d7 its 30-day baseline.",
+ "title": "Lox Pratt",
+ "slug": "lox-pratt",
+ "score": 69,
+ "status": "Breaking out",
+ "change_percent": 1430,
+ "growth_ratio": 15.3,
+ "recent_avg": 52844,
+ "baseline_avg": 3453,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 67300,
- "latest": 83599,
+ "abs_change": 49391,
+ "latest": 92744,
  "components": {
-  "acceleration": 0.566,
+  "acceleration": 0.697,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.711,
-  "volume": 0.939,
-  "spike_quality": 0.777
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.861,
+  "spike_quality": 0.783
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 75,561 views/day over the last 3 days (30-day baseline: 8,261)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 52,844 views/day over the last 3 days (30-day baseline: 3,453)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 7984
-  },
-  {
    "date": "2026-11-17",
-   "views": 15964
+   "views": 2423
   },
   {
    "date": "2026-11-18",
-   "views": 15167
+   "views": 2171
   },
   {
    "date": "2026-11-19",
-   "views": 12317
+   "views": 1603
   },
   {
    "date": "2026-11-20",
-   "views": 11865
+   "views": 1326
   },
   {
    "date": "2026-11-21",
-   "views": 7824
+   "views": 1259
   },
   {
    "date": "2026-11-22",
-   "views": 12486
+   "views": 1434
   },
   {
    "date": "2026-11-23",
-   "views": 8323
+   "views": 1289
   },
   {
    "date": "2026-11-24",
-   "views": 9431
+   "views": 1273
   },
   {
    "date": "2026-11-25",
-   "views": 12128
+   "views": 1244
   },
   {
    "date": "2026-11-26",
-   "views": 17081
+   "views": 1080
   },
   {
    "date": "2026-11-27",
-   "views": 14543
+   "views": 1207
   },
   {
    "date": "2026-11-28",
-   "views": 15736
+   "views": 1428
   },
   {
    "date": "2026-11-29",
-   "views": 13853
+   "views": 1565
   },
   {
    "date": "2026-11-30",
-   "views": 11659
+   "views": 1482
   },
   {
    "date": "2026-12-01",
-   "views": 10044
+   "views": 1480
   },
   {
    "date": "2026-12-02",
-   "views": 8176
+   "views": 1611
   },
   {
    "date": "2026-12-03",
-   "views": 7775
+   "views": 2269
   },
   {
    "date": "2026-12-04",
-   "views": 7947
+   "views": 2848
   },
   {
    "date": "2026-12-05",
-   "views": 12243
+   "views": 2123
   },
   {
    "date": "2026-12-06",
-   "views": 10807
+   "views": 2126
   },
   {
    "date": "2026-12-07",
-   "views": 8816
+   "views": 3800
   },
   {
    "date": "2026-12-08",
-   "views": 6601
+   "views": 5911
   },
   {
    "date": "2026-12-09",
-   "views": 5851
+   "views": 5544
   },
   {
    "date": "2026-12-10",
-   "views": 5414
+   "views": 5169
   },
   {
    "date": "2026-12-11",
-   "views": 5086
+   "views": 3466
   },
   {
    "date": "2026-12-12",
-   "views": 5610
+   "views": 3040
   },
   {
    "date": "2026-12-13",
-   "views": 5698
+   "views": 2969
   },
   {
    "date": "2026-12-14",
-   "views": 5197
+   "views": 3054
   },
   {
    "date": "2026-12-15",
-   "views": 6151
+   "views": 3218
   },
   {
    "date": "2026-12-16",
-   "views": 4753
+   "views": 3977
   },
   {
    "date": "2026-12-17",
-   "views": 4162
+   "views": 8899
   },
   {
    "date": "2026-12-18",
-   "views": 4381
+   "views": 6496
   },
   {
    "date": "2026-12-19",
-   "views": 4684
+   "views": 4765
   },
   {
    "date": "2026-12-20",
-   "views": 4814
+   "views": 4361
   },
   {
    "date": "2026-12-21",
-   "views": 5476
+   "views": 4188
   },
   {
    "date": "2026-12-22",
-   "views": 5396
+   "views": 6255
   },
   {
    "date": "2026-12-23",
-   "views": 44855
+   "views": 6742
   },
   {
    "date": "2026-12-24",
-   "views": 98230
+   "views": 8005
   },
   {
    "date": "2026-12-25",
-   "views": 83599
+   "views": 57784
+  },
+  {
+   "date": "2026-12-26",
+   "views": 92744
   }
  ],
- "wikipedia_title": "Elizabeth_Debicki",
+ "wikipedia_title": "Lox_Pratt",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

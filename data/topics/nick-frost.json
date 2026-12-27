@@ -1,197 +1,198 @@
 {
- "title": "XXX: Return of Xander Cage",
- "slug": "xxx-return-of-xander-cage",
- "score": 29,
- "status": "Elevated",
- "change_percent": 517,
- "growth_ratio": 6.17,
- "recent_avg": 167318,
- "baseline_avg": 27116,
- "explanation": "Attention is 6.2\u00d7 its 30-day baseline.",
+ "title": "Nick Frost",
+ "slug": "nick-frost",
+ "score": 68,
+ "status": "Breaking out",
+ "change_percent": 1805,
+ "growth_ratio": 19.05,
+ "recent_avg": 65156,
+ "baseline_avg": 3420,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 140202,
- "latest": 121266,
+ "abs_change": 61736,
+ "latest": 112525,
  "components": {
-  "acceleration": 0.465,
-  "anomaly": 0.444,
-  "persistence": 0.64,
-  "momentum": 0.449,
-  "volume": 1.0,
-  "spike_quality": 0.741
+  "acceleration": 0.753,
+  "anomaly": 1.0,
+  "persistence": 0.84,
+  "momentum": 1.0,
+  "volume": 0.907,
+  "spike_quality": 0.786
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 167,318 views/day over the last 3 days (30-day baseline: 27,116)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 65,156 views/day over the last 3 days (30-day baseline: 3,420)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 7028
-  },
-  {
    "date": "2026-11-17",
-   "views": 6286
+   "views": 2332
   },
   {
    "date": "2026-11-18",
-   "views": 6981
+   "views": 1873
   },
   {
    "date": "2026-11-19",
-   "views": 40344
+   "views": 1709
   },
   {
    "date": "2026-11-20",
-   "views": 54947
+   "views": 1558
   },
   {
    "date": "2026-11-21",
-   "views": 62709
+   "views": 1891
   },
   {
    "date": "2026-11-22",
-   "views": 91679
+   "views": 1965
   },
   {
    "date": "2026-11-23",
-   "views": 76359
+   "views": 1579
   },
   {
    "date": "2026-11-24",
-   "views": 101704
+   "views": 1452
   },
   {
    "date": "2026-11-25",
-   "views": 50873
+   "views": 1664
   },
   {
    "date": "2026-11-26",
-   "views": 51421
+   "views": 1696
   },
   {
    "date": "2026-11-27",
-   "views": 38109
+   "views": 2802
   },
   {
    "date": "2026-11-28",
-   "views": 52795
+   "views": 2422
   },
   {
    "date": "2026-11-29",
-   "views": 47787
+   "views": 2336
   },
   {
    "date": "2026-11-30",
-   "views": 43204
+   "views": 2304
   },
   {
    "date": "2026-12-01",
-   "views": 31061
+   "views": 2193
   },
   {
    "date": "2026-12-02",
-   "views": 6928
+   "views": 1806
   },
   {
    "date": "2026-12-03",
-   "views": 7034
+   "views": 1732
   },
   {
    "date": "2026-12-04",
-   "views": 6740
+   "views": 2113
   },
   {
    "date": "2026-12-05",
-   "views": 6462
+   "views": 2157
   },
   {
    "date": "2026-12-06",
-   "views": 6363
+   "views": 2228
   },
   {
    "date": "2026-12-07",
-   "views": 7017
+   "views": 4836
   },
   {
    "date": "2026-12-08",
-   "views": 6762
+   "views": 3600
   },
   {
    "date": "2026-12-09",
-   "views": 6687
+   "views": 3607
   },
   {
    "date": "2026-12-10",
-   "views": 7131
+   "views": 3787
   },
   {
    "date": "2026-12-11",
-   "views": 6546
+   "views": 3062
   },
   {
    "date": "2026-12-12",
-   "views": 7145
+   "views": 4702
   },
   {
    "date": "2026-12-13",
-   "views": 6860
+   "views": 4087
   },
   {
    "date": "2026-12-14",
-   "views": 6872
+   "views": 7027
   },
   {
    "date": "2026-12-15",
-   "views": 7089
+   "views": 3210
   },
   {
    "date": "2026-12-16",
-   "views": 8951
+   "views": 2990
   },
   {
    "date": "2026-12-17",
-   "views": 13316
+   "views": 3570
   },
   {
    "date": "2026-12-18",
-   "views": 13937
+   "views": 2968
   },
   {
    "date": "2026-12-19",
-   "views": 12077
+   "views": 3173
   },
   {
    "date": "2026-12-20",
-   "views": 11961
+   "views": 3191
   },
   {
    "date": "2026-12-21",
-   "views": 26201
+   "views": 8715
   },
   {
    "date": "2026-12-22",
-   "views": 138081
+   "views": 7566
   },
   {
    "date": "2026-12-23",
-   "views": 190545
+   "views": 5592
   },
   {
    "date": "2026-12-24",
-   "views": 190144
+   "views": 8282
   },
   {
    "date": "2026-12-25",
-   "views": 121266
+   "views": 74662
+  },
+  {
+   "date": "2026-12-26",
+   "views": 112525
   }
  ],
- "wikipedia_title": "XXX:_Return_of_Xander_Cage",
+ "wikipedia_title": "Nick_Frost",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

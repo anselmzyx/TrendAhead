@@ -1,197 +1,198 @@
 {
- "title": "That's Not Me (The Beach Boys song)",
- "slug": "that-s-not-me-the-beach-boys-song",
- "score": 35,
+ "title": "Janet McTeer",
+ "slug": "janet-mcteer",
+ "score": 52,
  "status": "Breaking out",
- "change_percent": 71264,
- "growth_ratio": 413.91,
- "recent_avg": 41391,
- "baseline_avg": 58,
- "explanation": "Attention is 414\u00d7 its 30-day baseline.",
+ "change_percent": 1199,
+ "growth_ratio": 12.99,
+ "recent_avg": 67569,
+ "baseline_avg": 5201,
+ "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 41333,
- "latest": 124102,
+ "abs_change": 62368,
+ "latest": 114112,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.655,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.808,
-  "spike_quality": 0.501
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.915,
+  "spike_quality": 0.793
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 41,391 views/day over the last 3 days (30-day baseline: 58)."
+  "Averaging 67,569 views/day over the last 3 days (30-day baseline: 5,201)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 23
-  },
-  {
    "date": "2026-11-17",
-   "views": 20
+   "views": 5751
   },
   {
    "date": "2026-11-18",
-   "views": 14
+   "views": 4682
   },
   {
    "date": "2026-11-19",
-   "views": 12
+   "views": 4634
   },
   {
    "date": "2026-11-20",
-   "views": 13
+   "views": 6162
   },
   {
    "date": "2026-11-21",
-   "views": 9
+   "views": 7044
   },
   {
    "date": "2026-11-22",
-   "views": 18
+   "views": 6575
   },
   {
    "date": "2026-11-23",
-   "views": 16
+   "views": 5426
   },
   {
    "date": "2026-11-24",
-   "views": 16
+   "views": 4634
   },
   {
    "date": "2026-11-25",
-   "views": 20
+   "views": 4250
   },
   {
    "date": "2026-11-26",
-   "views": 18
+   "views": 3758
   },
   {
    "date": "2026-11-27",
-   "views": 20
+   "views": 3711
   },
   {
    "date": "2026-11-28",
-   "views": 10
+   "views": 6657
   },
   {
    "date": "2026-11-29",
-   "views": 379
+   "views": 5215
   },
   {
    "date": "2026-11-30",
-   "views": 197
+   "views": 4250
   },
   {
    "date": "2026-12-01",
-   "views": 106
+   "views": 3881
   },
   {
    "date": "2026-12-02",
-   "views": 95
+   "views": 3865
   },
   {
    "date": "2026-12-03",
-   "views": 70
+   "views": 3658
   },
   {
    "date": "2026-12-04",
-   "views": 65
+   "views": 3884
   },
   {
    "date": "2026-12-05",
-   "views": 51
+   "views": 4149
   },
   {
    "date": "2026-12-06",
-   "views": 68
+   "views": 4426
   },
   {
    "date": "2026-12-07",
-   "views": 50
+   "views": 10591
   },
   {
    "date": "2026-12-08",
-   "views": 38
+   "views": 6731
   },
   {
    "date": "2026-12-09",
-   "views": 51
+   "views": 5902
   },
   {
    "date": "2026-12-10",
-   "views": 60
+   "views": 4493
   },
   {
    "date": "2026-12-11",
-   "views": 36
+   "views": 3915
   },
   {
    "date": "2026-12-12",
-   "views": 38
+   "views": 4465
   },
   {
    "date": "2026-12-13",
-   "views": 26
+   "views": 4933
   },
   {
    "date": "2026-12-14",
-   "views": 39
+   "views": 4864
   },
   {
    "date": "2026-12-15",
-   "views": 30
+   "views": 4580
   },
   {
    "date": "2026-12-16",
-   "views": 41
+   "views": 5179
   },
   {
    "date": "2026-12-17",
-   "views": 39
+   "views": 6276
   },
   {
    "date": "2026-12-18",
-   "views": 20
+   "views": 5585
   },
   {
    "date": "2026-12-19",
-   "views": 38
+   "views": 5240
   },
   {
    "date": "2026-12-20",
-   "views": 36
+   "views": 6389
   },
   {
    "date": "2026-12-21",
-   "views": 29
+   "views": 6831
   },
   {
    "date": "2026-12-22",
-   "views": 23
+   "views": 7151
   },
   {
    "date": "2026-12-23",
-   "views": 35
+   "views": 6571
   },
   {
    "date": "2026-12-24",
-   "views": 35
+   "views": 7212
   },
   {
    "date": "2026-12-25",
-   "views": 124102
+   "views": 81383
+  },
+  {
+   "date": "2026-12-26",
+   "views": 114112
   }
  ],
- "wikipedia_title": "That's_Not_Me_(The_Beach_Boys_song)",
+ "wikipedia_title": "Janet_McTeer",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

@@ -1,198 +1,198 @@
 {
- "title": "Macaulay Culkin",
- "slug": "macaulay-culkin",
- "score": 39,
+ "title": "Irandu Vaanam",
+ "slug": "irandu-vaanam",
+ "score": 75,
  "status": "Breaking out",
- "change_percent": 182,
- "growth_ratio": 2.82,
- "recent_avg": 96449,
- "baseline_avg": 34146,
- "explanation": "Attention is 2.8\u00d7 its 30-day baseline.",
+ "change_percent": 20591,
+ "growth_ratio": 206.69,
+ "recent_avg": 59796,
+ "baseline_avg": 289,
+ "explanation": "Attention is 207\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 62303,
- "latest": 145412,
+ "abs_change": 59507,
+ "latest": 116525,
  "components": {
-  "acceleration": 0.265,
-  "anomaly": 0.682,
-  "persistence": 0.4,
+  "acceleration": 1.0,
+  "anomaly": 1.0,
+  "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.992,
-  "spike_quality": 0.897
+  "volume": 0.888,
+  "spike_quality": 0.722
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 96,449 views/day over the last 3 days (30-day baseline: 34,146)."
+  "Averaging 59,796 views/day over the last 3 days (30-day baseline: 289)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 11640
-  },
-  {
    "date": "2026-11-17",
-   "views": 14809
+   "views": 0
   },
   {
    "date": "2026-11-18",
-   "views": 18313
+   "views": 0
   },
   {
    "date": "2026-11-19",
-   "views": 16839
+   "views": 0
   },
   {
    "date": "2026-11-20",
-   "views": 21438
+   "views": 0
   },
   {
    "date": "2026-11-21",
-   "views": 35844
+   "views": 0
   },
   {
    "date": "2026-11-22",
-   "views": 32629
+   "views": 0
   },
   {
    "date": "2026-11-23",
-   "views": 25940
+   "views": 0
   },
   {
    "date": "2026-11-24",
-   "views": 22211
+   "views": 0
   },
   {
    "date": "2026-11-25",
-   "views": 25360
+   "views": 0
   },
   {
    "date": "2026-11-26",
-   "views": 27011
+   "views": 0
   },
   {
    "date": "2026-11-27",
-   "views": 31265
+   "views": 0
   },
   {
    "date": "2026-11-28",
-   "views": 31172
+   "views": 0
   },
   {
    "date": "2026-11-29",
-   "views": 36021
+   "views": 0
   },
   {
    "date": "2026-11-30",
-   "views": 23943
+   "views": 0
   },
   {
    "date": "2026-12-01",
-   "views": 22448
+   "views": 0
   },
   {
    "date": "2026-12-02",
-   "views": 25986
+   "views": 0
   },
   {
    "date": "2026-12-03",
-   "views": 25813
+   "views": 0
   },
   {
    "date": "2026-12-04",
-   "views": 33824
+   "views": 0
   },
   {
    "date": "2026-12-05",
-   "views": 54590
+   "views": 0
   },
   {
    "date": "2026-12-06",
-   "views": 56942
+   "views": 0
   },
   {
    "date": "2026-12-07",
-   "views": 44382
+   "views": 0
   },
   {
    "date": "2026-12-08",
-   "views": 36964
+   "views": 0
   },
   {
    "date": "2026-12-09",
-   "views": 30027
+   "views": 0
   },
   {
    "date": "2026-12-10",
-   "views": 33482
+   "views": 0
   },
   {
    "date": "2026-12-11",
-   "views": 29937
+   "views": 0
   },
   {
    "date": "2026-12-12",
-   "views": 39502
+   "views": 0
   },
   {
    "date": "2026-12-13",
-   "views": 49166
+   "views": 0
   },
   {
    "date": "2026-12-14",
-   "views": 38746
+   "views": 0
   },
   {
    "date": "2026-12-15",
-   "views": 28669
+   "views": 0
   },
   {
    "date": "2026-12-16",
-   "views": 26595
+   "views": 0
   },
   {
    "date": "2026-12-17",
-   "views": 29624
+   "views": 0
   },
   {
    "date": "2026-12-18",
-   "views": 30071
+   "views": 0
   },
   {
    "date": "2026-12-19",
-   "views": 40178
+   "views": 0
   },
   {
    "date": "2026-12-20",
-   "views": 48661
+   "views": 452
   },
   {
    "date": "2026-12-21",
-   "views": 40205
+   "views": 2391
   },
   {
    "date": "2026-12-22",
-   "views": 35653
+   "views": 2822
   },
   {
    "date": "2026-12-23",
-   "views": 48409
+   "views": 3014
   },
   {
    "date": "2026-12-24",
-   "views": 95526
+   "views": 5197
   },
   {
    "date": "2026-12-25",
-   "views": 145412
+   "views": 57667
+  },
+  {
+   "date": "2026-12-26",
+   "views": 116525
   }
  ],
- "wikipedia_title": "Macaulay_Culkin",
+ "wikipedia_title": "Irandu_Vaanam",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

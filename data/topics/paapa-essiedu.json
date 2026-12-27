@@ -1,198 +1,198 @@
 {
- "title": "Catherine O'Hara",
- "slug": "catherine-o-hara",
- "score": 54,
- "status": "Building",
- "change_percent": 308,
- "growth_ratio": 4.08,
- "recent_avg": 69861,
- "baseline_avg": 17141,
- "explanation": "Attention is 4.1\u00d7 its 30-day baseline.",
+ "title": "Paapa Essiedu",
+ "slug": "paapa-essiedu",
+ "score": 68,
+ "status": "Breaking out",
+ "change_percent": 1518,
+ "growth_ratio": 16.18,
+ "recent_avg": 61547,
+ "baseline_avg": 3803,
+ "explanation": "Attention is 16\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 52720,
- "latest": 98557,
+ "abs_change": 57744,
+ "latest": 111913,
  "components": {
-  "acceleration": 0.359,
+  "acceleration": 0.712,
   "anomaly": 1.0,
-  "persistence": 0.6,
+  "persistence": 0.92,
   "momentum": 1.0,
-  "volume": 0.922,
-  "spike_quality": 0.893
+  "volume": 0.895,
+  "spike_quality": 0.768
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 69,861 views/day over the last 3 days (30-day baseline: 17,141)."
+  "Averaging 61,547 views/day over the last 3 days (30-day baseline: 3,803)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 9243
-  },
-  {
    "date": "2026-11-17",
-   "views": 8445
+   "views": 3223
   },
   {
    "date": "2026-11-18",
-   "views": 8147
+   "views": 2209
   },
   {
    "date": "2026-11-19",
-   "views": 7972
+   "views": 2132
   },
   {
    "date": "2026-11-20",
-   "views": 8779
+   "views": 1952
   },
   {
    "date": "2026-11-21",
-   "views": 16600
+   "views": 1996
   },
   {
    "date": "2026-11-22",
-   "views": 17006
+   "views": 2166
   },
   {
    "date": "2026-11-23",
-   "views": 11986
+   "views": 1981
   },
   {
    "date": "2026-11-24",
-   "views": 9991
+   "views": 1704
   },
   {
    "date": "2026-11-25",
-   "views": 9701
+   "views": 1784
   },
   {
    "date": "2026-11-26",
-   "views": 15199
+   "views": 1762
   },
   {
    "date": "2026-11-27",
-   "views": 18074
+   "views": 1844
   },
   {
    "date": "2026-11-28",
-   "views": 16799
+   "views": 2216
   },
   {
    "date": "2026-11-29",
-   "views": 19995
+   "views": 2794
   },
   {
    "date": "2026-11-30",
-   "views": 11272
+   "views": 2048
   },
   {
    "date": "2026-12-01",
-   "views": 12099
+   "views": 2042
   },
   {
    "date": "2026-12-02",
-   "views": 17660
+   "views": 2073
   },
   {
    "date": "2026-12-03",
-   "views": 13077
+   "views": 2066
   },
   {
    "date": "2026-12-04",
-   "views": 15974
+   "views": 2076
   },
   {
    "date": "2026-12-05",
-   "views": 26723
+   "views": 2717
   },
   {
    "date": "2026-12-06",
-   "views": 24350
+   "views": 2537
   },
   {
    "date": "2026-12-07",
-   "views": 19401
+   "views": 6036
   },
   {
    "date": "2026-12-08",
-   "views": 14800
+   "views": 4809
   },
   {
    "date": "2026-12-09",
-   "views": 14363
+   "views": 5219
   },
   {
    "date": "2026-12-10",
-   "views": 14089
+   "views": 4233
   },
   {
    "date": "2026-12-11",
-   "views": 13464
+   "views": 3909
   },
   {
    "date": "2026-12-12",
-   "views": 19942
+   "views": 3964
   },
   {
    "date": "2026-12-13",
-   "views": 25955
+   "views": 4487
   },
   {
    "date": "2026-12-14",
-   "views": 19368
+   "views": 6096
   },
   {
    "date": "2026-12-15",
-   "views": 14640
+   "views": 4931
   },
   {
    "date": "2026-12-16",
-   "views": 13235
+   "views": 4957
   },
   {
    "date": "2026-12-17",
-   "views": 13417
+   "views": 6755
   },
   {
    "date": "2026-12-18",
-   "views": 15937
+   "views": 4692
   },
   {
    "date": "2026-12-19",
-   "views": 22271
+   "views": 4247
   },
   {
    "date": "2026-12-20",
-   "views": 26763
+   "views": 4790
   },
   {
    "date": "2026-12-21",
-   "views": 22012
+   "views": 4506
   },
   {
    "date": "2026-12-22",
-   "views": 21663
+   "views": 6712
   },
   {
    "date": "2026-12-23",
-   "views": 37901
+   "views": 6089
   },
   {
    "date": "2026-12-24",
-   "views": 73124
+   "views": 9329
   },
   {
    "date": "2026-12-25",
-   "views": 98557
+   "views": 63398
+  },
+  {
+   "date": "2026-12-26",
+   "views": 111913
   }
  ],
- "wikipedia_title": "Catherine_O'Hara",
+ "wikipedia_title": "Paapa_Essiedu",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

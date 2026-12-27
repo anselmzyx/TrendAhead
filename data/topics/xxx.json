@@ -1,37 +1,33 @@
 {
  "title": ".xxx",
  "slug": "xxx",
- "score": 26,
+ "score": 36,
  "status": "Elevated",
- "change_percent": 161,
- "growth_ratio": 2.61,
- "recent_avg": 444237,
- "baseline_avg": 170448,
+ "change_percent": 156,
+ "growth_ratio": 2.56,
+ "recent_avg": 460686,
+ "baseline_avg": 180062,
  "explanation": "Attention is 2.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 273789,
- "latest": 387504,
+ "abs_change": 280624,
+ "latest": 449336,
  "components": {
-  "acceleration": 0.245,
-  "anomaly": 0.428,
-  "persistence": 0.52,
-  "momentum": 0.626,
+  "acceleration": 0.24,
+  "anomaly": 0.374,
+  "persistence": 0.72,
+  "momentum": 0.761,
   "volume": 1.0,
-  "spike_quality": 0.778
+  "spike_quality": 0.854
  },
  "why": [
   "Recent attention is close to this topic's usual level.",
   "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 444,237 views/day over the last 3 days (30-day baseline: 170,448)."
+  "Averaging 460,686 views/day over the last 3 days (30-day baseline: 180,062)."
  ],
  "history": [
-  {
-   "date": "2026-11-16",
-   "views": 153348
-  },
   {
    "date": "2026-11-17",
    "views": 144538
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-25",
    "views": 387504
+  },
+  {
+   "date": "2026-12-26",
+   "views": 449336
   }
  ],
  "wikipedia_title": ".xxx",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

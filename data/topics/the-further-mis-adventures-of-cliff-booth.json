@@ -1,37 +1,33 @@
 {
  "title": "The Further Mis-Adventures of Cliff Booth",
  "slug": "the-further-mis-adventures-of-cliff-booth",
- "score": 44,
+ "score": 52,
  "status": "Building",
- "change_percent": 615,
- "growth_ratio": 7.15,
- "recent_avg": 167192,
- "baseline_avg": 23392,
+ "change_percent": 619,
+ "growth_ratio": 7.19,
+ "recent_avg": 190394,
+ "baseline_avg": 26466,
  "explanation": "Attention is 7.2\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 143800,
- "latest": 177509,
+ "abs_change": 163928,
+ "latest": 186628,
  "components": {
-  "acceleration": 0.503,
-  "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.714,
+  "acceleration": 0.504,
+  "anomaly": 0.763,
+  "persistence": 0.72,
+  "momentum": 0.807,
   "volume": 1.0,
-  "spike_quality": 0.795
+  "spike_quality": 0.869
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 167,192 views/day over the last 3 days (30-day baseline: 23,392)."
+  "Averaging 190,394 views/day over the last 3 days (30-day baseline: 26,466)."
  ],
  "history": [
-  {
-   "date": "2026-11-16",
-   "views": 16991
-  },
   {
    "date": "2026-11-17",
    "views": 31776
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-25",
    "views": 177509
+  },
+  {
+   "date": "2026-12-26",
+   "views": 186628
   }
  ],
  "wikipedia_title": "The_Further_Mis-Adventures_of_Cliff_Booth",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

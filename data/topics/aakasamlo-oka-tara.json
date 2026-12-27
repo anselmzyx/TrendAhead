@@ -1,198 +1,198 @@
 {
- "title": "Home Alone",
- "slug": "home-alone",
- "score": 51,
- "status": "Building",
- "change_percent": 282,
- "growth_ratio": 3.82,
- "recent_avg": 69385,
- "baseline_avg": 18171,
- "explanation": "Attention is 3.8\u00d7 its 30-day baseline.",
+ "title": "Aakasamlo Oka Tara",
+ "slug": "aakasamlo-oka-tara",
+ "score": 40,
+ "status": "Breaking out",
+ "change_percent": 469,
+ "growth_ratio": 5.69,
+ "recent_avg": 78206,
+ "baseline_avg": 13749,
+ "explanation": "Attention is 5.7\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 51214,
- "latest": 101667,
+ "abs_change": 64457,
+ "latest": 139537,
  "components": {
-  "acceleration": 0.342,
-  "anomaly": 0.875,
-  "persistence": 0.6,
+  "acceleration": 0.444,
+  "anomaly": 0.713,
+  "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.921,
-  "spike_quality": 0.897
+  "volume": 0.947,
+  "spike_quality": 0.766
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 69,385 views/day over the last 3 days (30-day baseline: 18,171)."
+  "Averaging 78,206 views/day over the last 3 days (30-day baseline: 13,749)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 5801
-  },
-  {
    "date": "2026-11-17",
-   "views": 6568
+   "views": 10127
   },
   {
    "date": "2026-11-18",
-   "views": 7081
+   "views": 7972
   },
   {
    "date": "2026-11-19",
-   "views": 5535
+   "views": 12500
   },
   {
    "date": "2026-11-20",
-   "views": 8770
+   "views": 41157
   },
   {
    "date": "2026-11-21",
-   "views": 17171
+   "views": 45819
   },
   {
    "date": "2026-11-22",
-   "views": 14099
+   "views": 45730
   },
   {
    "date": "2026-11-23",
-   "views": 11269
+   "views": 42080
   },
   {
    "date": "2026-11-24",
-   "views": 9570
+   "views": 34472
   },
   {
    "date": "2026-11-25",
-   "views": 9075
+   "views": 33127
   },
   {
    "date": "2026-11-26",
-   "views": 12049
+   "views": 26766
   },
   {
    "date": "2026-11-27",
-   "views": 15425
+   "views": 25877
   },
   {
    "date": "2026-11-28",
-   "views": 15326
+   "views": 30224
   },
   {
    "date": "2026-11-29",
-   "views": 18404
+   "views": 27693
   },
   {
    "date": "2026-11-30",
-   "views": 11784
+   "views": 22186
   },
   {
    "date": "2026-12-01",
-   "views": 12043
+   "views": 20755
   },
   {
    "date": "2026-12-02",
-   "views": 13838
+   "views": 16236
   },
   {
    "date": "2026-12-03",
-   "views": 12928
+   "views": 12112
   },
   {
    "date": "2026-12-04",
-   "views": 16709
+   "views": 9697
   },
   {
    "date": "2026-12-05",
-   "views": 25645
+   "views": 11674
   },
   {
    "date": "2026-12-06",
-   "views": 26140
+   "views": 11684
   },
   {
    "date": "2026-12-07",
-   "views": 20292
+   "views": 9034
   },
   {
    "date": "2026-12-08",
-   "views": 16081
+   "views": 10073
   },
   {
    "date": "2026-12-09",
-   "views": 15520
+   "views": 9379
   },
   {
    "date": "2026-12-10",
-   "views": 15730
+   "views": 8773
   },
   {
    "date": "2026-12-11",
-   "views": 16096
+   "views": 7963
   },
   {
    "date": "2026-12-12",
-   "views": 22491
+   "views": 8512
   },
   {
    "date": "2026-12-13",
-   "views": 27332
+   "views": 8036
   },
   {
    "date": "2026-12-14",
-   "views": 22211
+   "views": 6418
   },
   {
    "date": "2026-12-15",
-   "views": 17341
+   "views": 5848
   },
   {
    "date": "2026-12-16",
-   "views": 15810
+   "views": 5303
   },
   {
    "date": "2026-12-17",
-   "views": 16858
+   "views": 6225
   },
   {
    "date": "2026-12-18",
-   "views": 19614
+   "views": 12640
   },
   {
    "date": "2026-12-19",
-   "views": 24588
+   "views": 9811
   },
   {
    "date": "2026-12-20",
-   "views": 31772
+   "views": 7047
   },
   {
    "date": "2026-12-21",
-   "views": 26639
+   "views": 5226
   },
   {
    "date": "2026-12-22",
-   "views": 26563
+   "views": 5263
   },
   {
    "date": "2026-12-23",
-   "views": 35482
+   "views": 4423
   },
   {
    "date": "2026-12-24",
-   "views": 71005
+   "views": 8884
   },
   {
    "date": "2026-12-25",
-   "views": 101667
+   "views": 86197
+  },
+  {
+   "date": "2026-12-26",
+   "views": 139537
   }
  ],
- "wikipedia_title": "Home_Alone",
+ "wikipedia_title": "Aakasamlo_Oka_Tara",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

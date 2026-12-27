@@ -1,38 +1,33 @@
 {
  "title": "Signal for Help",
  "slug": "signal-for-help",
- "score": 66,
- "status": "Breaking out",
- "change_percent": 43596,
- "growth_ratio": 438.6,
- "recent_avg": 58553,
- "baseline_avg": 134,
- "explanation": "Attention is 439\u00d7 its 30-day baseline.",
+ "score": 35,
+ "status": "Peaked / fading",
+ "change_percent": 44603,
+ "growth_ratio": 448.19,
+ "recent_avg": 68842,
+ "baseline_avg": 154,
+ "explanation": "Attention surged to 448\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 58419,
- "latest": 90023,
+ "abs_change": 68688,
+ "latest": 31611,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.6,
-  "momentum": 1.0,
-  "volume": 0.884,
-  "spike_quality": 0.785
+  "persistence": 0.72,
+  "momentum": 0.411,
+  "volume": 0.919,
+  "spike_quality": 0.506
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 58,553 views/day over the last 3 days (30-day baseline: 134)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 68,842 views/day over the last 3 days (30-day baseline: 154)."
  ],
  "history": [
-  {
-   "date": "2026-11-16",
-   "views": 107
-  },
   {
    "date": "2026-11-17",
    "views": 100
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-25",
    "views": 90023
+  },
+  {
+   "date": "2026-12-26",
+   "views": 31611
   }
  ],
  "wikipedia_title": "Signal_for_Help",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

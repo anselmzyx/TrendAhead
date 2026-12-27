@@ -1,197 +1,197 @@
 {
- "title": "Jake Paul",
- "slug": "jake-paul",
- "score": 55,
+ "title": "Dominic McLaughlin",
+ "slug": "dominic-mclaughlin",
+ "score": 53,
  "status": "Breaking out",
- "change_percent": 1626,
- "growth_ratio": 17.26,
- "recent_avg": 70333,
- "baseline_avg": 4076,
- "explanation": "Attention is 17\u00d7 its 30-day baseline.",
+ "change_percent": 3419,
+ "growth_ratio": 35.18,
+ "recent_avg": 44517,
+ "baseline_avg": 1265,
+ "explanation": "Attention is 35\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 66257,
- "latest": 152434,
+ "abs_change": 43252,
+ "latest": 118825,
  "components": {
-  "acceleration": 0.728,
+  "acceleration": 0.91,
   "anomaly": 1.0,
-  "persistence": 0.6,
-  "momentum": 1.0,
-  "volume": 0.924,
-  "spike_quality": 0.698
+  "persistence": 0.72,
+  "momentum": 0.933,
+  "volume": 0.824,
+  "spike_quality": 0.617
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 70,333 views/day over the last 3 days (30-day baseline: 4,076)."
+  "Averaging 44,517 views/day over the last 3 days (30-day baseline: 1,265)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 2450
-  },
-  {
    "date": "2026-11-17",
-   "views": 2419
+   "views": 137
   },
   {
    "date": "2026-11-18",
-   "views": 3021
+   "views": 81
   },
   {
    "date": "2026-11-19",
-   "views": 2600
+   "views": 78
   },
   {
    "date": "2026-11-20",
-   "views": 2190
+   "views": 74
   },
   {
    "date": "2026-11-21",
-   "views": 2218
+   "views": 102
   },
   {
    "date": "2026-11-22",
-   "views": 2303
+   "views": 85
   },
   {
    "date": "2026-11-23",
-   "views": 2554
+   "views": 72
   },
   {
    "date": "2026-11-24",
-   "views": 2435
+   "views": 56
   },
   {
    "date": "2026-11-25",
-   "views": 2364
+   "views": 65
   },
   {
    "date": "2026-11-26",
-   "views": 3094
+   "views": 59
   },
   {
    "date": "2026-11-27",
-   "views": 2317
+   "views": 81
   },
   {
    "date": "2026-11-28",
-   "views": 2855
+   "views": 82
   },
   {
    "date": "2026-11-29",
-   "views": 2673
+   "views": 86
   },
   {
    "date": "2026-11-30",
-   "views": 2419
+   "views": 74
   },
   {
    "date": "2026-12-01",
-   "views": 2345
+   "views": 77
   },
   {
    "date": "2026-12-02",
-   "views": 2353
+   "views": 68
   },
   {
    "date": "2026-12-03",
-   "views": 2487
+   "views": 68
   },
   {
    "date": "2026-12-04",
-   "views": 2554
+   "views": 78
   },
   {
    "date": "2026-12-05",
-   "views": 2671
+   "views": 86
   },
   {
    "date": "2026-12-06",
-   "views": 2673
+   "views": 87
   },
   {
    "date": "2026-12-07",
-   "views": 2577
+   "views": 197
   },
   {
    "date": "2026-12-08",
-   "views": 3307
+   "views": 230
   },
   {
    "date": "2026-12-09",
-   "views": 5124
+   "views": 239
   },
   {
    "date": "2026-12-10",
-   "views": 5037
+   "views": 160
   },
   {
    "date": "2026-12-11",
-   "views": 6580
+   "views": 162
   },
   {
    "date": "2026-12-12",
-   "views": 18159
+   "views": 158
   },
   {
    "date": "2026-12-13",
-   "views": 5882
+   "views": 177
   },
   {
    "date": "2026-12-14",
-   "views": 5090
+   "views": 177
   },
   {
    "date": "2026-12-15",
-   "views": 4283
+   "views": 831
   },
   {
    "date": "2026-12-16",
-   "views": 4183
+   "views": 4727
   },
   {
    "date": "2026-12-17",
-   "views": 3452
+   "views": 6972
   },
   {
    "date": "2026-12-18",
-   "views": 3130
+   "views": 4367
   },
   {
    "date": "2026-12-19",
-   "views": 3938
+   "views": 3601
   },
   {
    "date": "2026-12-20",
-   "views": 4859
+   "views": 3791
   },
   {
    "date": "2026-12-21",
-   "views": 5342
+   "views": 3391
   },
   {
    "date": "2026-12-22",
-   "views": 5538
+   "views": 4624
   },
   {
    "date": "2026-12-23",
-   "views": 10843
+   "views": 3190
   },
   {
    "date": "2026-12-24",
-   "views": 47721
+   "views": 1557
   },
   {
    "date": "2026-12-25",
-   "views": 152434
+   "views": 13169
+  },
+  {
+   "date": "2026-12-26",
+   "views": 118825
   }
  ],
- "wikipedia_title": "Jake_Paul",
+ "wikipedia_title": "Dominic_McLaughlin",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

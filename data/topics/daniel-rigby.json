@@ -1,198 +1,198 @@
 {
- "title": "International Space Station",
- "slug": "international-space-station",
- "score": 23,
- "status": "Peaked / fading",
- "change_percent": 1945,
- "growth_ratio": 20.45,
- "recent_avg": 47123,
- "baseline_avg": 2304,
- "explanation": "Attention surged to 20\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Daniel Rigby",
+ "slug": "daniel-rigby",
+ "score": 54,
+ "status": "Breaking out",
+ "change_percent": 3119,
+ "growth_ratio": 32.18,
+ "recent_avg": 45832,
+ "baseline_avg": 1424,
+ "explanation": "Attention is 32\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 44819,
- "latest": 42686,
+ "abs_change": 44408,
+ "latest": 78440,
  "components": {
-  "acceleration": 0.771,
+  "acceleration": 0.887,
   "anomaly": 1.0,
-  "persistence": 0.32,
-  "momentum": 0.465,
-  "volume": 0.837,
-  "spike_quality": 0.423
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.831,
+  "spike_quality": 0.763
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 47,123 views/day over the last 3 days (30-day baseline: 2,304)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 45,832 views/day over the last 3 days (30-day baseline: 1,424)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 3110
-  },
-  {
    "date": "2026-11-17",
-   "views": 2403
+   "views": 1023
   },
   {
    "date": "2026-11-18",
-   "views": 2118
+   "views": 701
   },
   {
    "date": "2026-11-19",
-   "views": 1992
+   "views": 671
   },
   {
    "date": "2026-11-20",
-   "views": 2420
+   "views": 673
   },
   {
    "date": "2026-11-21",
-   "views": 2000
+   "views": 725
   },
   {
    "date": "2026-11-22",
-   "views": 2024
+   "views": 716
   },
   {
    "date": "2026-11-23",
-   "views": 2273
+   "views": 764
   },
   {
    "date": "2026-11-24",
-   "views": 3009
+   "views": 734
   },
   {
    "date": "2026-11-25",
-   "views": 4963
+   "views": 2042
   },
   {
    "date": "2026-11-26",
-   "views": 3299
-  },
-  {
-   "date": "2026-11-27",
-   "views": 2417
-  },
-  {
-   "date": "2026-11-28",
-   "views": 2263
-  },
-  {
-   "date": "2026-11-29",
-   "views": 2522
-  },
-  {
-   "date": "2026-11-30",
-   "views": 3316
-  },
-  {
-   "date": "2026-12-01",
-   "views": 2727
-  },
-  {
-   "date": "2026-12-02",
-   "views": 2736
-  },
-  {
-   "date": "2026-12-03",
-   "views": 3575
-  },
-  {
-   "date": "2026-12-04",
-   "views": 2888
-  },
-  {
-   "date": "2026-12-05",
-   "views": 2084
-  },
-  {
-   "date": "2026-12-06",
-   "views": 2142
-  },
-  {
-   "date": "2026-12-07",
-   "views": 2127
-  },
-  {
-   "date": "2026-12-08",
-   "views": 2151
-  },
-  {
-   "date": "2026-12-09",
-   "views": 2084
-  },
-  {
-   "date": "2026-12-10",
-   "views": 1927
-  },
-  {
-   "date": "2026-12-11",
-   "views": 1832
-  },
-  {
-   "date": "2026-12-12",
-   "views": 1670
-  },
-  {
-   "date": "2026-12-13",
-   "views": 1798
-  },
-  {
-   "date": "2026-12-14",
-   "views": 1804
-  },
-  {
-   "date": "2026-12-15",
-   "views": 1680
-  },
-  {
-   "date": "2026-12-16",
-   "views": 1807
-  },
-  {
-   "date": "2026-12-17",
-   "views": 1788
-  },
-  {
-   "date": "2026-12-18",
-   "views": 1723
-  },
-  {
-   "date": "2026-12-19",
-   "views": 1407
-  },
-  {
-   "date": "2026-12-20",
-   "views": 1400
-  },
-  {
-   "date": "2026-12-21",
-   "views": 1729
-  },
-  {
-   "date": "2026-12-22",
    "views": 1989
   },
   {
+   "date": "2026-11-27",
+   "views": 1630
+  },
+  {
+   "date": "2026-11-28",
+   "views": 1818
+  },
+  {
+   "date": "2026-11-29",
+   "views": 1808
+  },
+  {
+   "date": "2026-11-30",
+   "views": 1519
+  },
+  {
+   "date": "2026-12-01",
+   "views": 1344
+  },
+  {
+   "date": "2026-12-02",
+   "views": 1229
+  },
+  {
+   "date": "2026-12-03",
+   "views": 1047
+  },
+  {
+   "date": "2026-12-04",
+   "views": 1016
+  },
+  {
+   "date": "2026-12-05",
+   "views": 1145
+  },
+  {
+   "date": "2026-12-06",
+   "views": 1212
+  },
+  {
+   "date": "2026-12-07",
+   "views": 1875
+  },
+  {
+   "date": "2026-12-08",
+   "views": 1865
+  },
+  {
+   "date": "2026-12-09",
+   "views": 1888
+  },
+  {
+   "date": "2026-12-10",
+   "views": 1486
+  },
+  {
+   "date": "2026-12-11",
+   "views": 1196
+  },
+  {
+   "date": "2026-12-12",
+   "views": 1295
+  },
+  {
+   "date": "2026-12-13",
+   "views": 1311
+  },
+  {
+   "date": "2026-12-14",
+   "views": 1378
+  },
+  {
+   "date": "2026-12-15",
+   "views": 1245
+  },
+  {
+   "date": "2026-12-16",
+   "views": 1204
+  },
+  {
+   "date": "2026-12-17",
+   "views": 1672
+  },
+  {
+   "date": "2026-12-18",
+   "views": 1239
+  },
+  {
+   "date": "2026-12-19",
+   "views": 1183
+  },
+  {
+   "date": "2026-12-20",
+   "views": 1290
+  },
+  {
+   "date": "2026-12-21",
+   "views": 1233
+  },
+  {
+   "date": "2026-12-22",
+   "views": 1574
+  },
+  {
    "date": "2026-12-23",
-   "views": 2007
+   "views": 1266
   },
   {
    "date": "2026-12-24",
-   "views": 96676
+   "views": 1740
   },
   {
    "date": "2026-12-25",
-   "views": 42686
+   "views": 57315
+  },
+  {
+   "date": "2026-12-26",
+   "views": 78440
   }
  ],
- "wikipedia_title": "International_Space_Station",
+ "wikipedia_title": "Daniel_Rigby",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }

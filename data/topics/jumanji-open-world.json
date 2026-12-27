@@ -1,197 +1,198 @@
 {
- "title": "XXX: State of the Union",
- "slug": "xxx-state-of-the-union",
- "score": 30,
- "status": "Elevated",
- "change_percent": 668,
- "growth_ratio": 7.68,
- "recent_avg": 146950,
- "baseline_avg": 19123,
- "explanation": "Attention is 7.7\u00d7 its 30-day baseline.",
+ "title": "Jumanji: Open World",
+ "slug": "jumanji-open-world",
+ "score": 71,
+ "status": "Building",
+ "change_percent": 559,
+ "growth_ratio": 6.59,
+ "recent_avg": 81433,
+ "baseline_avg": 12352,
+ "explanation": "Attention is 6.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 127827,
- "latest": 121567,
+ "abs_change": 69081,
+ "latest": 102155,
  "components": {
-  "acceleration": 0.521,
-  "anomaly": 0.523,
-  "persistence": 0.64,
-  "momentum": 0.454,
-  "volume": 1.0,
-  "spike_quality": 0.711
+  "acceleration": 0.482,
+  "anomaly": 0.827,
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.955,
+  "spike_quality": 0.92
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 146,950 views/day over the last 3 days (30-day baseline: 19,123)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 81,433 views/day over the last 3 days (30-day baseline: 12,352)."
  ],
  "history": [
   {
-   "date": "2026-11-16",
-   "views": 3439
-  },
-  {
    "date": "2026-11-17",
-   "views": 3181
+   "views": 4537
   },
   {
    "date": "2026-11-18",
-   "views": 3174
+   "views": 4277
   },
   {
    "date": "2026-11-19",
-   "views": 26468
+   "views": 3943
   },
   {
    "date": "2026-11-20",
-   "views": 40853
+   "views": 4054
   },
   {
    "date": "2026-11-21",
-   "views": 76640
+   "views": 5340
   },
   {
    "date": "2026-11-22",
-   "views": 68918
+   "views": 5832
   },
   {
    "date": "2026-11-23",
-   "views": 50036
+   "views": 4915
   },
   {
    "date": "2026-11-24",
-   "views": 64938
+   "views": 4866
   },
   {
    "date": "2026-11-25",
-   "views": 37335
+   "views": 5930
   },
   {
    "date": "2026-11-26",
-   "views": 51028
+   "views": 8290
   },
   {
    "date": "2026-11-27",
-   "views": 52664
+   "views": 6747
   },
   {
    "date": "2026-11-28",
-   "views": 48110
+   "views": 8859
   },
   {
    "date": "2026-11-29",
-   "views": 34926
+   "views": 9275
   },
   {
    "date": "2026-11-30",
-   "views": 35532
+   "views": 7805
   },
   {
    "date": "2026-12-01",
-   "views": 27916
+   "views": 6845
   },
   {
    "date": "2026-12-02",
-   "views": 2530
+   "views": 6649
   },
   {
    "date": "2026-12-03",
-   "views": 2464
+   "views": 6636
   },
   {
    "date": "2026-12-04",
-   "views": 2293
+   "views": 7003
   },
   {
    "date": "2026-12-05",
-   "views": 2217
+   "views": 7784
   },
   {
    "date": "2026-12-06",
-   "views": 2288
+   "views": 8090
   },
   {
    "date": "2026-12-07",
-   "views": 2134
+   "views": 8415
   },
   {
    "date": "2026-12-08",
-   "views": 2472
+   "views": 7490
   },
   {
    "date": "2026-12-09",
-   "views": 2581
+   "views": 8064
   },
   {
    "date": "2026-12-10",
-   "views": 3162
+   "views": 8352
   },
   {
    "date": "2026-12-11",
-   "views": 3122
+   "views": 10102
   },
   {
    "date": "2026-12-12",
-   "views": 3206
+   "views": 11159
   },
   {
    "date": "2026-12-13",
-   "views": 3366
+   "views": 12989
   },
   {
    "date": "2026-12-14",
-   "views": 3585
+   "views": 10431
   },
   {
    "date": "2026-12-15",
-   "views": 3048
+   "views": 11980
   },
   {
    "date": "2026-12-16",
-   "views": 3174
+   "views": 11904
   },
   {
    "date": "2026-12-17",
-   "views": 3793
+   "views": 17498
   },
   {
    "date": "2026-12-18",
-   "views": 4608
+   "views": 19524
   },
   {
    "date": "2026-12-19",
-   "views": 3718
+   "views": 18420
   },
   {
    "date": "2026-12-20",
-   "views": 3732
+   "views": 22084
   },
   {
    "date": "2026-12-21",
-   "views": 17207
+   "views": 21434
   },
   {
    "date": "2026-12-22",
-   "views": 96493
+   "views": 32736
   },
   {
    "date": "2026-12-23",
-   "views": 188332
+   "views": 43203
   },
   {
    "date": "2026-12-24",
-   "views": 130950
+   "views": 55064
   },
   {
    "date": "2026-12-25",
-   "views": 121567
+   "views": 87079
+  },
+  {
+   "date": "2026-12-26",
+   "views": 102155
   }
  ],
- "wikipedia_title": "XXX:_State_of_the_Union",
+ "wikipedia_title": "Jumanji:_Open_World",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-25",
- "generated_at_utc": "2026-12-26T11:53:43+00:00"
+ "data_through": "2026-12-26",
+ "generated_at_utc": "2026-12-27T12:00:59+00:00"
 }
