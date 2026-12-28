@@ -1,38 +1,34 @@
 {
  "title": "Aakasamlo Oka Tara",
  "slug": "aakasamlo-oka-tara",
- "score": 40,
- "status": "Breaking out",
- "change_percent": 469,
- "growth_ratio": 5.69,
- "recent_avg": 78206,
- "baseline_avg": 13749,
- "explanation": "Attention is 5.7\u00d7 its 30-day baseline.",
+ "score": 62,
+ "status": "Building",
+ "change_percent": 899,
+ "growth_ratio": 9.99,
+ "recent_avg": 128844,
+ "baseline_avg": 12896,
+ "explanation": "Attention is 10.0\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 64457,
- "latest": 139537,
+ "abs_change": 115948,
+ "latest": 160797,
  "components": {
-  "acceleration": 0.444,
-  "anomaly": 0.713,
-  "persistence": 0.4,
+  "acceleration": 0.588,
+  "anomaly": 1.0,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.947,
-  "spike_quality": 0.766
+  "volume": 1.0,
+  "spike_quality": 0.855
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 78,206 views/day over the last 3 days (30-day baseline: 13,749)."
+  "Averaging 128,844 views/day over the last 3 days (30-day baseline: 12,896)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 10127
-  },
   {
    "date": "2026-11-18",
    "views": 7972
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-26",
    "views": 139537
+  },
+  {
+   "date": "2026-12-27",
+   "views": 160797
   }
  ],
  "wikipedia_title": "Aakasamlo_Oka_Tara",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

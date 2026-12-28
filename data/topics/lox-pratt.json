@@ -1,38 +1,33 @@
 {
  "title": "Lox Pratt",
  "slug": "lox-pratt",
- "score": 69,
- "status": "Breaking out",
- "change_percent": 1430,
- "growth_ratio": 15.3,
- "recent_avg": 52844,
- "baseline_avg": 3453,
- "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+ "score": 63,
+ "status": "Building",
+ "change_percent": 2019,
+ "growth_ratio": 21.18,
+ "recent_avg": 77904,
+ "baseline_avg": 3677,
+ "explanation": "Attention is 21\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 49391,
- "latest": 92744,
+ "abs_change": 74227,
+ "latest": 83184,
  "components": {
-  "acceleration": 0.697,
+  "acceleration": 0.78,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.861,
-  "spike_quality": 0.783
+  "persistence": 0.92,
+  "momentum": 0.738,
+  "volume": 0.946,
+  "spike_quality": 0.823
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 52,844 views/day over the last 3 days (30-day baseline: 3,453)."
+  "Averaging 77,904 views/day over the last 3 days (30-day baseline: 3,677)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 2423
-  },
   {
    "date": "2026-11-18",
    "views": 2171
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-26",
    "views": 92744
+  },
+  {
+   "date": "2026-12-27",
+   "views": 83184
   }
  ],
  "wikipedia_title": "Lox_Pratt",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

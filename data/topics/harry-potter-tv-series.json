@@ -1,38 +1,33 @@
 {
  "title": "Harry Potter (TV series)",
  "slug": "harry-potter-tv-series",
- "score": 79,
- "status": "Building",
- "change_percent": 1927,
- "growth_ratio": 20.27,
- "recent_avg": 343857,
- "baseline_avg": 16965,
- "explanation": "Attention is 20\u00d7 its 30-day baseline.",
+ "score": 56,
+ "status": "Elevated",
+ "change_percent": 2370,
+ "growth_ratio": 24.7,
+ "recent_avg": 454505,
+ "baseline_avg": 18404,
+ "explanation": "Attention is 25\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 326892,
- "latest": 534810,
+ "abs_change": 436101,
+ "latest": 382687,
  "components": {
-  "acceleration": 0.769,
+  "acceleration": 0.82,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
+  "persistence": 0.92,
+  "momentum": 0.629,
   "volume": 1.0,
-  "spike_quality": 0.81
+  "spike_quality": 0.733
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 343,857 views/day over the last 3 days (30-day baseline: 16,965)."
+  "Averaging 454,505 views/day over the last 3 days (30-day baseline: 18,404)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 15390
-  },
   {
    "date": "2026-11-18",
    "views": 10781
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-26",
    "views": 534810
+  },
+  {
+   "date": "2026-12-27",
+   "views": 382687
   }
  ],
  "wikipedia_title": "Harry_Potter_(TV_series)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

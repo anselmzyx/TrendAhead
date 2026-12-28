@@ -1,198 +1,197 @@
 {
- "title": "Paapa Essiedu",
- "slug": "paapa-essiedu",
- "score": 68,
- "status": "Breaking out",
- "change_percent": 1518,
- "growth_ratio": 16.18,
- "recent_avg": 61547,
- "baseline_avg": 3803,
- "explanation": "Attention is 16\u00d7 its 30-day baseline.",
+ "title": "Ah Meng",
+ "slug": "ah-meng",
+ "score": 26,
+ "status": "Building",
+ "change_percent": 258,
+ "growth_ratio": 3.58,
+ "recent_avg": 111250,
+ "baseline_avg": 31040,
+ "explanation": "Attention is 3.6\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 57744,
- "latest": 111913,
+ "abs_change": 80210,
+ "latest": 104977,
  "components": {
-  "acceleration": 0.712,
-  "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 1.0,
-  "volume": 0.895,
-  "spike_quality": 0.768
+  "acceleration": 0.326,
+  "anomaly": 0.106,
+  "persistence": 0.52,
+  "momentum": 0.716,
+  "volume": 1.0,
+  "spike_quality": 0.863
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 61,547 views/day over the last 3 days (30-day baseline: 3,803)."
+  "Averaging 111,250 views/day over the last 3 days (30-day baseline: 31,040)."
  ],
  "history": [
   {
-   "date": "2026-11-17",
-   "views": 3223
-  },
-  {
    "date": "2026-11-18",
-   "views": 2209
+   "views": 27
   },
   {
    "date": "2026-11-19",
-   "views": 2132
+   "views": 25
   },
   {
    "date": "2026-11-20",
-   "views": 1952
+   "views": 39
   },
   {
    "date": "2026-11-21",
-   "views": 1996
+   "views": 40
   },
   {
    "date": "2026-11-22",
-   "views": 2166
+   "views": 38
   },
   {
    "date": "2026-11-23",
-   "views": 1981
+   "views": 46
   },
   {
    "date": "2026-11-24",
-   "views": 1704
+   "views": 28
   },
   {
    "date": "2026-11-25",
-   "views": 1784
+   "views": 29
   },
   {
    "date": "2026-11-26",
-   "views": 1762
+   "views": 36
   },
   {
    "date": "2026-11-27",
-   "views": 1844
+   "views": 49
   },
   {
    "date": "2026-11-28",
-   "views": 2216
+   "views": 32
   },
   {
    "date": "2026-11-29",
-   "views": 2794
+   "views": 41
   },
   {
    "date": "2026-11-30",
-   "views": 2048
+   "views": 27
   },
   {
    "date": "2026-12-01",
-   "views": 2042
+   "views": 30
   },
   {
    "date": "2026-12-02",
-   "views": 2073
+   "views": 24
   },
   {
    "date": "2026-12-03",
-   "views": 2066
+   "views": 40
   },
   {
    "date": "2026-12-04",
-   "views": 2076
+   "views": 24
   },
   {
    "date": "2026-12-05",
-   "views": 2717
+   "views": 24
   },
   {
    "date": "2026-12-06",
-   "views": 2537
+   "views": 31
   },
   {
    "date": "2026-12-07",
-   "views": 6036
+   "views": 32
   },
   {
    "date": "2026-12-08",
-   "views": 4809
+   "views": 24
   },
   {
    "date": "2026-12-09",
-   "views": 5219
+   "views": 33
   },
   {
    "date": "2026-12-10",
-   "views": 4233
+   "views": 27
   },
   {
    "date": "2026-12-11",
-   "views": 3909
+   "views": 30
   },
   {
    "date": "2026-12-12",
-   "views": 3964
+   "views": 46
   },
   {
    "date": "2026-12-13",
-   "views": 4487
+   "views": 52
   },
   {
    "date": "2026-12-14",
-   "views": 6096
+   "views": 32
   },
   {
    "date": "2026-12-15",
-   "views": 4931
+   "views": 2571
   },
   {
    "date": "2026-12-16",
-   "views": 4957
+   "views": 383741
   },
   {
    "date": "2026-12-17",
-   "views": 6755
+   "views": 171958
   },
   {
    "date": "2026-12-18",
-   "views": 4692
+   "views": 97362
   },
   {
    "date": "2026-12-19",
-   "views": 4247
+   "views": 66106
   },
   {
    "date": "2026-12-20",
-   "views": 4790
+   "views": 70344
   },
   {
    "date": "2026-12-21",
-   "views": 4506
+   "views": 66764
   },
   {
    "date": "2026-12-22",
-   "views": 6712
+   "views": 37132
   },
   {
    "date": "2026-12-23",
-   "views": 6089
+   "views": 24464
   },
   {
    "date": "2026-12-24",
-   "views": 9329
+   "views": 10088
   },
   {
    "date": "2026-12-25",
-   "views": 63398
+   "views": 106780
   },
   {
    "date": "2026-12-26",
-   "views": 111913
+   "views": 121993
+  },
+  {
+   "date": "2026-12-27",
+   "views": 104977
   }
  ],
- "wikipedia_title": "Paapa_Essiedu",
+ "wikipedia_title": "Ah_Meng",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

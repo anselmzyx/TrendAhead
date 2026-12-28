@@ -1,37 +1,34 @@
 {
  "title": "Dominic McLaughlin",
  "slug": "dominic-mclaughlin",
- "score": 53,
- "status": "Breaking out",
- "change_percent": 3419,
- "growth_ratio": 35.18,
- "recent_avg": 44517,
- "baseline_avg": 1265,
- "explanation": "Attention is 35\u00d7 its 30-day baseline.",
+ "score": 75,
+ "status": "Building",
+ "change_percent": 6529,
+ "growth_ratio": 66.27,
+ "recent_avg": 87174,
+ "baseline_avg": 1315,
+ "explanation": "Attention is 66\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 43252,
- "latest": 118825,
+ "abs_change": 85859,
+ "latest": 129529,
  "components": {
-  "acceleration": 0.91,
+  "acceleration": 1.0,
   "anomaly": 1.0,
   "persistence": 0.72,
-  "momentum": 0.933,
-  "volume": 0.824,
-  "spike_quality": 0.617
+  "momentum": 1.0,
+  "volume": 0.97,
+  "spike_quality": 0.808
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 44,517 views/day over the last 3 days (30-day baseline: 1,265)."
+  "Averaging 87,174 views/day over the last 3 days (30-day baseline: 1,315)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 137
-  },
   {
    "date": "2026-11-18",
    "views": 81
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-26",
    "views": 118825
+  },
+  {
+   "date": "2026-12-27",
+   "views": 129529
   }
  ],
  "wikipedia_title": "Dominic_McLaughlin",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

@@ -1,197 +1,198 @@
 {
- "title": "Signal for Help",
- "slug": "signal-for-help",
- "score": 35,
+ "title": "Lewis Cope",
+ "slug": "lewis-cope",
+ "score": 16,
  "status": "Peaked / fading",
- "change_percent": 44603,
- "growth_ratio": 448.19,
- "recent_avg": 68842,
- "baseline_avg": 154,
- "explanation": "Attention surged to 448\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 6026,
+ "growth_ratio": 61.3,
+ "recent_avg": 39632,
+ "baseline_avg": 647,
+ "explanation": "Attention surged to 61\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 68688,
- "latest": 31611,
+ "abs_change": 38985,
+ "latest": 12899,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.411,
-  "volume": 0.919,
-  "spike_quality": 0.506
+  "persistence": 0.44,
+  "momentum": 0.166,
+  "volume": 0.799,
+  "spike_quality": 0.287
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 68,842 views/day over the last 3 days (30-day baseline: 154)."
+  "Averaging 39,632 views/day over the last 3 days (30-day baseline: 647)."
  ],
  "history": [
   {
-   "date": "2026-11-17",
-   "views": 100
-  },
-  {
    "date": "2026-11-18",
-   "views": 109
+   "views": 696
   },
   {
    "date": "2026-11-19",
-   "views": 92
+   "views": 716
   },
   {
    "date": "2026-11-20",
-   "views": 93
+   "views": 425
   },
   {
    "date": "2026-11-21",
-   "views": 104
+   "views": 362
   },
   {
    "date": "2026-11-22",
-   "views": 112
+   "views": 415
   },
   {
    "date": "2026-11-23",
-   "views": 143
+   "views": 344
   },
   {
    "date": "2026-11-24",
-   "views": 120
+   "views": 351
   },
   {
    "date": "2026-11-25",
-   "views": 221
+   "views": 184
   },
   {
    "date": "2026-11-26",
-   "views": 134
+   "views": 151
   },
   {
    "date": "2026-11-27",
-   "views": 140
+   "views": 1084
   },
   {
    "date": "2026-11-28",
-   "views": 129
+   "views": 2708
   },
   {
    "date": "2026-11-29",
-   "views": 104
+   "views": 2414
   },
   {
    "date": "2026-11-30",
-   "views": 130
+   "views": 594
   },
   {
    "date": "2026-12-01",
-   "views": 113
+   "views": 400
   },
   {
    "date": "2026-12-02",
-   "views": 81
+   "views": 1854
   },
   {
    "date": "2026-12-03",
-   "views": 86
+   "views": 525
   },
   {
    "date": "2026-12-04",
-   "views": 84
+   "views": 371
   },
   {
    "date": "2026-12-05",
-   "views": 125
+   "views": 582
   },
   {
    "date": "2026-12-06",
-   "views": 85
+   "views": 717
   },
   {
    "date": "2026-12-07",
-   "views": 507
+   "views": 523
   },
   {
    "date": "2026-12-08",
-   "views": 222
+   "views": 444
   },
   {
    "date": "2026-12-09",
-   "views": 123
+   "views": 394
   },
   {
    "date": "2026-12-10",
-   "views": 105
+   "views": 457
   },
   {
    "date": "2026-12-11",
-   "views": 123
+   "views": 325
   },
   {
    "date": "2026-12-12",
-   "views": 96
+   "views": 607
   },
   {
    "date": "2026-12-13",
-   "views": 103
+   "views": 809
   },
   {
    "date": "2026-12-14",
-   "views": 98
+   "views": 340
   },
   {
    "date": "2026-12-15",
-   "views": 99
+   "views": 384
   },
   {
    "date": "2026-12-16",
-   "views": 97
+   "views": 271
   },
   {
    "date": "2026-12-17",
-   "views": 110
+   "views": 237
   },
   {
    "date": "2026-12-18",
-   "views": 99
+   "views": 209
   },
   {
    "date": "2026-12-19",
-   "views": 127
+   "views": 1142
   },
   {
    "date": "2026-12-20",
-   "views": 130
+   "views": 661
   },
   {
    "date": "2026-12-21",
-   "views": 142
+   "views": 313
   },
   {
    "date": "2026-12-22",
-   "views": 129
+   "views": 251
   },
   {
    "date": "2026-12-23",
-   "views": 746
+   "views": 210
   },
   {
    "date": "2026-12-24",
-   "views": 84891
+   "views": 235
   },
   {
    "date": "2026-12-25",
-   "views": 90023
+   "views": 78008
   },
   {
    "date": "2026-12-26",
-   "views": 31611
+   "views": 27988
+  },
+  {
+   "date": "2026-12-27",
+   "views": 12899
   }
  ],
- "wikipedia_title": "Signal_for_Help",
+ "wikipedia_title": "Lewis_Cope",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

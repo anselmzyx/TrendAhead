@@ -1,38 +1,33 @@
 {
  "title": "Janet McTeer",
  "slug": "janet-mcteer",
- "score": 52,
- "status": "Breaking out",
- "change_percent": 1199,
- "growth_ratio": 12.99,
- "recent_avg": 67569,
- "baseline_avg": 5201,
- "explanation": "Attention is 13\u00d7 its 30-day baseline.",
+ "score": 43,
+ "status": "Elevated",
+ "change_percent": 1642,
+ "growth_ratio": 17.42,
+ "recent_avg": 92077,
+ "baseline_avg": 5287,
+ "explanation": "Attention is 17\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 62368,
- "latest": 114112,
+ "abs_change": 86790,
+ "latest": 80737,
  "components": {
-  "acceleration": 0.655,
+  "acceleration": 0.73,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.915,
-  "spike_quality": 0.793
+  "persistence": 0.52,
+  "momentum": 0.625,
+  "volume": 0.982,
+  "spike_quality": 0.718
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 67,569 views/day over the last 3 days (30-day baseline: 5,201)."
+  "Averaging 92,077 views/day over the last 3 days (30-day baseline: 5,287)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 5751
-  },
   {
    "date": "2026-11-18",
    "views": 4682
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-26",
    "views": 114112
+  },
+  {
+   "date": "2026-12-27",
+   "views": 80737
   }
  ],
  "wikipedia_title": "Janet_McTeer",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

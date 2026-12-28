@@ -1,198 +1,198 @@
 {
- "title": "XNXX",
- "slug": "xnxx",
- "score": 53,
- "status": "Building",
- "change_percent": 186,
- "growth_ratio": 2.86,
- "recent_avg": 93472,
- "baseline_avg": 32738,
- "explanation": "Attention is 2.9\u00d7 its 30-day baseline.",
+ "title": "Boxing Day",
+ "slug": "boxing-day",
+ "score": 30,
+ "status": "Peaked / fading",
+ "change_percent": 1938,
+ "growth_ratio": 20.38,
+ "recent_avg": 80604,
+ "baseline_avg": 3955,
+ "explanation": "Attention surged to 20\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 60734,
- "latest": 93905,
+ "abs_change": 76649,
+ "latest": 44776,
  "components": {
-  "acceleration": 0.268,
-  "anomaly": 0.494,
+  "acceleration": 0.771,
+  "anomaly": 1.0,
   "persistence": 0.92,
-  "momentum": 0.867,
-  "volume": 0.985,
-  "spike_quality": 0.977
+  "momentum": 0.369,
+  "volume": 0.953,
+  "spike_quality": 0.4
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 93,472 views/day over the last 3 days (30-day baseline: 32,738)."
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 80,604 views/day over the last 3 days (30-day baseline: 3,955)."
  ],
  "history": [
   {
-   "date": "2026-11-17",
-   "views": 47280
-  },
-  {
    "date": "2026-11-18",
-   "views": 30538
+   "views": 1263
   },
   {
    "date": "2026-11-19",
-   "views": 29993
+   "views": 1242
   },
   {
    "date": "2026-11-20",
-   "views": 44145
+   "views": 1104
   },
   {
    "date": "2026-11-21",
-   "views": 43230
+   "views": 1027
   },
   {
    "date": "2026-11-22",
-   "views": 49837
+   "views": 1281
   },
   {
    "date": "2026-11-23",
-   "views": 53464
+   "views": 1513
   },
   {
    "date": "2026-11-24",
-   "views": 46451
+   "views": 1543
   },
   {
    "date": "2026-11-25",
-   "views": 31783
+   "views": 1715
   },
   {
    "date": "2026-11-26",
-   "views": 32297
+   "views": 2607
   },
   {
    "date": "2026-11-27",
-   "views": 28467
+   "views": 2623
   },
   {
    "date": "2026-11-28",
-   "views": 25437
+   "views": 1897
   },
   {
    "date": "2026-11-29",
-   "views": 27770
+   "views": 1769
   },
   {
    "date": "2026-11-30",
-   "views": 27371
+   "views": 2318
   },
   {
    "date": "2026-12-01",
-   "views": 34211
+   "views": 2404
   },
   {
    "date": "2026-12-02",
-   "views": 24743
+   "views": 2306
   },
   {
    "date": "2026-12-03",
-   "views": 23632
+   "views": 2217
   },
   {
    "date": "2026-12-04",
-   "views": 24554
+   "views": 2173
   },
   {
    "date": "2026-12-05",
-   "views": 24275
+   "views": 1808
   },
   {
    "date": "2026-12-06",
-   "views": 28020
+   "views": 2164
   },
   {
    "date": "2026-12-07",
-   "views": 24543
+   "views": 2763
   },
   {
    "date": "2026-12-08",
-   "views": 25313
+   "views": 2556
   },
   {
    "date": "2026-12-09",
-   "views": 26043
+   "views": 2583
   },
   {
    "date": "2026-12-10",
-   "views": 25651
+   "views": 2685
   },
   {
    "date": "2026-12-11",
-   "views": 25128
+   "views": 2460
   },
   {
    "date": "2026-12-12",
-   "views": 22044
+   "views": 2143
   },
   {
    "date": "2026-12-13",
-   "views": 22123
+   "views": 2444
   },
   {
    "date": "2026-12-14",
-   "views": 22964
+   "views": 3573
   },
   {
    "date": "2026-12-15",
-   "views": 25014
+   "views": 4163
   },
   {
    "date": "2026-12-16",
-   "views": 32951
+   "views": 3976
   },
   {
    "date": "2026-12-17",
-   "views": 33941
+   "views": 4061
   },
   {
    "date": "2026-12-18",
-   "views": 44474
+   "views": 4251
   },
   {
    "date": "2026-12-19",
-   "views": 38537
+   "views": 4161
   },
   {
    "date": "2026-12-20",
-   "views": 45455
+   "views": 5611
   },
   {
    "date": "2026-12-21",
-   "views": 52332
+   "views": 7778
   },
   {
    "date": "2026-12-22",
-   "views": 67011
+   "views": 7884
   },
   {
    "date": "2026-12-23",
-   "views": 69598
+   "views": 11389
   },
   {
    "date": "2026-12-24",
-   "views": 93317
+   "views": 18159
   },
   {
    "date": "2026-12-25",
-   "views": 93195
+   "views": 37829
   },
   {
    "date": "2026-12-26",
-   "views": 93905
+   "views": 159207
+  },
+  {
+   "date": "2026-12-27",
+   "views": 44776
   }
  ],
- "wikipedia_title": "XNXX",
+ "wikipedia_title": "Boxing_Day",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

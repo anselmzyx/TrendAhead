@@ -1,197 +1,197 @@
 {
- "title": "Hail Mary (2026 film)",
- "slug": "hail-mary-2026-film",
- "score": 55,
- "status": "Building",
- "change_percent": 1954,
- "growth_ratio": 20.54,
- "recent_avg": 56790,
- "baseline_avg": 2765,
- "explanation": "Attention is 21\u00d7 its 30-day baseline.",
+ "title": "Arabella Stanton",
+ "slug": "arabella-stanton",
+ "score": 54,
+ "status": "Elevated",
+ "change_percent": 1719,
+ "growth_ratio": 18.19,
+ "recent_avg": 110788,
+ "baseline_avg": 6091,
+ "explanation": "Attention is 18\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 54025,
- "latest": 57258,
+ "abs_change": 104697,
+ "latest": 111374,
  "components": {
-  "acceleration": 0.773,
+  "acceleration": 0.742,
   "anomaly": 1.0,
   "persistence": 0.72,
-  "momentum": 0.733,
-  "volume": 0.877,
-  "spike_quality": 0.823
+  "momentum": 0.688,
+  "volume": 1.0,
+  "spike_quality": 0.771
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 56,790 views/day over the last 3 days (30-day baseline: 2,765)."
+  "Averaging 110,788 views/day over the last 3 days (30-day baseline: 6,091)."
  ],
  "history": [
   {
-   "date": "2026-11-17",
-   "views": 0
-  },
-  {
    "date": "2026-11-18",
-   "views": 1
+   "views": 2466
   },
   {
    "date": "2026-11-19",
-   "views": 1
+   "views": 2030
   },
   {
    "date": "2026-11-20",
-   "views": 1
+   "views": 1754
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 1903
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 1930
   },
   {
    "date": "2026-11-23",
-   "views": 1
+   "views": 1668
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 1561
   },
   {
    "date": "2026-11-25",
-   "views": 3
+   "views": 1875
   },
   {
    "date": "2026-11-26",
-   "views": 0
+   "views": 1669
   },
   {
    "date": "2026-11-27",
-   "views": 131
+   "views": 1788
   },
   {
    "date": "2026-11-28",
-   "views": 3298
+   "views": 2171
   },
   {
    "date": "2026-11-29",
-   "views": 8081
-  },
-  {
-   "date": "2026-11-30",
-   "views": 6885
-  },
-  {
-   "date": "2026-12-01",
-   "views": 5698
-  },
-  {
-   "date": "2026-12-02",
-   "views": 4265
-  },
-  {
-   "date": "2026-12-03",
-   "views": 4777
-  },
-  {
-   "date": "2026-12-04",
-   "views": 3719
-  },
-  {
-   "date": "2026-12-05",
-   "views": 3825
-  },
-  {
-   "date": "2026-12-06",
-   "views": 4099
-  },
-  {
-   "date": "2026-12-07",
-   "views": 2685
-  },
-  {
-   "date": "2026-12-08",
-   "views": 2136
-  },
-  {
-   "date": "2026-12-09",
-   "views": 2029
-  },
-  {
-   "date": "2026-12-10",
-   "views": 1921
-  },
-  {
-   "date": "2026-12-11",
-   "views": 1798
-  },
-  {
-   "date": "2026-12-12",
    "views": 2266
   },
   {
+   "date": "2026-11-30",
+   "views": 2088
+  },
+  {
+   "date": "2026-12-01",
+   "views": 2259
+  },
+  {
+   "date": "2026-12-02",
+   "views": 2218
+  },
+  {
+   "date": "2026-12-03",
+   "views": 1902
+  },
+  {
+   "date": "2026-12-04",
+   "views": 2221
+  },
+  {
+   "date": "2026-12-05",
+   "views": 2492
+  },
+  {
+   "date": "2026-12-06",
+   "views": 2547
+  },
+  {
+   "date": "2026-12-07",
+   "views": 8298
+  },
+  {
+   "date": "2026-12-08",
+   "views": 8241
+  },
+  {
+   "date": "2026-12-09",
+   "views": 9183
+  },
+  {
+   "date": "2026-12-10",
+   "views": 7084
+  },
+  {
+   "date": "2026-12-11",
+   "views": 5298
+  },
+  {
+   "date": "2026-12-12",
+   "views": 4662
+  },
+  {
    "date": "2026-12-13",
-   "views": 2047
+   "views": 5357
   },
   {
    "date": "2026-12-14",
-   "views": 1934
+   "views": 6985
   },
   {
    "date": "2026-12-15",
-   "views": 1647
+   "views": 8516
   },
   {
    "date": "2026-12-16",
-   "views": 1406
+   "views": 11000
   },
   {
    "date": "2026-12-17",
-   "views": 1403
+   "views": 20090
   },
   {
    "date": "2026-12-18",
-   "views": 1470
+   "views": 12458
   },
   {
    "date": "2026-12-19",
-   "views": 1727
+   "views": 8603
   },
   {
    "date": "2026-12-20",
-   "views": 2001
+   "views": 7948
   },
   {
    "date": "2026-12-21",
-   "views": 2444
+   "views": 6966
   },
   {
    "date": "2026-12-22",
-   "views": 2654
+   "views": 8640
   },
   {
    "date": "2026-12-23",
-   "views": 6590
+   "views": 7198
   },
   {
    "date": "2026-12-24",
-   "views": 48598
+   "views": 10715
   },
   {
    "date": "2026-12-25",
-   "views": 64515
+   "views": 83967
   },
   {
    "date": "2026-12-26",
-   "views": 57258
+   "views": 137024
+  },
+  {
+   "date": "2026-12-27",
+   "views": 111374
   }
  ],
- "wikipedia_title": "Hail_Mary_(2026_film)",
+ "wikipedia_title": "Arabella_Stanton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

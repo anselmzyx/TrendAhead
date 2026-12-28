@@ -1,198 +1,198 @@
 {
- "title": "Nick Frost",
- "slug": "nick-frost",
- "score": 68,
- "status": "Breaking out",
- "change_percent": 1805,
- "growth_ratio": 19.05,
- "recent_avg": 65156,
- "baseline_avg": 3420,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "title": "Robert Eggers",
+ "slug": "robert-eggers",
+ "score": 69,
+ "status": "Building",
+ "change_percent": 585,
+ "growth_ratio": 6.85,
+ "recent_avg": 71274,
+ "baseline_avg": 10410,
+ "explanation": "Attention is 6.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 61736,
- "latest": 112525,
+ "abs_change": 60864,
+ "latest": 79900,
  "components": {
-  "acceleration": 0.753,
-  "anomaly": 1.0,
-  "persistence": 0.84,
+  "acceleration": 0.492,
+  "anomaly": 0.742,
+  "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.907,
-  "spike_quality": 0.786
+  "volume": 0.926,
+  "spike_quality": 0.936
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 65,156 views/day over the last 3 days (30-day baseline: 3,420)."
+  "Averaging 71,274 views/day over the last 3 days (30-day baseline: 10,410)."
  ],
  "history": [
   {
-   "date": "2026-11-17",
-   "views": 2332
-  },
-  {
    "date": "2026-11-18",
-   "views": 1873
+   "views": 3918
   },
   {
    "date": "2026-11-19",
-   "views": 1709
+   "views": 3422
   },
   {
    "date": "2026-11-20",
-   "views": 1558
+   "views": 3156
   },
   {
    "date": "2026-11-21",
-   "views": 1891
+   "views": 3072
   },
   {
    "date": "2026-11-22",
-   "views": 1965
+   "views": 3749
   },
   {
    "date": "2026-11-23",
-   "views": 1579
+   "views": 3954
   },
   {
    "date": "2026-11-24",
-   "views": 1452
+   "views": 5228
   },
   {
    "date": "2026-11-25",
-   "views": 1664
+   "views": 5463
   },
   {
    "date": "2026-11-26",
-   "views": 1696
+   "views": 4226
   },
   {
    "date": "2026-11-27",
-   "views": 2802
+   "views": 5579
   },
   {
    "date": "2026-11-28",
-   "views": 2422
+   "views": 5175
   },
   {
    "date": "2026-11-29",
-   "views": 2336
+   "views": 4740
   },
   {
    "date": "2026-11-30",
-   "views": 2304
+   "views": 4483
   },
   {
    "date": "2026-12-01",
-   "views": 2193
+   "views": 5165
   },
   {
    "date": "2026-12-02",
-   "views": 1806
+   "views": 4563
   },
   {
    "date": "2026-12-03",
-   "views": 1732
+   "views": 4387
   },
   {
    "date": "2026-12-04",
-   "views": 2113
+   "views": 4733
   },
   {
    "date": "2026-12-05",
-   "views": 2157
+   "views": 4964
   },
   {
    "date": "2026-12-06",
-   "views": 2228
+   "views": 4844
   },
   {
    "date": "2026-12-07",
-   "views": 4836
+   "views": 4346
   },
   {
    "date": "2026-12-08",
-   "views": 3600
+   "views": 5184
   },
   {
    "date": "2026-12-09",
-   "views": 3607
+   "views": 5298
   },
   {
    "date": "2026-12-10",
-   "views": 3787
+   "views": 13349
   },
   {
    "date": "2026-12-11",
-   "views": 3062
+   "views": 15823
   },
   {
    "date": "2026-12-12",
-   "views": 4702
+   "views": 11244
   },
   {
    "date": "2026-12-13",
-   "views": 4087
+   "views": 12448
   },
   {
    "date": "2026-12-14",
-   "views": 7027
+   "views": 12683
   },
   {
    "date": "2026-12-15",
-   "views": 3210
+   "views": 11935
   },
   {
    "date": "2026-12-16",
-   "views": 2990
+   "views": 10794
   },
   {
    "date": "2026-12-17",
-   "views": 3570
+   "views": 10928
   },
   {
    "date": "2026-12-18",
-   "views": 2968
+   "views": 13582
   },
   {
    "date": "2026-12-19",
-   "views": 3173
+   "views": 12084
   },
   {
    "date": "2026-12-20",
-   "views": 3191
+   "views": 12037
   },
   {
    "date": "2026-12-21",
-   "views": 8715
+   "views": 13436
   },
   {
    "date": "2026-12-22",
-   "views": 7566
+   "views": 15728
   },
   {
    "date": "2026-12-23",
-   "views": 5592
+   "views": 29822
   },
   {
    "date": "2026-12-24",
-   "views": 8282
+   "views": 43246
   },
   {
    "date": "2026-12-25",
-   "views": 74662
+   "views": 56009
   },
   {
    "date": "2026-12-26",
-   "views": 112525
+   "views": 77914
+  },
+  {
+   "date": "2026-12-27",
+   "views": 79900
   }
  ],
- "wikipedia_title": "Nick_Frost",
+ "wikipedia_title": "Robert_Eggers",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

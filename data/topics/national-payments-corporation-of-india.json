@@ -1,38 +1,33 @@
 {
  "title": "National Payments Corporation of India",
  "slug": "national-payments-corporation-of-india",
- "score": 70,
- "status": "Building",
- "change_percent": 1286,
- "growth_ratio": 13.86,
- "recent_avg": 93253,
- "baseline_avg": 6730,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "score": 26,
+ "status": "Peaked / fading",
+ "change_percent": 948,
+ "growth_ratio": 10.48,
+ "recent_avg": 86041,
+ "baseline_avg": 8207,
+ "explanation": "Attention surged to 10\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 86523,
- "latest": 117303,
+ "abs_change": 77834,
+ "latest": 23643,
  "components": {
-  "acceleration": 0.672,
-  "anomaly": 0.732,
-  "persistence": 0.92,
-  "momentum": 0.933,
-  "volume": 0.985,
-  "spike_quality": 0.918
+  "acceleration": 0.601,
+  "anomaly": 0.571,
+  "persistence": 0.84,
+  "momentum": 0.321,
+  "volume": 0.967,
+  "spike_quality": 0.523
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 93,253 views/day over the last 3 days (30-day baseline: 6,730)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 86,041 views/day over the last 3 days (30-day baseline: 8,207)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 1943
-  },
   {
    "date": "2026-11-18",
    "views": 1404
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-26",
    "views": 117303
+  },
+  {
+   "date": "2026-12-27",
+   "views": 23643
   }
  ],
  "wikipedia_title": "National_Payments_Corporation_of_India",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

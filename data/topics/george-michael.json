@@ -1,36 +1,33 @@
 {
  "title": "George Michael",
  "slug": "george-michael",
- "score": 36,
- "status": "Elevated",
- "change_percent": 325,
- "growth_ratio": 4.25,
- "recent_avg": 102285,
- "baseline_avg": 24066,
- "explanation": "Attention is 4.2\u00d7 its 30-day baseline.",
+ "score": 17,
+ "status": "Peaked / fading",
+ "change_percent": 289,
+ "growth_ratio": 3.89,
+ "recent_avg": 98946,
+ "baseline_avg": 25429,
+ "explanation": "Attention surged to 3.9\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 78219,
- "latest": 95304,
+ "abs_change": 73517,
+ "latest": 41023,
  "components": {
-  "acceleration": 0.37,
-  "anomaly": 0.655,
-  "persistence": 0.92,
-  "momentum": 0.556,
-  "volume": 1.0,
-  "spike_quality": 0.666
+  "acceleration": 0.347,
+  "anomaly": 0.584,
+  "persistence": 0.64,
+  "momentum": 0.22,
+  "volume": 0.998,
+  "spike_quality": 0.503
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Averaging 102,285 views/day over the last 3 days (30-day baseline: 24,066)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 98,946 views/day over the last 3 days (30-day baseline: 25,429)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 10068
-  },
   {
    "date": "2026-11-18",
    "views": 9927
@@ -186,11 +183,15 @@
   {
    "date": "2026-12-26",
    "views": 95304
+  },
+  {
+   "date": "2026-12-27",
+   "views": 41023
   }
  ],
  "wikipedia_title": "George_Michael",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

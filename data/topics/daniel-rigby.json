@@ -1,38 +1,33 @@
 {
  "title": "Daniel Rigby",
  "slug": "daniel-rigby",
- "score": 54,
- "status": "Breaking out",
- "change_percent": 3119,
- "growth_ratio": 32.18,
- "recent_avg": 45832,
- "baseline_avg": 1424,
- "explanation": "Attention is 32\u00d7 its 30-day baseline.",
+ "score": 45,
+ "status": "Elevated",
+ "change_percent": 4263,
+ "growth_ratio": 43.63,
+ "recent_avg": 63608,
+ "baseline_avg": 1458,
+ "explanation": "Attention is 44\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 44408,
- "latest": 78440,
+ "abs_change": 62150,
+ "latest": 55070,
  "components": {
-  "acceleration": 0.887,
+  "acceleration": 0.965,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.831,
-  "spike_quality": 0.763
+  "persistence": 0.52,
+  "momentum": 0.621,
+  "volume": 0.902,
+  "spike_quality": 0.702
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 45,832 views/day over the last 3 days (30-day baseline: 1,424)."
+  "Averaging 63,608 views/day over the last 3 days (30-day baseline: 1,458)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 1023
-  },
   {
    "date": "2026-11-18",
    "views": 701
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-26",
    "views": 78440
+  },
+  {
+   "date": "2026-12-27",
+   "views": 55070
   }
  ],
  "wikipedia_title": "Daniel_Rigby",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

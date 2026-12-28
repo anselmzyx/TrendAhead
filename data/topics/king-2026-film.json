@@ -1,37 +1,33 @@
 {
  "title": "King (2026 film)",
  "slug": "king-2026-film",
- "score": 65,
- "status": "Building",
- "change_percent": 2015,
- "growth_ratio": 21.14,
- "recent_avg": 564826,
- "baseline_avg": 26712,
- "explanation": "Attention is 21\u00d7 its 30-day baseline.",
+ "score": 37,
+ "status": "Elevated",
+ "change_percent": 1119,
+ "growth_ratio": 12.19,
+ "recent_avg": 539927,
+ "baseline_avg": 44309,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 538114,
- "latest": 539928,
+ "abs_change": 495618,
+ "latest": 461954,
  "components": {
-  "acceleration": 0.78,
-  "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 0.724,
+  "acceleration": 0.639,
+  "anomaly": 0.529,
+  "persistence": 0.64,
+  "momentum": 0.515,
   "volume": 1.0,
-  "spike_quality": 0.829
+  "spike_quality": 0.801
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 564,826 views/day over the last 3 days (30-day baseline: 26,712)."
+  "Averaging 539,927 views/day over the last 3 days (30-day baseline: 44,309)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 8349
-  },
   {
    "date": "2026-11-18",
    "views": 7835
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-26",
    "views": 539928
+  },
+  {
+   "date": "2026-12-27",
+   "views": 461954
   }
  ],
  "wikipedia_title": "King_(2026_film)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }

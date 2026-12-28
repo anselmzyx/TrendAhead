@@ -1,38 +1,33 @@
 {
  "title": "Werwulf",
  "slug": "werwulf",
- "score": 79,
- "status": "Building",
- "change_percent": 1164,
- "growth_ratio": 12.64,
- "recent_avg": 312108,
- "baseline_avg": 24698,
- "explanation": "Attention is 13\u00d7 its 30-day baseline.",
+ "score": 55,
+ "status": "Elevated",
+ "change_percent": 1085,
+ "growth_ratio": 11.85,
+ "recent_avg": 359265,
+ "baseline_avg": 30316,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 287410,
- "latest": 423713,
+ "abs_change": 328949,
+ "latest": 320848,
  "components": {
-  "acceleration": 0.648,
-  "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
+  "acceleration": 0.632,
+  "anomaly": 0.951,
+  "persistence": 0.92,
+  "momentum": 0.654,
   "volume": 1.0,
-  "spike_quality": 0.869
+  "spike_quality": 0.791
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 312,108 views/day over the last 3 days (30-day baseline: 24,698)."
+  "Averaging 359,265 views/day over the last 3 days (30-day baseline: 30,316)."
  ],
  "history": [
-  {
-   "date": "2026-11-17",
-   "views": 8195
-  },
   {
    "date": "2026-11-18",
    "views": 6314
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-26",
    "views": 423713
+  },
+  {
+   "date": "2026-12-27",
+   "views": 320848
   }
  ],
  "wikipedia_title": "Werwulf",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-26",
- "generated_at_utc": "2026-12-27T12:00:59+00:00"
+ "data_through": "2026-12-27",
+ "generated_at_utc": "2026-12-28T14:46:33+00:00"
 }
