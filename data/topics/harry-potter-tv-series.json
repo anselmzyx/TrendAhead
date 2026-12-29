@@ -1,37 +1,33 @@
 {
  "title": "Harry Potter (TV series)",
  "slug": "harry-potter-tv-series",
- "score": 56,
- "status": "Elevated",
- "change_percent": 2370,
- "growth_ratio": 24.7,
- "recent_avg": 454505,
- "baseline_avg": 18404,
- "explanation": "Attention is 25\u00d7 its 30-day baseline.",
+ "score": 32,
+ "status": "Peaked / fading",
+ "change_percent": 1110,
+ "growth_ratio": 12.1,
+ "recent_avg": 399292,
+ "baseline_avg": 32988,
+ "explanation": "Attention surged to 12\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 436101,
- "latest": 382687,
+ "abs_change": 366304,
+ "latest": 280379,
  "components": {
-  "acceleration": 0.82,
-  "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 0.629,
+  "acceleration": 0.637,
+  "anomaly": 0.474,
+  "persistence": 0.84,
+  "momentum": 0.381,
   "volume": 1.0,
-  "spike_quality": 0.733
+  "spike_quality": 0.668
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 454,505 views/day over the last 3 days (30-day baseline: 18,404)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 399,292 views/day over the last 3 days (30-day baseline: 32,988)."
  ],
  "history": [
-  {
-   "date": "2026-11-18",
-   "views": 10781
-  },
   {
    "date": "2026-11-19",
    "views": 9025
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-27",
    "views": 382687
+  },
+  {
+   "date": "2026-12-28",
+   "views": 280379
   }
  ],
  "wikipedia_title": "Harry_Potter_(TV_series)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

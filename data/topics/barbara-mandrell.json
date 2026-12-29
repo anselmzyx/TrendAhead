@@ -1,197 +1,197 @@
 {
- "title": "Bel Powley",
- "slug": "bel-powley",
- "score": 61,
- "status": "Elevated",
- "change_percent": 6958,
- "growth_ratio": 70.59,
- "recent_avg": 137561,
- "baseline_avg": 1949,
- "explanation": "Attention is 71\u00d7 its 30-day baseline.",
+ "title": "Barbara Mandrell",
+ "slug": "barbara-mandrell",
+ "score": 38,
+ "status": "Breaking out",
+ "change_percent": 1723,
+ "growth_ratio": 18.24,
+ "recent_avg": 24597,
+ "baseline_avg": 1349,
+ "explanation": "Attention is 18\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 135612,
- "latest": 138593,
+ "abs_change": 23248,
+ "latest": 69236,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.742,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.704,
-  "volume": 1.0,
-  "spike_quality": 0.776
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.695,
+  "spike_quality": 0.566
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 137,561 views/day over the last 3 days (30-day baseline: 1,949)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 24,597 views/day over the last 3 days (30-day baseline: 1,349)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 1737
-  },
-  {
    "date": "2026-11-19",
-   "views": 1376
+   "views": 1126
   },
   {
    "date": "2026-11-20",
-   "views": 1495
+   "views": 736
   },
   {
    "date": "2026-11-21",
-   "views": 1427
+   "views": 730
   },
   {
    "date": "2026-11-22",
-   "views": 1493
+   "views": 875
   },
   {
    "date": "2026-11-23",
-   "views": 1197
+   "views": 605
   },
   {
    "date": "2026-11-24",
-   "views": 1211
+   "views": 589
   },
   {
    "date": "2026-11-25",
-   "views": 1187
+   "views": 543
   },
   {
    "date": "2026-11-26",
-   "views": 1120
+   "views": 698
   },
   {
    "date": "2026-11-27",
-   "views": 1221
+   "views": 680
   },
   {
    "date": "2026-11-28",
-   "views": 1295
+   "views": 510
   },
   {
    "date": "2026-11-29",
-   "views": 1492
+   "views": 561
   },
   {
    "date": "2026-11-30",
-   "views": 1405
+   "views": 561
   },
   {
    "date": "2026-12-01",
-   "views": 1560
+   "views": 523
   },
   {
    "date": "2026-12-02",
-   "views": 1760
+   "views": 587
   },
   {
    "date": "2026-12-03",
-   "views": 1466
+   "views": 487
   },
   {
    "date": "2026-12-04",
-   "views": 1505
+   "views": 575
   },
   {
    "date": "2026-12-05",
-   "views": 1609
+   "views": 762
   },
   {
    "date": "2026-12-06",
-   "views": 1780
+   "views": 927
   },
   {
    "date": "2026-12-07",
-   "views": 2149
+   "views": 7593
   },
   {
    "date": "2026-12-08",
-   "views": 2595
+   "views": 7729
   },
   {
    "date": "2026-12-09",
-   "views": 2694
+   "views": 5452
   },
   {
    "date": "2026-12-10",
-   "views": 2373
+   "views": 1248
   },
   {
    "date": "2026-12-11",
-   "views": 2162
+   "views": 865
   },
   {
    "date": "2026-12-12",
-   "views": 2013
+   "views": 635
   },
   {
    "date": "2026-12-13",
-   "views": 1866
+   "views": 1049
   },
   {
    "date": "2026-12-14",
-   "views": 2248
+   "views": 613
   },
   {
    "date": "2026-12-15",
-   "views": 2315
+   "views": 491
   },
   {
    "date": "2026-12-16",
-   "views": 2242
+   "views": 533
   },
   {
    "date": "2026-12-17",
-   "views": 2776
+   "views": 519
   },
   {
    "date": "2026-12-18",
-   "views": 1758
+   "views": 466
   },
   {
    "date": "2026-12-19",
-   "views": 1864
+   "views": 622
   },
   {
    "date": "2026-12-20",
-   "views": 1903
+   "views": 729
   },
   {
    "date": "2026-12-21",
-   "views": 1833
+   "views": 790
   },
   {
    "date": "2026-12-22",
-   "views": 2927
+   "views": 566
   },
   {
    "date": "2026-12-23",
-   "views": 2344
+   "views": 893
   },
   {
    "date": "2026-12-24",
-   "views": 3002
+   "views": 1112
   },
   {
    "date": "2026-12-25",
-   "views": 109227
+   "views": 1689
   },
   {
    "date": "2026-12-26",
-   "views": 164862
+   "views": 1713
   },
   {
    "date": "2026-12-27",
-   "views": 138593
+   "views": 2842
+  },
+  {
+   "date": "2026-12-28",
+   "views": 69236
   }
  ],
- "wikipedia_title": "Bel_Powley",
+ "wikipedia_title": "Barbara_Mandrell",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

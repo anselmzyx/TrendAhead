@@ -1,38 +1,33 @@
 {
  "title": "Jumanji: Open World",
  "slug": "jumanji-open-world",
- "score": 73,
- "status": "Building",
- "change_percent": 602,
- "growth_ratio": 7.02,
- "recent_avg": 98442,
- "baseline_avg": 14025,
- "explanation": "Attention is 7.0\u00d7 its 30-day baseline.",
+ "score": 46,
+ "status": "Elevated",
+ "change_percent": 480,
+ "growth_ratio": 5.8,
+ "recent_avg": 97112,
+ "baseline_avg": 16730,
+ "explanation": "Attention is 5.8\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 84417,
- "latest": 106093,
+ "abs_change": 80382,
+ "latest": 83088,
  "components": {
-  "acceleration": 0.498,
-  "anomaly": 0.752,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.997,
-  "spike_quality": 0.945
+  "acceleration": 0.45,
+  "anomaly": 0.469,
+  "persistence": 0.92,
+  "momentum": 0.67,
+  "volume": 0.994,
+  "spike_quality": 0.853
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 98,442 views/day over the last 3 days (30-day baseline: 14,025)."
+  "Averaging 97,112 views/day over the last 3 days (30-day baseline: 16,730)."
  ],
  "history": [
-  {
-   "date": "2026-11-18",
-   "views": 4277
-  },
   {
    "date": "2026-11-19",
    "views": 3943
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-27",
    "views": 106093
+  },
+  {
+   "date": "2026-12-28",
+   "views": 83088
   }
  ],
  "wikipedia_title": "Jumanji:_Open_World",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

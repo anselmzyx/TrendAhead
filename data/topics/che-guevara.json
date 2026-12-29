@@ -1,197 +1,198 @@
 {
- "title": "John Lithgow",
- "slug": "john-lithgow",
- "score": 51,
- "status": "Elevated",
- "change_percent": 1527,
- "growth_ratio": 16.27,
- "recent_avg": 101848,
- "baseline_avg": 6260,
- "explanation": "Attention is 16\u00d7 its 30-day baseline.",
+ "title": "Che Guevara",
+ "slug": "che-guevara",
+ "score": 36,
+ "status": "Breaking out",
+ "change_percent": 302,
+ "growth_ratio": 4.02,
+ "recent_avg": 22564,
+ "baseline_avg": 5611,
+ "explanation": "Attention is 4.0\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 95588,
- "latest": 94808,
+ "abs_change": 16953,
+ "latest": 48611,
  "components": {
-  "acceleration": 0.713,
+  "acceleration": 0.356,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.657,
-  "volume": 1.0,
-  "spike_quality": 0.751
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.677,
+  "spike_quality": 0.771
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 101,848 views/day over the last 3 days (30-day baseline: 6,260)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 22,564 views/day over the last 3 days (30-day baseline: 5,611)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 4201
-  },
-  {
    "date": "2026-11-19",
-   "views": 4459
+   "views": 5557
   },
   {
    "date": "2026-11-20",
-   "views": 4931
+   "views": 5309
   },
   {
    "date": "2026-11-21",
-   "views": 5820
+   "views": 5183
   },
   {
    "date": "2026-11-22",
-   "views": 5371
+   "views": 5342
   },
   {
    "date": "2026-11-23",
-   "views": 3977
+   "views": 6192
   },
   {
    "date": "2026-11-24",
-   "views": 3864
+   "views": 5539
   },
   {
    "date": "2026-11-25",
-   "views": 3782
+   "views": 5567
   },
   {
    "date": "2026-11-26",
-   "views": 3882
+   "views": 5416
   },
   {
    "date": "2026-11-27",
-   "views": 4139
+   "views": 6012
   },
   {
    "date": "2026-11-28",
-   "views": 4845
+   "views": 5936
   },
   {
    "date": "2026-11-29",
-   "views": 4783
+   "views": 5456
   },
   {
    "date": "2026-11-30",
-   "views": 3849
+   "views": 6065
   },
   {
    "date": "2026-12-01",
-   "views": 4253
+   "views": 6109
   },
   {
    "date": "2026-12-02",
-   "views": 4525
+   "views": 8878
   },
   {
    "date": "2026-12-03",
-   "views": 4311
+   "views": 5482
   },
   {
    "date": "2026-12-04",
-   "views": 5882
+   "views": 5442
   },
   {
    "date": "2026-12-05",
-   "views": 5462
+   "views": 5096
   },
   {
    "date": "2026-12-06",
-   "views": 6094
+   "views": 5129
   },
   {
    "date": "2026-12-07",
-   "views": 8284
+   "views": 5138
   },
   {
    "date": "2026-12-08",
-   "views": 8126
+   "views": 7715
   },
   {
    "date": "2026-12-09",
-   "views": 7419
+   "views": 5240
   },
   {
    "date": "2026-12-10",
-   "views": 6752
+   "views": 5523
   },
   {
    "date": "2026-12-11",
-   "views": 5854
+   "views": 5466
   },
   {
    "date": "2026-12-12",
-   "views": 6367
+   "views": 5194
   },
   {
    "date": "2026-12-13",
-   "views": 6528
+   "views": 5005
   },
   {
    "date": "2026-12-14",
-   "views": 6451
+   "views": 5112
   },
   {
    "date": "2026-12-15",
-   "views": 5791
+   "views": 5216
   },
   {
    "date": "2026-12-16",
-   "views": 6258
+   "views": 5057
   },
   {
    "date": "2026-12-17",
-   "views": 8116
+   "views": 4547
   },
   {
    "date": "2026-12-18",
-   "views": 6432
+   "views": 5337
   },
   {
    "date": "2026-12-19",
-   "views": 6624
+   "views": 5507
   },
   {
    "date": "2026-12-20",
-   "views": 8033
+   "views": 5126
   },
   {
    "date": "2026-12-21",
-   "views": 6764
+   "views": 5145
   },
   {
    "date": "2026-12-22",
-   "views": 7629
+   "views": 5457
   },
   {
    "date": "2026-12-23",
-   "views": 7766
+   "views": 5396
   },
   {
    "date": "2026-12-24",
-   "views": 12792
+   "views": 5738
   },
   {
    "date": "2026-12-25",
-   "views": 86261
+   "views": 6391
   },
   {
    "date": "2026-12-26",
-   "views": 124475
+   "views": 8276
   },
   {
    "date": "2026-12-27",
-   "views": 94808
+   "views": 10806
+  },
+  {
+   "date": "2026-12-28",
+   "views": 48611
   }
  ],
- "wikipedia_title": "John_Lithgow",
+ "wikipedia_title": "Che_Guevara",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

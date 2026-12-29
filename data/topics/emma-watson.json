@@ -1,197 +1,197 @@
 {
- "title": "King (2026 film)",
- "slug": "king-2026-film",
- "score": 37,
+ "title": "Emma Watson",
+ "slug": "emma-watson",
+ "score": 33,
  "status": "Elevated",
- "change_percent": 1119,
- "growth_ratio": 12.19,
- "recent_avg": 539927,
- "baseline_avg": 44309,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "change_percent": 358,
+ "growth_ratio": 4.58,
+ "recent_avg": 52257,
+ "baseline_avg": 11406,
+ "explanation": "Attention is 4.6\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 495618,
- "latest": 461954,
+ "abs_change": 40851,
+ "latest": 46658,
  "components": {
-  "acceleration": 0.639,
-  "anomaly": 0.529,
+  "acceleration": 0.389,
+  "anomaly": 0.662,
   "persistence": 0.64,
-  "momentum": 0.515,
-  "volume": 1.0,
-  "spike_quality": 0.801
+  "momentum": 0.55,
+  "volume": 0.859,
+  "spike_quality": 0.831
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 539,927 views/day over the last 3 days (30-day baseline: 44,309)."
+  "Averaging 52,257 views/day over the last 3 days (30-day baseline: 11,406)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 7835
-  },
-  {
    "date": "2026-11-19",
-   "views": 7908
+   "views": 8948
   },
   {
    "date": "2026-11-20",
-   "views": 7621
+   "views": 7823
   },
   {
    "date": "2026-11-21",
-   "views": 8592
+   "views": 8952
   },
   {
    "date": "2026-11-22",
-   "views": 8845
+   "views": 9748
   },
   {
    "date": "2026-11-23",
-   "views": 8238
+   "views": 7868
   },
   {
    "date": "2026-11-24",
-   "views": 8756
+   "views": 7267
   },
   {
    "date": "2026-11-25",
-   "views": 8980
+   "views": 7681
   },
   {
    "date": "2026-11-26",
-   "views": 9462
+   "views": 7761
   },
   {
    "date": "2026-11-27",
-   "views": 16570
+   "views": 7872
   },
   {
    "date": "2026-11-28",
-   "views": 26237
+   "views": 8957
   },
   {
    "date": "2026-11-29",
-   "views": 21253
+   "views": 9248
   },
   {
    "date": "2026-11-30",
-   "views": 15697
+   "views": 8986
   },
   {
    "date": "2026-12-01",
-   "views": 14744
+   "views": 9379
   },
   {
    "date": "2026-12-02",
-   "views": 13515
+   "views": 8536
   },
   {
    "date": "2026-12-03",
-   "views": 13757
+   "views": 9718
   },
   {
    "date": "2026-12-04",
-   "views": 14106
+   "views": 36741
   },
   {
    "date": "2026-12-05",
-   "views": 15623
+   "views": 19500
   },
   {
    "date": "2026-12-06",
-   "views": 16060
+   "views": 12571
   },
   {
    "date": "2026-12-07",
-   "views": 15863
+   "views": 10273
   },
   {
    "date": "2026-12-08",
-   "views": 14997
+   "views": 8570
   },
   {
    "date": "2026-12-09",
-   "views": 15749
+   "views": 8576
   },
   {
    "date": "2026-12-10",
-   "views": 13967
+   "views": 8641
   },
   {
    "date": "2026-12-11",
-   "views": 13393
+   "views": 8165
   },
   {
    "date": "2026-12-12",
-   "views": 15397
+   "views": 10179
   },
   {
    "date": "2026-12-13",
-   "views": 18047
+   "views": 12892
   },
   {
    "date": "2026-12-14",
-   "views": 23744
+   "views": 9857
   },
   {
    "date": "2026-12-15",
-   "views": 108216
+   "views": 8201
   },
   {
    "date": "2026-12-16",
-   "views": 63332
+   "views": 9027
   },
   {
    "date": "2026-12-17",
-   "views": 39348
+   "views": 9852
   },
   {
    "date": "2026-12-18",
-   "views": 38642
+   "views": 8895
   },
   {
    "date": "2026-12-19",
-   "views": 36297
+   "views": 9207
   },
   {
    "date": "2026-12-20",
-   "views": 41201
+   "views": 10075
   },
   {
    "date": "2026-12-21",
-   "views": 40420
+   "views": 9677
   },
   {
    "date": "2026-12-22",
-   "views": 45834
+   "views": 10232
   },
   {
    "date": "2026-12-23",
-   "views": 62161
+   "views": 9997
   },
   {
    "date": "2026-12-24",
-   "views": 536651
+   "views": 11962
   },
   {
    "date": "2026-12-25",
-   "views": 617898
+   "views": 28619
   },
   {
    "date": "2026-12-26",
-   "views": 539928
+   "views": 57954
   },
   {
    "date": "2026-12-27",
-   "views": 461954
+   "views": 52159
+  },
+  {
+   "date": "2026-12-28",
+   "views": 46658
   }
  ],
- "wikipedia_title": "King_(2026_film)",
+ "wikipedia_title": "Emma_Watson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

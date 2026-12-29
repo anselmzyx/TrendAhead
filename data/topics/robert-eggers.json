@@ -1,38 +1,33 @@
 {
  "title": "Robert Eggers",
  "slug": "robert-eggers",
- "score": 69,
- "status": "Building",
- "change_percent": 585,
- "growth_ratio": 6.85,
- "recent_avg": 71274,
- "baseline_avg": 10410,
- "explanation": "Attention is 6.8\u00d7 its 30-day baseline.",
+ "score": 48,
+ "status": "Elevated",
+ "change_percent": 517,
+ "growth_ratio": 6.17,
+ "recent_avg": 74616,
+ "baseline_avg": 12094,
+ "explanation": "Attention is 6.2\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 60864,
- "latest": 79900,
+ "abs_change": 62522,
+ "latest": 66035,
  "components": {
-  "acceleration": 0.492,
-  "anomaly": 0.742,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 0.926,
-  "spike_quality": 0.936
+  "acceleration": 0.465,
+  "anomaly": 0.542,
+  "persistence": 0.92,
+  "momentum": 0.696,
+  "volume": 0.936,
+  "spike_quality": 0.87
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 71,274 views/day over the last 3 days (30-day baseline: 10,410)."
+  "Averaging 74,616 views/day over the last 3 days (30-day baseline: 12,094)."
  ],
  "history": [
-  {
-   "date": "2026-11-18",
-   "views": 3918
-  },
   {
    "date": "2026-11-19",
    "views": 3422
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-27",
    "views": 79900
+  },
+  {
+   "date": "2026-12-28",
+   "views": 66035
   }
  ],
  "wikipedia_title": "Robert_Eggers",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

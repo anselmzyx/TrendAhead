@@ -1,198 +1,197 @@
 {
- "title": "Boxing Day",
- "slug": "boxing-day",
- "score": 30,
- "status": "Peaked / fading",
- "change_percent": 1938,
- "growth_ratio": 20.38,
- "recent_avg": 80604,
- "baseline_avg": 3955,
- "explanation": "Attention surged to 20\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Aaron Taylor-Johnson",
+ "slug": "aaron-taylor-johnson",
+ "score": 47,
+ "status": "Building",
+ "change_percent": 300,
+ "growth_ratio": 4.0,
+ "recent_avg": 48331,
+ "baseline_avg": 12081,
+ "explanation": "Attention is 4.0\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 76649,
- "latest": 44776,
+ "abs_change": 36250,
+ "latest": 47462,
  "components": {
-  "acceleration": 0.771,
-  "anomaly": 1.0,
+  "acceleration": 0.354,
+  "anomaly": 0.558,
   "persistence": 0.92,
-  "momentum": 0.369,
-  "volume": 0.953,
-  "spike_quality": 0.4
+  "momentum": 0.77,
+  "volume": 0.842,
+  "spike_quality": 0.93
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 80,604 views/day over the last 3 days (30-day baseline: 3,955)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 48,331 views/day over the last 3 days (30-day baseline: 12,081)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 1263
-  },
-  {
    "date": "2026-11-19",
-   "views": 1242
+   "views": 6785
   },
   {
    "date": "2026-11-20",
-   "views": 1104
+   "views": 5869
   },
   {
    "date": "2026-11-21",
-   "views": 1027
+   "views": 6540
   },
   {
    "date": "2026-11-22",
-   "views": 1281
+   "views": 6455
   },
   {
    "date": "2026-11-23",
-   "views": 1513
+   "views": 5361
   },
   {
    "date": "2026-11-24",
-   "views": 1543
+   "views": 5413
   },
   {
    "date": "2026-11-25",
-   "views": 1715
+   "views": 5911
   },
   {
    "date": "2026-11-26",
-   "views": 2607
+   "views": 6249
   },
   {
    "date": "2026-11-27",
-   "views": 2623
+   "views": 6898
   },
   {
    "date": "2026-11-28",
-   "views": 1897
+   "views": 7259
   },
   {
    "date": "2026-11-29",
-   "views": 1769
+   "views": 10406
   },
   {
    "date": "2026-11-30",
-   "views": 2318
+   "views": 7689
   },
   {
    "date": "2026-12-01",
-   "views": 2404
+   "views": 7329
   },
   {
    "date": "2026-12-02",
-   "views": 2306
+   "views": 6115
   },
   {
    "date": "2026-12-03",
-   "views": 2217
+   "views": 5882
   },
   {
    "date": "2026-12-04",
-   "views": 2173
+   "views": 5820
   },
   {
    "date": "2026-12-05",
-   "views": 1808
+   "views": 6202
   },
   {
    "date": "2026-12-06",
-   "views": 2164
+   "views": 7853
   },
   {
    "date": "2026-12-07",
-   "views": 2763
+   "views": 5406
   },
   {
    "date": "2026-12-08",
-   "views": 2556
+   "views": 5603
   },
   {
    "date": "2026-12-09",
-   "views": 2583
+   "views": 5526
   },
   {
    "date": "2026-12-10",
-   "views": 2685
+   "views": 20320
   },
   {
    "date": "2026-12-11",
-   "views": 2460
+   "views": 27388
   },
   {
    "date": "2026-12-12",
-   "views": 2143
+   "views": 15541
   },
   {
    "date": "2026-12-13",
-   "views": 2444
+   "views": 13436
   },
   {
    "date": "2026-12-14",
-   "views": 3573
+   "views": 12626
   },
   {
    "date": "2026-12-15",
-   "views": 4163
+   "views": 16571
   },
   {
    "date": "2026-12-16",
-   "views": 3976
+   "views": 11441
   },
   {
    "date": "2026-12-17",
-   "views": 4061
+   "views": 11114
   },
   {
    "date": "2026-12-18",
-   "views": 4251
+   "views": 14711
   },
   {
    "date": "2026-12-19",
-   "views": 4161
+   "views": 13667
   },
   {
    "date": "2026-12-20",
-   "views": 5611
+   "views": 14685
   },
   {
    "date": "2026-12-21",
-   "views": 7778
+   "views": 13895
   },
   {
    "date": "2026-12-22",
-   "views": 7884
+   "views": 12469
   },
   {
    "date": "2026-12-23",
-   "views": 11389
+   "views": 16747
   },
   {
    "date": "2026-12-24",
-   "views": 18159
+   "views": 23020
   },
   {
    "date": "2026-12-25",
-   "views": 37829
+   "views": 30571
   },
   {
    "date": "2026-12-26",
-   "views": 159207
+   "views": 47570
   },
   {
    "date": "2026-12-27",
-   "views": 44776
+   "views": 49962
+  },
+  {
+   "date": "2026-12-28",
+   "views": 47462
   }
  ],
- "wikipedia_title": "Boxing_Day",
+ "wikipedia_title": "Aaron_Taylor-Johnson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Werwulf",
- "slug": "werwulf",
- "score": 55,
- "status": "Elevated",
- "change_percent": 1085,
- "growth_ratio": 11.85,
- "recent_avg": 359265,
- "baseline_avg": 30316,
- "explanation": "Attention is 12\u00d7 its 30-day baseline.",
+ "title": "A Tale of Two Cities",
+ "slug": "a-tale-of-two-cities",
+ "score": 50,
+ "status": "Building",
+ "change_percent": 1408,
+ "growth_ratio": 15.08,
+ "recent_avg": 33414,
+ "baseline_avg": 2216,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 328949,
- "latest": 320848,
+ "abs_change": 31198,
+ "latest": 45648,
  "components": {
-  "acceleration": 0.632,
-  "anomaly": 0.951,
-  "persistence": 0.92,
-  "momentum": 0.654,
-  "volume": 1.0,
-  "spike_quality": 0.791
+  "acceleration": 0.694,
+  "anomaly": 1.0,
+  "persistence": 0.72,
+  "momentum": 0.765,
+  "volume": 0.762,
+  "spike_quality": 0.803
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 359,265 views/day over the last 3 days (30-day baseline: 30,316)."
+  "Averaging 33,414 views/day over the last 3 days (30-day baseline: 2,216)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 6314
-  },
-  {
    "date": "2026-11-19",
-   "views": 5243
+   "views": 1517
   },
   {
    "date": "2026-11-20",
-   "views": 4938
+   "views": 1495
   },
   {
    "date": "2026-11-21",
-   "views": 4632
+   "views": 1478
   },
   {
    "date": "2026-11-22",
-   "views": 5409
+   "views": 1672
   },
   {
    "date": "2026-11-23",
-   "views": 6217
+   "views": 1633
   },
   {
    "date": "2026-11-24",
-   "views": 10820
+   "views": 1685
   },
   {
    "date": "2026-11-25",
-   "views": 10825
+   "views": 1576
   },
   {
    "date": "2026-11-26",
-   "views": 8825
+   "views": 1594
   },
   {
    "date": "2026-11-27",
-   "views": 10785
+   "views": 1496
   },
   {
    "date": "2026-11-28",
-   "views": 9116
+   "views": 1667
   },
   {
    "date": "2026-11-29",
-   "views": 8039
+   "views": 1755
   },
   {
    "date": "2026-11-30",
-   "views": 9262
+   "views": 1682
   },
   {
    "date": "2026-12-01",
-   "views": 11512
+   "views": 1682
   },
   {
    "date": "2026-12-02",
-   "views": 9276
+   "views": 1650
   },
   {
    "date": "2026-12-03",
-   "views": 9427
+   "views": 1604
   },
   {
    "date": "2026-12-04",
-   "views": 9559
+   "views": 1562
   },
   {
    "date": "2026-12-05",
-   "views": 9536
+   "views": 1544
   },
   {
    "date": "2026-12-06",
-   "views": 9307
+   "views": 1776
   },
   {
    "date": "2026-12-07",
-   "views": 8894
+   "views": 1812
   },
   {
    "date": "2026-12-08",
-   "views": 10371
+   "views": 3084
   },
   {
    "date": "2026-12-09",
-   "views": 11580
+   "views": 2144
   },
   {
    "date": "2026-12-10",
-   "views": 46372
+   "views": 1932
   },
   {
    "date": "2026-12-11",
-   "views": 56156
+   "views": 1804
   },
   {
    "date": "2026-12-12",
-   "views": 35622
+   "views": 2034
   },
   {
    "date": "2026-12-13",
-   "views": 33936
+   "views": 2195
   },
   {
    "date": "2026-12-14",
-   "views": 35915
+   "views": 2069
   },
   {
    "date": "2026-12-15",
-   "views": 36025
+   "views": 2184
   },
   {
    "date": "2026-12-16",
-   "views": 28884
+   "views": 2390
   },
   {
    "date": "2026-12-17",
-   "views": 26766
+   "views": 2051
   },
   {
    "date": "2026-12-18",
-   "views": 35825
+   "views": 2288
   },
   {
    "date": "2026-12-19",
-   "views": 30969
+   "views": 3563
   },
   {
    "date": "2026-12-20",
-   "views": 30653
+   "views": 3455
   },
   {
    "date": "2026-12-21",
-   "views": 35810
+   "views": 3217
   },
   {
    "date": "2026-12-22",
-   "views": 42657
+   "views": 2775
   },
   {
    "date": "2026-12-23",
-   "views": 108208
+   "views": 2552
   },
   {
    "date": "2026-12-24",
-   "views": 179375
+   "views": 2715
   },
   {
    "date": "2026-12-25",
-   "views": 333235
+   "views": 4198
   },
   {
    "date": "2026-12-26",
-   "views": 423713
+   "views": 6133
   },
   {
    "date": "2026-12-27",
-   "views": 320848
+   "views": 48460
+  },
+  {
+   "date": "2026-12-28",
+   "views": 45648
   }
  ],
- "wikipedia_title": "Werwulf",
+ "wikipedia_title": "A_Tale_of_Two_Cities",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

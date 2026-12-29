@@ -1,37 +1,32 @@
 {
  "title": "Arabella Stanton",
  "slug": "arabella-stanton",
- "score": 54,
+ "score": 33,
  "status": "Elevated",
- "change_percent": 1719,
- "growth_ratio": 18.19,
- "recent_avg": 110788,
- "baseline_avg": 6091,
- "explanation": "Attention is 18\u00d7 its 30-day baseline.",
+ "change_percent": 1143,
+ "growth_ratio": 12.43,
+ "recent_avg": 109701,
+ "baseline_avg": 8828,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 104697,
- "latest": 111374,
+ "abs_change": 100873,
+ "latest": 80704,
  "components": {
-  "acceleration": 0.742,
-  "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.688,
+  "acceleration": 0.644,
+  "anomaly": 0.694,
+  "persistence": 0.64,
+  "momentum": 0.42,
   "volume": 1.0,
-  "spike_quality": 0.771
+  "spike_quality": 0.696
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 110,788 views/day over the last 3 days (30-day baseline: 6,091)."
+  "Averaging 109,701 views/day over the last 3 days (30-day baseline: 8,828)."
  ],
  "history": [
-  {
-   "date": "2026-11-18",
-   "views": 2466
-  },
   {
    "date": "2026-11-19",
    "views": 2030
@@ -187,11 +182,15 @@
   {
    "date": "2026-12-27",
    "views": 111374
+  },
+  {
+   "date": "2026-12-28",
+   "views": 80704
   }
  ],
  "wikipedia_title": "Arabella_Stanton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

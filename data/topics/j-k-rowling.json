@@ -1,197 +1,197 @@
 {
- "title": "George Michael",
- "slug": "george-michael",
- "score": 17,
- "status": "Peaked / fading",
- "change_percent": 289,
- "growth_ratio": 3.89,
- "recent_avg": 98946,
- "baseline_avg": 25429,
- "explanation": "Attention surged to 3.9\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "J. K. Rowling",
+ "slug": "j-k-rowling",
+ "score": 49,
+ "status": "Elevated",
+ "change_percent": 573,
+ "growth_ratio": 6.73,
+ "recent_avg": 66063,
+ "baseline_avg": 9810,
+ "explanation": "Attention is 6.7\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 73517,
- "latest": 41023,
+ "abs_change": 56253,
+ "latest": 58516,
  "components": {
-  "acceleration": 0.347,
-  "anomaly": 0.584,
-  "persistence": 0.64,
-  "momentum": 0.22,
-  "volume": 0.998,
-  "spike_quality": 0.503
+  "acceleration": 0.488,
+  "anomaly": 1.0,
+  "persistence": 0.72,
+  "momentum": 0.7,
+  "volume": 0.91,
+  "spike_quality": 0.85
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 98,946 views/day over the last 3 days (30-day baseline: 25,429)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 66,063 views/day over the last 3 days (30-day baseline: 9,810)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 9927
-  },
-  {
    "date": "2026-11-19",
-   "views": 9333
+   "views": 5074
   },
   {
    "date": "2026-11-20",
-   "views": 9444
+   "views": 4757
   },
   {
    "date": "2026-11-21",
-   "views": 11319
+   "views": 5148
   },
   {
    "date": "2026-11-22",
-   "views": 12159
+   "views": 5995
   },
   {
    "date": "2026-11-23",
-   "views": 9653
+   "views": 5872
   },
   {
    "date": "2026-11-24",
-   "views": 10155
+   "views": 5280
   },
   {
    "date": "2026-11-25",
-   "views": 10403
+   "views": 5222
   },
   {
    "date": "2026-11-26",
-   "views": 10869
+   "views": 5069
   },
   {
    "date": "2026-11-27",
-   "views": 12518
+   "views": 5569
   },
   {
    "date": "2026-11-28",
-   "views": 13018
+   "views": 6700
   },
   {
    "date": "2026-11-29",
-   "views": 13206
+   "views": 6893
   },
   {
    "date": "2026-11-30",
-   "views": 14164
+   "views": 6419
   },
   {
    "date": "2026-12-01",
-   "views": 14221
+   "views": 5927
   },
   {
    "date": "2026-12-02",
-   "views": 19064
+   "views": 6386
   },
   {
    "date": "2026-12-03",
-   "views": 16977
+   "views": 5531
   },
   {
    "date": "2026-12-04",
-   "views": 21307
+   "views": 6973
   },
   {
    "date": "2026-12-05",
-   "views": 20920
+   "views": 6583
   },
   {
    "date": "2026-12-06",
-   "views": 20389
+   "views": 7833
   },
   {
    "date": "2026-12-07",
-   "views": 16702
+   "views": 10637
   },
   {
    "date": "2026-12-08",
-   "views": 16101
+   "views": 9779
   },
   {
    "date": "2026-12-09",
-   "views": 29645
+   "views": 8622
   },
   {
    "date": "2026-12-10",
-   "views": 24501
+   "views": 7843
   },
   {
    "date": "2026-12-11",
-   "views": 23168
+   "views": 8162
   },
   {
    "date": "2026-12-12",
-   "views": 65434
+   "views": 9635
   },
   {
    "date": "2026-12-13",
-   "views": 44977
+   "views": 12687
   },
   {
    "date": "2026-12-14",
-   "views": 26042
+   "views": 10818
   },
   {
    "date": "2026-12-15",
-   "views": 23260
+   "views": 9446
   },
   {
    "date": "2026-12-16",
-   "views": 22565
+   "views": 10995
   },
   {
    "date": "2026-12-17",
-   "views": 27911
+   "views": 10930
   },
   {
    "date": "2026-12-18",
-   "views": 40780
+   "views": 9330
   },
   {
    "date": "2026-12-19",
-   "views": 33134
+   "views": 9488
   },
   {
    "date": "2026-12-20",
-   "views": 29340
+   "views": 10395
   },
   {
    "date": "2026-12-21",
-   "views": 27638
+   "views": 10424
   },
   {
    "date": "2026-12-22",
-   "views": 36538
+   "views": 12978
   },
   {
    "date": "2026-12-23",
-   "views": 37028
+   "views": 11726
   },
   {
    "date": "2026-12-24",
-   "views": 51040
+   "views": 13517
   },
   {
    "date": "2026-12-25",
-   "views": 160512
+   "views": 37016
   },
   {
    "date": "2026-12-26",
-   "views": 95304
+   "views": 69486
   },
   {
    "date": "2026-12-27",
-   "views": 41023
+   "views": 70187
+  },
+  {
+   "date": "2026-12-28",
+   "views": 58516
   }
  ],
- "wikipedia_title": "George_Michael",
+ "wikipedia_title": "J._K._Rowling",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

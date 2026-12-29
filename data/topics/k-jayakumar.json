@@ -1,197 +1,197 @@
 {
- "title": "Janet McTeer",
- "slug": "janet-mcteer",
- "score": 43,
- "status": "Elevated",
- "change_percent": 1642,
- "growth_ratio": 17.42,
- "recent_avg": 92077,
- "baseline_avg": 5287,
- "explanation": "Attention is 17\u00d7 its 30-day baseline.",
+ "title": "K. Jayakumar",
+ "slug": "k-jayakumar",
+ "score": 58,
+ "status": "Breaking out",
+ "change_percent": 16948,
+ "growth_ratio": 170.27,
+ "recent_avg": 36824,
+ "baseline_avg": 216,
+ "explanation": "Attention is 170\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 86790,
- "latest": 80737,
+ "abs_change": 36608,
+ "latest": 85024,
  "components": {
-  "acceleration": 0.73,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.625,
-  "volume": 0.982,
-  "spike_quality": 0.718
+  "persistence": 0.72,
+  "momentum": 1.0,
+  "volume": 0.783,
+  "spike_quality": 0.644
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 92,077 views/day over the last 3 days (30-day baseline: 5,287)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 36,824 views/day over the last 3 days (30-day baseline: 216)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 4682
-  },
-  {
    "date": "2026-11-19",
-   "views": 4634
+   "views": 142
   },
   {
    "date": "2026-11-20",
-   "views": 6162
+   "views": 113
   },
   {
    "date": "2026-11-21",
-   "views": 7044
+   "views": 106
   },
   {
    "date": "2026-11-22",
-   "views": 6575
+   "views": 84
   },
   {
    "date": "2026-11-23",
-   "views": 5426
+   "views": 110
   },
   {
    "date": "2026-11-24",
-   "views": 4634
+   "views": 89
   },
   {
    "date": "2026-11-25",
-   "views": 4250
+   "views": 100
   },
   {
    "date": "2026-11-26",
-   "views": 3758
+   "views": 75
   },
   {
    "date": "2026-11-27",
-   "views": 3711
+   "views": 85
   },
   {
    "date": "2026-11-28",
-   "views": 6657
+   "views": 73
   },
   {
    "date": "2026-11-29",
-   "views": 5215
+   "views": 86
   },
   {
    "date": "2026-11-30",
-   "views": 4250
+   "views": 83
   },
   {
    "date": "2026-12-01",
-   "views": 3881
+   "views": 59
   },
   {
    "date": "2026-12-02",
-   "views": 3865
+   "views": 81
   },
   {
    "date": "2026-12-03",
-   "views": 3658
+   "views": 83
   },
   {
    "date": "2026-12-04",
-   "views": 3884
+   "views": 74
   },
   {
    "date": "2026-12-05",
-   "views": 4149
+   "views": 182
   },
   {
    "date": "2026-12-06",
-   "views": 4426
+   "views": 113
   },
   {
    "date": "2026-12-07",
-   "views": 10591
+   "views": 78
   },
   {
    "date": "2026-12-08",
-   "views": 6731
+   "views": 145
   },
   {
    "date": "2026-12-09",
-   "views": 5902
+   "views": 116
   },
   {
    "date": "2026-12-10",
-   "views": 4493
+   "views": 80
   },
   {
    "date": "2026-12-11",
-   "views": 3915
+   "views": 100
   },
   {
    "date": "2026-12-12",
-   "views": 4465
+   "views": 97
   },
   {
    "date": "2026-12-13",
-   "views": 4933
+   "views": 97
   },
   {
    "date": "2026-12-14",
-   "views": 4864
+   "views": 115
   },
   {
    "date": "2026-12-15",
-   "views": 4580
+   "views": 149
   },
   {
    "date": "2026-12-16",
-   "views": 5179
+   "views": 341
   },
   {
    "date": "2026-12-17",
-   "views": 6276
+   "views": 264
   },
   {
    "date": "2026-12-18",
-   "views": 5585
+   "views": 204
   },
   {
    "date": "2026-12-19",
-   "views": 5240
+   "views": 216
   },
   {
    "date": "2026-12-20",
-   "views": 6389
+   "views": 320
   },
   {
    "date": "2026-12-21",
-   "views": 6831
+   "views": 763
   },
   {
    "date": "2026-12-22",
-   "views": 7151
+   "views": 1035
   },
   {
    "date": "2026-12-23",
-   "views": 6571
+   "views": 573
   },
   {
    "date": "2026-12-24",
-   "views": 7212
+   "views": 490
   },
   {
    "date": "2026-12-25",
-   "views": 81383
+   "views": 311
   },
   {
    "date": "2026-12-26",
-   "views": 114112
+   "views": 426
   },
   {
    "date": "2026-12-27",
-   "views": 80737
+   "views": 25022
+  },
+  {
+   "date": "2026-12-28",
+   "views": 85024
   }
  ],
- "wikipedia_title": "Janet_McTeer",
+ "wikipedia_title": "K._Jayakumar",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

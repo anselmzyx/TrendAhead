@@ -1,198 +1,197 @@
 {
- "title": "Irandu Vaanam",
- "slug": "irandu-vaanam",
- "score": 87,
- "status": "Building",
- "change_percent": 22574,
- "growth_ratio": 226.97,
- "recent_avg": 104980,
- "baseline_avg": 463,
- "explanation": "Attention is 227\u00d7 its 30-day baseline.",
+ "title": "Jarman Impey",
+ "slug": "jarman-impey",
+ "score": 36,
+ "status": "Breaking out",
+ "change_percent": 407392,
+ "growth_ratio": 488.99,
+ "recent_avg": 48899,
+ "baseline_avg": 12,
+ "explanation": "Attention is 489\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 104517,
- "latest": 140748,
+ "abs_change": 48887,
+ "latest": 146666,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 1.0,
-  "momentum": 1.0,
-  "volume": 1.0,
-  "spike_quality": 0.833
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.845,
+  "spike_quality": 0.5
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 104,980 views/day over the last 3 days (30-day baseline: 463)."
+  "Averaging 48,899 views/day over the last 3 days (30-day baseline: 12)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 0
-  },
-  {
    "date": "2026-11-19",
-   "views": 0
+   "views": 35
   },
   {
    "date": "2026-11-20",
-   "views": 0
+   "views": 25
   },
   {
    "date": "2026-11-21",
-   "views": 0
+   "views": 19
   },
   {
    "date": "2026-11-22",
-   "views": 0
+   "views": 15
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 14
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 21
   },
   {
    "date": "2026-11-25",
-   "views": 0
+   "views": 13
   },
   {
    "date": "2026-11-26",
-   "views": 0
+   "views": 13
   },
   {
    "date": "2026-11-27",
-   "views": 0
+   "views": 12
   },
   {
    "date": "2026-11-28",
-   "views": 0
+   "views": 12
   },
   {
    "date": "2026-11-29",
-   "views": 0
+   "views": 11
   },
   {
    "date": "2026-11-30",
-   "views": 0
+   "views": 11
   },
   {
    "date": "2026-12-01",
-   "views": 0
+   "views": 19
   },
   {
    "date": "2026-12-02",
-   "views": 0
+   "views": 10
   },
   {
    "date": "2026-12-03",
-   "views": 0
+   "views": 18
   },
   {
    "date": "2026-12-04",
-   "views": 0
+   "views": 18
   },
   {
    "date": "2026-12-05",
-   "views": 0
+   "views": 20
   },
   {
    "date": "2026-12-06",
-   "views": 0
+   "views": 14
   },
   {
    "date": "2026-12-07",
-   "views": 0
+   "views": 10
   },
   {
    "date": "2026-12-08",
-   "views": 0
+   "views": 7
   },
   {
    "date": "2026-12-09",
-   "views": 0
+   "views": 13
   },
   {
    "date": "2026-12-10",
-   "views": 0
+   "views": 18
   },
   {
    "date": "2026-12-11",
-   "views": 0
+   "views": 16
   },
   {
    "date": "2026-12-12",
-   "views": 0
+   "views": 8
   },
   {
    "date": "2026-12-13",
-   "views": 0
+   "views": 6
   },
   {
    "date": "2026-12-14",
-   "views": 0
+   "views": 4
   },
   {
    "date": "2026-12-15",
-   "views": 0
+   "views": 10
   },
   {
    "date": "2026-12-16",
-   "views": 0
+   "views": 16
   },
   {
    "date": "2026-12-17",
-   "views": 0
+   "views": 9
   },
   {
    "date": "2026-12-18",
-   "views": 0
+   "views": 12
   },
   {
    "date": "2026-12-19",
-   "views": 0
+   "views": 7
   },
   {
    "date": "2026-12-20",
-   "views": 452
+   "views": 7
   },
   {
    "date": "2026-12-21",
-   "views": 2391
+   "views": 14
   },
   {
    "date": "2026-12-22",
-   "views": 2822
+   "views": 9
   },
   {
    "date": "2026-12-23",
-   "views": 3014
+   "views": 11
   },
   {
    "date": "2026-12-24",
-   "views": 5197
+   "views": 12
   },
   {
    "date": "2026-12-25",
-   "views": 57667
+   "views": 15
   },
   {
    "date": "2026-12-26",
-   "views": 116525
+   "views": 21
   },
   {
    "date": "2026-12-27",
-   "views": 140748
+   "views": 11
+  },
+  {
+   "date": "2026-12-28",
+   "views": 146666
   }
  ],
- "wikipedia_title": "Irandu_Vaanam",
+ "wikipedia_title": "Jarman_Impey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

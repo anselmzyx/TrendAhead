@@ -1,197 +1,197 @@
 {
- "title": "Ah Meng",
- "slug": "ah-meng",
- "score": 26,
- "status": "Building",
- "change_percent": 258,
- "growth_ratio": 3.58,
- "recent_avg": 111250,
- "baseline_avg": 31040,
- "explanation": "Attention is 3.6\u00d7 its 30-day baseline.",
+ "title": "Fidel Castro",
+ "slug": "fidel-castro",
+ "score": 50,
+ "status": "Breaking out",
+ "change_percent": 938,
+ "growth_ratio": 10.37,
+ "recent_avg": 51858,
+ "baseline_avg": 4998,
+ "explanation": "Attention is 10\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 80210,
- "latest": 104977,
+ "abs_change": 46860,
+ "latest": 121038,
  "components": {
-  "acceleration": 0.326,
-  "anomaly": 0.106,
-  "persistence": 0.52,
-  "momentum": 0.716,
-  "volume": 1.0,
-  "spike_quality": 0.863
+  "acceleration": 0.598,
+  "anomaly": 1.0,
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.857,
+  "spike_quality": 0.695
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 111,250 views/day over the last 3 days (30-day baseline: 31,040)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 51,858 views/day over the last 3 days (30-day baseline: 4,998)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 27
-  },
-  {
    "date": "2026-11-19",
-   "views": 25
+   "views": 3903
   },
   {
    "date": "2026-11-20",
-   "views": 39
+   "views": 4315
   },
   {
    "date": "2026-11-21",
-   "views": 40
+   "views": 3906
   },
   {
    "date": "2026-11-22",
-   "views": 38
+   "views": 3831
   },
   {
    "date": "2026-11-23",
-   "views": 46
+   "views": 3920
   },
   {
    "date": "2026-11-24",
-   "views": 28
+   "views": 4317
   },
   {
    "date": "2026-11-25",
-   "views": 29
+   "views": 12703
   },
   {
    "date": "2026-11-26",
-   "views": 36
+   "views": 5021
   },
   {
    "date": "2026-11-27",
-   "views": 49
+   "views": 5203
   },
   {
    "date": "2026-11-28",
-   "views": 32
+   "views": 4633
   },
   {
    "date": "2026-11-29",
-   "views": 41
+   "views": 4174
   },
   {
    "date": "2026-11-30",
-   "views": 27
+   "views": 4315
   },
   {
    "date": "2026-12-01",
-   "views": 30
+   "views": 4167
   },
   {
    "date": "2026-12-02",
-   "views": 24
+   "views": 6666
   },
   {
    "date": "2026-12-03",
-   "views": 40
+   "views": 3873
   },
   {
    "date": "2026-12-04",
-   "views": 24
+   "views": 4367
   },
   {
    "date": "2026-12-05",
-   "views": 24
+   "views": 4497
   },
   {
    "date": "2026-12-06",
-   "views": 31
+   "views": 3790
   },
   {
    "date": "2026-12-07",
-   "views": 32
+   "views": 4091
   },
   {
    "date": "2026-12-08",
-   "views": 24
+   "views": 4634
   },
   {
    "date": "2026-12-09",
-   "views": 33
+   "views": 4207
   },
   {
    "date": "2026-12-10",
-   "views": 27
+   "views": 4099
   },
   {
    "date": "2026-12-11",
-   "views": 30
+   "views": 4294
   },
   {
    "date": "2026-12-12",
-   "views": 46
+   "views": 4114
   },
   {
    "date": "2026-12-13",
-   "views": 52
+   "views": 4532
   },
   {
    "date": "2026-12-14",
-   "views": 32
+   "views": 4400
   },
   {
    "date": "2026-12-15",
-   "views": 2571
+   "views": 4286
   },
   {
    "date": "2026-12-16",
-   "views": 383741
+   "views": 4157
   },
   {
    "date": "2026-12-17",
-   "views": 171958
+   "views": 4046
   },
   {
    "date": "2026-12-18",
-   "views": 97362
+   "views": 6031
   },
   {
    "date": "2026-12-19",
-   "views": 66106
+   "views": 6792
   },
   {
    "date": "2026-12-20",
-   "views": 70344
+   "views": 6506
   },
   {
    "date": "2026-12-21",
-   "views": 66764
+   "views": 6680
   },
   {
    "date": "2026-12-22",
-   "views": 37132
+   "views": 6769
   },
   {
    "date": "2026-12-23",
-   "views": 24464
+   "views": 6829
   },
   {
    "date": "2026-12-24",
-   "views": 10088
+   "views": 6452
   },
   {
    "date": "2026-12-25",
-   "views": 106780
+   "views": 6329
   },
   {
    "date": "2026-12-26",
-   "views": 121993
+   "views": 13672
   },
   {
    "date": "2026-12-27",
-   "views": 104977
+   "views": 20863
+  },
+  {
+   "date": "2026-12-28",
+   "views": 121038
   }
  ],
- "wikipedia_title": "Ah_Meng",
+ "wikipedia_title": "Fidel_Castro",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

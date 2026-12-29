@@ -1,197 +1,197 @@
 {
- "title": "National Payments Corporation of India",
- "slug": "national-payments-corporation-of-india",
- "score": 26,
- "status": "Peaked / fading",
- "change_percent": 948,
- "growth_ratio": 10.48,
- "recent_avg": 86041,
- "baseline_avg": 8207,
- "explanation": "Attention surged to 10\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Miguel D\u00edaz-Canel",
+ "slug": "miguel-diaz-canel",
+ "score": 64,
+ "status": "Breaking out",
+ "change_percent": 2471,
+ "growth_ratio": 25.72,
+ "recent_avg": 57858,
+ "baseline_avg": 2250,
+ "explanation": "Attention is 26\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 77834,
- "latest": 23643,
+ "abs_change": 55608,
+ "latest": 136104,
  "components": {
-  "acceleration": 0.601,
-  "anomaly": 0.571,
-  "persistence": 0.84,
-  "momentum": 0.321,
-  "volume": 0.967,
-  "spike_quality": 0.523
+  "acceleration": 0.83,
+  "anomaly": 1.0,
+  "persistence": 0.92,
+  "momentum": 1.0,
+  "volume": 0.881,
+  "spike_quality": 0.664
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 86,041 views/day over the last 3 days (30-day baseline: 8,207)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 57,858 views/day over the last 3 days (30-day baseline: 2,250)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 1404
-  },
-  {
    "date": "2026-11-19",
-   "views": 1312
+   "views": 1021
   },
   {
    "date": "2026-11-20",
-   "views": 1321
+   "views": 973
   },
   {
    "date": "2026-11-21",
-   "views": 1663
+   "views": 1049
   },
   {
    "date": "2026-11-22",
-   "views": 989
+   "views": 1049
   },
   {
    "date": "2026-11-23",
-   "views": 1242
+   "views": 972
   },
   {
    "date": "2026-11-24",
-   "views": 981
+   "views": 1072
   },
   {
    "date": "2026-11-25",
-   "views": 1062
+   "views": 1570
   },
   {
    "date": "2026-11-26",
-   "views": 1337
+   "views": 1126
   },
   {
    "date": "2026-11-27",
-   "views": 1024
+   "views": 1237
   },
   {
    "date": "2026-11-28",
-   "views": 1171
+   "views": 1185
   },
   {
    "date": "2026-11-29",
-   "views": 996
+   "views": 1206
   },
   {
    "date": "2026-11-30",
-   "views": 1257
+   "views": 1222
   },
   {
    "date": "2026-12-01",
-   "views": 1433
+   "views": 1184
   },
   {
    "date": "2026-12-02",
-   "views": 1351
+   "views": 1458
   },
   {
    "date": "2026-12-03",
-   "views": 1445
+   "views": 986
   },
   {
    "date": "2026-12-04",
-   "views": 1177
+   "views": 1896
   },
   {
    "date": "2026-12-05",
-   "views": 1091
+   "views": 2394
   },
   {
    "date": "2026-12-06",
-   "views": 889
+   "views": 1482
   },
   {
    "date": "2026-12-07",
-   "views": 1268
+   "views": 1495
   },
   {
    "date": "2026-12-08",
-   "views": 1860
+   "views": 1344
   },
   {
    "date": "2026-12-09",
-   "views": 1959
+   "views": 1219
   },
   {
    "date": "2026-12-10",
-   "views": 2226
+   "views": 1118
   },
   {
    "date": "2026-12-11",
-   "views": 2158
+   "views": 1764
   },
   {
    "date": "2026-12-12",
-   "views": 1768
+   "views": 2055
   },
   {
    "date": "2026-12-13",
-   "views": 1538
+   "views": 2453
   },
   {
    "date": "2026-12-14",
-   "views": 2811
+   "views": 2222
   },
   {
    "date": "2026-12-15",
-   "views": 7235
+   "views": 1993
   },
   {
    "date": "2026-12-16",
-   "views": 3548
+   "views": 1991
   },
   {
    "date": "2026-12-17",
-   "views": 5984
+   "views": 1899
   },
   {
    "date": "2026-12-18",
-   "views": 10492
+   "views": 3691
   },
   {
    "date": "2026-12-19",
-   "views": 10260
+   "views": 4220
   },
   {
    "date": "2026-12-20",
-   "views": 12641
+   "views": 4757
   },
   {
    "date": "2026-12-21",
-   "views": 33271
+   "views": 4363
   },
   {
    "date": "2026-12-22",
-   "views": 37903
+   "views": 4183
   },
   {
    "date": "2026-12-23",
-   "views": 49764
+   "views": 3797
   },
   {
    "date": "2026-12-24",
-   "views": 45278
+   "views": 3745
   },
   {
    "date": "2026-12-25",
-   "views": 117177
+   "views": 3812
   },
   {
    "date": "2026-12-26",
-   "views": 117303
+   "views": 14284
   },
   {
    "date": "2026-12-27",
-   "views": 23643
+   "views": 23187
+  },
+  {
+   "date": "2026-12-28",
+   "views": 136104
   }
  ],
- "wikipedia_title": "National_Payments_Corporation_of_India",
+ "wikipedia_title": "Miguel_D\u00edaz-Canel",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }

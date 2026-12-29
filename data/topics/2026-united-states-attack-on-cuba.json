@@ -1,198 +1,196 @@
 {
- "title": "Lewis Cope",
- "slug": "lewis-cope",
- "score": 16,
- "status": "Peaked / fading",
- "change_percent": 6026,
- "growth_ratio": 61.3,
- "recent_avg": 39632,
- "baseline_avg": 647,
- "explanation": "Attention surged to 61\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "2026 United States attack on Cuba",
+ "slug": "2026-united-states-attack-on-cuba",
+ "score": 36,
+ "status": "Breaking out",
+ "change_percent": null,
+ "growth_ratio": 796.68,
+ "recent_avg": 79668,
+ "baseline_avg": 0,
+ "explanation": "Attention is 797\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 38985,
- "latest": 12899,
+ "abs_change": 79668,
+ "latest": 239004,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.44,
-  "momentum": 0.166,
-  "volume": 0.799,
-  "spike_quality": 0.287
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.951,
+  "spike_quality": 0.5
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 39,632 views/day over the last 3 days (30-day baseline: 647)."
+  "Averaging 79,668 views/day over the last 3 days (30-day baseline: 0)."
  ],
  "history": [
   {
-   "date": "2026-11-18",
-   "views": 696
-  },
-  {
    "date": "2026-11-19",
-   "views": 716
+   "views": 0
   },
   {
    "date": "2026-11-20",
-   "views": 425
+   "views": 0
   },
   {
    "date": "2026-11-21",
-   "views": 362
+   "views": 0
   },
   {
    "date": "2026-11-22",
-   "views": 415
+   "views": 0
   },
   {
    "date": "2026-11-23",
-   "views": 344
+   "views": 0
   },
   {
    "date": "2026-11-24",
-   "views": 351
+   "views": 0
   },
   {
    "date": "2026-11-25",
-   "views": 184
+   "views": 0
   },
   {
    "date": "2026-11-26",
-   "views": 151
+   "views": 0
   },
   {
    "date": "2026-11-27",
-   "views": 1084
+   "views": 0
   },
   {
    "date": "2026-11-28",
-   "views": 2708
+   "views": 0
   },
   {
    "date": "2026-11-29",
-   "views": 2414
+   "views": 0
   },
   {
    "date": "2026-11-30",
-   "views": 594
+   "views": 0
   },
   {
    "date": "2026-12-01",
-   "views": 400
+   "views": 0
   },
   {
    "date": "2026-12-02",
-   "views": 1854
+   "views": 0
   },
   {
    "date": "2026-12-03",
-   "views": 525
+   "views": 0
   },
   {
    "date": "2026-12-04",
-   "views": 371
+   "views": 0
   },
   {
    "date": "2026-12-05",
-   "views": 582
+   "views": 0
   },
   {
    "date": "2026-12-06",
-   "views": 717
+   "views": 0
   },
   {
    "date": "2026-12-07",
-   "views": 523
+   "views": 0
   },
   {
    "date": "2026-12-08",
-   "views": 444
+   "views": 0
   },
   {
    "date": "2026-12-09",
-   "views": 394
+   "views": 0
   },
   {
    "date": "2026-12-10",
-   "views": 457
+   "views": 0
   },
   {
    "date": "2026-12-11",
-   "views": 325
+   "views": 0
   },
   {
    "date": "2026-12-12",
-   "views": 607
+   "views": 0
   },
   {
    "date": "2026-12-13",
-   "views": 809
+   "views": 0
   },
   {
    "date": "2026-12-14",
-   "views": 340
+   "views": 0
   },
   {
    "date": "2026-12-15",
-   "views": 384
+   "views": 0
   },
   {
    "date": "2026-12-16",
-   "views": 271
+   "views": 0
   },
   {
    "date": "2026-12-17",
-   "views": 237
+   "views": 0
   },
   {
    "date": "2026-12-18",
-   "views": 209
+   "views": 0
   },
   {
    "date": "2026-12-19",
-   "views": 1142
+   "views": 0
   },
   {
    "date": "2026-12-20",
-   "views": 661
+   "views": 0
   },
   {
    "date": "2026-12-21",
-   "views": 313
+   "views": 0
   },
   {
    "date": "2026-12-22",
-   "views": 251
+   "views": 0
   },
   {
    "date": "2026-12-23",
-   "views": 210
+   "views": 0
   },
   {
    "date": "2026-12-24",
-   "views": 235
+   "views": 0
   },
   {
    "date": "2026-12-25",
-   "views": 78008
+   "views": 0
   },
   {
    "date": "2026-12-26",
-   "views": 27988
+   "views": 0
   },
   {
    "date": "2026-12-27",
-   "views": 12899
+   "views": 0
+  },
+  {
+   "date": "2026-12-28",
+   "views": 239004
   }
  ],
- "wikipedia_title": "Lewis_Cope",
+ "wikipedia_title": "2026_United_States_attack_on_Cuba",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-27",
- "generated_at_utc": "2026-12-28T14:46:33+00:00"
+ "data_through": "2026-12-28",
+ "generated_at_utc": "2026-12-29T13:54:16+00:00"
 }
