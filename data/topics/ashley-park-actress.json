@@ -1,197 +1,197 @@
 {
- "title": "Robert Eggers",
- "slug": "robert-eggers",
- "score": 48,
+ "title": "Ashley Park (actress)",
+ "slug": "ashley-park-actress",
+ "score": 35,
  "status": "Elevated",
- "change_percent": 517,
- "growth_ratio": 6.17,
- "recent_avg": 74616,
- "baseline_avg": 12094,
- "explanation": "Attention is 6.2\u00d7 its 30-day baseline.",
+ "change_percent": 592,
+ "growth_ratio": 6.92,
+ "recent_avg": 33605,
+ "baseline_avg": 4859,
+ "explanation": "Attention is 6.9\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 62522,
- "latest": 66035,
+ "abs_change": 28746,
+ "latest": 28838,
  "components": {
-  "acceleration": 0.465,
-  "anomaly": 0.542,
-  "persistence": 0.92,
-  "momentum": 0.696,
-  "volume": 0.936,
-  "spike_quality": 0.87
+  "acceleration": 0.494,
+  "anomaly": 0.448,
+  "persistence": 0.84,
+  "momentum": 0.535,
+  "volume": 0.763,
+  "spike_quality": 0.847
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 74,616 views/day over the last 3 days (30-day baseline: 12,094)."
+  "Averaging 33,605 views/day over the last 3 days (30-day baseline: 4,859)."
  ],
  "history": [
   {
-   "date": "2026-11-19",
-   "views": 3422
-  },
-  {
    "date": "2026-11-20",
-   "views": 3156
+   "views": 2523
   },
   {
    "date": "2026-11-21",
-   "views": 3072
+   "views": 1667
   },
   {
    "date": "2026-11-22",
-   "views": 3749
+   "views": 1539
   },
   {
    "date": "2026-11-23",
-   "views": 3954
+   "views": 1225
   },
   {
    "date": "2026-11-24",
-   "views": 5228
+   "views": 1208
   },
   {
    "date": "2026-11-25",
-   "views": 5463
+   "views": 1346
   },
   {
    "date": "2026-11-26",
-   "views": 4226
+   "views": 1160
   },
   {
    "date": "2026-11-27",
-   "views": 5579
+   "views": 1097
   },
   {
    "date": "2026-11-28",
-   "views": 5175
+   "views": 1195
   },
   {
    "date": "2026-11-29",
-   "views": 4740
+   "views": 1424
   },
   {
    "date": "2026-11-30",
-   "views": 4483
+   "views": 5598
   },
   {
    "date": "2026-12-01",
-   "views": 5165
+   "views": 2884
   },
   {
    "date": "2026-12-02",
-   "views": 4563
+   "views": 1843
   },
   {
    "date": "2026-12-03",
-   "views": 4387
+   "views": 1536
   },
   {
    "date": "2026-12-04",
-   "views": 4733
+   "views": 1352
   },
   {
    "date": "2026-12-05",
-   "views": 4964
+   "views": 1261
   },
   {
    "date": "2026-12-06",
-   "views": 4844
+   "views": 1344
   },
   {
    "date": "2026-12-07",
-   "views": 4346
+   "views": 1182
   },
   {
    "date": "2026-12-08",
-   "views": 5184
+   "views": 1276
   },
   {
    "date": "2026-12-09",
-   "views": 5298
+   "views": 2458
   },
   {
    "date": "2026-12-10",
-   "views": 13349
+   "views": 5890
   },
   {
    "date": "2026-12-11",
-   "views": 15823
+   "views": 4600
   },
   {
    "date": "2026-12-12",
-   "views": 11244
+   "views": 3177
   },
   {
    "date": "2026-12-13",
-   "views": 12448
+   "views": 2945
   },
   {
    "date": "2026-12-14",
-   "views": 12683
+   "views": 3137
   },
   {
    "date": "2026-12-15",
-   "views": 11935
+   "views": 8606
   },
   {
    "date": "2026-12-16",
-   "views": 10794
+   "views": 4784
   },
   {
    "date": "2026-12-17",
-   "views": 10928
+   "views": 4230
   },
   {
    "date": "2026-12-18",
-   "views": 13582
+   "views": 2920
   },
   {
    "date": "2026-12-19",
-   "views": 12084
+   "views": 2820
   },
   {
    "date": "2026-12-20",
-   "views": 12037
+   "views": 2721
   },
   {
    "date": "2026-12-21",
-   "views": 13436
+   "views": 2569
   },
   {
    "date": "2026-12-22",
-   "views": 15728
+   "views": 2997
   },
   {
    "date": "2026-12-23",
-   "views": 29822
+   "views": 3783
   },
   {
    "date": "2026-12-24",
-   "views": 43246
+   "views": 12820
   },
   {
    "date": "2026-12-25",
-   "views": 56009
+   "views": 22215
   },
   {
    "date": "2026-12-26",
-   "views": 77914
+   "views": 31104
   },
   {
    "date": "2026-12-27",
-   "views": 79900
+   "views": 36952
   },
   {
    "date": "2026-12-28",
-   "views": 66035
+   "views": 35026
+  },
+  {
+   "date": "2026-12-29",
+   "views": 28838
   }
  ],
- "wikipedia_title": "Robert_Eggers",
+ "wikipedia_title": "Ashley_Park_(actress)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

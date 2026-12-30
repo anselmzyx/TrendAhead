@@ -1,38 +1,34 @@
 {
  "title": "Che Guevara",
  "slug": "che-guevara",
- "score": 36,
- "status": "Breaking out",
- "change_percent": 302,
- "growth_ratio": 4.02,
- "recent_avg": 22564,
- "baseline_avg": 5611,
- "explanation": "Attention is 4.0\u00d7 its 30-day baseline.",
+ "score": 52,
+ "status": "Building",
+ "change_percent": 613,
+ "growth_ratio": 7.12,
+ "recent_avg": 40658,
+ "baseline_avg": 5706,
+ "explanation": "Attention is 7.1\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 16953,
- "latest": 48611,
+ "abs_change": 34952,
+ "latest": 62556,
  "components": {
-  "acceleration": 0.356,
+  "acceleration": 0.502,
   "anomaly": 1.0,
-  "persistence": 0.4,
+  "persistence": 0.6,
   "momentum": 1.0,
-  "volume": 0.677,
-  "spike_quality": 0.771
+  "volume": 0.805,
+  "spike_quality": 0.836
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 22,564 views/day over the last 3 days (30-day baseline: 5,611)."
+  "Averaging 40,658 views/day over the last 3 days (30-day baseline: 5,706)."
  ],
  "history": [
-  {
-   "date": "2026-11-19",
-   "views": 5557
-  },
   {
    "date": "2026-11-20",
    "views": 5309
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-28",
    "views": 48611
+  },
+  {
+   "date": "2026-12-29",
+   "views": 62556
   }
  ],
  "wikipedia_title": "Che_Guevara",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

@@ -1,36 +1,32 @@
 {
  "title": "2026 United States attack on Cuba",
  "slug": "2026-united-states-attack-on-cuba",
- "score": 36,
- "status": "Breaking out",
+ "score": 35,
+ "status": "Elevated",
  "change_percent": null,
- "growth_ratio": 796.68,
- "recent_avg": 79668,
+ "growth_ratio": 1327.36,
+ "recent_avg": 132736,
  "baseline_avg": 0,
- "explanation": "Attention is 797\u00d7 its 30-day baseline.",
+ "explanation": "Attention is 1327\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 79668,
- "latest": 239004,
+ "abs_change": 132736,
+ "latest": 159204,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.951,
-  "spike_quality": 0.5
+  "persistence": 0.32,
+  "momentum": 0.533,
+  "volume": 1.0,
+  "spike_quality": 0.566
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 79,668 views/day over the last 3 days (30-day baseline: 0)."
+  "Averaging 132,736 views/day over the last 3 days (30-day baseline: 0)."
  ],
  "history": [
-  {
-   "date": "2026-11-19",
-   "views": 0
-  },
   {
    "date": "2026-11-20",
    "views": 0
@@ -186,11 +182,15 @@
   {
    "date": "2026-12-28",
    "views": 239004
+  },
+  {
+   "date": "2026-12-29",
+   "views": 159204
   }
  ],
  "wikipedia_title": "2026_United_States_attack_on_Cuba",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

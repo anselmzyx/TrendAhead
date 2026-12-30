@@ -1,197 +1,197 @@
 {
- "title": "Ra\u00fal Castro",
- "slug": "raul-castro",
- "score": 60,
+ "title": "Kendra Scott",
+ "slug": "kendra-scott",
+ "score": 44,
  "status": "Breaking out",
- "change_percent": 1756,
- "growth_ratio": 18.55,
- "recent_avg": 41993,
- "baseline_avg": 2263,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "change_percent": 2341,
+ "growth_ratio": 24.42,
+ "recent_avg": 29562,
+ "baseline_avg": 1211,
+ "explanation": "Attention is 24\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 39730,
- "latest": 96979,
+ "abs_change": 28351,
+ "latest": 62110,
  "components": {
-  "acceleration": 0.747,
+  "acceleration": 0.817,
   "anomaly": 1.0,
-  "persistence": 0.92,
-  "momentum": 1.0,
-  "volume": 0.812,
-  "spike_quality": 0.679
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.735,
+  "spike_quality": 0.694
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 41,993 views/day over the last 3 days (30-day baseline: 2,263)."
+  "Averaging 29,562 views/day over the last 3 days (30-day baseline: 1,211)."
  ],
  "history": [
   {
-   "date": "2026-11-19",
-   "views": 1058
-  },
-  {
    "date": "2026-11-20",
-   "views": 1057
+   "views": 1073
   },
   {
    "date": "2026-11-21",
-   "views": 1105
-  },
-  {
-   "date": "2026-11-22",
-   "views": 1099
-  },
-  {
-   "date": "2026-11-23",
-   "views": 1034
-  },
-  {
-   "date": "2026-11-24",
-   "views": 1113
-  },
-  {
-   "date": "2026-11-25",
-   "views": 2294
-  },
-  {
-   "date": "2026-11-26",
-   "views": 1218
-  },
-  {
-   "date": "2026-11-27",
-   "views": 1451
-  },
-  {
-   "date": "2026-11-28",
-   "views": 1298
-  },
-  {
-   "date": "2026-11-29",
-   "views": 1182
-  },
-  {
-   "date": "2026-11-30",
-   "views": 1201
-  },
-  {
-   "date": "2026-12-01",
-   "views": 1118
-  },
-  {
-   "date": "2026-12-02",
-   "views": 1909
-  },
-  {
-   "date": "2026-12-03",
-   "views": 1094
-  },
-  {
-   "date": "2026-12-04",
-   "views": 1615
-  },
-  {
-   "date": "2026-12-05",
-   "views": 2126
-  },
-  {
-   "date": "2026-12-06",
-   "views": 1400
-  },
-  {
-   "date": "2026-12-07",
-   "views": 1382
-  },
-  {
-   "date": "2026-12-08",
-   "views": 1428
-  },
-  {
-   "date": "2026-12-09",
-   "views": 1210
-  },
-  {
-   "date": "2026-12-10",
    "views": 1156
   },
   {
+   "date": "2026-11-22",
+   "views": 1204
+  },
+  {
+   "date": "2026-11-23",
+   "views": 811
+  },
+  {
+   "date": "2026-11-24",
+   "views": 744
+  },
+  {
+   "date": "2026-11-25",
+   "views": 707
+  },
+  {
+   "date": "2026-11-26",
+   "views": 831
+  },
+  {
+   "date": "2026-11-27",
+   "views": 948
+  },
+  {
+   "date": "2026-11-28",
+   "views": 1059
+  },
+  {
+   "date": "2026-11-29",
+   "views": 1162
+  },
+  {
+   "date": "2026-11-30",
+   "views": 1016
+  },
+  {
+   "date": "2026-12-01",
+   "views": 899
+  },
+  {
+   "date": "2026-12-02",
+   "views": 795
+  },
+  {
+   "date": "2026-12-03",
+   "views": 816
+  },
+  {
+   "date": "2026-12-04",
+   "views": 698
+  },
+  {
+   "date": "2026-12-05",
+   "views": 898
+  },
+  {
+   "date": "2026-12-06",
+   "views": 940
+  },
+  {
+   "date": "2026-12-07",
+   "views": 675
+  },
+  {
+   "date": "2026-12-08",
+   "views": 713
+  },
+  {
+   "date": "2026-12-09",
+   "views": 810
+  },
+  {
+   "date": "2026-12-10",
+   "views": 808
+  },
+  {
    "date": "2026-12-11",
-   "views": 2176
+   "views": 766
   },
   {
    "date": "2026-12-12",
-   "views": 2192
+   "views": 8237
   },
   {
    "date": "2026-12-13",
-   "views": 3765
+   "views": 1414
   },
   {
    "date": "2026-12-14",
-   "views": 3381
+   "views": 957
   },
   {
    "date": "2026-12-15",
-   "views": 2250
+   "views": 817
   },
   {
    "date": "2026-12-16",
-   "views": 1950
+   "views": 804
   },
   {
    "date": "2026-12-17",
-   "views": 1991
+   "views": 2316
   },
   {
    "date": "2026-12-18",
-   "views": 3801
+   "views": 835
   },
   {
    "date": "2026-12-19",
-   "views": 3989
+   "views": 987
   },
   {
    "date": "2026-12-20",
-   "views": 3837
+   "views": 757
   },
   {
    "date": "2026-12-21",
-   "views": 3698
+   "views": 891
   },
   {
    "date": "2026-12-22",
-   "views": 3764
+   "views": 836
   },
   {
    "date": "2026-12-23",
-   "views": 3466
+   "views": 835
   },
   {
    "date": "2026-12-24",
-   "views": 3416
+   "views": 1123
   },
   {
    "date": "2026-12-25",
-   "views": 3431
+   "views": 1317
   },
   {
    "date": "2026-12-26",
-   "views": 11228
+   "views": 1194
   },
   {
    "date": "2026-12-27",
-   "views": 17772
+   "views": 995
   },
   {
    "date": "2026-12-28",
-   "views": 96979
+   "views": 25581
+  },
+  {
+   "date": "2026-12-29",
+   "views": 62110
   }
  ],
- "wikipedia_title": "Ra\u00fal_Castro",
+ "wikipedia_title": "Kendra_Scott",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

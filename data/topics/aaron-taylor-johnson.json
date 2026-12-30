@@ -1,37 +1,33 @@
 {
  "title": "Aaron Taylor-Johnson",
  "slug": "aaron-taylor-johnson",
- "score": 47,
- "status": "Building",
- "change_percent": 300,
- "growth_ratio": 4.0,
- "recent_avg": 48331,
- "baseline_avg": 12081,
- "explanation": "Attention is 4.0\u00d7 its 30-day baseline.",
+ "score": 36,
+ "status": "Elevated",
+ "change_percent": 254,
+ "growth_ratio": 3.54,
+ "recent_avg": 47604,
+ "baseline_avg": 13459,
+ "explanation": "Attention is 3.5\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 36250,
- "latest": 47462,
+ "abs_change": 34145,
+ "latest": 45387,
  "components": {
-  "acceleration": 0.354,
-  "anomaly": 0.558,
-  "persistence": 0.92,
-  "momentum": 0.77,
-  "volume": 0.842,
-  "spike_quality": 0.93
+  "acceleration": 0.323,
+  "anomaly": 0.379,
+  "persistence": 0.84,
+  "momentum": 0.612,
+  "volume": 0.839,
+  "spike_quality": 0.926
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 48,331 views/day over the last 3 days (30-day baseline: 12,081)."
+  "Averaging 47,604 views/day over the last 3 days (30-day baseline: 13,459)."
  ],
  "history": [
-  {
-   "date": "2026-11-19",
-   "views": 6785
-  },
   {
    "date": "2026-11-20",
    "views": 5869
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-28",
    "views": 47462
+  },
+  {
+   "date": "2026-12-29",
+   "views": 45387
   }
  ],
  "wikipedia_title": "Aaron_Taylor-Johnson",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

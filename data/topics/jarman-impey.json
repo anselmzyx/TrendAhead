@@ -1,37 +1,34 @@
 {
  "title": "Jarman Impey",
  "slug": "jarman-impey",
- "score": 36,
+ "score": 61,
  "status": "Breaking out",
- "change_percent": 407392,
- "growth_ratio": 488.99,
- "recent_avg": 48899,
+ "change_percent": 841183,
+ "growth_ratio": 1009.54,
+ "recent_avg": 100954,
  "baseline_avg": 12,
- "explanation": "Attention is 489\u00d7 its 30-day baseline.",
+ "explanation": "Attention is 1010\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 48887,
- "latest": 146666,
+ "abs_change": 100942,
+ "latest": 156184,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.845,
-  "spike_quality": 0.5
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 1.0,
+  "spike_quality": 0.783
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 48,899 views/day over the last 3 days (30-day baseline: 12)."
+  "Averaging 100,954 views/day over the last 3 days (30-day baseline: 12)."
  ],
  "history": [
-  {
-   "date": "2026-11-19",
-   "views": 35
-  },
   {
    "date": "2026-11-20",
    "views": 25
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-28",
    "views": 146666
+  },
+  {
+   "date": "2026-12-29",
+   "views": 156184
   }
  ],
  "wikipedia_title": "Jarman_Impey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

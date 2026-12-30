@@ -1,197 +1,197 @@
 {
- "title": "Harry Potter (TV series)",
- "slug": "harry-potter-tv-series",
- "score": 32,
- "status": "Peaked / fading",
- "change_percent": 1110,
- "growth_ratio": 12.1,
- "recent_avg": 399292,
- "baseline_avg": 32988,
- "explanation": "Attention surged to 12\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Alina Fern\u00e1ndez",
+ "slug": "alina-fernandez",
+ "score": 54,
+ "status": "Breaking out",
+ "change_percent": 4347,
+ "growth_ratio": 44.51,
+ "recent_avg": 19388,
+ "baseline_avg": 436,
+ "explanation": "Attention is 45\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 366304,
- "latest": 280379,
+ "abs_change": 18952,
+ "latest": 44150,
  "components": {
-  "acceleration": 0.637,
-  "anomaly": 0.474,
-  "persistence": 0.84,
-  "momentum": 0.381,
-  "volume": 1.0,
-  "spike_quality": 0.668
+  "acceleration": 0.97,
+  "anomaly": 1.0,
+  "persistence": 0.8,
+  "momentum": 1.0,
+  "volume": 0.644,
+  "spike_quality": 0.658
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 399,292 views/day over the last 3 days (30-day baseline: 32,988)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 19,388 views/day over the last 3 days (30-day baseline: 436)."
  ],
  "history": [
   {
-   "date": "2026-11-19",
-   "views": 9025
-  },
-  {
    "date": "2026-11-20",
-   "views": 7837
+   "views": 702
   },
   {
    "date": "2026-11-21",
-   "views": 8124
+   "views": 457
   },
   {
    "date": "2026-11-22",
-   "views": 8965
+   "views": 303
   },
   {
    "date": "2026-11-23",
-   "views": 7710
+   "views": 314
   },
   {
    "date": "2026-11-24",
-   "views": 7584
+   "views": 256
   },
   {
    "date": "2026-11-25",
-   "views": 8499
+   "views": 729
   },
   {
    "date": "2026-11-26",
-   "views": 8164
+   "views": 339
   },
   {
    "date": "2026-11-27",
-   "views": 8356
+   "views": 2130
   },
   {
    "date": "2026-11-28",
-   "views": 10707
+   "views": 1141
   },
   {
    "date": "2026-11-29",
-   "views": 11840
+   "views": 625
   },
   {
    "date": "2026-11-30",
-   "views": 10467
+   "views": 317
   },
   {
    "date": "2026-12-01",
-   "views": 12618
+   "views": 235
   },
   {
    "date": "2026-12-02",
-   "views": 11817
+   "views": 316
   },
   {
    "date": "2026-12-03",
-   "views": 9802
+   "views": 197
   },
   {
    "date": "2026-12-04",
-   "views": 9952
+   "views": 219
   },
   {
    "date": "2026-12-05",
-   "views": 11473
+   "views": 275
   },
   {
    "date": "2026-12-06",
-   "views": 12125
+   "views": 213
   },
   {
    "date": "2026-12-07",
-   "views": 19997
+   "views": 219
   },
   {
    "date": "2026-12-08",
-   "views": 22895
+   "views": 236
   },
   {
    "date": "2026-12-09",
-   "views": 25821
+   "views": 188
   },
   {
    "date": "2026-12-10",
-   "views": 19788
+   "views": 201
   },
   {
    "date": "2026-12-11",
-   "views": 15422
+   "views": 254
   },
   {
    "date": "2026-12-12",
-   "views": 15361
+   "views": 246
   },
   {
    "date": "2026-12-13",
-   "views": 16854
+   "views": 307
   },
   {
    "date": "2026-12-14",
-   "views": 17568
+   "views": 300
   },
   {
    "date": "2026-12-15",
-   "views": 18284
+   "views": 247
   },
   {
    "date": "2026-12-16",
-   "views": 21176
+   "views": 242
   },
   {
    "date": "2026-12-17",
-   "views": 30011
+   "views": 236
   },
   {
    "date": "2026-12-18",
-   "views": 23196
+   "views": 375
   },
   {
    "date": "2026-12-19",
-   "views": 21357
+   "views": 501
   },
   {
    "date": "2026-12-20",
-   "views": 24254
+   "views": 520
   },
   {
    "date": "2026-12-21",
-   "views": 23909
+   "views": 474
   },
   {
    "date": "2026-12-22",
-   "views": 29756
+   "views": 466
   },
   {
    "date": "2026-12-23",
-   "views": 29911
+   "views": 440
   },
   {
    "date": "2026-12-24",
-   "views": 50744
+   "views": 483
   },
   {
    "date": "2026-12-25",
-   "views": 446017
+   "views": 408
   },
   {
    "date": "2026-12-26",
-   "views": 534810
+   "views": 1056
   },
   {
    "date": "2026-12-27",
-   "views": 382687
+   "views": 1742
   },
   {
    "date": "2026-12-28",
-   "views": 280379
+   "views": 12271
+  },
+  {
+   "date": "2026-12-29",
+   "views": 44150
   }
  ],
- "wikipedia_title": "Harry_Potter_(TV_series)",
+ "wikipedia_title": "Alina_Fern\u00e1ndez",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

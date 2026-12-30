@@ -1,37 +1,33 @@
 {
  "title": "A Tale of Two Cities",
  "slug": "a-tale-of-two-cities",
- "score": 50,
- "status": "Building",
- "change_percent": 1408,
- "growth_ratio": 15.08,
- "recent_avg": 33414,
- "baseline_avg": 2216,
- "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+ "score": 35,
+ "status": "Peaked / fading",
+ "change_percent": 1590,
+ "growth_ratio": 16.9,
+ "recent_avg": 39999,
+ "baseline_avg": 2367,
+ "explanation": "Attention surged to 17\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 31198,
- "latest": 45648,
+ "abs_change": 37632,
+ "latest": 25889,
  "components": {
-  "acceleration": 0.694,
+  "acceleration": 0.723,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.765,
-  "volume": 0.762,
-  "spike_quality": 0.803
+  "persistence": 0.84,
+  "momentum": 0.387,
+  "volume": 0.801,
+  "spike_quality": 0.642
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 33,414 views/day over the last 3 days (30-day baseline: 2,216)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 39,999 views/day over the last 3 days (30-day baseline: 2,367)."
  ],
  "history": [
-  {
-   "date": "2026-11-19",
-   "views": 1517
-  },
   {
    "date": "2026-11-20",
    "views": 1495
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-28",
    "views": 45648
+  },
+  {
+   "date": "2026-12-29",
+   "views": 25889
   }
  ],
  "wikipedia_title": "A_Tale_of_Two_Cities",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

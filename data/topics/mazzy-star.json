@@ -1,197 +1,197 @@
 {
- "title": "Marco Rubio",
- "slug": "marco-rubio",
- "score": 39,
+ "title": "Mazzy Star",
+ "slug": "mazzy-star",
+ "score": 38,
  "status": "Breaking out",
- "change_percent": 433,
- "growth_ratio": 5.33,
- "recent_avg": 47322,
- "baseline_avg": 8874,
- "explanation": "Attention is 5.3\u00d7 its 30-day baseline.",
+ "change_percent": 1293,
+ "growth_ratio": 13.93,
+ "recent_avg": 26795,
+ "baseline_avg": 1923,
+ "explanation": "Attention is 14\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 38448,
- "latest": 116300,
+ "abs_change": 24872,
+ "latest": 73737,
  "components": {
-  "acceleration": 0.428,
+  "acceleration": 0.673,
   "anomaly": 1.0,
   "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.838,
-  "spike_quality": 0.687
+  "volume": 0.714,
+  "spike_quality": 0.588
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 47,322 views/day over the last 3 days (30-day baseline: 8,874)."
+  "Averaging 26,795 views/day over the last 3 days (30-day baseline: 1,923)."
  ],
  "history": [
   {
-   "date": "2026-11-19",
-   "views": 13162
-  },
-  {
    "date": "2026-11-20",
-   "views": 19355
+   "views": 2959
   },
   {
    "date": "2026-11-21",
-   "views": 15437
+   "views": 4457
   },
   {
    "date": "2026-11-22",
-   "views": 11343
+   "views": 4098
   },
   {
    "date": "2026-11-23",
-   "views": 9377
+   "views": 3421
   },
   {
    "date": "2026-11-24",
-   "views": 7913
+   "views": 3281
   },
   {
    "date": "2026-11-25",
-   "views": 7227
+   "views": 3028
   },
   {
    "date": "2026-11-26",
-   "views": 5968
+   "views": 2557
   },
   {
    "date": "2026-11-27",
-   "views": 5713
+   "views": 2510
   },
   {
    "date": "2026-11-28",
-   "views": 5047
+   "views": 2327
   },
   {
    "date": "2026-11-29",
-   "views": 4899
+   "views": 2284
   },
   {
    "date": "2026-11-30",
-   "views": 4949
+   "views": 1832
   },
   {
    "date": "2026-12-01",
-   "views": 5763
+   "views": 1765
   },
   {
    "date": "2026-12-02",
-   "views": 9053
+   "views": 1947
   },
   {
    "date": "2026-12-03",
-   "views": 7439
+   "views": 2029
   },
   {
    "date": "2026-12-04",
-   "views": 6922
+   "views": 2355
   },
   {
    "date": "2026-12-05",
-   "views": 7081
+   "views": 2482
   },
   {
    "date": "2026-12-06",
-   "views": 6051
+   "views": 2422
   },
   {
    "date": "2026-12-07",
-   "views": 5140
+   "views": 2029
   },
   {
    "date": "2026-12-08",
-   "views": 5052
+   "views": 1756
   },
   {
    "date": "2026-12-09",
-   "views": 10036
+   "views": 1877
   },
   {
    "date": "2026-12-10",
-   "views": 15007
+   "views": 1955
   },
   {
    "date": "2026-12-11",
-   "views": 19510
+   "views": 1772
   },
   {
    "date": "2026-12-12",
-   "views": 14946
+   "views": 1929
   },
   {
    "date": "2026-12-13",
-   "views": 11432
+   "views": 1822
   },
   {
    "date": "2026-12-14",
-   "views": 10598
+   "views": 1696
   },
   {
    "date": "2026-12-15",
-   "views": 13119
+   "views": 1714
   },
   {
    "date": "2026-12-16",
-   "views": 12793
+   "views": 1575
   },
   {
    "date": "2026-12-17",
-   "views": 9066
+   "views": 2121
   },
   {
    "date": "2026-12-18",
-   "views": 8706
+   "views": 1996
   },
   {
    "date": "2026-12-19",
-   "views": 10273
+   "views": 1641
   },
   {
    "date": "2026-12-20",
-   "views": 11355
+   "views": 1831
   },
   {
    "date": "2026-12-21",
-   "views": 11209
+   "views": 1765
   },
   {
    "date": "2026-12-22",
-   "views": 9094
+   "views": 1855
   },
   {
    "date": "2026-12-23",
-   "views": 7420
+   "views": 1689
   },
   {
    "date": "2026-12-24",
-   "views": 6938
+   "views": 1683
   },
   {
    "date": "2026-12-25",
-   "views": 5653
+   "views": 1409
   },
   {
    "date": "2026-12-26",
-   "views": 10447
+   "views": 1630
   },
   {
    "date": "2026-12-27",
-   "views": 15220
+   "views": 1820
   },
   {
    "date": "2026-12-28",
-   "views": 116300
+   "views": 4829
+  },
+  {
+   "date": "2026-12-29",
+   "views": 73737
   }
  ],
- "wikipedia_title": "Marco_Rubio",
+ "wikipedia_title": "Mazzy_Star",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

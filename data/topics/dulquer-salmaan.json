@@ -1,197 +1,197 @@
 {
- "title": "Paul Anka",
- "slug": "paul-anka",
- "score": 32,
- "status": "Breaking out",
- "change_percent": 927,
- "growth_ratio": 10.27,
- "recent_avg": 35996,
- "baseline_avg": 3506,
- "explanation": "Attention is 10\u00d7 its 30-day baseline.",
+ "title": "Dulquer Salmaan",
+ "slug": "dulquer-salmaan",
+ "score": 47,
+ "status": "Elevated",
+ "change_percent": 682,
+ "growth_ratio": 7.82,
+ "recent_avg": 34411,
+ "baseline_avg": 4398,
+ "explanation": "Attention is 7.8\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 32490,
- "latest": 101907,
+ "abs_change": 30013,
+ "latest": 34090,
  "components": {
-  "acceleration": 0.595,
-  "anomaly": 0.974,
-  "persistence": 0.2,
-  "momentum": 1.0,
-  "volume": 0.778,
-  "spike_quality": 0.58
+  "acceleration": 0.526,
+  "anomaly": 0.759,
+  "persistence": 0.84,
+  "momentum": 0.658,
+  "volume": 0.768,
+  "spike_quality": 0.936
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 35,996 views/day over the last 3 days (30-day baseline: 3,506)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 34,411 views/day over the last 3 days (30-day baseline: 4,398)."
  ],
  "history": [
   {
-   "date": "2026-11-19",
-   "views": 1790
-  },
-  {
    "date": "2026-11-20",
-   "views": 1993
+   "views": 10192
   },
   {
    "date": "2026-11-21",
-   "views": 2134
+   "views": 11264
   },
   {
    "date": "2026-11-22",
-   "views": 2045
+   "views": 10569
   },
   {
    "date": "2026-11-23",
-   "views": 1763
+   "views": 8989
   },
   {
    "date": "2026-11-24",
-   "views": 3451
+   "views": 7919
   },
   {
    "date": "2026-11-25",
-   "views": 2503
+   "views": 7197
   },
   {
    "date": "2026-11-26",
-   "views": 2048
+   "views": 5993
   },
   {
    "date": "2026-11-27",
-   "views": 2969
+   "views": 5911
   },
   {
    "date": "2026-11-28",
-   "views": 2236
+   "views": 7190
   },
   {
    "date": "2026-11-29",
-   "views": 2249
+   "views": 6995
   },
   {
    "date": "2026-11-30",
-   "views": 1840
+   "views": 5757
   },
   {
    "date": "2026-12-01",
-   "views": 1852
+   "views": 4549
   },
   {
    "date": "2026-12-02",
-   "views": 1964
+   "views": 3997
   },
   {
    "date": "2026-12-03",
-   "views": 1913
+   "views": 3562
   },
   {
    "date": "2026-12-04",
-   "views": 2018
+   "views": 3112
   },
   {
    "date": "2026-12-05",
-   "views": 2692
+   "views": 3245
   },
   {
    "date": "2026-12-06",
-   "views": 2814
+   "views": 3643
   },
   {
    "date": "2026-12-07",
-   "views": 8195
+   "views": 3037
   },
   {
    "date": "2026-12-08",
-   "views": 16570
+   "views": 2928
   },
   {
    "date": "2026-12-09",
-   "views": 13453
+   "views": 2669
   },
   {
    "date": "2026-12-10",
-   "views": 4971
+   "views": 2608
   },
   {
    "date": "2026-12-11",
-   "views": 3223
+   "views": 2524
   },
   {
    "date": "2026-12-12",
-   "views": 2921
+   "views": 2737
   },
   {
    "date": "2026-12-13",
-   "views": 3436
+   "views": 2897
   },
   {
    "date": "2026-12-14",
-   "views": 2912
+   "views": 2204
   },
   {
    "date": "2026-12-15",
-   "views": 2141
+   "views": 2165
   },
   {
    "date": "2026-12-16",
-   "views": 1881
+   "views": 1903
   },
   {
    "date": "2026-12-17",
-   "views": 1619
+   "views": 1976
   },
   {
    "date": "2026-12-18",
-   "views": 1816
+   "views": 2736
   },
   {
    "date": "2026-12-19",
-   "views": 1920
+   "views": 2898
   },
   {
    "date": "2026-12-20",
-   "views": 1964
+   "views": 3157
   },
   {
    "date": "2026-12-21",
-   "views": 3494
+   "views": 2451
   },
   {
    "date": "2026-12-22",
-   "views": 2622
+   "views": 4090
   },
   {
    "date": "2026-12-23",
-   "views": 2353
+   "views": 3222
   },
   {
    "date": "2026-12-24",
-   "views": 2509
+   "views": 3278
   },
   {
    "date": "2026-12-25",
-   "views": 2570
+   "views": 11688
   },
   {
    "date": "2026-12-26",
-   "views": 2722
+   "views": 22813
   },
   {
    "date": "2026-12-27",
-   "views": 3359
+   "views": 34596
   },
   {
    "date": "2026-12-28",
-   "views": 101907
+   "views": 34546
+  },
+  {
+   "date": "2026-12-29",
+   "views": 34090
   }
  ],
- "wikipedia_title": "Paul_Anka",
+ "wikipedia_title": "Dulquer_Salmaan",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

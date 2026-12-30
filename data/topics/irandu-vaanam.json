@@ -1,197 +1,198 @@
 {
- "title": "Fidel Castro",
- "slug": "fidel-castro",
- "score": 50,
- "status": "Breaking out",
- "change_percent": 938,
- "growth_ratio": 10.37,
- "recent_avg": 51858,
- "baseline_avg": 4998,
- "explanation": "Attention is 10\u00d7 its 30-day baseline.",
+ "title": "Irandu Vaanam",
+ "slug": "irandu-vaanam",
+ "score": 80,
+ "status": "Building",
+ "change_percent": 2287,
+ "growth_ratio": 23.87,
+ "recent_avg": 149633,
+ "baseline_avg": 6269,
+ "explanation": "Attention is 24\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 46860,
- "latest": 121038,
+ "abs_change": 143364,
+ "latest": 157633,
  "components": {
-  "acceleration": 0.598,
-  "anomaly": 1.0,
-  "persistence": 0.6,
+  "acceleration": 0.811,
+  "anomaly": 0.625,
+  "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.857,
-  "spike_quality": 0.695
+  "volume": 1.0,
+  "spike_quality": 0.938
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 51,858 views/day over the last 3 days (30-day baseline: 4,998)."
+  "Averaging 149,633 views/day over the last 3 days (30-day baseline: 6,269)."
  ],
  "history": [
   {
-   "date": "2026-11-19",
-   "views": 3903
-  },
-  {
    "date": "2026-11-20",
-   "views": 4315
+   "views": 0
   },
   {
    "date": "2026-11-21",
-   "views": 3906
+   "views": 0
   },
   {
    "date": "2026-11-22",
-   "views": 3831
+   "views": 0
   },
   {
    "date": "2026-11-23",
-   "views": 3920
+   "views": 0
   },
   {
    "date": "2026-11-24",
-   "views": 4317
+   "views": 0
   },
   {
    "date": "2026-11-25",
-   "views": 12703
+   "views": 0
   },
   {
    "date": "2026-11-26",
-   "views": 5021
+   "views": 0
   },
   {
    "date": "2026-11-27",
-   "views": 5203
+   "views": 0
   },
   {
    "date": "2026-11-28",
-   "views": 4633
+   "views": 0
   },
   {
    "date": "2026-11-29",
-   "views": 4174
+   "views": 0
   },
   {
    "date": "2026-11-30",
-   "views": 4315
+   "views": 0
   },
   {
    "date": "2026-12-01",
-   "views": 4167
+   "views": 0
   },
   {
    "date": "2026-12-02",
-   "views": 6666
+   "views": 0
   },
   {
    "date": "2026-12-03",
-   "views": 3873
+   "views": 0
   },
   {
    "date": "2026-12-04",
-   "views": 4367
+   "views": 0
   },
   {
    "date": "2026-12-05",
-   "views": 4497
+   "views": 0
   },
   {
    "date": "2026-12-06",
-   "views": 3790
+   "views": 0
   },
   {
    "date": "2026-12-07",
-   "views": 4091
+   "views": 0
   },
   {
    "date": "2026-12-08",
-   "views": 4634
+   "views": 0
   },
   {
    "date": "2026-12-09",
-   "views": 4207
+   "views": 0
   },
   {
    "date": "2026-12-10",
-   "views": 4099
+   "views": 0
   },
   {
    "date": "2026-12-11",
-   "views": 4294
+   "views": 0
   },
   {
    "date": "2026-12-12",
-   "views": 4114
+   "views": 0
   },
   {
    "date": "2026-12-13",
-   "views": 4532
+   "views": 0
   },
   {
    "date": "2026-12-14",
-   "views": 4400
+   "views": 0
   },
   {
    "date": "2026-12-15",
-   "views": 4286
+   "views": 0
   },
   {
    "date": "2026-12-16",
-   "views": 4157
+   "views": 0
   },
   {
    "date": "2026-12-17",
-   "views": 4046
+   "views": 0
   },
   {
    "date": "2026-12-18",
-   "views": 6031
+   "views": 0
   },
   {
    "date": "2026-12-19",
-   "views": 6792
+   "views": 0
   },
   {
    "date": "2026-12-20",
-   "views": 6506
+   "views": 452
   },
   {
    "date": "2026-12-21",
-   "views": 6680
+   "views": 2391
   },
   {
    "date": "2026-12-22",
-   "views": 6769
+   "views": 2822
   },
   {
    "date": "2026-12-23",
-   "views": 6829
+   "views": 3014
   },
   {
    "date": "2026-12-24",
-   "views": 6452
+   "views": 5197
   },
   {
    "date": "2026-12-25",
-   "views": 6329
+   "views": 57667
   },
   {
    "date": "2026-12-26",
-   "views": 13672
+   "views": 116525
   },
   {
    "date": "2026-12-27",
-   "views": 20863
+   "views": 140748
   },
   {
    "date": "2026-12-28",
-   "views": 121038
+   "views": 150517
+  },
+  {
+   "date": "2026-12-29",
+   "views": 157633
   }
  ],
- "wikipedia_title": "Fidel_Castro",
+ "wikipedia_title": "Irandu_Vaanam",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

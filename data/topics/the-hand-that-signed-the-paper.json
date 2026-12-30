@@ -1,197 +1,197 @@
 {
- "title": "David Foster",
- "slug": "david-foster",
- "score": 38,
+ "title": "The Hand That Signed the Paper",
+ "slug": "the-hand-that-signed-the-paper",
+ "score": 37,
  "status": "Breaking out",
- "change_percent": 916,
- "growth_ratio": 10.16,
- "recent_avg": 31501,
- "baseline_avg": 3101,
- "explanation": "Attention is 10\u00d7 its 30-day baseline.",
+ "change_percent": 84674,
+ "growth_ratio": 161.07,
+ "recent_avg": 16107,
+ "baseline_avg": 19,
+ "explanation": "Attention is 161\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 28400,
- "latest": 85509,
+ "abs_change": 16088,
+ "latest": 47430,
  "components": {
-  "acceleration": 0.593,
+  "acceleration": 1.0,
   "anomaly": 1.0,
   "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.749,
-  "spike_quality": 0.625
+  "volume": 0.604,
+  "spike_quality": 0.512
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 31,501 views/day over the last 3 days (30-day baseline: 3,101)."
+  "Averaging 16,107 views/day over the last 3 days (30-day baseline: 19)."
  ],
  "history": [
   {
-   "date": "2026-11-19",
-   "views": 2701
-  },
-  {
    "date": "2026-11-20",
-   "views": 2362
+   "views": 11
   },
   {
    "date": "2026-11-21",
-   "views": 2328
+   "views": 14
   },
   {
    "date": "2026-11-22",
-   "views": 2335
+   "views": 16
   },
   {
    "date": "2026-11-23",
-   "views": 2206
+   "views": 12
   },
   {
    "date": "2026-11-24",
-   "views": 2097
+   "views": 14
   },
   {
    "date": "2026-11-25",
-   "views": 1975
+   "views": 11
   },
   {
    "date": "2026-11-26",
-   "views": 1978
+   "views": 8
   },
   {
    "date": "2026-11-27",
-   "views": 1912
+   "views": 9
   },
   {
    "date": "2026-11-28",
-   "views": 2382
+   "views": 12
   },
   {
    "date": "2026-11-29",
-   "views": 2587
+   "views": 15
   },
   {
    "date": "2026-11-30",
-   "views": 2378
+   "views": 13
   },
   {
    "date": "2026-12-01",
-   "views": 5474
+   "views": 23
   },
   {
    "date": "2026-12-02",
-   "views": 2161
+   "views": 25
   },
   {
    "date": "2026-12-03",
-   "views": 3354
+   "views": 28
   },
   {
    "date": "2026-12-04",
-   "views": 3074
+   "views": 15
   },
   {
    "date": "2026-12-05",
-   "views": 2858
+   "views": 42
   },
   {
    "date": "2026-12-06",
-   "views": 2823
+   "views": 27
   },
   {
    "date": "2026-12-07",
-   "views": 5529
+   "views": 26
   },
   {
    "date": "2026-12-08",
-   "views": 9334
+   "views": 10
   },
   {
    "date": "2026-12-09",
-   "views": 5522
+   "views": 20
   },
   {
    "date": "2026-12-10",
-   "views": 2849
+   "views": 11
   },
   {
    "date": "2026-12-11",
-   "views": 2578
+   "views": 29
   },
   {
    "date": "2026-12-12",
-   "views": 2392
+   "views": 21
   },
   {
    "date": "2026-12-13",
-   "views": 2428
+   "views": 11
   },
   {
    "date": "2026-12-14",
-   "views": 2136
+   "views": 24
   },
   {
    "date": "2026-12-15",
-   "views": 2268
+   "views": 28
   },
   {
    "date": "2026-12-16",
-   "views": 1872
+   "views": 23
   },
   {
    "date": "2026-12-17",
-   "views": 1870
+   "views": 20
   },
   {
    "date": "2026-12-18",
-   "views": 1839
+   "views": 15
   },
   {
    "date": "2026-12-19",
-   "views": 2285
+   "views": 17
   },
   {
    "date": "2026-12-20",
-   "views": 2232
+   "views": 21
   },
   {
    "date": "2026-12-21",
-   "views": 2512
+   "views": 13
   },
   {
    "date": "2026-12-22",
-   "views": 5617
+   "views": 11
   },
   {
    "date": "2026-12-23",
-   "views": 3262
+   "views": 16
   },
   {
    "date": "2026-12-24",
-   "views": 2646
+   "views": 21
   },
   {
    "date": "2026-12-25",
-   "views": 2885
+   "views": 21
   },
   {
    "date": "2026-12-26",
-   "views": 3265
+   "views": 17
   },
   {
    "date": "2026-12-27",
-   "views": 5728
+   "views": 20
   },
   {
    "date": "2026-12-28",
-   "views": 85509
+   "views": 870
+  },
+  {
+   "date": "2026-12-29",
+   "views": 47430
   }
  ],
- "wikipedia_title": "David_Foster",
+ "wikipedia_title": "The_Hand_That_Signed_the_Paper",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }

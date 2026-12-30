@@ -1,197 +1,198 @@
 {
- "title": "Barbara Mandrell",
- "slug": "barbara-mandrell",
- "score": 38,
- "status": "Breaking out",
- "change_percent": 1723,
- "growth_ratio": 18.24,
- "recent_avg": 24597,
- "baseline_avg": 1349,
- "explanation": "Attention is 18\u00d7 its 30-day baseline.",
+ "title": "Mamitha Baiju",
+ "slug": "mamitha-baiju",
+ "score": 62,
+ "status": "Building",
+ "change_percent": 611,
+ "growth_ratio": 7.11,
+ "recent_avg": 34390,
+ "baseline_avg": 4839,
+ "explanation": "Attention is 7.1\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 23248,
- "latest": 69236,
+ "abs_change": 29551,
+ "latest": 37918,
  "components": {
-  "acceleration": 0.742,
-  "anomaly": 1.0,
-  "persistence": 0.4,
+  "acceleration": 0.501,
+  "anomaly": 0.689,
+  "persistence": 1.0,
   "momentum": 1.0,
-  "volume": 0.695,
-  "spike_quality": 0.566
+  "volume": 0.768,
+  "spike_quality": 0.937
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 24,597 views/day over the last 3 days (30-day baseline: 1,349)."
+  "Averaging 34,390 views/day over the last 3 days (30-day baseline: 4,839)."
  ],
  "history": [
   {
-   "date": "2026-11-19",
-   "views": 1126
-  },
-  {
    "date": "2026-11-20",
-   "views": 736
+   "views": 3464
   },
   {
    "date": "2026-11-21",
-   "views": 730
+   "views": 3849
   },
   {
    "date": "2026-11-22",
-   "views": 875
+   "views": 4127
   },
   {
    "date": "2026-11-23",
-   "views": 605
+   "views": 3901
   },
   {
    "date": "2026-11-24",
-   "views": 589
+   "views": 3810
   },
   {
    "date": "2026-11-25",
-   "views": 543
+   "views": 3377
   },
   {
    "date": "2026-11-26",
-   "views": 698
+   "views": 3286
   },
   {
    "date": "2026-11-27",
-   "views": 680
+   "views": 3135
   },
   {
    "date": "2026-11-28",
-   "views": 510
+   "views": 3659
   },
   {
    "date": "2026-11-29",
-   "views": 561
+   "views": 3884
   },
   {
    "date": "2026-11-30",
-   "views": 561
+   "views": 2943
   },
   {
    "date": "2026-12-01",
-   "views": 523
+   "views": 2730
   },
   {
    "date": "2026-12-02",
-   "views": 587
+   "views": 2924
   },
   {
    "date": "2026-12-03",
-   "views": 487
+   "views": 3174
   },
   {
    "date": "2026-12-04",
-   "views": 575
+   "views": 3340
   },
   {
    "date": "2026-12-05",
-   "views": 762
+   "views": 4016
   },
   {
    "date": "2026-12-06",
-   "views": 927
+   "views": 4709
   },
   {
    "date": "2026-12-07",
-   "views": 7593
+   "views": 3976
   },
   {
    "date": "2026-12-08",
-   "views": 7729
+   "views": 3749
   },
   {
    "date": "2026-12-09",
-   "views": 5452
+   "views": 3771
   },
   {
    "date": "2026-12-10",
-   "views": 1248
+   "views": 3530
   },
   {
    "date": "2026-12-11",
-   "views": 865
+   "views": 3262
   },
   {
    "date": "2026-12-12",
-   "views": 635
+   "views": 4106
   },
   {
    "date": "2026-12-13",
-   "views": 1049
+   "views": 4934
   },
   {
    "date": "2026-12-14",
-   "views": 613
+   "views": 4201
   },
   {
    "date": "2026-12-15",
-   "views": 491
+   "views": 3449
   },
   {
    "date": "2026-12-16",
-   "views": 533
+   "views": 3168
   },
   {
    "date": "2026-12-17",
-   "views": 519
+   "views": 3072
   },
   {
    "date": "2026-12-18",
-   "views": 466
+   "views": 4025
   },
   {
    "date": "2026-12-19",
-   "views": 622
+   "views": 4520
   },
   {
    "date": "2026-12-20",
-   "views": 729
+   "views": 4887
   },
   {
    "date": "2026-12-21",
-   "views": 790
+   "views": 4259
   },
   {
    "date": "2026-12-22",
-   "views": 566
+   "views": 3866
   },
   {
    "date": "2026-12-23",
-   "views": 893
+   "views": 4055
   },
   {
    "date": "2026-12-24",
-   "views": 1112
+   "views": 4352
   },
   {
    "date": "2026-12-25",
-   "views": 1689
+   "views": 13922
   },
   {
    "date": "2026-12-26",
-   "views": 1713
+   "views": 25540
   },
   {
    "date": "2026-12-27",
-   "views": 2842
+   "views": 31762
   },
   {
    "date": "2026-12-28",
-   "views": 69236
+   "views": 33491
+  },
+  {
+   "date": "2026-12-29",
+   "views": 37918
   }
  ],
- "wikipedia_title": "Barbara_Mandrell",
+ "wikipedia_title": "Mamitha_Baiju",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-28",
- "generated_at_utc": "2026-12-29T13:54:16+00:00"
+ "data_through": "2026-12-29",
+ "generated_at_utc": "2026-12-30T13:06:08+00:00"
 }
