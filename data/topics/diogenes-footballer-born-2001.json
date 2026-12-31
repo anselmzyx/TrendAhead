@@ -1,198 +1,197 @@
 {
- "title": "Che Guevara",
- "slug": "che-guevara",
- "score": 52,
- "status": "Building",
- "change_percent": 613,
- "growth_ratio": 7.12,
- "recent_avg": 40658,
- "baseline_avg": 5706,
- "explanation": "Attention is 7.1\u00d7 its 30-day baseline.",
+ "title": "Di\u00f3genes (footballer, born 2001)",
+ "slug": "diogenes-footballer-born-2001",
+ "score": 43,
+ "status": "Breaking out",
+ "change_percent": 83522,
+ "growth_ratio": 535.18,
+ "recent_avg": 53518,
+ "baseline_avg": 64,
+ "explanation": "Attention is 535\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 34952,
- "latest": 62556,
+ "abs_change": 53454,
+ "latest": 156615,
  "components": {
-  "acceleration": 0.502,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.6,
-  "momentum": 1.0,
-  "volume": 0.805,
-  "spike_quality": 0.836
+  "persistence": 0.4,
+  "momentum": 0.933,
+  "volume": 0.864,
+  "spike_quality": 0.515
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 40,658 views/day over the last 3 days (30-day baseline: 5,706)."
+  "Averaging 53,518 views/day over the last 3 days (30-day baseline: 64)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 5309
-  },
-  {
    "date": "2026-11-21",
-   "views": 5183
+   "views": 29
   },
   {
    "date": "2026-11-22",
-   "views": 5342
+   "views": 25
   },
   {
    "date": "2026-11-23",
-   "views": 6192
+   "views": 53
   },
   {
    "date": "2026-11-24",
-   "views": 5539
+   "views": 245
   },
   {
    "date": "2026-11-25",
-   "views": 5567
+   "views": 34
   },
   {
    "date": "2026-11-26",
-   "views": 5416
+   "views": 20
   },
   {
    "date": "2026-11-27",
-   "views": 6012
+   "views": 18
   },
   {
    "date": "2026-11-28",
-   "views": 5936
+   "views": 21
   },
   {
    "date": "2026-11-29",
-   "views": 5456
+   "views": 198
   },
   {
    "date": "2026-11-30",
-   "views": 6065
+   "views": 79
   },
   {
    "date": "2026-12-01",
-   "views": 6109
+   "views": 113
   },
   {
    "date": "2026-12-02",
-   "views": 8878
+   "views": 71
   },
   {
    "date": "2026-12-03",
-   "views": 5482
+   "views": 709
   },
   {
    "date": "2026-12-04",
-   "views": 5442
+   "views": 125
   },
   {
    "date": "2026-12-05",
-   "views": 5096
+   "views": 64
   },
   {
    "date": "2026-12-06",
-   "views": 5129
+   "views": 55
   },
   {
    "date": "2026-12-07",
-   "views": 5138
+   "views": 42
   },
   {
    "date": "2026-12-08",
-   "views": 7715
+   "views": 48
   },
   {
    "date": "2026-12-09",
-   "views": 5240
+   "views": 28
   },
   {
    "date": "2026-12-10",
-   "views": 5523
+   "views": 27
   },
   {
    "date": "2026-12-11",
-   "views": 5466
+   "views": 31
   },
   {
    "date": "2026-12-12",
-   "views": 5194
+   "views": 30
   },
   {
    "date": "2026-12-13",
-   "views": 5005
+   "views": 30
   },
   {
    "date": "2026-12-14",
-   "views": 5112
+   "views": 24
   },
   {
    "date": "2026-12-15",
-   "views": 5216
+   "views": 22
   },
   {
    "date": "2026-12-16",
-   "views": 5057
+   "views": 25
   },
   {
    "date": "2026-12-17",
-   "views": 4547
+   "views": 21
   },
   {
    "date": "2026-12-18",
-   "views": 5337
+   "views": 18
   },
   {
    "date": "2026-12-19",
-   "views": 5507
+   "views": 11
   },
   {
    "date": "2026-12-20",
-   "views": 5126
+   "views": 10
   },
   {
    "date": "2026-12-21",
-   "views": 5145
+   "views": 11
   },
   {
    "date": "2026-12-22",
-   "views": 5457
+   "views": 22
   },
   {
    "date": "2026-12-23",
-   "views": 5396
+   "views": 20
   },
   {
    "date": "2026-12-24",
-   "views": 5738
+   "views": 10
   },
   {
    "date": "2026-12-25",
-   "views": 6391
+   "views": 12
   },
   {
    "date": "2026-12-26",
-   "views": 8276
+   "views": 11
   },
   {
    "date": "2026-12-27",
-   "views": 10806
+   "views": 23
   },
   {
    "date": "2026-12-28",
-   "views": 48611
+   "views": 11
   },
   {
    "date": "2026-12-29",
-   "views": 62556
+   "views": 3929
+  },
+  {
+   "date": "2026-12-30",
+   "views": 156615
   }
  ],
- "wikipedia_title": "Che_Guevara",
+ "wikipedia_title": "Di\u00f3genes_(footballer,_born_2001)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

@@ -1,37 +1,33 @@
 {
  "title": "Mazzy Star",
  "slug": "mazzy-star",
- "score": 38,
- "status": "Breaking out",
- "change_percent": 1293,
- "growth_ratio": 13.93,
- "recent_avg": 26795,
- "baseline_avg": 1923,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "score": 43,
+ "status": "Elevated",
+ "change_percent": 2352,
+ "growth_ratio": 24.52,
+ "recent_avg": 46588,
+ "baseline_avg": 1900,
+ "explanation": "Attention is 25\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 24872,
- "latest": 73737,
+ "abs_change": 44688,
+ "latest": 61199,
  "components": {
-  "acceleration": 0.673,
+  "acceleration": 0.818,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.714,
-  "spike_quality": 0.588
+  "persistence": 0.52,
+  "momentum": 0.698,
+  "volume": 0.834,
+  "spike_quality": 0.704
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 26,795 views/day over the last 3 days (30-day baseline: 1,923)."
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 46,588 views/day over the last 3 days (30-day baseline: 1,900)."
  ],
  "history": [
-  {
-   "date": "2026-11-20",
-   "views": 2959
-  },
   {
    "date": "2026-11-21",
    "views": 4457
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-29",
    "views": 73737
+  },
+  {
+   "date": "2026-12-30",
+   "views": 61199
   }
  ],
  "wikipedia_title": "Mazzy_Star",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

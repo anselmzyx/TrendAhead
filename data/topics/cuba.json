@@ -1,197 +1,197 @@
 {
- "title": "Lily Collins",
- "slug": "lily-collins",
- "score": 35,
- "status": "Elevated",
- "change_percent": 328,
- "growth_ratio": 4.28,
- "recent_avg": 63084,
- "baseline_avg": 14731,
- "explanation": "Attention is 4.3\u00d7 its 30-day baseline.",
+ "title": "Cuba",
+ "slug": "cuba",
+ "score": 29,
+ "status": "Peaked / fading",
+ "change_percent": 2348,
+ "growth_ratio": 24.48,
+ "recent_avg": 183940,
+ "baseline_avg": 7515,
+ "explanation": "Attention surged to 24\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 48353,
- "latest": 55456,
+ "abs_change": 176425,
+ "latest": 86180,
  "components": {
-  "acceleration": 0.372,
-  "anomaly": 0.402,
+  "acceleration": 0.817,
+  "anomaly": 1.0,
   "persistence": 0.84,
-  "momentum": 0.547,
-  "volume": 0.9,
-  "spike_quality": 0.864
+  "momentum": 0.246,
+  "volume": 1.0,
+  "spike_quality": 0.47
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 63,084 views/day over the last 3 days (30-day baseline: 14,731)."
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 183,940 views/day over the last 3 days (30-day baseline: 7,515)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 9021
-  },
-  {
    "date": "2026-11-21",
-   "views": 10059
+   "views": 3114
   },
   {
    "date": "2026-11-22",
-   "views": 9045
+   "views": 3346
   },
   {
    "date": "2026-11-23",
-   "views": 7213
+   "views": 3487
   },
   {
    "date": "2026-11-24",
-   "views": 6272
+   "views": 3529
   },
   {
    "date": "2026-11-25",
-   "views": 7119
+   "views": 3860
   },
   {
    "date": "2026-11-26",
-   "views": 6930
+   "views": 3229
   },
   {
    "date": "2026-11-27",
-   "views": 6706
+   "views": 3258
   },
   {
    "date": "2026-11-28",
-   "views": 7373
+   "views": 3330
   },
   {
    "date": "2026-11-29",
-   "views": 8147
+   "views": 3310
   },
   {
    "date": "2026-11-30",
-   "views": 7788
+   "views": 3695
   },
   {
    "date": "2026-12-01",
-   "views": 6278
+   "views": 3875
   },
   {
    "date": "2026-12-02",
-   "views": 6147
+   "views": 4263
   },
   {
    "date": "2026-12-03",
-   "views": 6021
+   "views": 3629
   },
   {
    "date": "2026-12-04",
-   "views": 7331
+   "views": 4581
   },
   {
    "date": "2026-12-05",
-   "views": 10071
+   "views": 5147
   },
   {
    "date": "2026-12-06",
-   "views": 8752
+   "views": 4104
   },
   {
    "date": "2026-12-07",
-   "views": 9831
+   "views": 4357
   },
   {
    "date": "2026-12-08",
-   "views": 10368
+   "views": 4121
   },
   {
    "date": "2026-12-09",
-   "views": 36935
+   "views": 3700
   },
   {
    "date": "2026-12-10",
-   "views": 22973
+   "views": 3673
   },
   {
    "date": "2026-12-11",
-   "views": 12963
+   "views": 4323
   },
   {
    "date": "2026-12-12",
-   "views": 11885
+   "views": 4409
   },
   {
    "date": "2026-12-13",
-   "views": 10846
+   "views": 4866
   },
   {
    "date": "2026-12-14",
-   "views": 8448
+   "views": 5240
   },
   {
    "date": "2026-12-15",
-   "views": 9425
+   "views": 4842
   },
   {
    "date": "2026-12-16",
-   "views": 9365
+   "views": 5114
   },
   {
    "date": "2026-12-17",
-   "views": 12494
+   "views": 4862
   },
   {
    "date": "2026-12-18",
-   "views": 13183
+   "views": 8262
   },
   {
    "date": "2026-12-19",
-   "views": 16183
+   "views": 8858
   },
   {
    "date": "2026-12-20",
-   "views": 14435
+   "views": 8976
   },
   {
    "date": "2026-12-21",
-   "views": 10228
+   "views": 8631
   },
   {
    "date": "2026-12-22",
-   "views": 9697
+   "views": 8845
   },
   {
    "date": "2026-12-23",
-   "views": 18561
+   "views": 8420
   },
   {
    "date": "2026-12-24",
-   "views": 26636
+   "views": 7797
   },
   {
    "date": "2026-12-25",
-   "views": 42026
+   "views": 8106
   },
   {
    "date": "2026-12-26",
-   "views": 60822
+   "views": 27846
   },
   {
    "date": "2026-12-27",
-   "views": 69219
+   "views": 44259
   },
   {
    "date": "2026-12-28",
-   "views": 64578
+   "views": 288592
   },
   {
    "date": "2026-12-29",
-   "views": 55456
+   "views": 177047
+  },
+  {
+   "date": "2026-12-30",
+   "views": 86180
   }
  ],
- "wikipedia_title": "Lily_Collins",
+ "wikipedia_title": "Cuba",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

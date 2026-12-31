@@ -1,197 +1,196 @@
 {
- "title": "Ashley Park (actress)",
- "slug": "ashley-park-actress",
- "score": 35,
+ "title": "Ra\u00fal Castro",
+ "slug": "raul-castro",
+ "score": 48,
  "status": "Elevated",
- "change_percent": 592,
- "growth_ratio": 6.92,
- "recent_avg": 33605,
- "baseline_avg": 4859,
- "explanation": "Attention is 6.9\u00d7 its 30-day baseline.",
+ "change_percent": 2632,
+ "growth_ratio": 27.32,
+ "recent_avg": 85820,
+ "baseline_avg": 3141,
+ "explanation": "Attention is 27\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 28746,
- "latest": 28838,
+ "abs_change": 82679,
+ "latest": 56991,
  "components": {
-  "acceleration": 0.494,
-  "anomaly": 0.448,
-  "persistence": 0.84,
-  "momentum": 0.535,
-  "volume": 0.763,
-  "spike_quality": 0.847
+  "acceleration": 0.846,
+  "anomaly": 1.0,
+  "persistence": 0.92,
+  "momentum": 0.53,
+  "volume": 0.967,
+  "spike_quality": 0.653
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 33,605 views/day over the last 3 days (30-day baseline: 4,859)."
+  "Averaging 85,820 views/day over the last 3 days (30-day baseline: 3,141)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 2523
-  },
-  {
    "date": "2026-11-21",
-   "views": 1667
+   "views": 1105
   },
   {
    "date": "2026-11-22",
-   "views": 1539
+   "views": 1099
   },
   {
    "date": "2026-11-23",
-   "views": 1225
+   "views": 1034
   },
   {
    "date": "2026-11-24",
-   "views": 1208
+   "views": 1113
   },
   {
    "date": "2026-11-25",
-   "views": 1346
+   "views": 2294
   },
   {
    "date": "2026-11-26",
-   "views": 1160
+   "views": 1218
   },
   {
    "date": "2026-11-27",
-   "views": 1097
+   "views": 1451
   },
   {
    "date": "2026-11-28",
-   "views": 1195
+   "views": 1298
   },
   {
    "date": "2026-11-29",
-   "views": 1424
-  },
-  {
-   "date": "2026-11-30",
-   "views": 5598
-  },
-  {
-   "date": "2026-12-01",
-   "views": 2884
-  },
-  {
-   "date": "2026-12-02",
-   "views": 1843
-  },
-  {
-   "date": "2026-12-03",
-   "views": 1536
-  },
-  {
-   "date": "2026-12-04",
-   "views": 1352
-  },
-  {
-   "date": "2026-12-05",
-   "views": 1261
-  },
-  {
-   "date": "2026-12-06",
-   "views": 1344
-  },
-  {
-   "date": "2026-12-07",
    "views": 1182
   },
   {
+   "date": "2026-11-30",
+   "views": 1201
+  },
+  {
+   "date": "2026-12-01",
+   "views": 1118
+  },
+  {
+   "date": "2026-12-02",
+   "views": 1909
+  },
+  {
+   "date": "2026-12-03",
+   "views": 1094
+  },
+  {
+   "date": "2026-12-04",
+   "views": 1615
+  },
+  {
+   "date": "2026-12-05",
+   "views": 2126
+  },
+  {
+   "date": "2026-12-06",
+   "views": 1400
+  },
+  {
+   "date": "2026-12-07",
+   "views": 1382
+  },
+  {
    "date": "2026-12-08",
-   "views": 1276
+   "views": 1428
   },
   {
    "date": "2026-12-09",
-   "views": 2458
+   "views": 1210
   },
   {
    "date": "2026-12-10",
-   "views": 5890
+   "views": 1156
   },
   {
    "date": "2026-12-11",
-   "views": 4600
+   "views": 2176
   },
   {
    "date": "2026-12-12",
-   "views": 3177
+   "views": 2192
   },
   {
    "date": "2026-12-13",
-   "views": 2945
+   "views": 3765
   },
   {
    "date": "2026-12-14",
-   "views": 3137
+   "views": 3381
   },
   {
    "date": "2026-12-15",
-   "views": 8606
+   "views": 2250
   },
   {
    "date": "2026-12-16",
-   "views": 4784
+   "views": 1950
   },
   {
    "date": "2026-12-17",
-   "views": 4230
+   "views": 1991
   },
   {
    "date": "2026-12-18",
-   "views": 2920
+   "views": 3801
   },
   {
    "date": "2026-12-19",
-   "views": 2820
+   "views": 3989
   },
   {
    "date": "2026-12-20",
-   "views": 2721
+   "views": 3837
   },
   {
    "date": "2026-12-21",
-   "views": 2569
+   "views": 3698
   },
   {
    "date": "2026-12-22",
-   "views": 2997
+   "views": 3764
   },
   {
    "date": "2026-12-23",
-   "views": 3783
+   "views": 3466
   },
   {
    "date": "2026-12-24",
-   "views": 12820
+   "views": 3416
   },
   {
    "date": "2026-12-25",
-   "views": 22215
+   "views": 3431
   },
   {
    "date": "2026-12-26",
-   "views": 31104
+   "views": 11228
   },
   {
    "date": "2026-12-27",
-   "views": 36952
+   "views": 17772
   },
   {
    "date": "2026-12-28",
-   "views": 35026
+   "views": 96979
   },
   {
    "date": "2026-12-29",
-   "views": 28838
+   "views": 103489
+  },
+  {
+   "date": "2026-12-30",
+   "views": 56991
   }
  ],
- "wikipedia_title": "Ashley_Park_(actress)",
+ "wikipedia_title": "Ra\u00fal_Castro",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "Dulquer Salmaan",
- "slug": "dulquer-salmaan",
- "score": 47,
+ "title": "National Payments Corporation of India",
+ "slug": "national-payments-corporation-of-india",
+ "score": 42,
  "status": "Elevated",
- "change_percent": 682,
- "growth_ratio": 7.82,
- "recent_avg": 34411,
- "baseline_avg": 4398,
- "explanation": "Attention is 7.8\u00d7 its 30-day baseline.",
+ "change_percent": 1104,
+ "growth_ratio": 12.04,
+ "recent_avg": 201067,
+ "baseline_avg": 16697,
+ "explanation": "Attention is 12\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 30013,
- "latest": 34090,
+ "abs_change": 184370,
+ "latest": 236507,
  "components": {
-  "acceleration": 0.526,
-  "anomaly": 0.759,
-  "persistence": 0.84,
-  "momentum": 0.658,
-  "volume": 0.768,
-  "spike_quality": 0.936
+  "acceleration": 0.636,
+  "anomaly": 0.611,
+  "persistence": 0.72,
+  "momentum": 0.638,
+  "volume": 1.0,
+  "spike_quality": 0.739
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is far above this topic's own 30-day normal.",
+  "Interest has stayed elevated for more than one day.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 34,411 views/day over the last 3 days (30-day baseline: 4,398)."
+  "Averaging 201,067 views/day over the last 3 days (30-day baseline: 16,697)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 10192
-  },
-  {
    "date": "2026-11-21",
-   "views": 11264
+   "views": 1663
   },
   {
    "date": "2026-11-22",
-   "views": 10569
+   "views": 989
   },
   {
    "date": "2026-11-23",
-   "views": 8989
+   "views": 1242
   },
   {
    "date": "2026-11-24",
-   "views": 7919
+   "views": 981
   },
   {
    "date": "2026-11-25",
-   "views": 7197
+   "views": 1062
   },
   {
    "date": "2026-11-26",
-   "views": 5993
+   "views": 1337
   },
   {
    "date": "2026-11-27",
-   "views": 5911
+   "views": 1024
   },
   {
    "date": "2026-11-28",
-   "views": 7190
+   "views": 1171
   },
   {
    "date": "2026-11-29",
-   "views": 6995
+   "views": 996
   },
   {
    "date": "2026-11-30",
-   "views": 5757
+   "views": 1257
   },
   {
    "date": "2026-12-01",
-   "views": 4549
+   "views": 1433
   },
   {
    "date": "2026-12-02",
-   "views": 3997
+   "views": 1351
   },
   {
    "date": "2026-12-03",
-   "views": 3562
+   "views": 1445
   },
   {
    "date": "2026-12-04",
-   "views": 3112
+   "views": 1177
   },
   {
    "date": "2026-12-05",
-   "views": 3245
+   "views": 1091
   },
   {
    "date": "2026-12-06",
-   "views": 3643
+   "views": 889
   },
   {
    "date": "2026-12-07",
-   "views": 3037
+   "views": 1268
   },
   {
    "date": "2026-12-08",
-   "views": 2928
+   "views": 1860
   },
   {
    "date": "2026-12-09",
-   "views": 2669
+   "views": 1959
   },
   {
    "date": "2026-12-10",
-   "views": 2608
+   "views": 2226
   },
   {
    "date": "2026-12-11",
-   "views": 2524
+   "views": 2158
   },
   {
    "date": "2026-12-12",
-   "views": 2737
+   "views": 1768
   },
   {
    "date": "2026-12-13",
-   "views": 2897
+   "views": 1538
   },
   {
    "date": "2026-12-14",
-   "views": 2204
+   "views": 2811
   },
   {
    "date": "2026-12-15",
-   "views": 2165
+   "views": 7235
   },
   {
    "date": "2026-12-16",
-   "views": 1903
+   "views": 3548
   },
   {
    "date": "2026-12-17",
-   "views": 1976
+   "views": 5984
   },
   {
    "date": "2026-12-18",
-   "views": 2736
+   "views": 10492
   },
   {
    "date": "2026-12-19",
-   "views": 2898
+   "views": 10260
   },
   {
    "date": "2026-12-20",
-   "views": 3157
+   "views": 12641
   },
   {
    "date": "2026-12-21",
-   "views": 2451
+   "views": 33271
   },
   {
    "date": "2026-12-22",
-   "views": 4090
+   "views": 37903
   },
   {
    "date": "2026-12-23",
-   "views": 3222
+   "views": 49764
   },
   {
    "date": "2026-12-24",
-   "views": 3278
+   "views": 45278
   },
   {
    "date": "2026-12-25",
-   "views": 11688
+   "views": 117177
   },
   {
    "date": "2026-12-26",
-   "views": 22813
+   "views": 117303
   },
   {
    "date": "2026-12-27",
-   "views": 34596
+   "views": 23643
   },
   {
    "date": "2026-12-28",
-   "views": 34546
+   "views": 42432
   },
   {
    "date": "2026-12-29",
-   "views": 34090
+   "views": 324263
+  },
+  {
+   "date": "2026-12-30",
+   "views": 236507
   }
  ],
- "wikipedia_title": "Dulquer_Salmaan",
+ "wikipedia_title": "National_Payments_Corporation_of_India",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

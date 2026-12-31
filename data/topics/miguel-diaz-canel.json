@@ -1,197 +1,197 @@
 {
- "title": "K. Jayakumar",
- "slug": "k-jayakumar",
- "score": 33,
+ "title": "Miguel D\u00edaz-Canel",
+ "slug": "miguel-diaz-canel",
+ "score": 30,
  "status": "Peaked / fading",
- "change_percent": 21264,
- "growth_ratio": 213.68,
- "recent_avg": 48711,
- "baseline_avg": 228,
- "explanation": "Attention surged to 214\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 2533,
+ "growth_ratio": 26.33,
+ "recent_avg": 90042,
+ "baseline_avg": 3420,
+ "explanation": "Attention surged to 26\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 48483,
- "latest": 36088,
+ "abs_change": 86622,
+ "latest": 44576,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.836,
   "anomaly": 1.0,
-  "persistence": 0.72,
-  "momentum": 0.455,
-  "volume": 0.844,
-  "spike_quality": 0.46
+  "persistence": 0.84,
+  "momentum": 0.263,
+  "volume": 0.977,
+  "spike_quality": 0.495
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 48,711 views/day over the last 3 days (30-day baseline: 228)."
+  "Averaging 90,042 views/day over the last 3 days (30-day baseline: 3,420)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 113
-  },
-  {
    "date": "2026-11-21",
-   "views": 106
+   "views": 1049
   },
   {
    "date": "2026-11-22",
-   "views": 84
+   "views": 1049
   },
   {
    "date": "2026-11-23",
-   "views": 110
+   "views": 972
   },
   {
    "date": "2026-11-24",
-   "views": 89
+   "views": 1072
   },
   {
    "date": "2026-11-25",
-   "views": 100
+   "views": 1570
   },
   {
    "date": "2026-11-26",
-   "views": 75
+   "views": 1126
   },
   {
    "date": "2026-11-27",
-   "views": 85
+   "views": 1237
   },
   {
    "date": "2026-11-28",
-   "views": 73
+   "views": 1185
   },
   {
    "date": "2026-11-29",
-   "views": 86
+   "views": 1206
   },
   {
    "date": "2026-11-30",
-   "views": 83
+   "views": 1222
   },
   {
    "date": "2026-12-01",
-   "views": 59
+   "views": 1184
   },
   {
    "date": "2026-12-02",
-   "views": 81
+   "views": 1458
   },
   {
    "date": "2026-12-03",
-   "views": 83
+   "views": 986
   },
   {
    "date": "2026-12-04",
-   "views": 74
+   "views": 1896
   },
   {
    "date": "2026-12-05",
-   "views": 182
+   "views": 2394
   },
   {
    "date": "2026-12-06",
-   "views": 113
+   "views": 1482
   },
   {
    "date": "2026-12-07",
-   "views": 78
+   "views": 1495
   },
   {
    "date": "2026-12-08",
-   "views": 145
+   "views": 1344
   },
   {
    "date": "2026-12-09",
-   "views": 116
+   "views": 1219
   },
   {
    "date": "2026-12-10",
-   "views": 80
+   "views": 1118
   },
   {
    "date": "2026-12-11",
-   "views": 100
+   "views": 1764
   },
   {
    "date": "2026-12-12",
-   "views": 97
+   "views": 2055
   },
   {
    "date": "2026-12-13",
-   "views": 97
+   "views": 2453
   },
   {
    "date": "2026-12-14",
-   "views": 115
+   "views": 2222
   },
   {
    "date": "2026-12-15",
-   "views": 149
+   "views": 1993
   },
   {
    "date": "2026-12-16",
-   "views": 341
+   "views": 1991
   },
   {
    "date": "2026-12-17",
-   "views": 264
+   "views": 1899
   },
   {
    "date": "2026-12-18",
-   "views": 204
+   "views": 3691
   },
   {
    "date": "2026-12-19",
-   "views": 216
+   "views": 4220
   },
   {
    "date": "2026-12-20",
-   "views": 320
+   "views": 4757
   },
   {
    "date": "2026-12-21",
-   "views": 763
+   "views": 4363
   },
   {
    "date": "2026-12-22",
-   "views": 1035
+   "views": 4183
   },
   {
    "date": "2026-12-23",
-   "views": 573
+   "views": 3797
   },
   {
    "date": "2026-12-24",
-   "views": 490
+   "views": 3745
   },
   {
    "date": "2026-12-25",
-   "views": 311
+   "views": 3812
   },
   {
    "date": "2026-12-26",
-   "views": 426
+   "views": 14284
   },
   {
    "date": "2026-12-27",
-   "views": 25022
+   "views": 23187
   },
   {
    "date": "2026-12-28",
-   "views": 85024
+   "views": 136104
   },
   {
    "date": "2026-12-29",
-   "views": 36088
+   "views": 89447
+  },
+  {
+   "date": "2026-12-30",
+   "views": 44576
   }
  ],
- "wikipedia_title": "K._Jayakumar",
+ "wikipedia_title": "Miguel_D\u00edaz-Canel",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

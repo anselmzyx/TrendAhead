@@ -1,197 +1,197 @@
 {
- "title": "Alina Fern\u00e1ndez",
- "slug": "alina-fernandez",
- "score": 54,
+ "title": "Philomena Lee",
+ "slug": "philomena-lee",
+ "score": 39,
  "status": "Breaking out",
- "change_percent": 4347,
- "growth_ratio": 44.51,
- "recent_avg": 19388,
- "baseline_avg": 436,
- "explanation": "Attention is 45\u00d7 its 30-day baseline.",
+ "change_percent": 25474,
+ "growth_ratio": 214.82,
+ "recent_avg": 21482,
+ "baseline_avg": 84,
+ "explanation": "Attention is 215\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 18952,
- "latest": 44150,
+ "abs_change": 21398,
+ "latest": 63296,
  "components": {
-  "acceleration": 0.97,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.8,
+  "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.644,
-  "spike_quality": 0.658
+  "volume": 0.666,
+  "spike_quality": 0.513
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 19,388 views/day over the last 3 days (30-day baseline: 436)."
+  "Averaging 21,482 views/day over the last 3 days (30-day baseline: 84)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 702
-  },
-  {
    "date": "2026-11-21",
-   "views": 457
+   "views": 84
   },
   {
    "date": "2026-11-22",
-   "views": 303
+   "views": 97
   },
   {
    "date": "2026-11-23",
-   "views": 314
+   "views": 96
   },
   {
    "date": "2026-11-24",
-   "views": 256
+   "views": 83
   },
   {
    "date": "2026-11-25",
-   "views": 729
+   "views": 76
   },
   {
    "date": "2026-11-26",
-   "views": 339
+   "views": 52
   },
   {
    "date": "2026-11-27",
-   "views": 2130
+   "views": 72
   },
   {
    "date": "2026-11-28",
-   "views": 1141
+   "views": 116
   },
   {
    "date": "2026-11-29",
-   "views": 625
+   "views": 82
   },
   {
    "date": "2026-11-30",
-   "views": 317
+   "views": 86
   },
   {
    "date": "2026-12-01",
-   "views": 235
+   "views": 69
   },
   {
    "date": "2026-12-02",
-   "views": 316
+   "views": 78
   },
   {
    "date": "2026-12-03",
-   "views": 197
+   "views": 68
   },
   {
    "date": "2026-12-04",
-   "views": 219
+   "views": 97
   },
   {
    "date": "2026-12-05",
-   "views": 275
+   "views": 97
   },
   {
    "date": "2026-12-06",
-   "views": 213
+   "views": 87
   },
   {
    "date": "2026-12-07",
-   "views": 219
+   "views": 73
   },
   {
    "date": "2026-12-08",
-   "views": 236
+   "views": 124
   },
   {
    "date": "2026-12-09",
-   "views": 188
+   "views": 88
   },
   {
    "date": "2026-12-10",
-   "views": 201
+   "views": 71
   },
   {
    "date": "2026-12-11",
-   "views": 254
+   "views": 58
   },
   {
    "date": "2026-12-12",
-   "views": 246
+   "views": 72
   },
   {
    "date": "2026-12-13",
-   "views": 307
+   "views": 94
   },
   {
    "date": "2026-12-14",
-   "views": 300
+   "views": 112
   },
   {
    "date": "2026-12-15",
-   "views": 247
+   "views": 108
   },
   {
    "date": "2026-12-16",
-   "views": 242
+   "views": 61
   },
   {
    "date": "2026-12-17",
-   "views": 236
+   "views": 75
   },
   {
    "date": "2026-12-18",
-   "views": 375
+   "views": 59
   },
   {
    "date": "2026-12-19",
-   "views": 501
+   "views": 55
   },
   {
    "date": "2026-12-20",
-   "views": 520
+   "views": 106
   },
   {
    "date": "2026-12-21",
-   "views": 474
+   "views": 97
   },
   {
    "date": "2026-12-22",
-   "views": 466
+   "views": 66
   },
   {
    "date": "2026-12-23",
-   "views": 440
+   "views": 71
   },
   {
    "date": "2026-12-24",
-   "views": 483
+   "views": 86
   },
   {
    "date": "2026-12-25",
-   "views": 408
+   "views": 69
   },
   {
    "date": "2026-12-26",
-   "views": 1056
+   "views": 97
   },
   {
    "date": "2026-12-27",
-   "views": 1742
+   "views": 87
   },
   {
    "date": "2026-12-28",
-   "views": 12271
+   "views": 95
   },
   {
    "date": "2026-12-29",
-   "views": 44150
+   "views": 1055
+  },
+  {
+   "date": "2026-12-30",
+   "views": 63296
   }
  ],
- "wikipedia_title": "Alina_Fern\u00e1ndez",
+ "wikipedia_title": "Philomena_Lee",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

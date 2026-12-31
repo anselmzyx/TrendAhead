@@ -1,38 +1,33 @@
 {
  "title": "Irandu Vaanam",
  "slug": "irandu-vaanam",
- "score": 80,
+ "score": 57,
  "status": "Building",
- "change_percent": 2287,
- "growth_ratio": 23.87,
- "recent_avg": 149633,
- "baseline_avg": 6269,
- "explanation": "Attention is 24\u00d7 its 30-day baseline.",
+ "change_percent": 1283,
+ "growth_ratio": 13.83,
+ "recent_avg": 151630,
+ "baseline_avg": 10961,
+ "explanation": "Attention is 14\u00d7 its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 143364,
- "latest": 157633,
+ "abs_change": 140669,
+ "latest": 146739,
  "components": {
-  "acceleration": 0.811,
-  "anomaly": 0.625,
-  "persistence": 1.0,
-  "momentum": 1.0,
+  "acceleration": 0.672,
+  "anomaly": 0.423,
+  "persistence": 0.92,
+  "momentum": 0.759,
   "volume": 1.0,
-  "spike_quality": 0.938
+  "spike_quality": 0.93
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 149,633 views/day over the last 3 days (30-day baseline: 6,269)."
+  "Averaging 151,630 views/day over the last 3 days (30-day baseline: 10,961)."
  ],
  "history": [
-  {
-   "date": "2026-11-20",
-   "views": 0
-  },
   {
    "date": "2026-11-21",
    "views": 0
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-29",
    "views": 157633
+  },
+  {
+   "date": "2026-12-30",
+   "views": 146739
   }
  ],
  "wikipedia_title": "Irandu_Vaanam",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

@@ -1,197 +1,197 @@
 {
- "title": "The Hand That Signed the Paper",
- "slug": "the-hand-that-signed-the-paper",
- "score": 37,
- "status": "Breaking out",
- "change_percent": 84674,
- "growth_ratio": 161.07,
- "recent_avg": 16107,
- "baseline_avg": 19,
- "explanation": "Attention is 161\u00d7 its 30-day baseline.",
+ "title": "Bay of Pigs Invasion",
+ "slug": "bay-of-pigs-invasion",
+ "score": 28,
+ "status": "Peaked / fading",
+ "change_percent": 2075,
+ "growth_ratio": 21.75,
+ "recent_avg": 58358,
+ "baseline_avg": 2683,
+ "explanation": "Attention surged to 22\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 16088,
- "latest": 47430,
+ "abs_change": 55675,
+ "latest": 30119,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.787,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.604,
-  "spike_quality": 0.512
+  "persistence": 0.84,
+  "momentum": 0.266,
+  "volume": 0.883,
+  "spike_quality": 0.489
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 16,107 views/day over the last 3 days (30-day baseline: 19)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 58,358 views/day over the last 3 days (30-day baseline: 2,683)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 11
-  },
-  {
    "date": "2026-11-21",
-   "views": 14
+   "views": 1456
   },
   {
    "date": "2026-11-22",
-   "views": 16
+   "views": 1844
   },
   {
    "date": "2026-11-23",
-   "views": 12
+   "views": 1900
   },
   {
    "date": "2026-11-24",
-   "views": 14
+   "views": 1549
   },
   {
    "date": "2026-11-25",
-   "views": 11
+   "views": 1674
   },
   {
    "date": "2026-11-26",
-   "views": 8
+   "views": 1387
   },
   {
    "date": "2026-11-27",
-   "views": 9
+   "views": 1434
   },
   {
    "date": "2026-11-28",
-   "views": 12
+   "views": 1495
   },
   {
    "date": "2026-11-29",
-   "views": 15
+   "views": 1628
   },
   {
    "date": "2026-11-30",
-   "views": 13
+   "views": 1563
   },
   {
    "date": "2026-12-01",
-   "views": 23
+   "views": 1867
   },
   {
    "date": "2026-12-02",
-   "views": 25
+   "views": 2315
   },
   {
    "date": "2026-12-03",
-   "views": 28
+   "views": 1946
   },
   {
    "date": "2026-12-04",
-   "views": 15
+   "views": 2131
   },
   {
    "date": "2026-12-05",
-   "views": 42
+   "views": 2182
   },
   {
    "date": "2026-12-06",
-   "views": 27
+   "views": 2015
   },
   {
    "date": "2026-12-07",
-   "views": 26
+   "views": 2006
   },
   {
    "date": "2026-12-08",
-   "views": 10
+   "views": 1953
   },
   {
    "date": "2026-12-09",
-   "views": 20
+   "views": 1689
   },
   {
    "date": "2026-12-10",
-   "views": 11
+   "views": 1747
   },
   {
    "date": "2026-12-11",
-   "views": 29
+   "views": 1783
   },
   {
    "date": "2026-12-12",
-   "views": 21
+   "views": 1604
   },
   {
    "date": "2026-12-13",
-   "views": 11
+   "views": 1882
   },
   {
    "date": "2026-12-14",
-   "views": 24
+   "views": 1925
   },
   {
    "date": "2026-12-15",
-   "views": 28
+   "views": 1742
   },
   {
    "date": "2026-12-16",
-   "views": 23
+   "views": 1751
   },
   {
    "date": "2026-12-17",
-   "views": 20
+   "views": 1754
   },
   {
    "date": "2026-12-18",
-   "views": 15
+   "views": 2654
   },
   {
    "date": "2026-12-19",
-   "views": 17
+   "views": 2714
   },
   {
    "date": "2026-12-20",
-   "views": 21
+   "views": 2582
   },
   {
    "date": "2026-12-21",
-   "views": 13
+   "views": 2730
   },
   {
    "date": "2026-12-22",
-   "views": 11
+   "views": 2783
   },
   {
    "date": "2026-12-23",
-   "views": 16
+   "views": 2767
   },
   {
    "date": "2026-12-24",
-   "views": 21
+   "views": 2833
   },
   {
    "date": "2026-12-25",
-   "views": 21
+   "views": 2659
   },
   {
    "date": "2026-12-26",
-   "views": 17
+   "views": 8958
   },
   {
    "date": "2026-12-27",
-   "views": 20
+   "views": 12836
   },
   {
    "date": "2026-12-28",
-   "views": 870
+   "views": 90445
   },
   {
    "date": "2026-12-29",
-   "views": 47430
+   "views": 54509
+  },
+  {
+   "date": "2026-12-30",
+   "views": 30119
   }
  ],
- "wikipedia_title": "The_Hand_That_Signed_the_Paper",
+ "wikipedia_title": "Bay_of_Pigs_Invasion",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

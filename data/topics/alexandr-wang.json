@@ -1,197 +1,197 @@
 {
- "title": "A Tale of Two Cities",
- "slug": "a-tale-of-two-cities",
- "score": 35,
- "status": "Peaked / fading",
- "change_percent": 1590,
- "growth_ratio": 16.9,
- "recent_avg": 39999,
- "baseline_avg": 2367,
- "explanation": "Attention surged to 17\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Alexandr Wang",
+ "slug": "alexandr-wang",
+ "score": 43,
+ "status": "Breaking out",
+ "change_percent": 1826,
+ "growth_ratio": 19.26,
+ "recent_avg": 42717,
+ "baseline_avg": 2218,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 37632,
- "latest": 25889,
+ "abs_change": 40499,
+ "latest": 109188,
  "components": {
-  "acceleration": 0.723,
+  "acceleration": 0.756,
   "anomaly": 1.0,
-  "persistence": 0.84,
-  "momentum": 0.387,
-  "volume": 0.801,
-  "spike_quality": 0.642
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.815,
+  "spike_quality": 0.612
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 39,999 views/day over the last 3 days (30-day baseline: 2,367)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 42,717 views/day over the last 3 days (30-day baseline: 2,218)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 1495
-  },
-  {
    "date": "2026-11-21",
-   "views": 1478
+   "views": 1798
   },
   {
    "date": "2026-11-22",
-   "views": 1672
+   "views": 2279
   },
   {
    "date": "2026-11-23",
-   "views": 1633
+   "views": 12229
   },
   {
    "date": "2026-11-24",
-   "views": 1685
+   "views": 10205
   },
   {
    "date": "2026-11-25",
-   "views": 1576
+   "views": 5327
   },
   {
    "date": "2026-11-26",
-   "views": 1594
+   "views": 3550
   },
   {
    "date": "2026-11-27",
-   "views": 1496
+   "views": 3096
   },
   {
    "date": "2026-11-28",
-   "views": 1667
+   "views": 2717
   },
   {
    "date": "2026-11-29",
-   "views": 1755
+   "views": 2707
   },
   {
    "date": "2026-11-30",
-   "views": 1682
+   "views": 3830
   },
   {
    "date": "2026-12-01",
-   "views": 1682
+   "views": 4710
   },
   {
    "date": "2026-12-02",
-   "views": 1650
+   "views": 2702
   },
   {
    "date": "2026-12-03",
-   "views": 1604
+   "views": 2832
   },
   {
    "date": "2026-12-04",
-   "views": 1562
+   "views": 2404
   },
   {
    "date": "2026-12-05",
-   "views": 1544
+   "views": 2054
   },
   {
    "date": "2026-12-06",
-   "views": 1776
+   "views": 2063
   },
   {
    "date": "2026-12-07",
-   "views": 1812
+   "views": 2122
   },
   {
    "date": "2026-12-08",
-   "views": 3084
+   "views": 2167
   },
   {
    "date": "2026-12-09",
-   "views": 2144
+   "views": 2072
   },
   {
    "date": "2026-12-10",
-   "views": 1932
+   "views": 2035
   },
   {
    "date": "2026-12-11",
-   "views": 1804
+   "views": 1880
   },
   {
    "date": "2026-12-12",
-   "views": 2034
+   "views": 1638
   },
   {
    "date": "2026-12-13",
-   "views": 2195
+   "views": 1813
   },
   {
    "date": "2026-12-14",
-   "views": 2069
+   "views": 2292
   },
   {
    "date": "2026-12-15",
-   "views": 2184
+   "views": 1844
   },
   {
    "date": "2026-12-16",
-   "views": 2390
+   "views": 2099
   },
   {
    "date": "2026-12-17",
-   "views": 2051
+   "views": 2502
   },
   {
    "date": "2026-12-18",
-   "views": 2288
+   "views": 1931
   },
   {
    "date": "2026-12-19",
-   "views": 3563
+   "views": 1682
   },
   {
    "date": "2026-12-20",
-   "views": 3455
+   "views": 1418
   },
   {
    "date": "2026-12-21",
-   "views": 3217
+   "views": 1697
   },
   {
    "date": "2026-12-22",
-   "views": 2775
+   "views": 2034
   },
   {
    "date": "2026-12-23",
-   "views": 2552
+   "views": 2279
   },
   {
    "date": "2026-12-24",
-   "views": 2715
+   "views": 1864
   },
   {
    "date": "2026-12-25",
-   "views": 4198
+   "views": 1522
   },
   {
    "date": "2026-12-26",
-   "views": 6133
+   "views": 1575
   },
   {
    "date": "2026-12-27",
-   "views": 48460
+   "views": 2040
   },
   {
    "date": "2026-12-28",
-   "views": 45648
+   "views": 2366
   },
   {
    "date": "2026-12-29",
-   "views": 25889
+   "views": 16598
+  },
+  {
+   "date": "2026-12-30",
+   "views": 109188
   }
  ],
- "wikipedia_title": "A_Tale_of_Two_Cities",
+ "wikipedia_title": "Alexandr_Wang",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

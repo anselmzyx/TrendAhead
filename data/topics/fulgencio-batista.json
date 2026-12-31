@@ -1,38 +1,33 @@
 {
  "title": "Fulgencio Batista",
  "slug": "fulgencio-batista",
- "score": 63,
- "status": "Building",
- "change_percent": 1910,
- "growth_ratio": 20.1,
- "recent_avg": 31494,
- "baseline_avg": 1567,
- "explanation": "Attention is 20\u00d7 its 30-day baseline.",
+ "score": 48,
+ "status": "Elevated",
+ "change_percent": 2156,
+ "growth_ratio": 22.55,
+ "recent_avg": 39834,
+ "baseline_avg": 1766,
+ "explanation": "Attention is 23\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 29927,
- "latest": 47495,
+ "abs_change": 38068,
+ "latest": 32298,
  "components": {
-  "acceleration": 0.767,
+  "acceleration": 0.796,
   "anomaly": 1.0,
-  "persistence": 0.8,
-  "momentum": 1.0,
-  "volume": 0.749,
-  "spike_quality": 0.82
+  "persistence": 0.92,
+  "momentum": 0.608,
+  "volume": 0.8,
+  "spike_quality": 0.718
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 31,494 views/day over the last 3 days (30-day baseline: 1,567)."
+  "Averaging 39,834 views/day over the last 3 days (30-day baseline: 1,766)."
  ],
  "history": [
-  {
-   "date": "2026-11-20",
-   "views": 1012
-  },
   {
    "date": "2026-11-21",
    "views": 1137
@@ -188,11 +183,15 @@
   {
    "date": "2026-12-29",
    "views": 47495
+  },
+  {
+   "date": "2026-12-30",
+   "views": 32298
   }
  ],
  "wikipedia_title": "Fulgencio_Batista",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

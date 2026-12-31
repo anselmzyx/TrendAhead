@@ -1,197 +1,197 @@
 {
- "title": "Aaron Taylor-Johnson",
- "slug": "aaron-taylor-johnson",
- "score": 36,
- "status": "Elevated",
- "change_percent": 254,
- "growth_ratio": 3.54,
- "recent_avg": 47604,
- "baseline_avg": 13459,
- "explanation": "Attention is 3.5\u00d7 its 30-day baseline.",
+ "title": "Marco Rubio",
+ "slug": "marco-rubio",
+ "score": 26,
+ "status": "Peaked / fading",
+ "change_percent": 753,
+ "growth_ratio": 8.53,
+ "recent_avg": 79693,
+ "baseline_avg": 9341,
+ "explanation": "Attention surged to 8.5\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 34145,
- "latest": 45387,
+ "abs_change": 70352,
+ "latest": 46376,
  "components": {
-  "acceleration": 0.323,
-  "anomaly": 0.379,
-  "persistence": 0.84,
-  "momentum": 0.612,
-  "volume": 0.839,
-  "spike_quality": 0.926
+  "acceleration": 0.548,
+  "anomaly": 1.0,
+  "persistence": 0.64,
+  "momentum": 0.306,
+  "volume": 0.951,
+  "spike_quality": 0.538
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 47,604 views/day over the last 3 days (30-day baseline: 13,459)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 79,693 views/day over the last 3 days (30-day baseline: 9,341)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 5869
-  },
-  {
    "date": "2026-11-21",
-   "views": 6540
+   "views": 15437
   },
   {
    "date": "2026-11-22",
-   "views": 6455
+   "views": 11343
   },
   {
    "date": "2026-11-23",
-   "views": 5361
+   "views": 9377
   },
   {
    "date": "2026-11-24",
-   "views": 5413
+   "views": 7913
   },
   {
    "date": "2026-11-25",
-   "views": 5911
+   "views": 7227
   },
   {
    "date": "2026-11-26",
-   "views": 6249
+   "views": 5968
   },
   {
    "date": "2026-11-27",
-   "views": 6898
+   "views": 5713
   },
   {
    "date": "2026-11-28",
-   "views": 7259
+   "views": 5047
   },
   {
    "date": "2026-11-29",
-   "views": 10406
+   "views": 4899
   },
   {
    "date": "2026-11-30",
-   "views": 7689
+   "views": 4949
   },
   {
    "date": "2026-12-01",
-   "views": 7329
+   "views": 5763
   },
   {
    "date": "2026-12-02",
-   "views": 6115
+   "views": 9053
   },
   {
    "date": "2026-12-03",
-   "views": 5882
+   "views": 7439
   },
   {
    "date": "2026-12-04",
-   "views": 5820
+   "views": 6922
   },
   {
    "date": "2026-12-05",
-   "views": 6202
+   "views": 7081
   },
   {
    "date": "2026-12-06",
-   "views": 7853
+   "views": 6051
   },
   {
    "date": "2026-12-07",
-   "views": 5406
+   "views": 5140
   },
   {
    "date": "2026-12-08",
-   "views": 5603
+   "views": 5052
   },
   {
    "date": "2026-12-09",
-   "views": 5526
+   "views": 10036
   },
   {
    "date": "2026-12-10",
-   "views": 20320
+   "views": 15007
   },
   {
    "date": "2026-12-11",
-   "views": 27388
+   "views": 19510
   },
   {
    "date": "2026-12-12",
-   "views": 15541
+   "views": 14946
   },
   {
    "date": "2026-12-13",
-   "views": 13436
+   "views": 11432
   },
   {
    "date": "2026-12-14",
-   "views": 12626
+   "views": 10598
   },
   {
    "date": "2026-12-15",
-   "views": 16571
+   "views": 13119
   },
   {
    "date": "2026-12-16",
-   "views": 11441
+   "views": 12793
   },
   {
    "date": "2026-12-17",
-   "views": 11114
+   "views": 9066
   },
   {
    "date": "2026-12-18",
-   "views": 14711
+   "views": 8706
   },
   {
    "date": "2026-12-19",
-   "views": 13667
+   "views": 10273
   },
   {
    "date": "2026-12-20",
-   "views": 14685
+   "views": 11355
   },
   {
    "date": "2026-12-21",
-   "views": 13895
+   "views": 11209
   },
   {
    "date": "2026-12-22",
-   "views": 12469
+   "views": 9094
   },
   {
    "date": "2026-12-23",
-   "views": 16747
+   "views": 7420
   },
   {
    "date": "2026-12-24",
-   "views": 23020
+   "views": 6938
   },
   {
    "date": "2026-12-25",
-   "views": 30571
+   "views": 5653
   },
   {
    "date": "2026-12-26",
-   "views": 47570
+   "views": 10447
   },
   {
    "date": "2026-12-27",
-   "views": 49962
+   "views": 15220
   },
   {
    "date": "2026-12-28",
-   "views": 47462
+   "views": 116300
   },
   {
    "date": "2026-12-29",
-   "views": 45387
+   "views": 76402
+  },
+  {
+   "date": "2026-12-30",
+   "views": 46376
   }
  ],
- "wikipedia_title": "Aaron_Taylor-Johnson",
+ "wikipedia_title": "Marco_Rubio",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

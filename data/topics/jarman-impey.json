@@ -1,38 +1,34 @@
 {
  "title": "Jarman Impey",
  "slug": "jarman-impey",
- "score": 61,
- "status": "Breaking out",
- "change_percent": 841183,
- "growth_ratio": 1009.54,
- "recent_avg": 100954,
+ "score": 25,
+ "status": "Peaked / fading",
+ "change_percent": 908992,
+ "growth_ratio": 1090.91,
+ "recent_avg": 109091,
  "baseline_avg": 12,
- "explanation": "Attention is 1010\u00d7 its 30-day baseline.",
+ "explanation": "Attention surged to 1091\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 100942,
- "latest": 156184,
+ "abs_change": 109079,
+ "latest": 24422,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
+  "persistence": 0.52,
+  "momentum": 0.294,
   "volume": 1.0,
-  "spike_quality": 0.783
+  "spike_quality": 0.383
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 100,954 views/day over the last 3 days (30-day baseline: 12)."
+  "Interest has stayed elevated for more than one day.",
+  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 109,091 views/day over the last 3 days (30-day baseline: 12)."
  ],
  "history": [
-  {
-   "date": "2026-11-20",
-   "views": 25
-  },
   {
    "date": "2026-11-21",
    "views": 19
@@ -188,11 +184,15 @@
   {
    "date": "2026-12-29",
    "views": 156184
+  },
+  {
+   "date": "2026-12-30",
+   "views": 24422
   }
  ],
  "wikipedia_title": "Jarman_Impey",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

@@ -1,197 +1,198 @@
 {
- "title": "Zac Brown",
- "slug": "zac-brown",
- "score": 35,
+ "title": "Anthony Davis",
+ "slug": "anthony-davis",
+ "score": 48,
  "status": "Breaking out",
- "change_percent": 1619,
- "growth_ratio": 17.19,
- "recent_avg": 21610,
- "baseline_avg": 1257,
- "explanation": "Attention is 17\u00d7 its 30-day baseline.",
+ "change_percent": 1365,
+ "growth_ratio": 14.64,
+ "recent_avg": 30291,
+ "baseline_avg": 2068,
+ "explanation": "Attention is 15\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 20353,
- "latest": 47333,
+ "abs_change": 28223,
+ "latest": 45487,
  "components": {
-  "acceleration": 0.727,
-  "anomaly": 0.588,
+  "acceleration": 0.686,
+  "anomaly": 1.0,
   "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.667,
-  "spike_quality": 0.67
+  "volume": 0.741,
+  "spike_quality": 0.811
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 21,610 views/day over the last 3 days (30-day baseline: 1,257)."
+  "Averaging 30,291 views/day over the last 3 days (30-day baseline: 2,068)."
  ],
  "history": [
   {
-   "date": "2026-11-20",
-   "views": 1258
-  },
-  {
    "date": "2026-11-21",
-   "views": 1221
+   "views": 2184
   },
   {
    "date": "2026-11-22",
-   "views": 1334
+   "views": 1398
   },
   {
    "date": "2026-11-23",
-   "views": 722
+   "views": 1501
   },
   {
    "date": "2026-11-24",
-   "views": 553
+   "views": 1351
   },
   {
    "date": "2026-11-25",
-   "views": 521
+   "views": 3975
   },
   {
    "date": "2026-11-26",
-   "views": 560
+   "views": 1332
   },
   {
    "date": "2026-11-27",
-   "views": 554
+   "views": 1283
   },
   {
    "date": "2026-11-28",
-   "views": 641
+   "views": 1637
   },
   {
    "date": "2026-11-29",
-   "views": 707
+   "views": 1712
   },
   {
    "date": "2026-11-30",
-   "views": 569
+   "views": 1605
   },
   {
    "date": "2026-12-01",
-   "views": 683
+   "views": 2108
   },
   {
    "date": "2026-12-02",
-   "views": 558
+   "views": 1747
   },
   {
    "date": "2026-12-03",
-   "views": 526
+   "views": 1812
   },
   {
    "date": "2026-12-04",
-   "views": 424
+   "views": 2103
   },
   {
    "date": "2026-12-05",
-   "views": 568
+   "views": 1675
   },
   {
    "date": "2026-12-06",
-   "views": 551
+   "views": 1553
   },
   {
    "date": "2026-12-07",
-   "views": 469
+   "views": 2809
   },
   {
    "date": "2026-12-08",
-   "views": 444
+   "views": 2650
   },
   {
    "date": "2026-12-09",
-   "views": 488
+   "views": 2829
   },
   {
    "date": "2026-12-10",
-   "views": 506
+   "views": 2115
   },
   {
    "date": "2026-12-11",
-   "views": 554
+   "views": 2036
   },
   {
    "date": "2026-12-12",
-   "views": 19770
+   "views": 1609
   },
   {
    "date": "2026-12-13",
-   "views": 2628
+   "views": 1642
   },
   {
    "date": "2026-12-14",
-   "views": 824
+   "views": 1510
   },
   {
    "date": "2026-12-15",
-   "views": 534
+   "views": 3365
   },
   {
    "date": "2026-12-16",
-   "views": 514
+   "views": 2509
   },
   {
    "date": "2026-12-17",
-   "views": 919
+   "views": 4482
   },
   {
    "date": "2026-12-18",
-   "views": 431
+   "views": 2300
   },
   {
    "date": "2026-12-19",
-   "views": 505
+   "views": 2364
   },
   {
    "date": "2026-12-20",
-   "views": 398
+   "views": 1809
   },
   {
    "date": "2026-12-21",
-   "views": 487
+   "views": 1565
   },
   {
    "date": "2026-12-22",
-   "views": 455
+   "views": 1498
   },
   {
    "date": "2026-12-23",
-   "views": 490
+   "views": 2442
   },
   {
    "date": "2026-12-24",
-   "views": 527
+   "views": 1565
   },
   {
    "date": "2026-12-25",
-   "views": 501
+   "views": 1699
   },
   {
    "date": "2026-12-26",
-   "views": 487
+   "views": 1676
   },
   {
    "date": "2026-12-27",
-   "views": 502
+   "views": 1628
   },
   {
    "date": "2026-12-28",
-   "views": 16994
+   "views": 1817
   },
   {
    "date": "2026-12-29",
-   "views": 47333
+   "views": 43568
+  },
+  {
+   "date": "2026-12-30",
+   "views": 45487
   }
  ],
- "wikipedia_title": "Zac_Brown",
+ "wikipedia_title": "Anthony_Davis",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }

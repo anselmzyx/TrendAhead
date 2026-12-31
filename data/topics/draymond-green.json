@@ -1,37 +1,34 @@
 {
  "title": "Draymond Green",
  "slug": "draymond-green",
- "score": 34,
+ "score": 59,
  "status": "Breaking out",
- "change_percent": 1490,
- "growth_ratio": 15.9,
- "recent_avg": 17161,
- "baseline_avg": 1079,
- "explanation": "Attention is 16\u00d7 its 30-day baseline.",
+ "change_percent": 3326,
+ "growth_ratio": 34.27,
+ "recent_avg": 37030,
+ "baseline_avg": 1081,
+ "explanation": "Attention is 34\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 16082,
- "latest": 48400,
+ "abs_change": 35949,
+ "latest": 61140,
  "components": {
-  "acceleration": 0.707,
+  "acceleration": 0.903,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 0.933,
-  "volume": 0.617,
-  "spike_quality": 0.585
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.784,
+  "spike_quality": 0.778
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated for more than one day.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 17,161 views/day over the last 3 days (30-day baseline: 1,079)."
+  "Averaging 37,030 views/day over the last 3 days (30-day baseline: 1,081)."
  ],
  "history": [
-  {
-   "date": "2026-11-20",
-   "views": 1024
-  },
   {
    "date": "2026-11-21",
    "views": 882
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-29",
    "views": 48400
+  },
+  {
+   "date": "2026-12-30",
+   "views": 61140
   }
  ],
  "wikipedia_title": "Draymond_Green",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-29",
- "generated_at_utc": "2026-12-30T13:06:08+00:00"
+ "data_through": "2026-12-30",
+ "generated_at_utc": "2026-12-31T13:26:08+00:00"
 }
