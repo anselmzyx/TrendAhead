@@ -1,37 +1,33 @@
 {
  "title": "Alexandr Wang",
  "slug": "alexandr-wang",
- "score": 43,
- "status": "Breaking out",
- "change_percent": 1826,
- "growth_ratio": 19.26,
- "recent_avg": 42717,
- "baseline_avg": 2218,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "score": 28,
+ "status": "Peaked / fading",
+ "change_percent": 2536,
+ "growth_ratio": 26.36,
+ "recent_avg": 58142,
+ "baseline_avg": 2206,
+ "explanation": "Attention surged to 26\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 40499,
- "latest": 109188,
+ "abs_change": 55936,
+ "latest": 48641,
  "components": {
-  "acceleration": 0.756,
+  "acceleration": 0.836,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.815,
-  "spike_quality": 0.612
+  "persistence": 0.52,
+  "momentum": 0.467,
+  "volume": 0.882,
+  "spike_quality": 0.456
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 42,717 views/day over the last 3 days (30-day baseline: 2,218)."
+  "Interest has stayed elevated for more than one day.",
+  "The latest day is well below the recent peak \u2014 attention is receding.",
+  "Averaging 58,142 views/day over the last 3 days (30-day baseline: 2,206)."
  ],
  "history": [
-  {
-   "date": "2026-11-21",
-   "views": 1798
-  },
   {
    "date": "2026-11-22",
    "views": 2279
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-30",
    "views": 109188
+  },
+  {
+   "date": "2026-12-31",
+   "views": 48641
   }
  ],
  "wikipedia_title": "Alexandr_Wang",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

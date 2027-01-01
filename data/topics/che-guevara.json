@@ -1,197 +1,197 @@
 {
- "title": "Marco Rubio",
- "slug": "marco-rubio",
- "score": 26,
+ "title": "Che Guevara",
+ "slug": "che-guevara",
+ "score": 23,
  "status": "Peaked / fading",
- "change_percent": 753,
- "growth_ratio": 8.53,
- "recent_avg": 79693,
- "baseline_avg": 9341,
- "explanation": "Attention surged to 8.5\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "change_percent": 545,
+ "growth_ratio": 6.45,
+ "recent_avg": 46993,
+ "baseline_avg": 7289,
+ "explanation": "Attention surged to 6.5\u00d7 its 30-day baseline but has fallen back from its peak.",
  "discovery": [
   "improver"
  ],
- "abs_change": 70352,
- "latest": 46376,
+ "abs_change": 39704,
+ "latest": 31000,
  "components": {
-  "acceleration": 0.548,
-  "anomaly": 1.0,
+  "acceleration": 0.476,
+  "anomaly": 0.51,
   "persistence": 0.64,
-  "momentum": 0.306,
-  "volume": 0.951,
-  "spike_quality": 0.538
+  "momentum": 0.364,
+  "volume": 0.836,
+  "spike_quality": 0.661
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
   "Interest has stayed elevated for more than one day.",
   "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 79,693 views/day over the last 3 days (30-day baseline: 9,341)."
+  "Averaging 46,993 views/day over the last 3 days (30-day baseline: 7,289)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 15437
-  },
-  {
    "date": "2026-11-22",
-   "views": 11343
+   "views": 5342
   },
   {
    "date": "2026-11-23",
-   "views": 9377
+   "views": 6192
   },
   {
    "date": "2026-11-24",
-   "views": 7913
+   "views": 5539
   },
   {
    "date": "2026-11-25",
-   "views": 7227
+   "views": 5567
   },
   {
    "date": "2026-11-26",
-   "views": 5968
+   "views": 5416
   },
   {
    "date": "2026-11-27",
-   "views": 5713
+   "views": 6012
   },
   {
    "date": "2026-11-28",
-   "views": 5047
+   "views": 5936
   },
   {
    "date": "2026-11-29",
-   "views": 4899
+   "views": 5456
   },
   {
    "date": "2026-11-30",
-   "views": 4949
+   "views": 6065
   },
   {
    "date": "2026-12-01",
-   "views": 5763
+   "views": 6109
   },
   {
    "date": "2026-12-02",
-   "views": 9053
+   "views": 8878
   },
   {
    "date": "2026-12-03",
-   "views": 7439
+   "views": 5482
   },
   {
    "date": "2026-12-04",
-   "views": 6922
+   "views": 5442
   },
   {
    "date": "2026-12-05",
-   "views": 7081
+   "views": 5096
   },
   {
    "date": "2026-12-06",
-   "views": 6051
+   "views": 5129
   },
   {
    "date": "2026-12-07",
-   "views": 5140
+   "views": 5138
   },
   {
    "date": "2026-12-08",
-   "views": 5052
+   "views": 7715
   },
   {
    "date": "2026-12-09",
-   "views": 10036
+   "views": 5240
   },
   {
    "date": "2026-12-10",
-   "views": 15007
+   "views": 5523
   },
   {
    "date": "2026-12-11",
-   "views": 19510
+   "views": 5466
   },
   {
    "date": "2026-12-12",
-   "views": 14946
+   "views": 5194
   },
   {
    "date": "2026-12-13",
-   "views": 11432
+   "views": 5005
   },
   {
    "date": "2026-12-14",
-   "views": 10598
+   "views": 5112
   },
   {
    "date": "2026-12-15",
-   "views": 13119
+   "views": 5216
   },
   {
    "date": "2026-12-16",
-   "views": 12793
+   "views": 5057
   },
   {
    "date": "2026-12-17",
-   "views": 9066
+   "views": 4547
   },
   {
    "date": "2026-12-18",
-   "views": 8706
+   "views": 5337
   },
   {
    "date": "2026-12-19",
-   "views": 10273
+   "views": 5507
   },
   {
    "date": "2026-12-20",
-   "views": 11355
+   "views": 5126
   },
   {
    "date": "2026-12-21",
-   "views": 11209
+   "views": 5145
   },
   {
    "date": "2026-12-22",
-   "views": 9094
+   "views": 5457
   },
   {
    "date": "2026-12-23",
-   "views": 7420
+   "views": 5396
   },
   {
    "date": "2026-12-24",
-   "views": 6938
+   "views": 5738
   },
   {
    "date": "2026-12-25",
-   "views": 5653
+   "views": 6391
   },
   {
    "date": "2026-12-26",
-   "views": 10447
+   "views": 8276
   },
   {
    "date": "2026-12-27",
-   "views": 15220
+   "views": 10806
   },
   {
    "date": "2026-12-28",
-   "views": 116300
+   "views": 48611
   },
   {
    "date": "2026-12-29",
-   "views": 76402
+   "views": 62556
   },
   {
    "date": "2026-12-30",
-   "views": 46376
+   "views": 47423
+  },
+  {
+   "date": "2026-12-31",
+   "views": 31000
   }
  ],
- "wikipedia_title": "Marco_Rubio",
+ "wikipedia_title": "Che_Guevara",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

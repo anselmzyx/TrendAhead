@@ -1,197 +1,197 @@
 {
- "title": "Michael A. Hess",
- "slug": "michael-a-hess",
- "score": 39,
+ "title": "Peter Walker (actor)",
+ "slug": "peter-walker-actor",
+ "score": 34,
  "status": "Breaking out",
- "change_percent": 27259,
- "growth_ratio": 213.4,
- "recent_avg": 21340,
- "baseline_avg": 78,
- "explanation": "Attention is 213\u00d7 its 30-day baseline.",
+ "change_percent": 183800,
+ "growth_ratio": 294.24,
+ "recent_avg": 29424,
+ "baseline_avg": 16,
+ "explanation": "Attention is 294\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 21262,
- "latest": 63356,
+ "abs_change": 29408,
+ "latest": 88159,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.4,
-  "momentum": 1.0,
-  "volume": 0.665,
-  "spike_quality": 0.509
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.734,
+  "spike_quality": 0.501
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 21,340 views/day over the last 3 days (30-day baseline: 78)."
+  "Averaging 29,424 views/day over the last 3 days (30-day baseline: 16)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 87
-  },
-  {
    "date": "2026-11-22",
-   "views": 123
+   "views": 11
   },
   {
    "date": "2026-11-23",
-   "views": 98
+   "views": 12
   },
   {
    "date": "2026-11-24",
-   "views": 79
+   "views": 13
   },
   {
    "date": "2026-11-25",
-   "views": 76
+   "views": 3
   },
   {
    "date": "2026-11-26",
-   "views": 73
+   "views": 10
   },
   {
    "date": "2026-11-27",
-   "views": 68
+   "views": 15
   },
   {
    "date": "2026-11-28",
-   "views": 92
+   "views": 16
   },
   {
    "date": "2026-11-29",
-   "views": 96
+   "views": 17
   },
   {
    "date": "2026-11-30",
-   "views": 89
+   "views": 14
   },
   {
    "date": "2026-12-01",
-   "views": 68
+   "views": 8
   },
   {
    "date": "2026-12-02",
-   "views": 69
+   "views": 6
   },
   {
    "date": "2026-12-03",
-   "views": 56
+   "views": 15
   },
   {
    "date": "2026-12-04",
-   "views": 92
+   "views": 10
   },
   {
    "date": "2026-12-05",
-   "views": 98
+   "views": 20
   },
   {
    "date": "2026-12-06",
-   "views": 91
+   "views": 7
   },
   {
    "date": "2026-12-07",
-   "views": 79
+   "views": 20
   },
   {
    "date": "2026-12-08",
-   "views": 67
+   "views": 8
   },
   {
    "date": "2026-12-09",
-   "views": 52
+   "views": 20
   },
   {
    "date": "2026-12-10",
-   "views": 86
+   "views": 12
   },
   {
    "date": "2026-12-11",
-   "views": 53
+   "views": 9
   },
   {
    "date": "2026-12-12",
-   "views": 68
+   "views": 15
   },
   {
    "date": "2026-12-13",
-   "views": 74
+   "views": 48
   },
   {
    "date": "2026-12-14",
-   "views": 96
+   "views": 14
   },
   {
    "date": "2026-12-15",
-   "views": 78
+   "views": 7
   },
   {
    "date": "2026-12-16",
-   "views": 67
+   "views": 12
   },
   {
    "date": "2026-12-17",
-   "views": 70
+   "views": 18
   },
   {
    "date": "2026-12-18",
-   "views": 61
+   "views": 23
   },
   {
    "date": "2026-12-19",
-   "views": 54
+   "views": 15
   },
   {
    "date": "2026-12-20",
-   "views": 133
+   "views": 13
   },
   {
    "date": "2026-12-21",
-   "views": 100
+   "views": 4
   },
   {
    "date": "2026-12-22",
-   "views": 75
+   "views": 15
   },
   {
    "date": "2026-12-23",
-   "views": 59
+   "views": 9
   },
   {
    "date": "2026-12-24",
-   "views": 62
+   "views": 10
   },
   {
    "date": "2026-12-25",
-   "views": 69
+   "views": 9
   },
   {
    "date": "2026-12-26",
-   "views": 92
+   "views": 14
   },
   {
    "date": "2026-12-27",
-   "views": 83
+   "views": 33
   },
   {
    "date": "2026-12-28",
-   "views": 106
+   "views": 56
   },
   {
    "date": "2026-12-29",
-   "views": 558
+   "views": 71
   },
   {
    "date": "2026-12-30",
-   "views": 63356
+   "views": 43
+  },
+  {
+   "date": "2026-12-31",
+   "views": 88159
   }
  ],
- "wikipedia_title": "Michael_A._Hess",
+ "wikipedia_title": "Peter_Walker_(actor)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

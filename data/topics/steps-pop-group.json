@@ -1,197 +1,197 @@
 {
- "title": "Irandu Vaanam",
- "slug": "irandu-vaanam",
- "score": 57,
- "status": "Building",
- "change_percent": 1283,
- "growth_ratio": 13.83,
- "recent_avg": 151630,
- "baseline_avg": 10961,
- "explanation": "Attention is 14\u00d7 its 30-day baseline.",
+ "title": "Steps (pop group)",
+ "slug": "steps-pop-group",
+ "score": 27,
+ "status": "Breaking out",
+ "change_percent": 1216,
+ "growth_ratio": 13.16,
+ "recent_avg": 21005,
+ "baseline_avg": 1596,
+ "explanation": "Attention is 13\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 140669,
- "latest": 146739,
+ "abs_change": 19409,
+ "latest": 60509,
  "components": {
-  "acceleration": 0.672,
-  "anomaly": 0.423,
-  "persistence": 0.92,
-  "momentum": 0.759,
-  "volume": 1.0,
-  "spike_quality": 0.93
+  "acceleration": 0.659,
+  "anomaly": 0.898,
+  "persistence": 0.2,
+  "momentum": 0.867,
+  "volume": 0.661,
+  "spike_quality": 0.569
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 151,630 views/day over the last 3 days (30-day baseline: 10,961)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 21,005 views/day over the last 3 days (30-day baseline: 1,596)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 0
-  },
-  {
    "date": "2026-11-22",
-   "views": 0
+   "views": 6346
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 1874
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 1569
   },
   {
    "date": "2026-11-25",
-   "views": 0
+   "views": 1448
   },
   {
    "date": "2026-11-26",
-   "views": 0
+   "views": 1607
   },
   {
    "date": "2026-11-27",
-   "views": 0
+   "views": 1335
   },
   {
    "date": "2026-11-28",
-   "views": 0
+   "views": 969
   },
   {
    "date": "2026-11-29",
-   "views": 0
+   "views": 918
   },
   {
    "date": "2026-11-30",
-   "views": 0
+   "views": 860
   },
   {
    "date": "2026-12-01",
-   "views": 0
+   "views": 597
   },
   {
    "date": "2026-12-02",
-   "views": 0
+   "views": 2747
   },
   {
    "date": "2026-12-03",
-   "views": 0
+   "views": 3186
   },
   {
    "date": "2026-12-04",
-   "views": 0
+   "views": 1679
   },
   {
    "date": "2026-12-05",
-   "views": 0
+   "views": 1390
   },
   {
    "date": "2026-12-06",
-   "views": 0
+   "views": 1105
   },
   {
    "date": "2026-12-07",
-   "views": 0
+   "views": 1030
   },
   {
    "date": "2026-12-08",
-   "views": 0
+   "views": 958
   },
   {
    "date": "2026-12-09",
-   "views": 0
+   "views": 1015
   },
   {
    "date": "2026-12-10",
-   "views": 0
+   "views": 1056
   },
   {
    "date": "2026-12-11",
-   "views": 0
+   "views": 851
   },
   {
    "date": "2026-12-12",
-   "views": 0
+   "views": 880
   },
   {
    "date": "2026-12-13",
-   "views": 0
+   "views": 777
   },
   {
    "date": "2026-12-14",
-   "views": 0
+   "views": 757
   },
   {
    "date": "2026-12-15",
-   "views": 0
+   "views": 582
   },
   {
    "date": "2026-12-16",
-   "views": 0
+   "views": 1042
   },
   {
    "date": "2026-12-17",
-   "views": 0
+   "views": 725
   },
   {
    "date": "2026-12-18",
-   "views": 0
+   "views": 602
   },
   {
    "date": "2026-12-19",
-   "views": 0
+   "views": 571
   },
   {
    "date": "2026-12-20",
-   "views": 452
+   "views": 12648
   },
   {
    "date": "2026-12-21",
-   "views": 2391
+   "views": 2889
   },
   {
    "date": "2026-12-22",
-   "views": 2822
+   "views": 1507
   },
   {
    "date": "2026-12-23",
-   "views": 3014
+   "views": 1075
   },
   {
    "date": "2026-12-24",
-   "views": 5197
+   "views": 861
   },
   {
    "date": "2026-12-25",
-   "views": 57667
+   "views": 2328
   },
   {
    "date": "2026-12-26",
-   "views": 116525
+   "views": 1253
   },
   {
    "date": "2026-12-27",
-   "views": 140748
+   "views": 939
   },
   {
    "date": "2026-12-28",
-   "views": 150517
+   "views": 1064
   },
   {
    "date": "2026-12-29",
-   "views": 157633
+   "views": 1303
   },
   {
    "date": "2026-12-30",
-   "views": 146739
+   "views": 1203
+  },
+  {
+   "date": "2026-12-31",
+   "views": 60509
   }
  ],
- "wikipedia_title": "Irandu_Vaanam",
+ "wikipedia_title": "Steps_(pop_group)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

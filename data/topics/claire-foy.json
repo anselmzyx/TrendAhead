@@ -1,198 +1,196 @@
 {
- "title": "Gene Wilder",
- "slug": "gene-wilder",
- "score": 43,
+ "title": "Claire Foy",
+ "slug": "claire-foy",
+ "score": 26,
  "status": "Breaking out",
- "change_percent": 706,
- "growth_ratio": 8.06,
- "recent_avg": 29586,
- "baseline_avg": 3669,
- "explanation": "Attention is 8.1\u00d7 its 30-day baseline.",
+ "change_percent": 489,
+ "growth_ratio": 5.89,
+ "recent_avg": 17861,
+ "baseline_avg": 3031,
+ "explanation": "Attention is 5.9\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 25917,
- "latest": 54332,
+ "abs_change": 14830,
+ "latest": 47186,
  "components": {
-  "acceleration": 0.534,
+  "acceleration": 0.453,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.867,
-  "volume": 0.736,
-  "spike_quality": 0.788
+  "persistence": 0.2,
+  "momentum": 0.8,
+  "volume": 0.626,
+  "spike_quality": 0.677
  },
  "why": [
   "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Recent traffic is spread across several days rather than one spike.",
-  "The latest day is at or near the recent peak and still rising.",
-  "Averaging 29,586 views/day over the last 3 days (30-day baseline: 3,669)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "Averaging 17,861 views/day over the last 3 days (30-day baseline: 3,031)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 4897
-  },
-  {
    "date": "2026-11-22",
-   "views": 3948
+   "views": 2714
   },
   {
    "date": "2026-11-23",
-   "views": 3266
+   "views": 2152
   },
   {
    "date": "2026-11-24",
-   "views": 3406
+   "views": 2011
   },
   {
    "date": "2026-11-25",
-   "views": 2545
+   "views": 1933
   },
   {
    "date": "2026-11-26",
-   "views": 3596
+   "views": 2133
   },
   {
    "date": "2026-11-27",
-   "views": 3966
+   "views": 2531
   },
   {
    "date": "2026-11-28",
-   "views": 3362
+   "views": 3096
   },
   {
    "date": "2026-11-29",
-   "views": 3138
+   "views": 3602
   },
   {
    "date": "2026-11-30",
-   "views": 2826
+   "views": 2436
   },
   {
    "date": "2026-12-01",
-   "views": 2856
+   "views": 2500
   },
   {
    "date": "2026-12-02",
-   "views": 2821
+   "views": 3986
   },
   {
    "date": "2026-12-03",
-   "views": 2577
+   "views": 2721
   },
   {
    "date": "2026-12-04",
-   "views": 2728
+   "views": 2917
   },
   {
    "date": "2026-12-05",
-   "views": 4835
+   "views": 2967
   },
   {
    "date": "2026-12-06",
-   "views": 4002
+   "views": 2990
   },
   {
    "date": "2026-12-07",
-   "views": 3160
+   "views": 2983
   },
   {
    "date": "2026-12-08",
-   "views": 3143
+   "views": 2944
   },
   {
    "date": "2026-12-09",
-   "views": 4587
+   "views": 2716
   },
   {
    "date": "2026-12-10",
-   "views": 4113
+   "views": 3133
   },
   {
    "date": "2026-12-11",
-   "views": 3261
+   "views": 4500
   },
   {
    "date": "2026-12-12",
-   "views": 3794
+   "views": 3848
   },
   {
    "date": "2026-12-13",
-   "views": 4356
+   "views": 3527
   },
   {
    "date": "2026-12-14",
-   "views": 2844
+   "views": 2768
   },
   {
    "date": "2026-12-15",
-   "views": 3036
+   "views": 2816
   },
   {
    "date": "2026-12-16",
-   "views": 2871
+   "views": 2389
   },
   {
    "date": "2026-12-17",
-   "views": 3525
+   "views": 2282
   },
   {
    "date": "2026-12-18",
-   "views": 3004
+   "views": 2322
   },
   {
    "date": "2026-12-19",
-   "views": 3247
+   "views": 2604
   },
   {
    "date": "2026-12-20",
-   "views": 3173
+   "views": 2770
   },
   {
    "date": "2026-12-21",
-   "views": 2869
+   "views": 2556
   },
   {
    "date": "2026-12-22",
-   "views": 7144
+   "views": 2730
   },
   {
    "date": "2026-12-23",
-   "views": 4088
+   "views": 2836
   },
   {
    "date": "2026-12-24",
-   "views": 3862
+   "views": 2968
   },
   {
    "date": "2026-12-25",
-   "views": 5101
+   "views": 2953
   },
   {
    "date": "2026-12-26",
-   "views": 5466
+   "views": 3472
   },
   {
    "date": "2026-12-27",
-   "views": 4291
+   "views": 4276
   },
   {
    "date": "2026-12-28",
-   "views": 25310
+   "views": 3411
   },
   {
    "date": "2026-12-29",
-   "views": 9115
+   "views": 3214
   },
   {
    "date": "2026-12-30",
-   "views": 54332
+   "views": 3184
+  },
+  {
+   "date": "2026-12-31",
+   "views": 47186
   }
  ],
- "wikipedia_title": "Gene_Wilder",
+ "wikipedia_title": "Claire_Foy",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

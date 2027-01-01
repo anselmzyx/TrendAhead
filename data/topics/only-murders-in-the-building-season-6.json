@@ -1,197 +1,197 @@
 {
- "title": "Fulgencio Batista",
- "slug": "fulgencio-batista",
- "score": 48,
+ "title": "Only Murders in the Building season 6",
+ "slug": "only-murders-in-the-building-season-6",
+ "score": 25,
  "status": "Elevated",
- "change_percent": 2156,
- "growth_ratio": 22.55,
- "recent_avg": 39834,
- "baseline_avg": 1766,
- "explanation": "Attention is 23\u00d7 its 30-day baseline.",
+ "change_percent": 111,
+ "growth_ratio": 2.11,
+ "recent_avg": 16428,
+ "baseline_avg": 7801,
+ "explanation": "Attention is 2.1\u00d7 its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 38068,
- "latest": 32298,
+ "abs_change": 8627,
+ "latest": 13234,
  "components": {
-  "acceleration": 0.796,
-  "anomaly": 1.0,
+  "acceleration": 0.19,
+  "anomaly": 0.124,
   "persistence": 0.92,
-  "momentum": 0.608,
-  "volume": 0.8,
-  "spike_quality": 0.718
+  "momentum": 0.634,
+  "volume": 0.608,
+  "spike_quality": 0.829
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is close to this topic's usual level.",
   "Interest has stayed elevated and kept climbing across recent days.",
   "Recent traffic is spread across several days rather than one spike.",
-  "Averaging 39,834 views/day over the last 3 days (30-day baseline: 1,766)."
+  "Averaging 16,428 views/day over the last 3 days (30-day baseline: 7,801)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 1137
-  },
-  {
    "date": "2026-11-22",
-   "views": 1049
+   "views": 0
   },
   {
    "date": "2026-11-23",
-   "views": 1065
+   "views": 0
   },
   {
    "date": "2026-11-24",
-   "views": 1105
+   "views": 0
   },
   {
    "date": "2026-11-25",
-   "views": 1274
+   "views": 0
   },
   {
    "date": "2026-11-26",
-   "views": 1023
+   "views": 0
   },
   {
    "date": "2026-11-27",
-   "views": 1302
+   "views": 0
   },
   {
    "date": "2026-11-28",
-   "views": 1135
+   "views": 0
   },
   {
    "date": "2026-11-29",
-   "views": 1071
+   "views": 0
   },
   {
    "date": "2026-11-30",
-   "views": 1224
+   "views": 0
   },
   {
    "date": "2026-12-01",
-   "views": 1125
+   "views": 0
   },
   {
    "date": "2026-12-02",
-   "views": 2645
+   "views": 0
   },
   {
    "date": "2026-12-03",
-   "views": 1094
+   "views": 0
   },
   {
    "date": "2026-12-04",
-   "views": 1106
+   "views": 0
   },
   {
    "date": "2026-12-05",
-   "views": 1132
+   "views": 0
   },
   {
    "date": "2026-12-06",
-   "views": 1028
+   "views": 0
   },
   {
    "date": "2026-12-07",
-   "views": 1083
+   "views": 0
   },
   {
    "date": "2026-12-08",
-   "views": 1212
+   "views": 3781
   },
   {
    "date": "2026-12-09",
-   "views": 1189
+   "views": 8934
   },
   {
    "date": "2026-12-10",
-   "views": 1110
+   "views": 5912
   },
   {
    "date": "2026-12-11",
-   "views": 1277
+   "views": 4244
   },
   {
    "date": "2026-12-12",
-   "views": 1208
+   "views": 4311
   },
   {
    "date": "2026-12-13",
-   "views": 1328
+   "views": 4070
   },
   {
    "date": "2026-12-14",
-   "views": 1458
+   "views": 5561
   },
   {
    "date": "2026-12-15",
-   "views": 1271
+   "views": 20510
   },
   {
    "date": "2026-12-16",
-   "views": 1261
+   "views": 25133
   },
   {
    "date": "2026-12-17",
-   "views": 1208
+   "views": 18926
   },
   {
    "date": "2026-12-18",
-   "views": 1790
+   "views": 14164
   },
   {
    "date": "2026-12-19",
-   "views": 1975
+   "views": 12813
   },
   {
    "date": "2026-12-20",
-   "views": 1963
+   "views": 11655
   },
   {
    "date": "2026-12-21",
-   "views": 2057
+   "views": 11017
   },
   {
    "date": "2026-12-22",
-   "views": 2113
+   "views": 14844
   },
   {
    "date": "2026-12-23",
-   "views": 2232
+   "views": 14831
   },
   {
    "date": "2026-12-24",
-   "views": 2063
+   "views": 10833
   },
   {
    "date": "2026-12-25",
-   "views": 1912
+   "views": 8015
   },
   {
    "date": "2026-12-26",
-   "views": 4443
+   "views": 9925
   },
   {
    "date": "2026-12-27",
-   "views": 7278
+   "views": 11962
   },
   {
    "date": "2026-12-28",
-   "views": 39709
+   "views": 12590
   },
   {
    "date": "2026-12-29",
-   "views": 47495
+   "views": 17773
   },
   {
    "date": "2026-12-30",
-   "views": 32298
+   "views": 18278
+  },
+  {
+   "date": "2026-12-31",
+   "views": 13234
   }
  ],
- "wikipedia_title": "Fulgencio_Batista",
+ "wikipedia_title": "Only_Murders_in_the_Building_season_6",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

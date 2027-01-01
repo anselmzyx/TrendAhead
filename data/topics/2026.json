@@ -1,198 +1,198 @@
 {
- "title": "Goliath (TV series)",
- "slug": "goliath-tv-series",
- "score": 53,
- "status": "Building",
- "change_percent": 642,
- "growth_ratio": 7.42,
- "recent_avg": 42343,
- "baseline_avg": 5705,
- "explanation": "Attention is 7.4\u00d7 its 30-day baseline.",
+ "title": "2026",
+ "slug": "2026",
+ "score": 23,
+ "status": "Breaking out",
+ "change_percent": 90,
+ "growth_ratio": 1.9,
+ "recent_avg": 18387,
+ "baseline_avg": 9675,
+ "explanation": "Recent attention is +90% vs its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 36638,
- "latest": 42731,
+ "abs_change": 8712,
+ "latest": 30971,
  "components": {
-  "acceleration": 0.512,
-  "anomaly": 0.387,
-  "persistence": 0.92,
-  "momentum": 0.867,
-  "volume": 0.813,
-  "spike_quality": 0.976
+  "acceleration": 0.164,
+  "anomaly": 0.761,
+  "persistence": 0.2,
+  "momentum": 0.933,
+  "volume": 0.632,
+  "spike_quality": 0.893
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "Recent attention is close to this topic's usual level.",
+  "The elevated interest has not yet persisted across multiple days.",
   "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 42,343 views/day over the last 3 days (30-day baseline: 5,705)."
+  "Averaging 18,387 views/day over the last 3 days (30-day baseline: 9,675)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 1011
-  },
-  {
    "date": "2026-11-22",
-   "views": 1088
+   "views": 8009
   },
   {
    "date": "2026-11-23",
-   "views": 937
+   "views": 8998
   },
   {
    "date": "2026-11-24",
-   "views": 1219
+   "views": 9101
   },
   {
    "date": "2026-11-25",
-   "views": 1009
+   "views": 8984
   },
   {
    "date": "2026-11-26",
-   "views": 936
+   "views": 8154
   },
   {
    "date": "2026-11-27",
-   "views": 894
+   "views": 8273
   },
   {
    "date": "2026-11-28",
-   "views": 1064
+   "views": 7817
   },
   {
    "date": "2026-11-29",
-   "views": 1166
+   "views": 8428
   },
   {
    "date": "2026-11-30",
-   "views": 1073
+   "views": 9775
   },
   {
    "date": "2026-12-01",
-   "views": 960
+   "views": 10575
   },
   {
    "date": "2026-12-02",
-   "views": 943
+   "views": 10932
   },
   {
    "date": "2026-12-03",
-   "views": 960
+   "views": 11817
   },
   {
    "date": "2026-12-04",
-   "views": 881
+   "views": 9390
   },
   {
    "date": "2026-12-05",
-   "views": 1027
+   "views": 8957
   },
   {
    "date": "2026-12-06",
-   "views": 1012
+   "views": 9589
   },
   {
    "date": "2026-12-07",
-   "views": 984
+   "views": 10083
   },
   {
    "date": "2026-12-08",
-   "views": 906
+   "views": 10058
   },
   {
    "date": "2026-12-09",
-   "views": 938
+   "views": 11860
   },
   {
    "date": "2026-12-10",
-   "views": 875
+   "views": 8829
   },
   {
    "date": "2026-12-11",
-   "views": 813
+   "views": 9020
   },
   {
    "date": "2026-12-12",
-   "views": 975
+   "views": 8193
   },
   {
    "date": "2026-12-13",
-   "views": 1081
+   "views": 8009
   },
   {
    "date": "2026-12-14",
-   "views": 1047
+   "views": 9248
   },
   {
    "date": "2026-12-15",
-   "views": 1029
+   "views": 9236
   },
   {
    "date": "2026-12-16",
-   "views": 964
+   "views": 9629
   },
   {
    "date": "2026-12-17",
-   "views": 978
+   "views": 9249
   },
   {
    "date": "2026-12-18",
-   "views": 899
+   "views": 8878
   },
   {
    "date": "2026-12-19",
-   "views": 3035
+   "views": 8582
   },
   {
    "date": "2026-12-20",
-   "views": 6371
+   "views": 8370
   },
   {
    "date": "2026-12-21",
-   "views": 8093
+   "views": 10030
   },
   {
    "date": "2026-12-22",
-   "views": 9846
+   "views": 9601
   },
   {
    "date": "2026-12-23",
-   "views": 17286
+   "views": 11724
   },
   {
    "date": "2026-12-24",
-   "views": 19272
+   "views": 10479
   },
   {
    "date": "2026-12-25",
-   "views": 17889
+   "views": 9202
   },
   {
    "date": "2026-12-26",
-   "views": 28389
+   "views": 8854
   },
   {
    "date": "2026-12-27",
-   "views": 40391
+   "views": 9047
   },
   {
    "date": "2026-12-28",
-   "views": 42442
+   "views": 12614
   },
   {
    "date": "2026-12-29",
-   "views": 41857
+   "views": 11387
   },
   {
    "date": "2026-12-30",
-   "views": 42731
+   "views": 12802
+  },
+  {
+   "date": "2026-12-31",
+   "views": 30971
   }
  ],
- "wikipedia_title": "Goliath_(TV_series)",
+ "wikipedia_title": "2026",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

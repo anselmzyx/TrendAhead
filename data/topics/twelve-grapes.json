@@ -1,198 +1,197 @@
 {
- "title": "2026 United States attack on Cuba",
- "slug": "2026-united-states-attack-on-cuba",
- "score": 25,
- "status": "Peaked / fading",
- "change_percent": null,
- "growth_ratio": 1580.23,
- "recent_avg": 158023,
- "baseline_avg": 0,
- "explanation": "Attention surged to 1580\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Twelve Grapes",
+ "slug": "twelve-grapes",
+ "score": 63,
+ "status": "Breaking out",
+ "change_percent": 4380,
+ "growth_ratio": 44.79,
+ "recent_avg": 25268,
+ "baseline_avg": 564,
+ "explanation": "Attention is 45\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 158023,
- "latest": 75862,
+ "abs_change": 24704,
+ "latest": 56750,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.972,
   "anomaly": 1.0,
-  "persistence": 0.44,
-  "momentum": 0.257,
-  "volume": 1.0,
-  "spike_quality": 0.448
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.701,
+  "spike_quality": 0.681
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 158,023 views/day over the last 3 days (30-day baseline: 0)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 25,268 views/day over the last 3 days (30-day baseline: 564)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 0
-  },
-  {
    "date": "2026-11-22",
-   "views": 0
+   "views": 87
   },
   {
    "date": "2026-11-23",
-   "views": 0
+   "views": 120
   },
   {
    "date": "2026-11-24",
-   "views": 0
+   "views": 105
   },
   {
    "date": "2026-11-25",
-   "views": 0
+   "views": 226
   },
   {
    "date": "2026-11-26",
-   "views": 0
+   "views": 109
   },
   {
    "date": "2026-11-27",
-   "views": 0
+   "views": 108
   },
   {
    "date": "2026-11-28",
-   "views": 0
+   "views": 110
   },
   {
    "date": "2026-11-29",
-   "views": 0
+   "views": 130
   },
   {
    "date": "2026-11-30",
-   "views": 0
+   "views": 174
   },
   {
    "date": "2026-12-01",
-   "views": 0
+   "views": 222
   },
   {
    "date": "2026-12-02",
-   "views": 0
+   "views": 304
   },
   {
    "date": "2026-12-03",
-   "views": 0
+   "views": 256
   },
   {
    "date": "2026-12-04",
-   "views": 0
+   "views": 214
   },
   {
    "date": "2026-12-05",
-   "views": 0
+   "views": 128
   },
   {
    "date": "2026-12-06",
-   "views": 0
+   "views": 177
   },
   {
    "date": "2026-12-07",
-   "views": 0
+   "views": 290
   },
   {
    "date": "2026-12-08",
-   "views": 0
+   "views": 352
   },
   {
    "date": "2026-12-09",
-   "views": 0
+   "views": 356
   },
   {
    "date": "2026-12-10",
-   "views": 0
+   "views": 359
   },
   {
    "date": "2026-12-11",
-   "views": 0
+   "views": 302
   },
   {
    "date": "2026-12-12",
-   "views": 0
+   "views": 177
   },
   {
    "date": "2026-12-13",
-   "views": 0
+   "views": 236
   },
   {
    "date": "2026-12-14",
-   "views": 0
+   "views": 444
   },
   {
    "date": "2026-12-15",
-   "views": 0
+   "views": 634
   },
   {
    "date": "2026-12-16",
-   "views": 0
+   "views": 561
   },
   {
    "date": "2026-12-17",
-   "views": 0
+   "views": 663
   },
   {
    "date": "2026-12-18",
-   "views": 0
+   "views": 579
   },
   {
    "date": "2026-12-19",
-   "views": 0
+   "views": 328
   },
   {
    "date": "2026-12-20",
-   "views": 0
+   "views": 391
   },
   {
    "date": "2026-12-21",
-   "views": 0
+   "views": 722
   },
   {
    "date": "2026-12-22",
-   "views": 0
+   "views": 745
   },
   {
    "date": "2026-12-23",
-   "views": 0
+   "views": 765
   },
   {
    "date": "2026-12-24",
-   "views": 0
+   "views": 907
   },
   {
    "date": "2026-12-25",
-   "views": 0
+   "views": 813
   },
   {
    "date": "2026-12-26",
-   "views": 0
+   "views": 1034
   },
   {
    "date": "2026-12-27",
-   "views": 0
+   "views": 1687
   },
   {
    "date": "2026-12-28",
-   "views": 239004
+   "views": 2976
   },
   {
    "date": "2026-12-29",
-   "views": 159204
+   "views": 5734
   },
   {
    "date": "2026-12-30",
-   "views": 75862
+   "views": 13321
+  },
+  {
+   "date": "2026-12-31",
+   "views": 56750
   }
  ],
- "wikipedia_title": "2026_United_States_attack_on_Cuba",
+ "wikipedia_title": "Twelve_Grapes",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

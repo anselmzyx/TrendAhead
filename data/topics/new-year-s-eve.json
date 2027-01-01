@@ -1,197 +1,197 @@
 {
- "title": "Green",
- "slug": "green",
- "score": 28,
+ "title": "New Year's Eve",
+ "slug": "new-year-s-eve",
+ "score": 61,
  "status": "Breaking out",
- "change_percent": 990,
- "growth_ratio": 10.9,
- "recent_avg": 17044,
- "baseline_avg": 1563,
- "explanation": "Attention is 11\u00d7 its 30-day baseline.",
+ "change_percent": 4320,
+ "growth_ratio": 44.19,
+ "recent_avg": 35359,
+ "baseline_avg": 800,
+ "explanation": "Attention is 44\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 15481,
- "latest": 47990,
+ "abs_change": 34559,
+ "latest": 92074,
  "components": {
-  "acceleration": 0.611,
+  "acceleration": 0.968,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.616,
-  "spike_quality": 0.594
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.774,
+  "spike_quality": 0.608
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "The elevated interest has not yet persisted across multiple days.",
+  "Interest has stayed elevated and kept climbing across recent days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 17,044 views/day over the last 3 days (30-day baseline: 1,563)."
+  "Averaging 35,359 views/day over the last 3 days (30-day baseline: 800)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 1157
-  },
-  {
    "date": "2026-11-22",
-   "views": 1352
+   "views": 260
   },
   {
    "date": "2026-11-23",
-   "views": 1308
+   "views": 337
   },
   {
    "date": "2026-11-24",
-   "views": 1401
+   "views": 343
   },
   {
    "date": "2026-11-25",
-   "views": 1515
+   "views": 305
   },
   {
    "date": "2026-11-26",
-   "views": 1588
+   "views": 380
   },
   {
    "date": "2026-11-27",
-   "views": 1345
+   "views": 375
   },
   {
    "date": "2026-11-28",
-   "views": 1460
+   "views": 330
   },
   {
    "date": "2026-11-29",
-   "views": 1535
+   "views": 454
   },
   {
    "date": "2026-11-30",
-   "views": 1602
+   "views": 552
   },
   {
    "date": "2026-12-01",
-   "views": 1393
+   "views": 573
   },
   {
    "date": "2026-12-02",
-   "views": 1488
+   "views": 527
   },
   {
    "date": "2026-12-03",
-   "views": 1522
+   "views": 487
   },
   {
    "date": "2026-12-04",
-   "views": 1393
+   "views": 479
   },
   {
    "date": "2026-12-05",
-   "views": 1507
+   "views": 406
   },
   {
    "date": "2026-12-06",
-   "views": 1450
+   "views": 453
   },
   {
    "date": "2026-12-07",
-   "views": 1595
+   "views": 599
   },
   {
    "date": "2026-12-08",
-   "views": 1637
+   "views": 599
   },
   {
    "date": "2026-12-09",
-   "views": 1574
+   "views": 553
   },
   {
    "date": "2026-12-10",
-   "views": 1514
+   "views": 597
   },
   {
    "date": "2026-12-11",
-   "views": 1394
+   "views": 504
   },
   {
    "date": "2026-12-12",
-   "views": 1470
+   "views": 426
   },
   {
    "date": "2026-12-13",
-   "views": 1560
+   "views": 534
   },
   {
    "date": "2026-12-14",
-   "views": 1645
+   "views": 688
   },
   {
    "date": "2026-12-15",
-   "views": 1673
+   "views": 741
   },
   {
    "date": "2026-12-16",
-   "views": 1775
+   "views": 761
   },
   {
    "date": "2026-12-17",
-   "views": 1727
+   "views": 814
   },
   {
    "date": "2026-12-18",
-   "views": 1843
+   "views": 765
   },
   {
    "date": "2026-12-19",
-   "views": 1571
+   "views": 558
   },
   {
    "date": "2026-12-20",
-   "views": 1514
+   "views": 627
   },
   {
    "date": "2026-12-21",
-   "views": 1991
+   "views": 1036
   },
   {
    "date": "2026-12-22",
-   "views": 1489
+   "views": 921
   },
   {
    "date": "2026-12-23",
-   "views": 1459
+   "views": 1110
   },
   {
    "date": "2026-12-24",
-   "views": 1373
+   "views": 1224
   },
   {
    "date": "2026-12-25",
-   "views": 1408
+   "views": 1404
   },
   {
    "date": "2026-12-26",
-   "views": 1512
+   "views": 1527
   },
   {
    "date": "2026-12-27",
-   "views": 1829
+   "views": 1743
   },
   {
    "date": "2026-12-28",
-   "views": 1530
+   "views": 2345
   },
   {
    "date": "2026-12-29",
-   "views": 1611
+   "views": 3025
   },
   {
    "date": "2026-12-30",
-   "views": 47990
+   "views": 10978
+  },
+  {
+   "date": "2026-12-31",
+   "views": 92074
   }
  ],
- "wikipedia_title": "Green",
+ "wikipedia_title": "New_Year's_Eve",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }

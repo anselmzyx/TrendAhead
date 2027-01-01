@@ -1,197 +1,197 @@
 {
- "title": "Cuba",
- "slug": "cuba",
- "score": 29,
- "status": "Peaked / fading",
- "change_percent": 2348,
- "growth_ratio": 24.48,
- "recent_avg": 183940,
- "baseline_avg": 7515,
- "explanation": "Attention surged to 24\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Paul Heaton",
+ "slug": "paul-heaton",
+ "score": 31,
+ "status": "Breaking out",
+ "change_percent": 1783,
+ "growth_ratio": 18.84,
+ "recent_avg": 17190,
+ "baseline_avg": 913,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 176425,
- "latest": 86180,
+ "abs_change": 16277,
+ "latest": 49958,
  "components": {
-  "acceleration": 0.817,
+  "acceleration": 0.75,
   "anomaly": 1.0,
-  "persistence": 0.84,
-  "momentum": 0.246,
-  "volume": 1.0,
-  "spike_quality": 0.47
+  "persistence": 0.2,
+  "momentum": 1.0,
+  "volume": 0.618,
+  "spike_quality": 0.563
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 183,940 views/day over the last 3 days (30-day baseline: 7,515)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 17,190 views/day over the last 3 days (30-day baseline: 913)."
  ],
  "history": [
   {
-   "date": "2026-11-21",
-   "views": 3114
-  },
-  {
    "date": "2026-11-22",
-   "views": 3346
+   "views": 855
   },
   {
    "date": "2026-11-23",
-   "views": 3487
+   "views": 637
   },
   {
    "date": "2026-11-24",
-   "views": 3529
+   "views": 624
   },
   {
    "date": "2026-11-25",
-   "views": 3860
+   "views": 633
   },
   {
    "date": "2026-11-26",
-   "views": 3229
+   "views": 619
   },
   {
    "date": "2026-11-27",
-   "views": 3258
+   "views": 683
   },
   {
    "date": "2026-11-28",
-   "views": 3330
+   "views": 822
   },
   {
    "date": "2026-11-29",
-   "views": 3310
+   "views": 674
   },
   {
    "date": "2026-11-30",
-   "views": 3695
+   "views": 643
   },
   {
    "date": "2026-12-01",
-   "views": 3875
+   "views": 1059
   },
   {
    "date": "2026-12-02",
-   "views": 4263
+   "views": 1144
   },
   {
    "date": "2026-12-03",
-   "views": 3629
+   "views": 1123
   },
   {
    "date": "2026-12-04",
-   "views": 4581
+   "views": 1082
   },
   {
    "date": "2026-12-05",
-   "views": 5147
+   "views": 1005
   },
   {
    "date": "2026-12-06",
-   "views": 4104
+   "views": 757
   },
   {
    "date": "2026-12-07",
-   "views": 4357
+   "views": 965
   },
   {
    "date": "2026-12-08",
-   "views": 4121
+   "views": 805
   },
   {
    "date": "2026-12-09",
-   "views": 3700
+   "views": 3237
   },
   {
    "date": "2026-12-10",
-   "views": 3673
+   "views": 944
   },
   {
    "date": "2026-12-11",
-   "views": 4323
+   "views": 780
   },
   {
    "date": "2026-12-12",
-   "views": 4409
+   "views": 942
   },
   {
    "date": "2026-12-13",
-   "views": 4866
+   "views": 758
   },
   {
    "date": "2026-12-14",
-   "views": 5240
+   "views": 557
   },
   {
    "date": "2026-12-15",
-   "views": 4842
+   "views": 473
   },
   {
    "date": "2026-12-16",
-   "views": 5114
+   "views": 542
   },
   {
    "date": "2026-12-17",
-   "views": 4862
+   "views": 658
   },
   {
    "date": "2026-12-18",
-   "views": 8262
+   "views": 641
   },
   {
    "date": "2026-12-19",
-   "views": 8858
+   "views": 1016
   },
   {
    "date": "2026-12-20",
-   "views": 8976
+   "views": 755
   },
   {
    "date": "2026-12-21",
-   "views": 8631
+   "views": 542
   },
   {
    "date": "2026-12-22",
-   "views": 8845
+   "views": 506
   },
   {
    "date": "2026-12-23",
-   "views": 8420
+   "views": 612
   },
   {
    "date": "2026-12-24",
-   "views": 7797
+   "views": 768
   },
   {
    "date": "2026-12-25",
-   "views": 8106
+   "views": 1932
   },
   {
    "date": "2026-12-26",
-   "views": 27846
+   "views": 916
   },
   {
    "date": "2026-12-27",
-   "views": 44259
+   "views": 813
   },
   {
    "date": "2026-12-28",
-   "views": 288592
+   "views": 729
   },
   {
    "date": "2026-12-29",
-   "views": 177047
+   "views": 755
   },
   {
    "date": "2026-12-30",
-   "views": 86180
+   "views": 858
+  },
+  {
+   "date": "2026-12-31",
+   "views": 49958
   }
  ],
- "wikipedia_title": "Cuba",
+ "wikipedia_title": "Paul_Heaton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-30",
- "generated_at_utc": "2026-12-31T13:26:08+00:00"
+ "data_through": "2026-12-31",
+ "generated_at_utc": "2027-01-01T13:55:08+00:00"
 }
