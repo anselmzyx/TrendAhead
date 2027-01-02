@@ -1,37 +1,34 @@
 {
  "title": "Paul Heaton",
  "slug": "paul-heaton",
- "score": 31,
+ "score": 55,
  "status": "Breaking out",
- "change_percent": 1783,
- "growth_ratio": 18.84,
- "recent_avg": 17190,
- "baseline_avg": 913,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "change_percent": 4740,
+ "growth_ratio": 48.38,
+ "recent_avg": 44282,
+ "baseline_avg": 915,
+ "explanation": "Attention is 48\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 16277,
- "latest": 49958,
+ "abs_change": 43367,
+ "latest": 82031,
  "components": {
-  "acceleration": 0.75,
+  "acceleration": 0.992,
   "anomaly": 1.0,
-  "persistence": 0.2,
+  "persistence": 0.4,
   "momentum": 1.0,
-  "volume": 0.618,
-  "spike_quality": 0.563
+  "volume": 0.823,
+  "spike_quality": 0.732
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
+  "Recent traffic is spread across several days rather than one spike.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 17,190 views/day over the last 3 days (30-day baseline: 913)."
+  "Averaging 44,282 views/day over the last 3 days (30-day baseline: 915)."
  ],
  "history": [
-  {
-   "date": "2026-11-22",
-   "views": 855
-  },
   {
    "date": "2026-11-23",
    "views": 637
@@ -187,11 +184,15 @@
   {
    "date": "2026-12-31",
    "views": 49958
+  },
+  {
+   "date": "2027-01-01",
+   "views": 82031
   }
  ],
  "wikipedia_title": "Paul_Heaton",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

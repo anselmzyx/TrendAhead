@@ -1,198 +1,197 @@
 {
- "title": "Philomena Lee",
- "slug": "philomena-lee",
- "score": 21,
- "status": "Peaked / fading",
- "change_percent": 33648,
- "growth_ratio": 280.11,
- "recent_avg": 28011,
- "baseline_avg": 83,
- "explanation": "Attention surged to 280\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Chaka Khan",
+ "slug": "chaka-khan",
+ "score": 35,
+ "status": "Breaking out",
+ "change_percent": 1777,
+ "growth_ratio": 18.77,
+ "recent_avg": 36361,
+ "baseline_avg": 1937,
+ "explanation": "Attention is 19\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 27928,
- "latest": 19683,
+ "abs_change": 34424,
+ "latest": 104769,
  "components": {
-  "acceleration": 1.0,
+  "acceleration": 0.75,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.387,
-  "volume": 0.724,
-  "spike_quality": 0.301
+  "persistence": 0.2,
+  "momentum": 1.0,
+  "volume": 0.78,
+  "spike_quality": 0.558
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 28,011 views/day over the last 3 days (30-day baseline: 83)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 36,361 views/day over the last 3 days (30-day baseline: 1,937)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 97
-  },
-  {
    "date": "2026-11-23",
-   "views": 96
+   "views": 1849
   },
   {
    "date": "2026-11-24",
-   "views": 83
+   "views": 1701
   },
   {
    "date": "2026-11-25",
-   "views": 76
+   "views": 1770
   },
   {
    "date": "2026-11-26",
-   "views": 52
+   "views": 3115
   },
   {
    "date": "2026-11-27",
-   "views": 72
+   "views": 2190
   },
   {
    "date": "2026-11-28",
-   "views": 116
+   "views": 37498
   },
   {
    "date": "2026-11-29",
-   "views": 82
+   "views": 5529
   },
   {
    "date": "2026-11-30",
-   "views": 86
+   "views": 5275
   },
   {
    "date": "2026-12-01",
-   "views": 69
+   "views": 2867
   },
   {
    "date": "2026-12-02",
-   "views": 78
+   "views": 2588
   },
   {
    "date": "2026-12-03",
-   "views": 68
+   "views": 2344
   },
   {
    "date": "2026-12-04",
-   "views": 97
+   "views": 2500
   },
   {
    "date": "2026-12-05",
-   "views": 97
+   "views": 2387
   },
   {
    "date": "2026-12-06",
-   "views": 87
+   "views": 2282
   },
   {
    "date": "2026-12-07",
-   "views": 73
+   "views": 1804
   },
   {
    "date": "2026-12-08",
-   "views": 124
+   "views": 1653
   },
   {
    "date": "2026-12-09",
-   "views": 88
+   "views": 1801
   },
   {
    "date": "2026-12-10",
-   "views": 71
+   "views": 1631
   },
   {
    "date": "2026-12-11",
-   "views": 58
+   "views": 1601
   },
   {
    "date": "2026-12-12",
-   "views": 72
+   "views": 1726
   },
   {
    "date": "2026-12-13",
-   "views": 94
+   "views": 1676
   },
   {
    "date": "2026-12-14",
-   "views": 112
+   "views": 1464
   },
   {
    "date": "2026-12-15",
-   "views": 108
+   "views": 1455
   },
   {
    "date": "2026-12-16",
-   "views": 61
+   "views": 1678
   },
   {
    "date": "2026-12-17",
-   "views": 75
+   "views": 1501
   },
   {
    "date": "2026-12-18",
-   "views": 59
+   "views": 1503
   },
   {
    "date": "2026-12-19",
-   "views": 55
+   "views": 1507
   },
   {
    "date": "2026-12-20",
-   "views": 106
+   "views": 1556
   },
   {
    "date": "2026-12-21",
-   "views": 97
+   "views": 1440
   },
   {
    "date": "2026-12-22",
-   "views": 66
+   "views": 1447
   },
   {
    "date": "2026-12-23",
-   "views": 71
+   "views": 1554
   },
   {
    "date": "2026-12-24",
-   "views": 86
+   "views": 1779
   },
   {
    "date": "2026-12-25",
-   "views": 69
+   "views": 1749
   },
   {
    "date": "2026-12-26",
-   "views": 97
+   "views": 1801
   },
   {
    "date": "2026-12-27",
-   "views": 87
+   "views": 1834
   },
   {
    "date": "2026-12-28",
-   "views": 95
+   "views": 1848
   },
   {
    "date": "2026-12-29",
-   "views": 1055
+   "views": 1851
   },
   {
    "date": "2026-12-30",
-   "views": 63296
+   "views": 1886
   },
   {
    "date": "2026-12-31",
-   "views": 19683
+   "views": 2429
+  },
+  {
+   "date": "2027-01-01",
+   "views": 104769
   }
  ],
- "wikipedia_title": "Philomena_Lee",
+ "wikipedia_title": "Chaka_Khan",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

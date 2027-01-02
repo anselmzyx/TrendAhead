@@ -1,197 +1,197 @@
 {
- "title": "Steps (pop group)",
- "slug": "steps-pop-group",
- "score": 27,
+ "title": "Eve (rapper)",
+ "slug": "eve-rapper",
+ "score": 39,
  "status": "Breaking out",
- "change_percent": 1216,
- "growth_ratio": 13.16,
- "recent_avg": 21005,
- "baseline_avg": 1596,
- "explanation": "Attention is 13\u00d7 its 30-day baseline.",
+ "change_percent": 3092,
+ "growth_ratio": 31.93,
+ "recent_avg": 22920,
+ "baseline_avg": 718,
+ "explanation": "Attention is 32\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 19409,
- "latest": 60509,
+ "abs_change": 22202,
+ "latest": 65865,
  "components": {
-  "acceleration": 0.659,
-  "anomaly": 0.898,
-  "persistence": 0.2,
-  "momentum": 0.867,
-  "volume": 0.661,
-  "spike_quality": 0.569
+  "acceleration": 0.885,
+  "anomaly": 1.0,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.68,
+  "spike_quality": 0.549
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 21,005 views/day over the last 3 days (30-day baseline: 1,596)."
+  "Averaging 22,920 views/day over the last 3 days (30-day baseline: 718)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 6346
-  },
-  {
    "date": "2026-11-23",
-   "views": 1874
+   "views": 742
   },
   {
    "date": "2026-11-24",
-   "views": 1569
+   "views": 700
   },
   {
    "date": "2026-11-25",
-   "views": 1448
+   "views": 693
   },
   {
    "date": "2026-11-26",
-   "views": 1607
+   "views": 687
   },
   {
    "date": "2026-11-27",
-   "views": 1335
+   "views": 778
   },
   {
    "date": "2026-11-28",
-   "views": 969
+   "views": 810
   },
   {
    "date": "2026-11-29",
-   "views": 918
+   "views": 841
   },
   {
    "date": "2026-11-30",
-   "views": 860
+   "views": 1017
   },
   {
    "date": "2026-12-01",
-   "views": 597
+   "views": 909
   },
   {
    "date": "2026-12-02",
-   "views": 2747
+   "views": 832
   },
   {
    "date": "2026-12-03",
-   "views": 3186
+   "views": 629
   },
   {
    "date": "2026-12-04",
-   "views": 1679
+   "views": 800
   },
   {
    "date": "2026-12-05",
-   "views": 1390
+   "views": 767
   },
   {
    "date": "2026-12-06",
-   "views": 1105
+   "views": 767
   },
   {
    "date": "2026-12-07",
-   "views": 1030
+   "views": 634
   },
   {
    "date": "2026-12-08",
-   "views": 958
+   "views": 723
   },
   {
    "date": "2026-12-09",
-   "views": 1015
+   "views": 745
   },
   {
    "date": "2026-12-10",
-   "views": 1056
+   "views": 717
   },
   {
    "date": "2026-12-11",
-   "views": 851
+   "views": 671
   },
   {
    "date": "2026-12-12",
-   "views": 880
+   "views": 693
   },
   {
    "date": "2026-12-13",
-   "views": 777
+   "views": 703
   },
   {
    "date": "2026-12-14",
-   "views": 757
+   "views": 653
   },
   {
    "date": "2026-12-15",
-   "views": 582
+   "views": 679
   },
   {
    "date": "2026-12-16",
-   "views": 1042
+   "views": 641
   },
   {
    "date": "2026-12-17",
-   "views": 725
+   "views": 626
   },
   {
    "date": "2026-12-18",
-   "views": 602
+   "views": 639
   },
   {
    "date": "2026-12-19",
-   "views": 571
+   "views": 623
   },
   {
    "date": "2026-12-20",
-   "views": 12648
+   "views": 625
   },
   {
    "date": "2026-12-21",
-   "views": 2889
+   "views": 631
   },
   {
    "date": "2026-12-22",
-   "views": 1507
+   "views": 594
   },
   {
    "date": "2026-12-23",
-   "views": 1075
+   "views": 693
   },
   {
    "date": "2026-12-24",
-   "views": 861
+   "views": 691
   },
   {
    "date": "2026-12-25",
-   "views": 2328
+   "views": 734
   },
   {
    "date": "2026-12-26",
-   "views": 1253
+   "views": 731
   },
   {
    "date": "2026-12-27",
-   "views": 939
+   "views": 776
   },
   {
    "date": "2026-12-28",
-   "views": 1064
+   "views": 754
   },
   {
    "date": "2026-12-29",
-   "views": 1303
+   "views": 840
   },
   {
    "date": "2026-12-30",
-   "views": 1203
+   "views": 904
   },
   {
    "date": "2026-12-31",
-   "views": 60509
+   "views": 1990
+  },
+  {
+   "date": "2027-01-01",
+   "views": 65865
   }
  ],
- "wikipedia_title": "Steps_(pop_group)",
+ "wikipedia_title": "Eve_(rapper)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

@@ -1,197 +1,198 @@
 {
- "title": "Mazzy Star",
- "slug": "mazzy-star",
- "score": 24,
- "status": "Peaked / fading",
- "change_percent": 2514,
- "growth_ratio": 26.14,
- "recent_avg": 51853,
- "baseline_avg": 1984,
- "explanation": "Attention surged to 26\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Sadie Sink",
+ "slug": "sadie-sink",
+ "score": 25,
+ "status": "Building",
+ "change_percent": 98,
+ "growth_ratio": 1.98,
+ "recent_avg": 17001,
+ "baseline_avg": 8585,
+ "explanation": "Recent attention is +98% vs its 30-day baseline.",
  "discovery": [
-  "new entrant"
+  "improver"
  ],
- "abs_change": 49869,
- "latest": 20624,
+ "abs_change": 8416,
+ "latest": 18024,
  "components": {
-  "acceleration": 0.834,
-  "anomaly": 1.0,
-  "persistence": 0.64,
-  "momentum": 0.234,
-  "volume": 0.857,
-  "spike_quality": 0.463
+  "acceleration": 0.175,
+  "anomaly": 0.327,
+  "persistence": 0.52,
+  "momentum": 0.867,
+  "volume": 0.615,
+  "spike_quality": 0.966
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is close to this topic's usual level.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 51,853 views/day over the last 3 days (30-day baseline: 1,984)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 17,001 views/day over the last 3 days (30-day baseline: 8,585)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 4098
-  },
-  {
    "date": "2026-11-23",
-   "views": 3421
+   "views": 4586
   },
   {
    "date": "2026-11-24",
-   "views": 3281
+   "views": 4743
   },
   {
    "date": "2026-11-25",
-   "views": 3028
+   "views": 4875
   },
   {
    "date": "2026-11-26",
-   "views": 2557
+   "views": 7987
   },
   {
    "date": "2026-11-27",
-   "views": 2510
+   "views": 8473
   },
   {
    "date": "2026-11-28",
-   "views": 2327
+   "views": 9563
   },
   {
    "date": "2026-11-29",
-   "views": 2284
+   "views": 10808
   },
   {
    "date": "2026-11-30",
-   "views": 1832
+   "views": 7897
   },
   {
    "date": "2026-12-01",
-   "views": 1765
+   "views": 6982
   },
   {
    "date": "2026-12-02",
-   "views": 1947
+   "views": 6165
   },
   {
    "date": "2026-12-03",
-   "views": 2029
+   "views": 6450
   },
   {
    "date": "2026-12-04",
-   "views": 2355
+   "views": 6803
   },
   {
    "date": "2026-12-05",
-   "views": 2482
+   "views": 7282
   },
   {
    "date": "2026-12-06",
-   "views": 2422
+   "views": 8120
   },
   {
    "date": "2026-12-07",
-   "views": 2029
+   "views": 6608
   },
   {
    "date": "2026-12-08",
-   "views": 1756
+   "views": 5589
   },
   {
    "date": "2026-12-09",
-   "views": 1877
+   "views": 5358
   },
   {
    "date": "2026-12-10",
-   "views": 1955
+   "views": 6454
   },
   {
    "date": "2026-12-11",
-   "views": 1772
+   "views": 5296
   },
   {
    "date": "2026-12-12",
-   "views": 1929
+   "views": 6385
   },
   {
    "date": "2026-12-13",
-   "views": 1822
+   "views": 7148
   },
   {
    "date": "2026-12-14",
-   "views": 1696
+   "views": 6353
   },
   {
    "date": "2026-12-15",
-   "views": 1714
+   "views": 6322
   },
   {
    "date": "2026-12-16",
-   "views": 1575
+   "views": 9262
   },
   {
    "date": "2026-12-17",
-   "views": 2121
+   "views": 13003
   },
   {
    "date": "2026-12-18",
-   "views": 1996
+   "views": 14276
   },
   {
    "date": "2026-12-19",
-   "views": 1641
+   "views": 13897
   },
   {
    "date": "2026-12-20",
-   "views": 1831
+   "views": 13487
   },
   {
    "date": "2026-12-21",
-   "views": 1765
+   "views": 11633
   },
   {
    "date": "2026-12-22",
-   "views": 1855
+   "views": 10240
   },
   {
    "date": "2026-12-23",
-   "views": 1689
+   "views": 9797
   },
   {
    "date": "2026-12-24",
-   "views": 1683
+   "views": 9343
   },
   {
    "date": "2026-12-25",
-   "views": 1409
+   "views": 8719
   },
   {
    "date": "2026-12-26",
-   "views": 1630
+   "views": 9409
   },
   {
    "date": "2026-12-27",
-   "views": 1820
+   "views": 9783
   },
   {
    "date": "2026-12-28",
-   "views": 4829
+   "views": 8919
   },
   {
    "date": "2026-12-29",
-   "views": 73737
+   "views": 10563
   },
   {
    "date": "2026-12-30",
-   "views": 61199
+   "views": 17404
   },
   {
    "date": "2026-12-31",
-   "views": 20624
+   "views": 15575
+  },
+  {
+   "date": "2027-01-01",
+   "views": 18024
   }
  ],
- "wikipedia_title": "Mazzy_Star",
+ "wikipedia_title": "Sadie_Sink",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

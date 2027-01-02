@@ -1,197 +1,197 @@
 {
- "title": "Che Guevara",
- "slug": "che-guevara",
- "score": 23,
- "status": "Peaked / fading",
- "change_percent": 545,
- "growth_ratio": 6.45,
- "recent_avg": 46993,
- "baseline_avg": 7289,
- "explanation": "Attention surged to 6.5\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Spider-Man: Brand New Day",
+ "slug": "spider-man-brand-new-day",
+ "score": 32,
+ "status": "Building",
+ "change_percent": 95,
+ "growth_ratio": 1.95,
+ "recent_avg": 75539,
+ "baseline_avg": 38791,
+ "explanation": "Recent attention is +95% vs its 30-day baseline.",
  "discovery": [
   "improver"
  ],
- "abs_change": 39704,
- "latest": 31000,
+ "abs_change": 36748,
+ "latest": 77556,
  "components": {
-  "acceleration": 0.476,
-  "anomaly": 0.51,
-  "persistence": 0.64,
-  "momentum": 0.364,
-  "volume": 0.836,
-  "spike_quality": 0.661
+  "acceleration": 0.17,
+  "anomaly": 0.429,
+  "persistence": 0.52,
+  "momentum": 0.849,
+  "volume": 0.939,
+  "spike_quality": 0.952
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is close to this topic's usual level.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 46,993 views/day over the last 3 days (30-day baseline: 7,289)."
+  "Recent traffic is spread across several days rather than one spike.",
+  "Averaging 75,539 views/day over the last 3 days (30-day baseline: 38,791)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 5342
-  },
-  {
    "date": "2026-11-23",
-   "views": 6192
+   "views": 22102
   },
   {
    "date": "2026-11-24",
-   "views": 5539
+   "views": 22657
   },
   {
    "date": "2026-11-25",
-   "views": 5567
+   "views": 22500
   },
   {
    "date": "2026-11-26",
-   "views": 5416
+   "views": 41111
   },
   {
    "date": "2026-11-27",
-   "views": 6012
+   "views": 42377
   },
   {
    "date": "2026-11-28",
-   "views": 5936
+   "views": 48946
   },
   {
    "date": "2026-11-29",
-   "views": 5456
+   "views": 47609
   },
   {
    "date": "2026-11-30",
-   "views": 6065
+   "views": 34741
   },
   {
    "date": "2026-12-01",
-   "views": 6109
+   "views": 28932
   },
   {
    "date": "2026-12-02",
-   "views": 8878
+   "views": 42220
   },
   {
    "date": "2026-12-03",
-   "views": 5482
+   "views": 47007
   },
   {
    "date": "2026-12-04",
-   "views": 5442
+   "views": 39391
   },
   {
    "date": "2026-12-05",
-   "views": 5096
+   "views": 45733
   },
   {
    "date": "2026-12-06",
-   "views": 5129
+   "views": 43014
   },
   {
    "date": "2026-12-07",
-   "views": 5138
+   "views": 35594
   },
   {
    "date": "2026-12-08",
-   "views": 7715
+   "views": 28792
   },
   {
    "date": "2026-12-09",
-   "views": 5240
+   "views": 26760
   },
   {
    "date": "2026-12-10",
-   "views": 5523
+   "views": 24733
   },
   {
    "date": "2026-12-11",
-   "views": 5466
+   "views": 23922
   },
   {
    "date": "2026-12-12",
-   "views": 5194
+   "views": 27991
   },
   {
    "date": "2026-12-13",
-   "views": 5005
+   "views": 31715
   },
   {
    "date": "2026-12-14",
-   "views": 5112
+   "views": 28493
   },
   {
    "date": "2026-12-15",
-   "views": 5216
+   "views": 29135
   },
   {
    "date": "2026-12-16",
-   "views": 5057
+   "views": 40715
   },
   {
    "date": "2026-12-17",
-   "views": 4547
+   "views": 41740
   },
   {
    "date": "2026-12-18",
-   "views": 5337
+   "views": 44970
   },
   {
    "date": "2026-12-19",
-   "views": 5507
+   "views": 49827
   },
   {
    "date": "2026-12-20",
-   "views": 5126
+   "views": 56433
   },
   {
    "date": "2026-12-21",
-   "views": 5145
+   "views": 50967
   },
   {
    "date": "2026-12-22",
-   "views": 5457
+   "views": 44670
   },
   {
    "date": "2026-12-23",
-   "views": 5396
+   "views": 43296
   },
   {
    "date": "2026-12-24",
-   "views": 5738
+   "views": 39666
   },
   {
    "date": "2026-12-25",
-   "views": 6391
+   "views": 38258
   },
   {
    "date": "2026-12-26",
-   "views": 8276
+   "views": 39680
   },
   {
    "date": "2026-12-27",
-   "views": 10806
+   "views": 43286
   },
   {
    "date": "2026-12-28",
-   "views": 48611
+   "views": 39532
   },
   {
    "date": "2026-12-29",
-   "views": 62556
+   "views": 52512
   },
   {
    "date": "2026-12-30",
-   "views": 47423
+   "views": 79950
   },
   {
    "date": "2026-12-31",
-   "views": 31000
+   "views": 69110
+  },
+  {
+   "date": "2027-01-01",
+   "views": 77556
   }
  ],
- "wikipedia_title": "Che_Guevara",
+ "wikipedia_title": "Spider-Man:_Brand_New_Day",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

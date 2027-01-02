@@ -1,198 +1,197 @@
 {
- "title": "Di\u00f3genes (footballer, born 2001)",
- "slug": "diogenes-footballer-born-2001",
- "score": 26,
- "status": "Peaked / fading",
- "change_percent": 114821,
- "growth_ratio": 724.0,
- "recent_avg": 72400,
- "baseline_avg": 63,
- "explanation": "Attention surged to 724\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "New Year's Day",
+ "slug": "new-year-s-day",
+ "score": 68,
+ "status": "Breaking out",
+ "change_percent": 12015,
+ "growth_ratio": 121.19,
+ "recent_avg": 92798,
+ "baseline_avg": 766,
+ "explanation": "Attention is 121\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 72337,
- "latest": 56657,
+ "abs_change": 92032,
+ "latest": 248016,
  "components": {
   "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.417,
-  "volume": 0.93,
-  "spike_quality": 0.344
+  "persistence": 1.0,
+  "momentum": 1.0,
+  "volume": 0.984,
+  "spike_quality": 0.575
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "Much of the recent traffic arrived in a short burst \u2014 a spike pattern rather than steady growth.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 72,400 views/day over the last 3 days (30-day baseline: 63)."
+  "Interest has stayed elevated and kept climbing across recent days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 92,798 views/day over the last 3 days (30-day baseline: 766)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 25
-  },
-  {
    "date": "2026-11-23",
-   "views": 53
+   "views": 347
   },
   {
    "date": "2026-11-24",
-   "views": 245
+   "views": 323
   },
   {
    "date": "2026-11-25",
-   "views": 34
+   "views": 374
   },
   {
    "date": "2026-11-26",
-   "views": 20
+   "views": 460
   },
   {
    "date": "2026-11-27",
-   "views": 18
+   "views": 420
   },
   {
    "date": "2026-11-28",
-   "views": 21
+   "views": 372
   },
   {
    "date": "2026-11-29",
-   "views": 198
+   "views": 370
   },
   {
    "date": "2026-11-30",
-   "views": 79
+   "views": 529
   },
   {
    "date": "2026-12-01",
-   "views": 113
+   "views": 610
   },
   {
    "date": "2026-12-02",
-   "views": 71
+   "views": 551
   },
   {
    "date": "2026-12-03",
-   "views": 709
+   "views": 496
   },
   {
    "date": "2026-12-04",
-   "views": 125
+   "views": 483
   },
   {
    "date": "2026-12-05",
-   "views": 64
+   "views": 412
   },
   {
    "date": "2026-12-06",
-   "views": 55
+   "views": 414
   },
   {
    "date": "2026-12-07",
-   "views": 42
+   "views": 454
   },
   {
    "date": "2026-12-08",
-   "views": 48
+   "views": 542
   },
   {
    "date": "2026-12-09",
-   "views": 28
+   "views": 564
   },
   {
    "date": "2026-12-10",
-   "views": 27
+   "views": 512
   },
   {
    "date": "2026-12-11",
-   "views": 31
+   "views": 479
   },
   {
    "date": "2026-12-12",
-   "views": 30
+   "views": 337
   },
   {
    "date": "2026-12-13",
-   "views": 30
+   "views": 418
   },
   {
    "date": "2026-12-14",
-   "views": 24
+   "views": 644
   },
   {
    "date": "2026-12-15",
-   "views": 22
+   "views": 690
   },
   {
    "date": "2026-12-16",
-   "views": 25
+   "views": 654
   },
   {
    "date": "2026-12-17",
-   "views": 21
+   "views": 614
   },
   {
    "date": "2026-12-18",
-   "views": 18
+   "views": 630
   },
   {
    "date": "2026-12-19",
-   "views": 11
+   "views": 441
   },
   {
    "date": "2026-12-20",
-   "views": 10
+   "views": 495
   },
   {
    "date": "2026-12-21",
-   "views": 11
+   "views": 752
   },
   {
    "date": "2026-12-22",
-   "views": 22
+   "views": 810
   },
   {
    "date": "2026-12-23",
-   "views": 20
+   "views": 1303
   },
   {
    "date": "2026-12-24",
-   "views": 10
+   "views": 1302
   },
   {
    "date": "2026-12-25",
-   "views": 12
+   "views": 1458
   },
   {
    "date": "2026-12-26",
-   "views": 11
+   "views": 1444
   },
   {
    "date": "2026-12-27",
-   "views": 23
+   "views": 1272
   },
   {
    "date": "2026-12-28",
-   "views": 11
+   "views": 1552
   },
   {
    "date": "2026-12-29",
-   "views": 3929
+   "views": 2109
   },
   {
    "date": "2026-12-30",
-   "views": 156615
+   "views": 3316
   },
   {
    "date": "2026-12-31",
-   "views": 56657
+   "views": 27062
+  },
+  {
+   "date": "2027-01-01",
+   "views": 248016
   }
  ],
- "wikipedia_title": "Di\u00f3genes_(footballer,_born_2001)",
+ "wikipedia_title": "New_Year's_Day",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

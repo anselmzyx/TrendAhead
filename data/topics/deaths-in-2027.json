@@ -1,196 +1,197 @@
 {
- "title": "Claire Foy",
- "slug": "claire-foy",
- "score": 26,
+ "title": "Deaths in 2027",
+ "slug": "deaths-in-2027",
+ "score": 43,
  "status": "Breaking out",
- "change_percent": 489,
- "growth_ratio": 5.89,
- "recent_avg": 17861,
- "baseline_avg": 3031,
- "explanation": "Attention is 5.9\u00d7 its 30-day baseline.",
+ "change_percent": 205629,
+ "growth_ratio": 349.74,
+ "recent_avg": 34974,
+ "baseline_avg": 17,
+ "explanation": "Attention is 350\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 14830,
- "latest": 47186,
+ "abs_change": 34957,
+ "latest": 99473,
  "components": {
-  "acceleration": 0.453,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.8,
-  "volume": 0.626,
-  "spike_quality": 0.677
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.772,
+  "spike_quality": 0.531
  },
  "why": [
-  "Recent attention is meaningfully above this topic's 30-day normal.",
+  "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
-  "Averaging 17,861 views/day over the last 3 days (30-day baseline: 3,031)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 34,974 views/day over the last 3 days (30-day baseline: 17)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 2714
-  },
-  {
    "date": "2026-11-23",
-   "views": 2152
+   "views": 5
   },
   {
    "date": "2026-11-24",
-   "views": 2011
+   "views": 4
   },
   {
    "date": "2026-11-25",
-   "views": 1933
+   "views": 5
   },
   {
    "date": "2026-11-26",
-   "views": 2133
+   "views": 1
   },
   {
    "date": "2026-11-27",
-   "views": 2531
+   "views": 4
   },
   {
    "date": "2026-11-28",
-   "views": 3096
+   "views": 9
   },
   {
    "date": "2026-11-29",
-   "views": 3602
+   "views": 6
   },
   {
    "date": "2026-11-30",
-   "views": 2436
+   "views": 9
   },
   {
    "date": "2026-12-01",
-   "views": 2500
+   "views": 19
   },
   {
    "date": "2026-12-02",
-   "views": 3986
+   "views": 3
   },
   {
    "date": "2026-12-03",
-   "views": 2721
+   "views": 18
   },
   {
    "date": "2026-12-04",
-   "views": 2917
+   "views": 5
   },
   {
    "date": "2026-12-05",
-   "views": 2967
+   "views": 10
   },
   {
    "date": "2026-12-06",
-   "views": 2990
+   "views": 10
   },
   {
    "date": "2026-12-07",
-   "views": 2983
+   "views": 3
   },
   {
    "date": "2026-12-08",
-   "views": 2944
+   "views": 8
   },
   {
    "date": "2026-12-09",
-   "views": 2716
+   "views": 14
   },
   {
    "date": "2026-12-10",
-   "views": 3133
+   "views": 14
   },
   {
    "date": "2026-12-11",
-   "views": 4500
+   "views": 9
   },
   {
    "date": "2026-12-12",
-   "views": 3848
+   "views": 6
   },
   {
    "date": "2026-12-13",
-   "views": 3527
+   "views": 10
   },
   {
    "date": "2026-12-14",
-   "views": 2768
+   "views": 8
   },
   {
    "date": "2026-12-15",
-   "views": 2816
+   "views": 12
   },
   {
    "date": "2026-12-16",
-   "views": 2389
+   "views": 22
   },
   {
    "date": "2026-12-17",
-   "views": 2282
+   "views": 14
   },
   {
    "date": "2026-12-18",
-   "views": 2322
+   "views": 23
   },
   {
    "date": "2026-12-19",
-   "views": 2604
+   "views": 21
   },
   {
    "date": "2026-12-20",
-   "views": 2770
+   "views": 24
   },
   {
    "date": "2026-12-21",
-   "views": 2556
+   "views": 18
   },
   {
    "date": "2026-12-22",
-   "views": 2730
+   "views": 14
   },
   {
    "date": "2026-12-23",
-   "views": 2836
+   "views": 22
   },
   {
    "date": "2026-12-24",
-   "views": 2968
+   "views": 29
   },
   {
    "date": "2026-12-25",
-   "views": 2953
+   "views": 32
   },
   {
    "date": "2026-12-26",
-   "views": 3472
+   "views": 23
   },
   {
    "date": "2026-12-27",
-   "views": 4276
+   "views": 44
   },
   {
    "date": "2026-12-28",
-   "views": 3411
+   "views": 26
   },
   {
    "date": "2026-12-29",
-   "views": 3214
+   "views": 44
   },
   {
    "date": "2026-12-30",
-   "views": 3184
+   "views": 94
   },
   {
    "date": "2026-12-31",
-   "views": 47186
+   "views": 5354
+  },
+  {
+   "date": "2027-01-01",
+   "views": 99473
   }
  ],
- "wikipedia_title": "Claire_Foy",
+ "wikipedia_title": "Deaths_in_2027",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

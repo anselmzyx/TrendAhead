@@ -2,118 +2,24 @@
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
  "experimental": true,
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00",
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00",
  "topics": [
   {
    "rank": 1,
-   "title": "Twelve Grapes",
-   "slug": "twelve-grapes",
-   "score": 63,
-   "status": "Breaking out",
-   "change_percent": 4380,
-   "growth_ratio": 44.79,
-   "recent_avg": 25268,
-   "baseline_avg": 564,
-   "explanation": "Attention is 45\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    579,
-    328,
-    391,
-    722,
-    745,
-    765,
-    907,
-    813,
-    1034,
-    1687,
-    2976,
-    5734,
-    13321,
-    56750
-   ]
-  },
-  {
-   "rank": 2,
-   "title": "New Year's Eve",
-   "slug": "new-year-s-eve",
-   "score": 61,
-   "status": "Breaking out",
-   "change_percent": 4320,
-   "growth_ratio": 44.19,
-   "recent_avg": 35359,
-   "baseline_avg": 800,
-   "explanation": "Attention is 44\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    765,
-    558,
-    627,
-    1036,
-    921,
-    1110,
-    1224,
-    1404,
-    1527,
-    1743,
-    2345,
-    3025,
-    10978,
-    92074
-   ]
-  },
-  {
-   "rank": 3,
-   "title": "Auld Lang Syne",
-   "slug": "auld-lang-syne",
-   "score": 53,
-   "status": "Breaking out",
-   "change_percent": 621,
-   "growth_ratio": 7.21,
-   "recent_avg": 31547,
-   "baseline_avg": 4376,
-   "explanation": "Attention is 7.2\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    4123,
-    4299,
-    4625,
-    4418,
-    4492,
-    4984,
-    6549,
-    8940,
-    7879,
-    7134,
-    6695,
-    7755,
-    13382,
-    73504
-   ]
-  },
-  {
-   "rank": 4,
    "title": "2027",
    "slug": "2027",
-   "score": 52,
+   "score": 69,
    "status": "Breaking out",
-   "change_percent": 844,
-   "growth_ratio": 9.43,
-   "recent_avg": 19572,
-   "baseline_avg": 2074,
-   "explanation": "Attention is 9.4\u00d7 its 30-day baseline.",
+   "change_percent": 1848,
+   "growth_ratio": 19.49,
+   "recent_avg": 42086,
+   "baseline_avg": 2160,
+   "explanation": "Attention is 19\u00d7 its 30-day baseline.",
    "discovery": [
     "new entrant"
    ],
    "sparkline": [
-    2196,
     2169,
     2051,
     2542,
@@ -126,149 +32,118 @@
     3621,
     3982,
     6418,
-    48317
+    48317,
+    71524
+   ]
+  },
+  {
+   "rank": 2,
+   "title": "New Year's Day",
+   "slug": "new-year-s-day",
+   "score": 68,
+   "status": "Breaking out",
+   "change_percent": 12015,
+   "growth_ratio": 121.19,
+   "recent_avg": 92798,
+   "baseline_avg": 766,
+   "explanation": "Attention is 121\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    441,
+    495,
+    752,
+    810,
+    1303,
+    1302,
+    1458,
+    1444,
+    1272,
+    1552,
+    2109,
+    3316,
+    27062,
+    248016
+   ]
+  },
+  {
+   "rank": 3,
+   "title": "Auld Lang Syne",
+   "slug": "auld-lang-syne",
+   "score": 66,
+   "status": "Building",
+   "change_percent": 1372,
+   "growth_ratio": 14.73,
+   "recent_avg": 66630,
+   "baseline_avg": 4525,
+   "explanation": "Attention is 15\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    4299,
+    4625,
+    4418,
+    4492,
+    4984,
+    6549,
+    8940,
+    7879,
+    7134,
+    6695,
+    7755,
+    13382,
+    73504,
+    113003
+   ]
+  },
+  {
+   "rank": 4,
+   "title": "Andy Cohen",
+   "slug": "andy-cohen",
+   "score": 65,
+   "status": "Breaking out",
+   "change_percent": 2411,
+   "growth_ratio": 25.11,
+   "recent_avg": 57396,
+   "baseline_avg": 2286,
+   "explanation": "Attention is 25\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    1771,
+    3709,
+    1737,
+    2469,
+    7280,
+    3850,
+    2512,
+    3320,
+    3666,
+    4110,
+    4158,
+    4498,
+    28509,
+    139180
    ]
   },
   {
    "rank": 5,
-   "title": "Digger (2026 film)",
-   "slug": "digger-2026-film",
-   "score": 43,
-   "status": "Building",
-   "change_percent": 228,
-   "growth_ratio": 3.28,
-   "recent_avg": 33911,
-   "baseline_avg": 10336,
-   "explanation": "Attention is 3.3\u00d7 its 30-day baseline.",
-   "discovery": [
-    "improver"
-   ],
-   "sparkline": [
-    9345,
-    12447,
-    9202,
-    9134,
-    9188,
-    9193,
-    9425,
-    9428,
-    9896,
-    10565,
-    20367,
-    32535,
-    35751,
-    33446
-   ]
-  },
-  {
-   "rank": 6,
-   "title": "Linford Christie",
-   "slug": "linford-christie",
-   "score": 37,
-   "status": "Breaking out",
-   "change_percent": 14870,
-   "growth_ratio": 149.89,
-   "recent_avg": 28294,
-   "baseline_avg": 189,
-   "explanation": "Attention is 150\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    123,
-    177,
-    133,
-    172,
-    173,
-    203,
-    186,
-    206,
-    216,
-    220,
-    187,
-    202,
-    221,
-    84460
-   ]
-  },
-  {
-   "rank": 7,
-   "title": "Peter Walker (actor)",
-   "slug": "peter-walker-actor",
-   "score": 34,
-   "status": "Breaking out",
-   "change_percent": 183800,
-   "growth_ratio": 294.24,
-   "recent_avg": 29424,
-   "baseline_avg": 16,
-   "explanation": "Attention is 294\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    23,
-    15,
-    13,
-    4,
-    15,
-    9,
-    10,
-    9,
-    14,
-    33,
-    56,
-    71,
-    43,
-    88159
-   ]
-  },
-  {
-   "rank": 8,
-   "title": "James Pearce Jr.",
-   "slug": "james-pearce-jr",
-   "score": 33,
-   "status": "Breaking out",
-   "change_percent": 10984,
-   "growth_ratio": 110.9,
-   "recent_avg": 18953,
-   "baseline_avg": 171,
-   "explanation": "Attention is 111\u00d7 its 30-day baseline.",
-   "discovery": [
-    "new entrant"
-   ],
-   "sparkline": [
-    106,
-    115,
-    145,
-    141,
-    130,
-    117,
-    86,
-    97,
-    117,
-    253,
-    188,
-    165,
-    207,
-    56488
-   ]
-  },
-  {
-   "rank": 9,
    "title": "Mary Bell",
    "slug": "mary-bell",
-   "score": 32,
+   "score": 58,
    "status": "Breaking out",
-   "change_percent": 1783,
-   "growth_ratio": 18.83,
-   "recent_avg": 33388,
-   "baseline_avg": 1773,
-   "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+   "change_percent": 6277,
+   "growth_ratio": 63.78,
+   "recent_avg": 113006,
+   "baseline_avg": 1772,
+   "explanation": "Attention is 64\u00d7 its 30-day baseline.",
    "discovery": [
     "new entrant"
    ],
    "sparkline": [
-    7278,
     2841,
     2080,
     1493,
@@ -281,56 +156,56 @@
     907,
     902,
     1228,
-    98033
+    98033,
+    239758
    ]
   },
   {
-   "rank": 10,
-   "title": "Draymond Green",
-   "slug": "draymond-green",
-   "score": 32,
-   "status": "Peaked / fading",
-   "change_percent": 4131,
-   "growth_ratio": 42.33,
-   "recent_avg": 45191,
-   "baseline_avg": 1068,
-   "explanation": "Attention surged to 42\u00d7 its 30-day baseline but has fallen back from its peak.",
+   "rank": 6,
+   "title": "Tugan Sokhiev",
+   "slug": "tugan-sokhiev",
+   "score": 58,
+   "status": "Breaking out",
+   "change_percent": 11366,
+   "growth_ratio": 114.61,
+   "recent_avg": 33480,
+   "baseline_avg": 292,
+   "explanation": "Attention is 115\u00d7 its 30-day baseline.",
    "discovery": [
     "new entrant"
    ],
    "sparkline": [
-    864,
-    900,
-    728,
-    819,
-    769,
-    1144,
-    996,
-    984,
-    2072,
-    1535,
-    1549,
-    48400,
-    61140,
-    26032
+    187,
+    214,
+    363,
+    418,
+    408,
+    341,
+    518,
+    880,
+    1152,
+    904,
+    1168,
+    4075,
+    6042,
+    90323
    ]
   },
   {
-   "rank": 11,
+   "rank": 7,
    "title": "Sharleen Spiteri",
    "slug": "sharleen-spiteri",
-   "score": 32,
+   "score": 55,
    "status": "Breaking out",
-   "change_percent": 2987,
-   "growth_ratio": 30.85,
-   "recent_avg": 17563,
-   "baseline_avg": 569,
-   "explanation": "Attention is 31\u00d7 its 30-day baseline.",
+   "change_percent": 8480,
+   "growth_ratio": 85.75,
+   "recent_avg": 48737,
+   "baseline_avg": 568,
+   "explanation": "Attention is 86\u00d7 its 30-day baseline.",
    "discovery": [
     "new entrant"
    ],
    "sparkline": [
-    1270,
     589,
     506,
     441,
@@ -343,25 +218,25 @@
     686,
     595,
     649,
-    51444
+    51444,
+    94118
    ]
   },
   {
-   "rank": 12,
+   "rank": 8,
    "title": "Paul Heaton",
    "slug": "paul-heaton",
-   "score": 31,
+   "score": 55,
    "status": "Breaking out",
-   "change_percent": 1783,
-   "growth_ratio": 18.84,
-   "recent_avg": 17190,
-   "baseline_avg": 913,
-   "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+   "change_percent": 4740,
+   "growth_ratio": 48.38,
+   "recent_avg": 44282,
+   "baseline_avg": 915,
+   "explanation": "Attention is 48\u00d7 its 30-day baseline.",
    "discovery": [
     "new entrant"
    ],
    "sparkline": [
-    641,
     1016,
     755,
     542,
@@ -374,7 +249,132 @@
     729,
     755,
     858,
-    49958
+    49958,
+    82031
+   ]
+  },
+  {
+   "rank": 9,
+   "title": "Anderson Cooper",
+   "slug": "anderson-cooper",
+   "score": 49,
+   "status": "Breaking out",
+   "change_percent": 1561,
+   "growth_ratio": 16.61,
+   "recent_avg": 48756,
+   "baseline_avg": 2936,
+   "explanation": "Attention is 17\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    2665,
+    4479,
+    2866,
+    2581,
+    2857,
+    3563,
+    3019,
+    3998,
+    3676,
+    4400,
+    4251,
+    5089,
+    15454,
+    125726
+   ]
+  },
+  {
+   "rank": 10,
+   "title": "Mick Hucknall",
+   "slug": "mick-hucknall",
+   "score": 47,
+   "status": "Breaking out",
+   "change_percent": 3038,
+   "growth_ratio": 31.39,
+   "recent_avg": 29815,
+   "baseline_avg": 950,
+   "explanation": "Attention is 31\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    943,
+    797,
+    682,
+    767,
+    776,
+    1036,
+    2393,
+    1384,
+    1209,
+    993,
+    1021,
+    1101,
+    23133,
+    65211
+   ]
+  },
+  {
+   "rank": 11,
+   "title": "Digger (2026 film)",
+   "slug": "digger-2026-film",
+   "score": 47,
+   "status": "Building",
+   "change_percent": 217,
+   "growth_ratio": 3.17,
+   "recent_avg": 35460,
+   "baseline_avg": 11182,
+   "explanation": "Attention is 3.2\u00d7 its 30-day baseline.",
+   "discovery": [
+    "improver"
+   ],
+   "sparkline": [
+    12447,
+    9202,
+    9134,
+    9188,
+    9193,
+    9425,
+    9428,
+    9896,
+    10565,
+    20367,
+    32535,
+    35751,
+    33446,
+    37182
+   ]
+  },
+  {
+   "rank": 12,
+   "title": "Deaths in 2027",
+   "slug": "deaths-in-2027",
+   "score": 43,
+   "status": "Breaking out",
+   "change_percent": 205629,
+   "growth_ratio": 349.74,
+   "recent_avg": 34974,
+   "baseline_avg": 17,
+   "explanation": "Attention is 350\u00d7 its 30-day baseline.",
+   "discovery": [
+    "new entrant"
+   ],
+   "sparkline": [
+    21,
+    24,
+    18,
+    14,
+    22,
+    29,
+    32,
+    23,
+    44,
+    26,
+    44,
+    94,
+    5354,
+    99473
    ]
   }
  ]

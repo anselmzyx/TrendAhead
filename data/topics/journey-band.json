@@ -1,197 +1,197 @@
 {
- "title": "Linford Christie",
- "slug": "linford-christie",
- "score": 37,
+ "title": "Journey (band)",
+ "slug": "journey-band",
+ "score": 23,
  "status": "Breaking out",
- "change_percent": 14870,
- "growth_ratio": 149.89,
- "recent_avg": 28294,
- "baseline_avg": 189,
- "explanation": "Attention is 150\u00d7 its 30-day baseline.",
+ "change_percent": 709,
+ "growth_ratio": 8.09,
+ "recent_avg": 51433,
+ "baseline_avg": 6355,
+ "explanation": "Attention is 8.1\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 28105,
- "latest": 84460,
+ "abs_change": 45078,
+ "latest": 147476,
  "components": {
-  "acceleration": 1.0,
-  "anomaly": 1.0,
+  "acceleration": 0.535,
+  "anomaly": 0.437,
   "persistence": 0.2,
   "momentum": 1.0,
-  "volume": 0.726,
-  "spike_quality": 0.509
+  "volume": 0.856,
+  "spike_quality": 0.565
  },
  "why": [
-  "Recent attention is far above this topic's own 30-day normal.",
+  "Recent attention is meaningfully above this topic's 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 28,294 views/day over the last 3 days (30-day baseline: 189)."
+  "Averaging 51,433 views/day over the last 3 days (30-day baseline: 6,355)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 249
-  },
-  {
    "date": "2026-11-23",
-   "views": 224
+   "views": 3402
   },
   {
    "date": "2026-11-24",
-   "views": 635
+   "views": 2604
   },
   {
    "date": "2026-11-25",
-   "views": 156
+   "views": 3414
   },
   {
    "date": "2026-11-26",
-   "views": 192
+   "views": 2662
   },
   {
    "date": "2026-11-27",
-   "views": 213
+   "views": 2519
   },
   {
    "date": "2026-11-28",
-   "views": 184
+   "views": 3392
   },
   {
    "date": "2026-11-29",
-   "views": 185
+   "views": 4372
   },
   {
    "date": "2026-11-30",
-   "views": 143
+   "views": 2984
   },
   {
    "date": "2026-12-01",
-   "views": 485
+   "views": 3019
   },
   {
    "date": "2026-12-02",
-   "views": 192
+   "views": 2516
   },
   {
    "date": "2026-12-03",
-   "views": 126
+   "views": 2671
   },
   {
    "date": "2026-12-04",
-   "views": 167
+   "views": 2325
   },
   {
    "date": "2026-12-05",
-   "views": 210
+   "views": 2510
   },
   {
    "date": "2026-12-06",
-   "views": 187
+   "views": 2341
   },
   {
    "date": "2026-12-07",
-   "views": 226
+   "views": 2327
   },
   {
    "date": "2026-12-08",
-   "views": 210
+   "views": 3262
   },
   {
    "date": "2026-12-09",
-   "views": 137
+   "views": 3642
   },
   {
    "date": "2026-12-10",
-   "views": 144
+   "views": 3805
   },
   {
    "date": "2026-12-11",
-   "views": 159
+   "views": 3620
   },
   {
    "date": "2026-12-12",
-   "views": 205
+   "views": 2781
   },
   {
    "date": "2026-12-13",
-   "views": 232
+   "views": 37733
   },
   {
    "date": "2026-12-14",
-   "views": 172
+   "views": 49338
   },
   {
    "date": "2026-12-15",
-   "views": 200
+   "views": 14745
   },
   {
    "date": "2026-12-16",
-   "views": 157
+   "views": 7996
   },
   {
    "date": "2026-12-17",
-   "views": 130
+   "views": 5068
   },
   {
    "date": "2026-12-18",
-   "views": 123
+   "views": 3970
   },
   {
    "date": "2026-12-19",
-   "views": 177
+   "views": 3908
   },
   {
    "date": "2026-12-20",
-   "views": 133
+   "views": 3512
   },
   {
    "date": "2026-12-21",
-   "views": 172
+   "views": 3184
   },
   {
    "date": "2026-12-22",
-   "views": 173
+   "views": 2768
   },
   {
    "date": "2026-12-23",
-   "views": 203
+   "views": 2902
   },
   {
    "date": "2026-12-24",
-   "views": 186
+   "views": 2940
   },
   {
    "date": "2026-12-25",
-   "views": 206
+   "views": 3051
   },
   {
    "date": "2026-12-26",
-   "views": 216
+   "views": 2865
   },
   {
    "date": "2026-12-27",
-   "views": 220
+   "views": 3309
   },
   {
    "date": "2026-12-28",
-   "views": 187
+   "views": 2775
   },
   {
    "date": "2026-12-29",
-   "views": 202
+   "views": 2789
   },
   {
    "date": "2026-12-30",
-   "views": 221
+   "views": 3075
   },
   {
    "date": "2026-12-31",
-   "views": 84460
+   "views": 3747
+  },
+  {
+   "date": "2027-01-01",
+   "views": 147476
   }
  ],
- "wikipedia_title": "Linford_Christie",
+ "wikipedia_title": "Journey_(band)",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

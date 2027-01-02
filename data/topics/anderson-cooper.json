@@ -1,197 +1,197 @@
 {
- "title": "National Payments Corporation of India",
- "slug": "national-payments-corporation-of-india",
- "score": 22,
- "status": "Peaked / fading",
- "change_percent": 1100,
- "growth_ratio": 12.0,
- "recent_avg": 216889,
- "baseline_avg": 18072,
- "explanation": "Attention surged to 12\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Anderson Cooper",
+ "slug": "anderson-cooper",
+ "score": 49,
+ "status": "Breaking out",
+ "change_percent": 1561,
+ "growth_ratio": 16.61,
+ "recent_avg": 48756,
+ "baseline_avg": 2936,
+ "explanation": "Attention is 17\u00d7 its 30-day baseline.",
  "discovery": [
-  "improver"
+  "new entrant"
  ],
- "abs_change": 198817,
- "latest": 89898,
+ "abs_change": 45820,
+ "latest": 125726,
  "components": {
-  "acceleration": 0.635,
-  "anomaly": 0.655,
-  "persistence": 0.64,
-  "momentum": 0.233,
-  "volume": 1.0,
-  "spike_quality": 0.523
+  "acceleration": 0.718,
+  "anomaly": 1.0,
+  "persistence": 0.6,
+  "momentum": 1.0,
+  "volume": 0.844,
+  "spike_quality": 0.632
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 216,889 views/day over the last 3 days (30-day baseline: 18,072)."
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 48,756 views/day over the last 3 days (30-day baseline: 2,936)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 989
-  },
-  {
    "date": "2026-11-23",
-   "views": 1242
+   "views": 2208
   },
   {
    "date": "2026-11-24",
-   "views": 981
+   "views": 2139
   },
   {
    "date": "2026-11-25",
-   "views": 1062
+   "views": 2220
   },
   {
    "date": "2026-11-26",
-   "views": 1337
+   "views": 2338
   },
   {
    "date": "2026-11-27",
-   "views": 1024
+   "views": 2057
   },
   {
    "date": "2026-11-28",
-   "views": 1171
+   "views": 2275
   },
   {
    "date": "2026-11-29",
-   "views": 996
+   "views": 2444
   },
   {
    "date": "2026-11-30",
-   "views": 1257
+   "views": 3143
   },
   {
    "date": "2026-12-01",
-   "views": 1433
+   "views": 3686
   },
   {
    "date": "2026-12-02",
-   "views": 1351
+   "views": 3313
   },
   {
    "date": "2026-12-03",
-   "views": 1445
+   "views": 2541
   },
   {
    "date": "2026-12-04",
-   "views": 1177
+   "views": 2240
   },
   {
    "date": "2026-12-05",
-   "views": 1091
+   "views": 2283
   },
   {
    "date": "2026-12-06",
-   "views": 889
+   "views": 2646
   },
   {
    "date": "2026-12-07",
-   "views": 1268
+   "views": 2877
   },
   {
    "date": "2026-12-08",
-   "views": 1860
+   "views": 3154
   },
   {
    "date": "2026-12-09",
-   "views": 1959
+   "views": 2910
   },
   {
    "date": "2026-12-10",
-   "views": 2226
+   "views": 3275
   },
   {
    "date": "2026-12-11",
-   "views": 2158
+   "views": 2224
   },
   {
    "date": "2026-12-12",
-   "views": 1768
+   "views": 2253
   },
   {
    "date": "2026-12-13",
-   "views": 1538
+   "views": 2046
   },
   {
    "date": "2026-12-14",
-   "views": 2811
+   "views": 2002
   },
   {
    "date": "2026-12-15",
-   "views": 7235
+   "views": 1919
   },
   {
    "date": "2026-12-16",
-   "views": 3548
+   "views": 2075
   },
   {
    "date": "2026-12-17",
-   "views": 5984
+   "views": 2086
   },
   {
    "date": "2026-12-18",
-   "views": 10492
+   "views": 3037
   },
   {
    "date": "2026-12-19",
-   "views": 10260
+   "views": 2665
   },
   {
    "date": "2026-12-20",
-   "views": 12641
+   "views": 4479
   },
   {
    "date": "2026-12-21",
-   "views": 33271
+   "views": 2866
   },
   {
    "date": "2026-12-22",
-   "views": 37903
+   "views": 2581
   },
   {
    "date": "2026-12-23",
-   "views": 49764
+   "views": 2857
   },
   {
    "date": "2026-12-24",
-   "views": 45278
+   "views": 3563
   },
   {
    "date": "2026-12-25",
-   "views": 117177
+   "views": 3019
   },
   {
    "date": "2026-12-26",
-   "views": 117303
+   "views": 3998
   },
   {
    "date": "2026-12-27",
-   "views": 23643
+   "views": 3676
   },
   {
    "date": "2026-12-28",
-   "views": 42432
+   "views": 4400
   },
   {
    "date": "2026-12-29",
-   "views": 324263
+   "views": 4251
   },
   {
    "date": "2026-12-30",
-   "views": 236507
+   "views": 5089
   },
   {
    "date": "2026-12-31",
-   "views": 89898
+   "views": 15454
+  },
+  {
+   "date": "2027-01-01",
+   "views": 125726
   }
  ],
- "wikipedia_title": "National_Payments_Corporation_of_India",
+ "wikipedia_title": "Anderson_Cooper",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

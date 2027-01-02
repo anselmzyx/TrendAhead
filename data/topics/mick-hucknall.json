@@ -1,0 +1,197 @@
+{
+ "title": "Mick Hucknall",
+ "slug": "mick-hucknall",
+ "score": 47,
+ "status": "Breaking out",
+ "change_percent": 3038,
+ "growth_ratio": 31.39,
+ "recent_avg": 29815,
+ "baseline_avg": 950,
+ "explanation": "Attention is 31\u00d7 its 30-day baseline.",
+ "discovery": [
+  "new entrant"
+ ],
+ "abs_change": 28865,
+ "latest": 65211,
+ "components": {
+  "acceleration": 0.881,
+  "anomaly": 1.0,
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 0.737,
+  "spike_quality": 0.679
+ },
+ "why": [
+  "Recent attention is far above this topic's own 30-day normal.",
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 29,815 views/day over the last 3 days (30-day baseline: 950)."
+ ],
+ "history": [
+  {
+   "date": "2026-11-23",
+   "views": 843
+  },
+  {
+   "date": "2026-11-24",
+   "views": 799
+  },
+  {
+   "date": "2026-11-25",
+   "views": 778
+  },
+  {
+   "date": "2026-11-26",
+   "views": 870
+  },
+  {
+   "date": "2026-11-27",
+   "views": 964
+  },
+  {
+   "date": "2026-11-28",
+   "views": 917
+  },
+  {
+   "date": "2026-11-29",
+   "views": 905
+  },
+  {
+   "date": "2026-11-30",
+   "views": 825
+  },
+  {
+   "date": "2026-12-01",
+   "views": 910
+  },
+  {
+   "date": "2026-12-02",
+   "views": 854
+  },
+  {
+   "date": "2026-12-03",
+   "views": 907
+  },
+  {
+   "date": "2026-12-04",
+   "views": 950
+  },
+  {
+   "date": "2026-12-05",
+   "views": 1031
+  },
+  {
+   "date": "2026-12-06",
+   "views": 1235
+  },
+  {
+   "date": "2026-12-07",
+   "views": 937
+  },
+  {
+   "date": "2026-12-08",
+   "views": 788
+  },
+  {
+   "date": "2026-12-09",
+   "views": 779
+  },
+  {
+   "date": "2026-12-10",
+   "views": 798
+  },
+  {
+   "date": "2026-12-11",
+   "views": 969
+  },
+  {
+   "date": "2026-12-12",
+   "views": 878
+  },
+  {
+   "date": "2026-12-13",
+   "views": 844
+  },
+  {
+   "date": "2026-12-14",
+   "views": 734
+  },
+  {
+   "date": "2026-12-15",
+   "views": 687
+  },
+  {
+   "date": "2026-12-16",
+   "views": 752
+  },
+  {
+   "date": "2026-12-17",
+   "views": 801
+  },
+  {
+   "date": "2026-12-18",
+   "views": 818
+  },
+  {
+   "date": "2026-12-19",
+   "views": 943
+  },
+  {
+   "date": "2026-12-20",
+   "views": 797
+  },
+  {
+   "date": "2026-12-21",
+   "views": 682
+  },
+  {
+   "date": "2026-12-22",
+   "views": 767
+  },
+  {
+   "date": "2026-12-23",
+   "views": 776
+  },
+  {
+   "date": "2026-12-24",
+   "views": 1036
+  },
+  {
+   "date": "2026-12-25",
+   "views": 2393
+  },
+  {
+   "date": "2026-12-26",
+   "views": 1384
+  },
+  {
+   "date": "2026-12-27",
+   "views": 1209
+  },
+  {
+   "date": "2026-12-28",
+   "views": 993
+  },
+  {
+   "date": "2026-12-29",
+   "views": 1021
+  },
+  {
+   "date": "2026-12-30",
+   "views": 1101
+  },
+  {
+   "date": "2026-12-31",
+   "views": 23133
+  },
+  {
+   "date": "2027-01-01",
+   "views": 65211
+  }
+ ],
+ "wikipedia_title": "Mick_Hucknall",
+ "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
+ "score_version": "v1.1",
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
+}

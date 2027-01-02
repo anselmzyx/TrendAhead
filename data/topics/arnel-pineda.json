@@ -1,197 +1,197 @@
 {
- "title": "Alexandr Wang",
- "slug": "alexandr-wang",
- "score": 28,
- "status": "Peaked / fading",
- "change_percent": 2536,
- "growth_ratio": 26.36,
- "recent_avg": 58142,
- "baseline_avg": 2206,
- "explanation": "Attention surged to 26\u00d7 its 30-day baseline but has fallen back from its peak.",
+ "title": "Arnel Pineda",
+ "slug": "arnel-pineda",
+ "score": 37,
+ "status": "Breaking out",
+ "change_percent": 2984,
+ "growth_ratio": 30.85,
+ "recent_avg": 43240,
+ "baseline_avg": 1402,
+ "explanation": "Attention is 31\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 55936,
- "latest": 48641,
+ "abs_change": 41838,
+ "latest": 127587,
  "components": {
-  "acceleration": 0.836,
+  "acceleration": 0.877,
   "anomaly": 1.0,
-  "persistence": 0.52,
-  "momentum": 0.467,
-  "volume": 0.882,
-  "spike_quality": 0.456
+  "persistence": 0.2,
+  "momentum": 1.0,
+  "volume": 0.818,
+  "spike_quality": 0.529
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated for more than one day.",
-  "The latest day is well below the recent peak \u2014 attention is receding.",
-  "Averaging 58,142 views/day over the last 3 days (30-day baseline: 2,206)."
+  "The elevated interest has not yet persisted across multiple days.",
+  "The latest day is at or near the recent peak and still rising.",
+  "Averaging 43,240 views/day over the last 3 days (30-day baseline: 1,402)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 2279
-  },
-  {
    "date": "2026-11-23",
-   "views": 12229
+   "views": 1807
   },
   {
    "date": "2026-11-24",
-   "views": 10205
+   "views": 902
   },
   {
    "date": "2026-11-25",
-   "views": 5327
+   "views": 1574
   },
   {
    "date": "2026-11-26",
-   "views": 3550
+   "views": 927
   },
   {
    "date": "2026-11-27",
-   "views": 3096
+   "views": 960
   },
   {
    "date": "2026-11-28",
-   "views": 2717
+   "views": 1509
   },
   {
    "date": "2026-11-29",
-   "views": 2707
+   "views": 2421
   },
   {
    "date": "2026-11-30",
-   "views": 3830
+   "views": 1350
   },
   {
    "date": "2026-12-01",
-   "views": 4710
+   "views": 1393
   },
   {
    "date": "2026-12-02",
-   "views": 2702
+   "views": 933
   },
   {
    "date": "2026-12-03",
-   "views": 2832
+   "views": 1205
   },
   {
    "date": "2026-12-04",
-   "views": 2404
+   "views": 728
   },
   {
    "date": "2026-12-05",
-   "views": 2054
+   "views": 805
   },
   {
    "date": "2026-12-06",
-   "views": 2063
+   "views": 759
   },
   {
    "date": "2026-12-07",
-   "views": 2122
+   "views": 662
   },
   {
    "date": "2026-12-08",
-   "views": 2167
+   "views": 779
   },
   {
    "date": "2026-12-09",
-   "views": 2072
+   "views": 776
   },
   {
    "date": "2026-12-10",
-   "views": 2035
+   "views": 856
   },
   {
    "date": "2026-12-11",
-   "views": 1880
+   "views": 816
   },
   {
    "date": "2026-12-12",
-   "views": 1638
+   "views": 646
   },
   {
    "date": "2026-12-13",
-   "views": 1813
+   "views": 4867
   },
   {
    "date": "2026-12-14",
-   "views": 2292
+   "views": 8209
   },
   {
    "date": "2026-12-15",
-   "views": 1844
+   "views": 2804
   },
   {
    "date": "2026-12-16",
-   "views": 2099
+   "views": 1629
   },
   {
    "date": "2026-12-17",
-   "views": 2502
+   "views": 1088
   },
   {
    "date": "2026-12-18",
-   "views": 1931
+   "views": 837
   },
   {
    "date": "2026-12-19",
-   "views": 1682
+   "views": 836
   },
   {
    "date": "2026-12-20",
-   "views": 1418
+   "views": 789
   },
   {
    "date": "2026-12-21",
-   "views": 1697
+   "views": 806
   },
   {
    "date": "2026-12-22",
-   "views": 2034
+   "views": 600
   },
   {
    "date": "2026-12-23",
-   "views": 2279
+   "views": 677
   },
   {
    "date": "2026-12-24",
-   "views": 1864
+   "views": 1098
   },
   {
    "date": "2026-12-25",
-   "views": 1522
+   "views": 1472
   },
   {
    "date": "2026-12-26",
-   "views": 1575
+   "views": 1312
   },
   {
    "date": "2026-12-27",
-   "views": 2040
+   "views": 1364
   },
   {
    "date": "2026-12-28",
-   "views": 2366
+   "views": 1007
   },
   {
    "date": "2026-12-29",
-   "views": 16598
+   "views": 950
   },
   {
    "date": "2026-12-30",
-   "views": 109188
+   "views": 1008
   },
   {
    "date": "2026-12-31",
-   "views": 48641
+   "views": 1125
+  },
+  {
+   "date": "2027-01-01",
+   "views": 127587
   }
  ],
- "wikipedia_title": "Alexandr_Wang",
+ "wikipedia_title": "Arnel_Pineda",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

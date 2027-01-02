@@ -1,197 +1,197 @@
 {
- "title": "Twelve Grapes",
- "slug": "twelve-grapes",
- "score": 63,
+ "title": "Marcus Freeman",
+ "slug": "marcus-freeman",
+ "score": 33,
  "status": "Breaking out",
- "change_percent": 4380,
- "growth_ratio": 44.79,
- "recent_avg": 25268,
- "baseline_avg": 564,
- "explanation": "Attention is 45\u00d7 its 30-day baseline.",
+ "change_percent": 1688,
+ "growth_ratio": 17.89,
+ "recent_avg": 26092,
+ "baseline_avg": 1459,
+ "explanation": "Attention is 18\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 24704,
- "latest": 56750,
+ "abs_change": 24633,
+ "latest": 75399,
  "components": {
-  "acceleration": 0.972,
+  "acceleration": 0.737,
   "anomaly": 1.0,
-  "persistence": 1.0,
+  "persistence": 0.2,
   "momentum": 1.0,
-  "volume": 0.701,
-  "spike_quality": 0.681
+  "volume": 0.708,
+  "spike_quality": 0.547
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
-  "Interest has stayed elevated and kept climbing across recent days.",
+  "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 25,268 views/day over the last 3 days (30-day baseline: 564)."
+  "Averaging 26,092 views/day over the last 3 days (30-day baseline: 1,459)."
  ],
  "history": [
   {
-   "date": "2026-11-22",
-   "views": 87
-  },
-  {
    "date": "2026-11-23",
-   "views": 120
+   "views": 1628
   },
   {
    "date": "2026-11-24",
-   "views": 105
+   "views": 1531
   },
   {
    "date": "2026-11-25",
-   "views": 226
+   "views": 1409
   },
   {
    "date": "2026-11-26",
-   "views": 109
+   "views": 1981
   },
   {
    "date": "2026-11-27",
-   "views": 108
+   "views": 1236
   },
   {
    "date": "2026-11-28",
-   "views": 110
+   "views": 8413
   },
   {
    "date": "2026-11-29",
-   "views": 130
+   "views": 3159
   },
   {
    "date": "2026-11-30",
-   "views": 174
+   "views": 1921
   },
   {
    "date": "2026-12-01",
-   "views": 222
+   "views": 1763
   },
   {
    "date": "2026-12-02",
-   "views": 304
+   "views": 1670
   },
   {
    "date": "2026-12-03",
-   "views": 256
+   "views": 1711
   },
   {
    "date": "2026-12-04",
-   "views": 214
+   "views": 1395
   },
   {
    "date": "2026-12-05",
-   "views": 128
+   "views": 1299
   },
   {
    "date": "2026-12-06",
-   "views": 177
+   "views": 2317
   },
   {
    "date": "2026-12-07",
-   "views": 290
+   "views": 1931
   },
   {
    "date": "2026-12-08",
-   "views": 352
+   "views": 1560
   },
   {
    "date": "2026-12-09",
-   "views": 356
+   "views": 1508
   },
   {
    "date": "2026-12-10",
-   "views": 359
+   "views": 2151
   },
   {
    "date": "2026-12-11",
-   "views": 302
+   "views": 2128
   },
   {
    "date": "2026-12-12",
-   "views": 177
+   "views": 2542
   },
   {
    "date": "2026-12-13",
-   "views": 236
+   "views": 1992
   },
   {
    "date": "2026-12-14",
-   "views": 444
+   "views": 1194
   },
   {
    "date": "2026-12-15",
-   "views": 634
+   "views": 1217
   },
   {
    "date": "2026-12-16",
-   "views": 561
+   "views": 1100
   },
   {
    "date": "2026-12-17",
-   "views": 663
+   "views": 791
   },
   {
    "date": "2026-12-18",
-   "views": 579
+   "views": 929
   },
   {
    "date": "2026-12-19",
-   "views": 328
+   "views": 1543
   },
   {
    "date": "2026-12-20",
-   "views": 391
+   "views": 1134
   },
   {
    "date": "2026-12-21",
-   "views": 722
+   "views": 1248
   },
   {
    "date": "2026-12-22",
-   "views": 745
+   "views": 1653
   },
   {
    "date": "2026-12-23",
-   "views": 765
+   "views": 1525
   },
   {
    "date": "2026-12-24",
-   "views": 907
+   "views": 925
   },
   {
    "date": "2026-12-25",
-   "views": 813
+   "views": 809
   },
   {
    "date": "2026-12-26",
-   "views": 1034
+   "views": 858
   },
   {
    "date": "2026-12-27",
-   "views": 1687
+   "views": 823
   },
   {
    "date": "2026-12-28",
-   "views": 2976
+   "views": 1051
   },
   {
    "date": "2026-12-29",
-   "views": 5734
+   "views": 1070
   },
   {
    "date": "2026-12-30",
-   "views": 13321
+   "views": 1197
   },
   {
    "date": "2026-12-31",
-   "views": 56750
+   "views": 1680
+  },
+  {
+   "date": "2027-01-01",
+   "views": 75399
   }
  ],
- "wikipedia_title": "Twelve_Grapes",
+ "wikipedia_title": "Marcus_Freeman",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }

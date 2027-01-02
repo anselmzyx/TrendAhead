@@ -1,37 +1,33 @@
 {
  "title": "Mary Bell",
  "slug": "mary-bell",
- "score": 32,
+ "score": 58,
  "status": "Breaking out",
- "change_percent": 1783,
- "growth_ratio": 18.83,
- "recent_avg": 33388,
- "baseline_avg": 1773,
- "explanation": "Attention is 19\u00d7 its 30-day baseline.",
+ "change_percent": 6277,
+ "growth_ratio": 63.78,
+ "recent_avg": 113006,
+ "baseline_avg": 1772,
+ "explanation": "Attention is 64\u00d7 its 30-day baseline.",
  "discovery": [
   "new entrant"
  ],
- "abs_change": 31615,
- "latest": 98033,
+ "abs_change": 111234,
+ "latest": 239758,
  "components": {
-  "acceleration": 0.75,
+  "acceleration": 1.0,
   "anomaly": 1.0,
-  "persistence": 0.2,
-  "momentum": 0.933,
-  "volume": 0.762,
-  "spike_quality": 0.536
+  "persistence": 0.4,
+  "momentum": 1.0,
+  "volume": 1.0,
+  "spike_quality": 0.675
  },
  "why": [
   "Recent attention is far above this topic's own 30-day normal.",
   "The elevated interest has not yet persisted across multiple days.",
   "The latest day is at or near the recent peak and still rising.",
-  "Averaging 33,388 views/day over the last 3 days (30-day baseline: 1,773)."
+  "Averaging 113,006 views/day over the last 3 days (30-day baseline: 1,772)."
  ],
  "history": [
-  {
-   "date": "2026-11-22",
-   "views": 802
-  },
   {
    "date": "2026-11-23",
    "views": 920
@@ -187,11 +183,15 @@
   {
    "date": "2026-12-31",
    "views": 98033
+  },
+  {
+   "date": "2027-01-01",
+   "views": 239758
   }
  ],
  "wikipedia_title": "Mary_Bell",
  "source": "Wikipedia pageviews (Wikimedia Analytics API, CC0)",
  "score_version": "v1.1",
- "data_through": "2026-12-31",
- "generated_at_utc": "2027-01-01T13:55:08+00:00"
+ "data_through": "2027-01-01",
+ "generated_at_utc": "2027-01-02T12:35:40+00:00"
 }
